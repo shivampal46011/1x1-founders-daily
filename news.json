@@ -1,0 +1,155 @@
+{
+ "updated": "2026-11-29T17:27",
+ "items": [
+  {
+   "id": "202611291727-finnable",
+   "added": "2026-11-29T17:27",
+   "published": "2026-11-28",
+   "headline": "Finnable raises ₹405 Cr Series C, the week's biggest Indian startup round",
+   "company": "Finnable",
+   "founder": "",
+   "summary": "Bengaluru lending-tech startup Finnable raised ₹405 crore (about $43.8 Mn) in a Series C led by Bharat Value Fund, with TVS Capital, MEMG Family Office and others joining. Even so, total funding for Indian startups fell sharply this week: Inc42 counts $146.7 Mn across 15 deals, down 49% from the week before. Entrackr puts the week at $190.18 Mn, which includes Bloom's $75 Mn round led by Kedaara Capital.",
+   "post_idea": "Carousel 'This Week in Indian Startup Money'. Finnable on the cover, then one slide each for Bloom ($75 Mn), AidenAI ($32 Mn), Green Aero ($14 Mn), Vegapay ($10 Mn) and GIVA (₹90 Cr in debt). End with the angle 'funding halved this week, so who is still writing cheques?'",
+   "cover": "₹**405** CRORE RAISED WHILE STARTUP FUNDING FELL **49%** THIS WEEK",
+   "why": "A weekly money roundup is easy to save and share. Young founders want to know which sectors (AI, fintech, defence-tech) are still getting funded when total funding drops.",
+   "sources": [
+    {
+     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
+    },
+    {
+     "title": "Inc42: From Finnable To M — Indian Startups Raised About $147 Mn This Week",
+     "url": "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/"
+    }
+   ],
+   "check": "The two trackers disagree on the weekly total ($146.7 Mn vs $190.18 Mn), so say which one you quote. Inc42 itself shows both $147 Mn and $148 Mn. Finnable's founder isn't named in either source, so confirm it before tagging anyone. The Bloom round appears only in Entrackr.",
+   "photo": {
+    "src": "img/news-202611291727-finnable.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611291727-battery-smart",
+   "added": "2026-11-29T17:27",
+   "published": "2026-11-29",
+   "headline": "Battery Smart becomes a public company ahead of a planned IPO",
+   "company": "Battery Smart",
+   "founder": "Pulkit Khurana",
+   "summary": "Shareholders of Gurugram's EV battery-swapping startup Battery Smart approved converting it into a public limited company called Battery Smart Limited. Its filing says it intends to list through an IPO. FY26 operating revenue rose 43.8% to ₹358 crore, losses narrowed 12.8% to ₹23.55 crore, and the company has raised over $221 Mn in total from investors including Tiger Global and Blume.",
+   "post_idea": "Founder-story carousel: 'From IIT Kanpur to an IPO: how Battery Smart built India's battery-swap network'. Cover the problem (e-rickshaw drivers losing hours to charging), the battery-as-a-service model, the revenue and loss numbers, and what turning into a public company means before an IPO.",
+   "cover": "BATTERY SMART IS PREPARING FOR AN IPO WITH ₹**358** CR REVENUE",
+   "why": "EVs, climate and an IPO in one story. The swap-station model is easy to explain to a young audience, and they follow IPO-bound startups closely.",
+   "sources": [
+    {
+     "title": "Entrackr: Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+     "url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986"
+    },
+    {
+     "title": "Inc42: Battery Smart To File DRHP In September-October For IPO: Report",
+     "url": "https://inc42.com/buzz/battery-smart-to-file-drhp-in-september-october-for-ipo-report/"
+    }
+   ],
+   "check": "Only Entrackr has reported the conversion itself. The Inc42 piece is older background on the IPO plan, and that DRHP window may have passed with no filing confirmed. Entrackr's valuation line is garbled (₹4,170 Cr / $440 Mn), so don't use a valuation. The founding year differs between sources (2019 vs 2020), and the co-founder Siddharth Sikka comes from secondary sources only.",
+   "photo": {
+    "src": "img/news-202611291727-battery-smart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611291727-delhivery",
+   "added": "2026-11-29T17:27",
+   "published": "2026-11-28",
+   "headline": "Delhivery takes Warburg Pincus and BII to arbitration over the Ecom Express deal",
+   "company": "Delhivery",
+   "founder": "Sahil Barua",
+   "summary": "Delhivery has started arbitration at the Singapore International Arbitration Centre against former Ecom Express investors: British International Investment, a Warburg Pincus affiliate and a Partners Group affiliate. It is seeking about ₹51.9 crore in indemnity claims for losses it found after buying 99.87% of Ecom Express for about ₹1,369 crore in July 2025. Ecom Express had been valued at about ₹7,000 crore in 2024 and had SEBI approval for an IPO that never happened.",
+   "post_idea": "Explainer reel or carousel: 'Ecom Express went from a ₹7,000 Cr valuation to a ₹1,369 Cr sale to a legal fight'. Lesson angle: what indemnity clauses in an acquisition protect, and why due diligence matters.",
+   "cover": "FROM ₹**7,000** CR VALUATION TO A ₹**52** CR LEGAL FIGHT",
+   "why": "A big valuation followed by a cheap sale and then a lawsuit is a strong story arc. It teaches M&A basics that founders and students rarely see explained.",
+   "sources": [
+    {
+     "title": "Inc42: Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
+     "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/"
+    },
+    {
+     "title": "Entrackr: Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
+     "url": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794"
+    }
+   ],
+   "check": "The filing doesn't say what the losses were, so don't speculate. Entrackr published late on Nov 27; Inc42 on Nov 28. I only read Entrackr's teaser, not the full article. Avoid saying Ecom Express 'hid' anything: these are claims, not findings.",
+   "photo": {
+    "src": "img/news-202611291727-delhivery.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611291727-swiggy-instamart",
+   "added": "2026-11-29T17:27",
+   "published": "2026-11-27",
+   "headline": "Swiggy Instamart to cut about 340 roles in restructuring and GenAI push",
+   "company": "Swiggy Instamart",
+   "founder": "Sriharsha Majety",
+   "summary": "Swiggy's quick-commerce arm Instamart is cutting about 340 corporate and support roles to remove overlapping roles and speed up decisions, according to sources (first reported by Moneycontrol). Laid-off staff reportedly get pay above statutory payouts, faster ESOP vesting, and health cover until May 2027. Meanwhile, Instamart's Q2 FY27 gross order value rose 16.7% quarter-on-quarter to ₹9,230 crore.",
+   "post_idea": "Two-sided carousel 'Growing AND laying off?': record user additions and ₹9,230 Cr GOV on one side, 340 job cuts on the other. Close with what a good severance package looks like, using the ESOP and insurance details.",
+   "cover": "**340** JOBS CUT AS INSTAMART HITS ₹**9,230** CR ORDERS",
+   "why": "Young professionals relate to layoffs and AI-driven restructuring. The 'growing but cutting' contrast gets people debating in the comments.",
+   "sources": [
+    {
+     "title": "Entrackr: Swiggy's Instamart to cut 340 roles amid restructuring and GenAI push",
+     "url": "https://entrackr.com/news/swiggys-instamart-to-cut-340-roles-amid-restructuring-and-genai-push-12845148"
+    },
+    {
+     "title": "Inc42: PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most (reports the Instamart layoffs)",
+     "url": "https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/"
+    }
+   ],
+   "check": "The ~340 figure comes from sources; Swiggy declined to comment. This is about 2 days old, a little outside the 36-hour window. Sriharsha Majety is Swiggy's co-founder and CEO from general knowledge, not from these articles.",
+   "photo": {
+    "src": "img/news-202611291727-swiggy-instamart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/swiggys-instamart-to-cut-340-roles-amid-restructuring-and-genai-push-12845148",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611291727-samay-raina-youtube-channel",
+   "added": "2026-11-29T17:27",
+   "published": "2026-11-27",
+   "headline": "Samay Raina becomes the first YouTube creator in the world to cross 10 lakh paid channel members",
+   "company": "Samay Raina (YouTube channel)",
+   "founder": "Samay Raina",
+   "summary": "Comedian and creator Samay Raina has become the first YouTube creator globally to cross 10 lakh (1 million) paid channel members, as reported by Inc42 and reportedly confirmed in a Google India blog post. The milestone counts paying members, not free subscribers. It comes after his India's Got Latent comeback, with Season 2 launching on YouTube and Netflix in June 2026.",
+   "post_idea": "Creator-economy carousel 'Samay Raina built India's biggest paid community': the comeback after the 2025 controversy, why 1 million paid members beats 100 million free subscribers, and a simple 'what this could earn' slide only if a confirmed membership price is available.",
+   "cover": "**10 LAKH** PEOPLE PAY SAMAY RAINA EVERY MONTH, A WORLD FIRST",
+   "why": "A huge name with this audience, an Indian world record, and a comeback story. It also teaches the creator-as-founder business model.",
+   "sources": [
+    {
+     "title": "Inc42: Samay Raina Becomes First YouTube Creator Globally To Cross 10 Lakh Paid Channel Members",
+     "url": "https://inc42.com/buzz/samay-raina-becomes-first-youtube-creator-globally-to-cross-10-lakh-paid-channel-members/"
+    },
+    {
+     "title": "Wikipedia: India's Got Latent (background on the show and Season 2)",
+     "url": "https://en.wikipedia.org/wiki/India%27s_Got_Latent"
+    }
+   ],
+   "check": "Only one source meets the rule, so open the Google India blog post and add it before publishing. I found the Inc42 URL by search but did not open it. Published Nov 27, about 2 days ago. Don't put revenue numbers on the cover unless they're confirmed; 'pay every month' assumes a monthly membership, so check the wording. Mention the 2025 controversy only factually.",
+   "photo": {
+    "src": "img/news-202611291727-samay-raina-youtube-channel.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/samay-raina-becomes-first-youtube-creator-globally-to-cross-10-lakh-paid-channel-members/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  }
+ ]
+}
