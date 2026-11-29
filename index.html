@@ -68,6 +68,28 @@ summary{cursor:pointer;font-weight:700;font-size:15px;min-height:32px}
 .src{padding-left:18px;margin:8px 0 0;font-size:15px}
 .src a{color:var(--orInk)}
 .chk{margin:8px 0 0;padding-left:18px;font-size:15px}
+.s.cover.ph{background:linear-gradient(180deg,rgba(59,15,15,0) 25%,rgba(59,15,15,.85) 58%,#3B0F0F 78%),var(--img) center 20%/cover,var(--maroon)}
+.s.cover.ph .cvbrand{background:rgba(59,15,15,.7);padding:3px 7px;border-radius:4px;left:12px;top:12px}
+a.tb{display:inline-flex;align-items:center;text-decoration:none}
+.phcred{font-size:13px;color:var(--soft);margin-top:6px}
+.tabs{display:flex;gap:6px;padding:0 max(5vw,16px);background:var(--maroon)}
+.tabs button{min-height:46px;padding:10px 18px;border:0;background:transparent;color:#F1D9CF;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--or)}
+.top{padding-bottom:14px}
+.news{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
+.nc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.nc .im{aspect-ratio:16/9;background:#2a1714 center/cover}
+.nc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.nc h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;line-height:1.12;margin:0;letter-spacing:.2px}
+.meta{font-size:13px;color:var(--soft);font-weight:600}
+.nc p{margin:0;font-size:15px}
+.idea{background:light-dark(#FFF3EB,#2A1A12);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.idea b{color:var(--orInk)}
+.idea .cvl{font-family:Anton,Impact,sans-serif;font-size:16px;line-height:1.15;margin-top:6px;letter-spacing:.2px}
+.idea .cvl mark{background:none;color:var(--orInk)}
+.nc .src{font-size:14px}
+.nc .chkn{font-size:13.5px;color:var(--orInk)}
+.nc .tools{padding:4px 0 0;margin-top:auto}
 .empty{background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:28px 20px;text-align:center;color:var(--soft)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;transition:.2s;pointer-events:none}
 .toast.show{opacity:1;transform:translateX(-50%)}
@@ -78,15 +100,17 @@ summary{cursor:pointer;font-weight:700;font-size:15px;min-height:32px}
 <header class="top">
   <div class="brand"><span class="dots" aria-hidden="true"><i></i><b></b><i></i></span>1x1 founders · daily</div>
   <h1 id="title">Today's founder stories</h1>
-  <p class="sub">3 full carousels a day in the @founded format: cover, slides, caption, hashtags and the sources behind every fact.</p>
+  <p class="sub">Fresh full carousels every day in the @founded format.</p>
   <div class="actions">
     <button class="btn or" id="copyAllDay">Copy today's pack</button>
     <span class="upd" id="upd">New stories every morning</span>
   </div>
 </header>
+<nav class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="tStories" aria-selected="true">Founder stories</button><button role="tab" id="tNews" aria-selected="false">Founder news</button></nav>
 <nav class="days" id="days" aria-label="Pick a day"></nav>
 <div class="status" id="status" role="status">Loading stories…</div>
 <main id="list"></main>
+<main id="newsView" hidden><div class="news" id="newsList"></div></main>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -117,7 +141,8 @@ function safeUrl(u){return /^https:\/\//.test(String(u||''))?esc(u):''}
 
 function slideHTML(st){
   const n=(st.slides||[]).length+1;
-  const cover=`<div class="s cover"><span class="cvbrand">1X1 FOUNDERS</span><div class="cv">${hi(st.cover)}</div><div class="vis" style="margin-top:10px">Cover · ${esc(st.founder)} cutout</div><span class="line"></span><span class="stdot"></span></div>`;
+  const ph=st.photo&&st.photo.src;
+  const cover=`<div class="s cover${ph?' ph':''}"${ph?` style="--img:url('${esc(st.photo.src)}')"`:''}><span class="cvbrand">1X1 FOUNDERS</span><div class="cv">${hi(st.cover)}</div><div class="vis" style="margin-top:10px">Cover · ${ph?'real photo':esc(st.founder)+' cutout'}</div><span class="line"></span><span class="stdot"></span></div>`;
   const rest=(st.slides||[]).map((s,i)=>{
     const dark=/photo/i.test(s.visual||'');
     const last=i===n-2;
@@ -137,9 +162,11 @@ function cardHTML(st){
     <button class="tb" data-act="slides">Copy slides</button>
     <button class="tb" data-act="caption">Copy caption</button>
     <button class="tb" data-act="all">Copy everything</button>
+    ${st.photo?`<a class="tb" href="${esc(st.photo.src)}" download>Download photo</a>`:''}
     <button class="tb ${p?'on':''}" data-act="posted">${p?'Posted ✓':'Mark posted'}</button>
   </div>
   <details ${o.cap?'open':''} data-k="cap"><summary>Caption &amp; hashtags</summary><p class="cap">${esc(st.caption)}\n\n${esc(st.hashtags)}</p></details>
+  ${st.photo?`<div class="phcred" style="padding:8px 18px 0">Photo: ${esc(st.photo.credit)}${st.photo.license?' · '+esc(st.photo.license):''} · ${esc(st.photo.rights||'')}${safeUrl(st.photo.from)?` · <a href="${safeUrl(st.photo.from)}" target="_blank" rel="noopener" style="color:var(--orInk)">source</a>`:''}</div>`:''}
   <details ${o.src?'open':''} data-k="src"><summary>Sources (${(st.sources||[]).length})</summary><ul class="src">${(st.sources||[]).map(s=>{const u=safeUrl(s.url);return `<li>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)+(s.url?' ('+esc(s.url)+')':'')}</li>`}).join('')}</ul></details>
   ${(st.checks||[]).length?`<details ${o.chk!==false?'open':''} data-k="chk"><summary>Check before posting</summary><ul class="chk">${st.checks.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></details>`:''}
   </article>`;
@@ -167,12 +194,42 @@ $('list').addEventListener('click',e=>{
 });
 $('copyAllDay').addEventListener('click',()=>{const l=stories.filter(s=>s.date===day);if(!l.length){toast('Nothing to copy yet');return}copy(l.map(fullText).join('\n\n==========\n\n'),'Day pack')});
 
+let news=[];
+function newsHTML(n){
+  const ph=n.photo&&n.photo.src;
+  const when=n.added?new Date(n.added).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):'';
+  return `<article class="nc" data-nid="${esc(n.id)}">${ph?`<div class="im" style="background-image:url('${esc(ph)}')" role="img" aria-label="${esc(n.headline)}"></div>`:''}
+  <div class="bd"><div class="meta">${esc(n.company)}${n.founder?' · '+esc(n.founder):''} · ${esc(when)}</div>
+  <h3>${esc(n.headline)}</h3><p>${esc(n.summary)}</p>
+  <div class="idea"><b>Post idea:</b> ${esc(n.post_idea)}${n.cover?`<div class="cvl">${hi(n.cover)}</div>`:''}</div>
+  ${n.why?`<p class="meta" style="font-weight:500">Why it works: ${esc(n.why)}</p>`:''}
+  <ul class="src">${(n.sources||[]).map(s=>{const u=safeUrl(s.url);return `<li>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`:esc(s.title)}</li>`}).join('')}</ul>
+  ${n.check?`<div class="chkn">Check: ${esc(n.check)}</div>`:''}
+  ${ph?`<div class="phcred">Photo: ${esc(n.photo.credit)} · ${esc(n.photo.rights||'')}</div>`:''}
+  <div class="tools"><button class="tb" data-nact="copy">Copy post idea</button>${ph?`<a class="tb" href="${esc(ph)}" download>Download photo</a>`:''}</div></div></article>`;
+}
+function newsText(n){return [n.headline,'',n.summary,'','POST IDEA: '+n.post_idea,'COVER: '+plain(n.cover),'',...(n.sources||[]).map(s=>'- '+s.title+': '+s.url),n.check?'\nCHECK: '+n.check:''].join('\n')}
+function renderNews(){$('newsList').innerHTML=news.length?news.map(newsHTML).join(''):'<div class="empty">Founder news updates 3 times a day. The first batch is on its way.</div>'}
+$('newsList').addEventListener('click',e=>{const b=e.target.closest('button[data-nact]');if(!b)return;const n=news.find(x=>x.id===b.closest('.nc').dataset.nid);if(n)copy(newsText(n),'Post idea')});
+let newsUpd='';
+function show(tab){
+  const isN=tab==='news';
+  $('tStories').setAttribute('aria-selected',!isN);$('tNews').setAttribute('aria-selected',isN);
+  $('list').hidden=isN;$('days').hidden=isN;$('newsView').hidden=!isN;$('copyAllDay').hidden=isN;
+  $('title').textContent=isN?'Founder news':(day&&day!==today()?'Stories for '+fmtDay(day):"Today's founder stories");
+  document.querySelector('.sub').textContent=isN?'Fresh Indian founder and startup news, 3 times a day, each with a ready post idea and its sources.':'Fresh full carousels every day in the @founded format: real photo, cover, slides, caption, hashtags and the sources behind every fact.';
+  setStatus(isN?(news.length?news.length+' news items'+(newsUpd?' · updated '+newsUpd:''):''):storyStatus);
+  if(location.hash!==(isN?'#news':''))history.replaceState(null,'',isN?'#news':location.pathname);
+}
+let storyStatus='';
+$('tStories').onclick=()=>show('stories');$('tNews').onclick=()=>show('news');
+fetch('news.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{items:[]}).then(d=>{news=d.items||[];if(d.updated)newsUpd=new Date(d.updated).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});renderNews();if(location.hash==='#news')show('news')}).catch(()=>renderNews());
 fetch('stories.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   stories=(d.stories||[]).filter(Boolean);
   if(d.updated)$('upd').textContent='Updated '+fmtDay(d.updated)+' · new stories every morning';
   const c=stories.filter(s=>s.date===today()).length;
-  setStatus(stories.length?(c?c+' stories today · ':'Today\'s stories are on the way · ')+stories.length+' in total':'');
-  render();
+  storyStatus=stories.length?(c?c+' stories today · ':'Today\'s stories are on the way · ')+stories.length+' in total':'';
+  render();show(location.hash==='#news'?'news':'stories');
 }).catch(()=>setStatus('Could not load stories. Check your connection and refresh.',true));
 }
 </script>
