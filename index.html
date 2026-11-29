@@ -91,6 +91,7 @@ a.tb{display:inline-flex;align-items:center;text-decoration:none}
 .nc .src{font-size:14px}
 .nc .chkn{font-size:13.5px;color:var(--orInk)}
 .nc .tools{padding:4px 0 0;margin-top:auto}
+.s.img{padding:0;background:#1b0d0b}.s.img img{width:100%;height:100%;object-fit:cover;display:block}
 .empty{background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:28px 20px;text-align:center;color:var(--soft)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;transition:.2s;pointer-events:none}
 .toast.show{opacity:1;transform:translateX(-50%)}
@@ -158,9 +159,10 @@ function cardHTML(st){
   return `<article class="card" data-id="${esc(st.id)}">
   <div class="head"><div><h2 class="name">${esc(st.founder)}</h2><div class="co">${esc(st.company)}</div></div>
   <div class="tags"><span class="tag">${esc(st.angle||'Story')}</span><span class="tag ${ver?'ok':'draft'}">${ver?'Fact-checked':'Draft: verify sources'}</span>${p?'<span class="tag done">Posted</span>':''}</div></div>
-  <div class="rail" tabindex="0" aria-label="Slides for ${esc(st.founder)}">${slideHTML(st)}</div>
+  <div class="rail" tabindex="0" aria-label="Slides for ${esc(st.founder)}">${(st.slide_imgs||[]).length?st.slide_imgs.map((u,i)=>`<a class="s img" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" loading="lazy" alt="Slide ${i+1} of ${st.slide_imgs.length}"></a>`).join(""):slideHTML(st)}</div>
   <div class="tools">
-    <button class="tb" data-act="slides">Copy slides</button>
+    ${(st.slide_imgs||[]).length?'<button class="tb on" data-act="zip">Download all slides</button>':''}
+    <button class="tb" data-act="slides">Copy slide text</button>
     <button class="tb" data-act="caption">Copy caption</button>
     <button class="tb" data-act="all">Copy everything</button>
     ${st.photo?`<a class="tb" href="${esc(st.photo.src)}" download>Download photo</a>`:''}
@@ -184,17 +186,26 @@ function render(){
 
 $('days').addEventListener('click',e=>{const b=e.target.closest('button[data-day]');if(!b)return;day=b.dataset.day;render();scrollTo({top:0})});
 $('list').addEventListener('toggle',e=>{const d=e.target;if(d.tagName!=='DETAILS')return;const id=d.closest('.card').dataset.id;open[id]=open[id]||{};open[id][d.dataset.k]=d.open},true);
-$('list').addEventListener('click',e=>{
+$('list').addEventListener('click',async e=>{
   const b=e.target.closest('button[data-act]');if(!b)return;
   const st=stories.find(s=>s.id===b.closest('.card').dataset.id);if(!st)return;
   const a=b.dataset.act;
   if(a==='slides')copy(slidesText(st),'Slides');
+  if(a==='zip'){b.disabled=true;b.textContent='Preparing…';try{await zipSlides(st)}catch(err){toast('Download failed, try again')}b.disabled=false;b.textContent='Download all slides'}
   if(a==='caption')copy((st.caption||'')+'\n\n'+(st.hashtags||''),'Caption');
   if(a==='all')copy(fullText(st),'Story');
   if(a==='posted'){if(posted[st.id])delete posted[st.id];else posted[st.id]=1;try{localStorage.setItem(POSTED,JSON.stringify(posted))}catch(e){}render()}
 });
 $('copyAllDay').addEventListener('click',()=>{const l=stories.filter(s=>s.date===day);if(!l.length){toast('Nothing to copy yet');return}copy(l.map(fullText).join('\n\n==========\n\n'),'Day pack')});
 
+async function zipSlides(st){
+  if(!window.JSZip)await new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)});
+  const z=new JSZip(),slug=String(st.founder).toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  await Promise.all(st.slide_imgs.map(async(u,i)=>z.file(slug+'-'+String(i+1).padStart(2,'0')+'.jpg',await (await fetch(u)).blob())));
+  z.file(slug+'-caption.txt',(st.caption||'')+'\n\n'+(st.hashtags||''));
+  const blob=await z.generateAsync({type:'blob'}),a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=slug+'-carousel.zip';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);toast('Slides downloaded');
+}
 let news=[];
 function newsHTML(n){
   const ph=n.photo&&n.photo.src;
