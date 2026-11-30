@@ -1,6 +1,118 @@
 {
- "updated": "2026-11-30T14:42",
+ "updated": "2026-11-30T19:46",
  "items": [
+  {
+   "id": "202611301946-rocket-rocket-new-formerly-dhiwise",
+   "added": "2026-11-30T19:46",
+   "published": "2026-11-29",
+   "headline": "AI app builder Rocket, an Indian rival to Lovable and Replit, will shut down on December 31",
+   "company": "Rocket (Rocket.new, formerly DhiWise)",
+   "founder": "Vishal Virani",
+   "summary": "Rocket is a Surat-based vibe-coding startup backed by Accel and Salesforce Ventures. It emailed users on November 28 to say it will close on December 31, and users can only build until December 5. The company says investors called off a planned $40–50 Mn round at a valuation of about $500 Mn after co-founder and CEO Vishal Virani had a near-fatal medical event in late September, which left it with only a couple of months of runway. Moneycontrol separately reported that due diligence questioned its revenue claims, which Rocket denies.",
+   "post_idea": "A 6–7 slide carousel titled 'From $500 Mn valuation talks to shutdown in 2 months'. Slides: the Surat founders (Virani, Rahul Shingala, Deepak Dhanak), the 2025 $15 Mn seed round, 4 lakh+ users, the stalled round, the shutdown. End with two lessons for founders: key-person risk (what happens when everything depends on the founder) and why your metrics must survive due diligence. Report the health part with care and keep the tone respectful.",
+   "cover": "THIS INDIAN AI STARTUP WAS RAISING AT A **$500 MN** VALUATION. ON DEC 31, IT SHUTS DOWN.",
+   "why": "Vibe coding and AI app builders are hot with young builders, and a Surat startup taking on Lovable and Replit is a story people rally behind. A sudden reversal with a clear lesson for founders gets saves, shares and debate in the comments.",
+   "sources": [
+    {
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down (TechCrunch)",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+     "title": "Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31 (Inc42)",
+     "url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/"
+    },
+    {
+     "title": "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback (Analytics India Magazine)",
+     "url": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback"
+    }
+   ],
+   "check": "The ARR dispute is an allegation. Moneycontrol reported that diligence found ARR in the single-digit millions against about $60 Mn pitched, and Rocket denies any mismatch. Present it only as 'reported', never as fact. Lead investors differ: TechCrunch says the seed was led by Salesforce Ventures, Inc42 says Salesforce Ventures and Accel. Total funding of $25.2 Mn is a Tracxn figure. I could not open the original Moneycontrol article.",
+   "photo": {
+    "src": "img/news-202611301946-rocket-rocket-new-formerly-dhiwise.jpg",
+    "credit": "techcrunch.com",
+    "license": "",
+    "from": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301946-ola-electric",
+   "added": "2026-11-30T19:46",
+   "published": "2026-11-30",
+   "headline": "Ola Electric slips to No. 6 in November e-scooter registrations, behind Greaves Electric",
+   "company": "Ola Electric",
+   "founder": "Bhavish Aggarwal",
+   "summary": "Vahan data as of November 30, 3:30 pm IST shows Ola Electric at 8,356 registrations for November. That is down 31.5% from 12,192 in October and gives it a 3.9% market share in sixth place. Greaves Electric Mobility (Ampere) is ahead with 12,035 units, and TVS (56,163), Bajaj (49,625) and Ather (31,224) lead the market. Ola stopped taking orders through its own stores from November 1 and is moving to a dealer model.",
+   "post_idea": "A 'rise and fall' carousel: Ola went from India's No. 1 EV two-wheeler brand to No. 6. Include a simple bar chart of the November top 6 and Bhavish's own line from the Q2 call ('Gross margins will come down a bit, but operating margins will meaningfully improve'). End with the question: can the dealer pivot save Ola?",
+   "cover": "OLA ELECTRIC IS NOW **#6** IN INDIA'S EV SCOOTER RACE, WITH JUST **3.9%** SHARE",
+   "why": "Bhavish Aggarwal is one of the most talked-about founders among young Indians. A clear ranking drop with hard numbers will divide the audience and drive comments.",
+   "sources": [
+    {
+     "title": "Ola Electric Slips Below Greaves Electric In November E2W Registrations (Inc42)",
+     "url": "https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/"
+    }
+   ],
+   "check": "ONLY ONE REPUTABLE SOURCE. I could not find a second outlet with November 2026 numbers yet, so wait for ET, Moneycontrol or Autocar Pro's full-month Vahan report before posting. The figures are partial-month (to November 30, 3:30 pm IST) and can still be revised, so call them 'November so far' or update them on December 1.",
+   "photo": {
+    "src": "img/news-202611301946-ola-electric.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301946-ramayana-franchise-namit-malhotra-s-production",
+   "added": "2026-11-30T19:46",
+   "published": "2026-11-30",
+   "headline": "Ramayana producer Namit Malhotra says a GTA-style Ramayana video game is in production",
+   "company": "Ramayana franchise (Namit Malhotra's production)",
+   "founder": "Namit Malhotra",
+   "summary": "After the release of 'Ramayana: Part 1', producer Namit Malhotra told DD News that a video game set in the Ramayana universe is in production. He wants it to become an interactive global IP like GTA, and plans to take the franchise into theme parks, museums, animation and spin-offs. In his words: \"I want every child of ours to play Ramayana the way they play GTA and learn from it.\"",
+   "post_idea": "A quote card with Malhotra's line as the cover, then a short carousel on the size of the opportunity. Inc42 cites 400 Mn+ Indian gamers at about $3 ARPU (average revenue per user), against $221 in the US. GTA VI reportedly made about $3.8 Bn on day one, and 1,600+ developers at Rockstar's Bengaluru studio reportedly worked on it. Angle: can Indian mythology become a global gaming IP?",
+   "cover": "\"I WANT EVERY CHILD TO PLAY RAMAYANA THE WAY THEY PLAY GTA\": THE PRODUCER BEHIND THE **₹4,000 CR** EPIC",
+   "why": "It combines GTA, gaming, Bollywood and Indian culture, all big topics for young Indians. A bold founder quote makes an easy share, and the gap between 400 Mn gamers and $3 ARPU gives the audience something to debate.",
+   "sources": [
+    {
+     "title": "GTA-Style Video Game Based On Ramayana Epic In The Works: Namit Malhotra (Inc42)",
+     "url": "https://inc42.com/buzz/gta-style-video-game-based-on-ramayana-epic-in-the-works-namit-malhotra/"
+    }
+   ],
+   "check": "ONLY ONE REPUTABLE SOURCE. Inc42 credits the quote to a DD News interview, which I could not open, so find the original clip or a second outlet. No developer, budget or release date has been disclosed, and the game has no confirmed link to Prime Focus or DNEG. The ₹4,000 Cr film budget on the cover comes from entertainment press (Pinkvilla) and has not been confirmed by a business outlet, so drop it if it can't be verified.",
+   "photo": {
+    "src": "img/news-202611301946-ramayana-franchise-namit-malhotra-s-production.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/gta-style-video-game-based-on-ramayana-epic-in-the-works-namit-malhotra/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301946-cars24",
+   "added": "2026-11-30T19:46",
+   "published": "2026-11-30",
+   "headline": "Cars24 launches six in-house AI models and bets on enterprise AI revenue",
+   "company": "Cars24",
+   "founder": "Vikram Chopra",
+   "summary": "At its Frontier '26 AI summit in New Delhi, Cars24 and its group company Deployment Inc showed six specialised AI models that power 32 offerings. They cover credit risk, insurance prediction, speech-to-text, text-to-speech in 11 Indian languages, and a roughly 27 MB voice model that runs offline on phones. Cars24 says voice AI cut its costs by 40%, and it reported EBITDA of ₹1.2 Cr in October on an annualised GMV run rate of ₹14,000 Cr.",
+   "post_idea": "A 'used-car company turns AI company' explainer carousel: the six models in one grid, the in-house results (40% lower costs, 45% higher conversion from voice AI), then the turnaround numbers (FY26 loss down 18.7% to ₹441 Cr, October EBITDA positive). Angle: how an old-economy startup is reinventing itself before its IPO.",
+   "cover": "CARS24 JUST BUILT **6** OF ITS OWN AI MODELS. VOICE AI CUT ITS COSTS BY **40%**",
+   "why": "'Every company is becoming an AI company' is a theme the audience follows closely, and a familiar consumer brand makes it concrete. The AI numbers and the coming IPO give the post substance.",
+   "sources": [
+    {
+     "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models (Inc42)",
+     "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/"
+    }
+   ],
+   "check": "ONLY ONE REPUTABLE SOURCE. I could not find a second outlet covering Frontier '26 yet, so look for a Cars24 press release or ET/YourStory coverage. The AI performance figures are the company's own claims. Inc42 lists 8 consumer apps and 18 enterprise tools, which add up to 26, not the 32 offerings it states. The founder name is from general knowledge, not this article (Cars24 has several co-founders).",
+   "photo": {
+    "src": "img/news-202611301946-cars24.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202611301442-astrobase-space-technologies",
    "added": "2026-11-30T14:42",
