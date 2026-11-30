@@ -73,8 +73,8 @@ summary{cursor:pointer;font-weight:700;font-size:15px;min-height:32px}
 .s.cover.ph .cvbrand{background:rgba(59,15,15,.7);padding:3px 7px;border-radius:4px;left:12px;top:12px}
 a.tb{display:inline-flex;align-items:center;text-decoration:none}
 .phcred{font-size:13px;color:var(--soft);margin-top:6px}
-.tabs{display:flex;gap:6px;padding:0 max(5vw,16px);background:var(--maroon)}
-.tabs button{min-height:46px;padding:10px 18px;border:0;background:transparent;color:#F1D9CF;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px);background:var(--maroon)}
+.tabs button{flex:none;min-height:46px;padding:10px 18px;border:0;background:transparent;color:#F1D9CF;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
 .tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--or)}
 .top{padding-bottom:14px}
 .news{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
@@ -108,7 +108,7 @@ a.tb{display:inline-flex;align-items:center;text-decoration:none}
     <span class="upd" id="upd">New stories every morning</span>
   </div>
 </header>
-<nav class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="tStories" aria-selected="true">Founder stories</button><button role="tab" id="tNews" aria-selected="false">Founder news</button></nav>
+<nav class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="tStories" aria-selected="true">Founder stories</button><button role="tab" id="tWomen" aria-selected="false">Women founders</button><button role="tab" id="tNews" aria-selected="false">Founder news</button></nav>
 <nav class="days" id="days" aria-label="Pick a day"></nav>
 <div class="status" id="status" role="status">Loading stories…</div>
 <main id="list"></main>
@@ -123,7 +123,7 @@ const hi=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>');
 const plain=s=>String(s||'').replace(/\*\*/g,'');
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const fmtDay=d=>{try{if(d===today())return 'Today';return new Date(d+'T00:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})}catch(e){return d}};
-let stories=[],day=null,open={};
+let stories=[],day=null,open={};const sets={main:[],women:[]},days0={main:null,women:null};let cur='main';
 const POSTED='1x1-posted';
 let posted={};try{posted=JSON.parse(localStorage.getItem(POSTED)||'{}')}catch(e){}
 
@@ -175,11 +175,12 @@ function cardHTML(st){
   </article>`;
 }
 
+function storyTitle(){const w=cur==='women';return day&&day!==today()?(w?'Women founders · ':'Stories for ')+fmtDay(day):(w?"Today's women founders":"Today's founder stories")}
 function render(){
   const dates=[...new Set(stories.map(s=>s.date))].sort().reverse();
   if(!day||!dates.includes(day))day=dates[0]||null;
   $('days').innerHTML=dates.map(d=>`<button data-day="${esc(d)}" aria-pressed="${d===day}">${esc(fmtDay(d))} · ${stories.filter(s=>s.date===d).length}</button>`).join('');
-  $('title').textContent=day&&day!==today()?'Stories for '+fmtDay(day):"Today's founder stories";
+  $('title').textContent=storyTitle();
   const list=stories.filter(s=>s.date===day).sort((a,b)=>(a.status==='verified'?0:1)-(b.status==='verified'?0:1)||String(a.id).localeCompare(b.id));
   $('list').innerHTML=list.length?list.map(cardHTML).join(''):`<div class="empty">No stories yet.</div>`;
 }
@@ -226,22 +227,26 @@ $('newsList').addEventListener('click',e=>{const b=e.target.closest('button[data
 let newsUpd='';
 function show(tab){
   const isN=tab==='news';
-  $('tStories').setAttribute('aria-selected',!isN);$('tNews').setAttribute('aria-selected',isN);
+  if(!isN){days0[cur]=day;cur=tab==='women'?'women':'main';stories=sets[cur];day=days0[cur];render()}
+  $('tStories').setAttribute('aria-selected',tab==='stories');$('tWomen').setAttribute('aria-selected',tab==='women');$('tNews').setAttribute('aria-selected',isN);
   $('list').hidden=isN;$('days').hidden=isN;$('newsView').hidden=!isN;$('copyAllDay').hidden=isN;
-  $('title').textContent=isN?'Founder news':(day&&day!==today()?'Stories for '+fmtDay(day):"Today's founder stories");
-  document.querySelector('.sub').textContent=isN?'Fresh Indian founder and startup news, 3 times a day, each with a ready post idea and its sources.':'Fresh full carousels every day in the @founded format: real photo, cover, slides, caption, hashtags and the sources behind every fact.';
-  setStatus(isN?(news.length?news.length+' news items'+(newsUpd?' · updated '+newsUpd:''):''):storyStatus);
-  if(location.hash!==(isN?'#news':''))history.replaceState(null,'',isN?'#news':location.pathname);
+  $('title').textContent=isN?'Founder news':storyTitle();
+  document.querySelector('.sub').textContent=isN?'Fresh Indian founder and startup news, 3 times a day, each with a ready post idea and its sources.':tab==='women'?'Indian women founders and innovators, 3 full carousels every day: cover, slides, caption, hashtags and the sources behind every fact.':'Fresh full carousels every day in the @founded format: real photo, cover, slides, caption, hashtags and the sources behind every fact.';
+  setStatus(isN?(news.length?news.length+' news items'+(newsUpd?' · updated '+newsUpd:''):''):statusFor(cur));
+  const hs=isN?'#news':tab==='women'?'#women':'';if(location.hash!==hs)history.replaceState(null,'',hs||location.pathname);
 }
 let storyStatus='';
-$('tStories').onclick=()=>show('stories');$('tNews').onclick=()=>show('news');
+function statusFor(k){const l=sets[k],c=l.filter(s=>s.date===today()).length;return l.length?(c?c+' stories today · ':'Today\'s stories are on the way · ')+l.length+' in total':(k==='women'?'Women founder stories are on the way.':'')}
+const startTab=()=>location.hash==='#news'?'news':location.hash==='#women'?'women':'stories';
+$('tStories').onclick=()=>show('stories');$('tWomen').onclick=()=>show('women');$('tNews').onclick=()=>show('news');
+fetch('women.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{stories:[]}).then(d=>{sets.women=(d.stories||[]).filter(Boolean);if(cur==='women'){stories=sets.women;render();setStatus(statusFor('women'))}}).catch(()=>{});
 fetch('news.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{items:[]}).then(d=>{news=d.items||[];if(d.updated)newsUpd=new Date(d.updated).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});renderNews();if(location.hash==='#news')show('news')}).catch(()=>renderNews());
 fetch('stories.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  stories=(d.stories||[]).filter(Boolean);
+  sets.main=(d.stories||[]).filter(Boolean);stories=sets[cur];
   if(d.updated)$('upd').textContent='Updated '+fmtDay(d.updated)+' · new stories every morning';
   const c=stories.filter(s=>s.date===today()).length;
   storyStatus=stories.length?(c?c+' stories today · ':'Today\'s stories are on the way · ')+stories.length+' in total':'';
-  render();show(location.hash==='#news'?'news':'stories');
+  render();show(startTab());
 }).catch(()=>setStatus('Could not load stories. Check your connection and refresh.',true));
 }
 </script>
