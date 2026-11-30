@@ -1,6 +1,168 @@
 {
- "updated": "2026-11-29T17:27",
+ "updated": "2026-11-30T14:42",
  "items": [
+  {
+   "id": "202611301442-astrobase-space-technologies",
+   "added": "2026-11-30T14:42",
+   "published": "2026-11-30",
+   "headline": "CoinDCX co-founder's rocket startup Astrobase raises $75M Series A led by Peak XV",
+   "company": "Astrobase Space Technologies",
+   "founder": "Neeraj Khandelwal",
+   "summary": "Astrobase, a Bengaluru spacetech startup, has raised $75 million (about ₹700 crore) in a Series A led by Peak XV Partners. A subsidiary of the Abu Dhabi Investment Authority (ADIA), Stargazer Fund and All In Capital also invested. The startup was founded in 2024 by CoinDCX co-founder Neeraj Khandelwal and former ISRO scientist Devakumar Thammisetty. It is building a medium-lift reusable rocket around 'Everest', an 800 kN methane engine that uses the same full-flow staged combustion design as SpaceX's Raptor. Its first orbital launch is targeted for early 2029, and it has now raised $84M in total equity.",
+   "post_idea": "Carousel: 'From crypto exchange to rockets'. Slide 1 is Neeraj's pivot from CoinDCX to building a reusable rocket with ISRO scientists. Slide 2 explains the Raptor-style engine in simple words. Slide 3 covers the $75M round, who invested, the $84M total and the 2029 launch target. End with the question: 'Can India build its own SpaceX?'",
+   "cover": "FROM CRYPTO TO ROCKETS: COINDCX CO-FOUNDER RAISES **$75 MILLION** TO BUILD INDIA'S REUSABLE ROCKET",
+   "why": "Space, SpaceX comparisons and a crypto founder's second act all pull young audiences. It is also the biggest Indian startup round of the day, and every major outlet covered it.",
+   "sources": [
+    {
+     "title": "Astrobase raises $75 Mn in Series A led by Peak XV – Entrackr",
+     "url": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460"
+    },
+    {
+     "title": "Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners – The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-astrobase-raises-75-million-in-funding-round-led-by-peak-xv-partners/articleshow/136280902.cms"
+    },
+    {
+     "title": "Astrobase raises $75 million in Series A to scale rocket manufacturing; Peak XV leads round – Mint",
+     "url": "https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html"
+    },
+    {
+     "title": "CoinDCX Cofounder's Astrobase Raises $75 Mn To Build Reusable Rockets – Inc42",
+     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/"
+    },
+    {
+     "title": "Astrobase raises $75 million to build Indian reusable rockets – BusinessLine",
+     "url": "https://www.thehindubusinessline.com/markets/astrobase-raises-75-million-to-build-indian-reusable-rockets-ffsc-tech/article71759923.ece"
+    }
+   ],
+   "check": "Valuation was not disclosed. Entrackr cites 'media reports' of about $400-500M post-money, so don't put a valuation on the cover. I only opened Entrackr's full article. The ET, Mint, Inc42 and BusinessLine URLs come from those outlets' RSS feeds, and only their headlines were checked. Some older reports targeted a 2028 launch, while the current one says early 2029.",
+   "photo": {
+    "src": "img/news-202611301442-astrobase-space-technologies.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301442-groww",
+   "added": "2026-11-30T14:42",
+   "published": "2026-11-30",
+   "headline": "Groww overtakes Zerodha as India's largest broker by active F&O traders",
+   "company": "Groww",
+   "founder": "Lalit Keshre",
+   "summary": "Groww is now India's largest brokerage by number of active futures and options (F&O) traders. It had 27.8% of transacting derivatives traders on the NSE in Q2 FY27, about 9.8 lakh out of 35.3 lakh. F&O has long been Zerodha's strongest segment. Groww already leads on overall active clients, with 1.37 crore in October and a 29.43% market share. Angel One passed Zerodha for No. 2 by active clients that month.",
+   "post_idea": "Reel or carousel 'The day Groww beat Zerodha at its own game'. Start with Groww as the 'SIP app for beginners', then show the 27.8% F&O share stat. Compare the active-client numbers for Groww (1.37 Cr), Angel One (69.98 L) and Zerodha (67.59 L), and mention the new trading features Groww launched at Groww Next. Add a short caution about F&O risk.",
+   "cover": "GROWW JUST BEAT ZERODHA IN F&O WITH **27.8%** OF INDIA'S ACTIVE TRADERS",
+   "why": "Young Indians use these apps, and Groww vs Zerodha is a rivalry everyone has an opinion on, so it should drive comments and shares.",
+   "sources": [
+    {
+     "title": "Groww replaces Zerodha as the top F&O broker – Entrackr",
+     "url": "https://entrackr.com/news/groww-replaces-zerodha-as-the-top-fo-broker-12853047"
+    },
+    {
+     "title": "Groww overtakes Zerodha as largest broker by number of active F&O traders – Moneycontrol",
+     "url": "https://www.moneycontrol.com/technology/groww-overtakes-zerodha-as-largest-broker-by-number-of-active-f-o-traders-article-14091343.html"
+    }
+   ],
+   "check": "Entrackr attributes the number to Groww's press release and Moneycontrol attributes it to NSE data. Under NSE's definition, an 'active trader' is anyone with at least one trade in a year. This counts traders, not trading volume or revenue, so don't say Groww is 'bigger than Zerodha' overall. Lalit Keshre is named as founder from general knowledge; neither source names him.",
+   "photo": {
+    "src": "img/news-202611301442-groww.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/groww-replaces-zerodha-as-the-top-fo-broker-12853047",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301442-cosmix-wellness",
+   "added": "2026-11-30T14:42",
+   "published": "2026-11-30",
+   "headline": "Marico raises its stake in bootstrapped D2C brand Cosmix to 80% for ₹113.65 Cr",
+   "company": "Cosmix Wellness",
+   "founder": "Vibha Harish",
+   "summary": "Marico has bought another 20% of Cosmix Wellness for ₹113.65 crore (about $12.2M), raising its holding from 60% to 80%. Cosmix is a Bengaluru plant-based nutrition brand founded in 2019 by Vibha Harish and Soorya Jagadish, and it was bootstrapped until Marico first invested. Marico bought its first 60% in February 2026 at a valuation of about ₹375 crore. Cosmix nearly doubled its revenue and profit in FY26, and Marico has the right to buy the remaining stake after FY29.",
+   "post_idea": "Founder story carousel 'Bootstrapped to an FMCG buyout'. Cover the two co-founders, zero VC money, Marico's 60% in February and now 80%. Note that this 20% cost about ₹114 Cr, against ₹375 Cr for the whole company in February. Close with the lesson: profitable D2C brands get acquired by FMCG giants.",
+   "cover": "NO VC MONEY. NOW MARICO OWNS **80%** OF THIS BOOTSTRAPPED BRAND, PAYING **₹114 CR** FOR THE LATEST 20%",
+   "why": "Bootstrapped wins and big exits go down well with an aspiring-founder audience. A woman co-founder and a well-known consumer brand make it easy to relate to.",
+   "sources": [
+    {
+     "title": "Marico acquires additional 20% stake in Cosmix Wellness for Rs 113.65 Cr – Entrackr",
+     "url": "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584"
+    },
+    {
+     "title": "Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr – Inc42",
+     "url": "https://inc42.com/buzz/marico-buys-additional-20-stake-in-cosmix-wellness-for-%e2%82%b9114-cr/"
+    }
+   ],
+   "check": "The 20% implies a higher valuation than February (about ₹568 Cr against about ₹375 Cr), but that's my own maths. Neither outlet reports it, so label it 'implied' if you use it. Inc42 says the February deal was reported at about ₹226 Cr. Other outlets report FY26 revenue of about ₹92 Cr and profit of ₹12.5 Cr, but I didn't open those reports.",
+   "photo": {
+    "src": "img/news-202611301442-cosmix-wellness.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301442-ripik-ai",
+   "added": "2026-11-30T14:42",
+   "published": "2026-11-30",
+   "headline": "Physical AI startup Ripik.ai raises $14M Series B led by Gaja Capital",
+   "company": "Ripik.ai",
+   "founder": "Pinak Dattaray",
+   "summary": "Ripik.ai builds vision AI for heavy industries like steel, cement and mining. It has raised $14 million in a Series B led by Gaja Capital, with existing investors Accel and Force Ventures joining. Founded in 2022 by Pinak Dattaray, it says it has over 200 purpose-built vision AI agents and more than 250 deployments across 40 customers worldwide. The new money will go into digital twins, robotics and expansion abroad.",
+   "post_idea": "Explainer carousel 'The AI startup working inside steel plants'. Show cameras that keep working in extreme heat, AI agents that act instead of just raising alerts, and a 'Made-in-India physical AI' angle. Tie it to the bigger trend of AI moving from chatbots to factories.",
+   "cover": "THIS INDIAN AI STARTUP WORKS INSIDE STEEL PLANTS AND JUST RAISED **$14 MILLION**",
+   "why": "AI is the hottest topic for young founders, and 'physical AI in factories' is a fresh angle compared with the usual chatbot stories.",
+   "sources": [
+    {
+     "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital – Entrackr",
+     "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578"
+    },
+    {
+     "title": "Physical AI startup Ripik.ai raises $14 million from Gaja Capital, Accel, others – The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/funding/physical-ai-startup-ripik-ai-raises-14-million-from-gaja-capital-accel-others/articleshow/136283738.cms"
+    }
+   ],
+   "check": "ET puts FY26 revenue at ₹50-60 Cr, citing 'people in the know', and says it is expected to more than double. That's unconfirmed, so don't put it on the cover. Valuation was not disclosed.",
+   "photo": {
+    "src": "img/news-202611301442-ripik-ai.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202611301442-swara-baby-products",
+   "added": "2026-11-30T14:42",
+   "published": "2026-11-27",
+   "headline": "FirstCry-backed diaper maker Swara Baby Products opens its ₹800 Cr IPO on Dec 2",
+   "company": "Swara Baby Products",
+   "founder": "Alok Birla",
+   "summary": "Swara Baby Products makes diapers and sanitary napkins and is backed by FirstCry. Its ₹800 crore IPO opens on December 2 at ₹105-111 a share, which values it at about ₹3,211 crore at the top of the band. It is India's largest hygiene contract manufacturer, making products for FirstCry, Himalaya and Piramal. In FY26 its profit grew 18.5% to ₹95.6 crore and revenue grew 23.4% to ₹1,163.9 crore. The IPO was cut from the ₹1,000 crore in its draft papers, and shares are set to list on December 9.",
+   "post_idea": "'The invisible company behind your diapers' carousel. Explain contract manufacturing for big brands, cover Alok Birla's years in the hygiene industry, then the IPO numbers: price band, valuation, profit. Make it timely by posting on Dec 1-2 as subscription opens. Keep it as an explainer, not investment advice.",
+   "cover": "THE HIDDEN DIAPER GIANT BEHIND FIRSTCRY IS GOING PUBLIC AT A **₹3,211 CR** VALUATION",
+   "why": "It's a 'hidden company behind brands you know' story with a live IPO this week. Profitability and a clear founder angle make it a strong explainer.",
+   "sources": [
+    {
+     "title": "FirstCry-backed Swara Baby Products fixes Rs 105-111 price band for Rs 800 Cr IPO – Entrackr",
+     "url": "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862"
+    },
+    {
+     "title": "Diaper maker Swara Baby Products to open Rs 800-crore IPO on Dec 2; sets price band at Rs 105-111 – Moneycontrol",
+     "url": "https://www.moneycontrol.com/news/business/ipo/diaper-maker-swara-baby-products-to-open-rs-800-crore-ipo-on-dec-2-sets-price-band-at-rs-105-111-14089909.html"
+    }
+   ],
+   "check": "The price band was announced on Nov 27, outside the 36-hour window. It's included because the IPO opens Dec 2, and you should drop it if you want strictly last-36-hour news. Anchor book results (Dec 1) aren't out yet. Alok Birla's background in the hygiene industry, including making products for Kimberly-Clark, comes from IPO explainer sites, not the two sources listed.",
+   "photo": {
+    "src": "img/news-202611301442-swara-baby-products.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202611291727-finnable",
    "added": "2026-11-29T17:27",
