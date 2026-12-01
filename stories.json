@@ -1,6 +1,403 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "stories": [
+  {
+   "id": "2026-12-01-kalpana-saroj",
+   "date": "2026-12-01",
+   "founder": "Kalpana Saroj",
+   "company": "Kamani Tubes",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "MARRIED AT **12**, LIVING IN A **MUMBAI SLUM** → **PADMA SHRI IN 2013** FOR SAVING A COMPANY EVERYONE HAD GIVEN UP ON",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1961**. **Roperkheda**, a village near Akola, Maharashtra. A police constable's daughter studies up to Class 7. Then the marriage proposals start coming..."
+    },
+    {
+     "visual": "Photo: a dusty village lane in Vidarbha, Maharashtra",
+     "text": "At **12**, she is married off and sent to live in a **Mumbai slum**. Her in-laws beat her. Then her father comes to see her, and takes her back home."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Back in the village, people shame **Kalpana Saroj** for leaving her husband. She drinks poison. An aunt finds her and rushes her to hospital. She survives. And she decides she will live for herself."
+    },
+    {
+     "visual": "Photo: rows of old sewing machines in a 1970s Mumbai garment unit",
+     "text": "At **16**, she goes back to Mumbai and works as a tailor. The family rents one room for **₹40 a month**. Tailoring is keeping them alive. It isn't changing their lives..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "She takes a **₹50,000 government loan** and starts making furniture in Ulhasnagar. A Dalit woman who left school in Class 7, now running her own business. The biggest test is still coming."
+    },
+    {
+     "visual": "Photo: old factory gates of an industrial unit in Mumbai",
+     "text": "Kamani Tubes, an old Mumbai metal company, is dying. The **Supreme Court** has handed it over to its own workers. The debts keep growing. Liquidation is close. So the workers go looking for help."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Around **2000**, the workers ask her to take over. She has no industrial family name and no business degree. Just the workers, the debts and the banks. Can one woman save a company this far gone?"
+    },
+    {
+     "visual": "Photo: Kalpana Saroj at the Kamani Tubes office",
+     "text": "She restructures **Kamani Tubes** and brings it back to profit. The company the workers almost lost is standing again."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**2013**: the **Padma Shri** for Trade and Industry. The girl married off at 12, who left school in Class 7, saved a company nobody else would touch. Her life didn't end at 12. It started over at 16."
+    }
+   ],
+   "caption": "Married at 12. Living in a Mumbai slum. This is how her story ends up.\n\nShe leaves school in Class 7 and is married off at 12.\nHer in-laws abuse her, and her father brings her home.\nShamed by the village, she attempts suicide and survives.\nAt 16 she works as a tailor in Mumbai, renting one room for ₹40 a month.\nA ₹50,000 government loan starts her furniture business.\nThen the workers of a dying Kamani Tubes ask her to save it.\n\nShe turns it around, and in 2013 India gives her the Padma Shri.\n\nWhere you start doesn't decide where you finish.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#KalpanaSaroj #KamaniTubes #WomenInBusiness #IndianEntrepreneurs #RagsToRiches #1x1Founders",
+   "sources": [
+    {
+     "title": "Revolver Rani (Outlook Business, 11 Dec 2018)",
+     "url": "https://www.outlookbusiness.com/specials/revolver-rani-4867"
+    },
+    {
+     "title": "Kalpana Saroj - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kalpana_Saroj"
+    },
+    {
+     "title": "From a child bride to an entrepreneur (Gulf News)",
+     "url": "https://gulfnews.com/world/asia/india/from-a-child-bride-to-an-entrepreneur-1.1864386"
+    }
+   ],
+   "checks": [
+    "Takeover year differs: Outlook Business says the workers came to her in 2000 and she became chairman and owner in 2006. Wikipedia says she was on the board when the company went into liquidation in 2001. The slide says 'Around 2000'.",
+    "Early wages differ: Outlook gives ₹60 a month rising to ₹250. Wikipedia says 'less than a dollar a month'. Both figures are left out. Only the ₹40/month rent, which two sources give, is used.",
+    "Outlook says she moved to Mumbai in 1975. That clashes with a 1961 birth year and 'at 16' (Wikipedia and Gulf News). The slide uses 'at 16'.",
+    "The method of the suicide attempt varies: 'three bottles of poison' (Outlook), 'a bottle of insecticide' (Gulf News). The slide just says 'poison'.",
+    "The ₹50,000 loan is confirmed by Outlook and Gulf News. Its year (1984) is in Outlook only, so it is left out.",
+    "Left out because only one source has it: the Kamani debt (₹116 crore per Outlook), the Kohinoor Plaza real estate deal, the 2011 exit from 'sick' status, and the $112M asset figure (her own estimate in 2011, via Wikipedia/WSJ).",
+    "Her current role at Kamani Tubes as of Dec 2026 was not checked, so the last slide only covers the 2013 Padma Shri.",
+    "The YourStory and Business Standard profiles both returned HTTP 403, so they were not used."
+   ],
+   "photo": {
+    "src": "img/2026-12-01-kalpana-saroj.jpg",
+    "credit": "President's Secretariat",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Kalpana_Saroj",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-01-kalpana-saroj/01.jpg",
+    "slides/2026-12-01-kalpana-saroj/02.jpg",
+    "slides/2026-12-01-kalpana-saroj/03.jpg",
+    "slides/2026-12-01-kalpana-saroj/04.jpg",
+    "slides/2026-12-01-kalpana-saroj/05.jpg",
+    "slides/2026-12-01-kalpana-saroj/06.jpg",
+    "slides/2026-12-01-kalpana-saroj/07.jpg",
+    "slides/2026-12-01-kalpana-saroj/08.jpg",
+    "slides/2026-12-01-kalpana-saroj/09.jpg",
+    "slides/2026-12-01-kalpana-saroj/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-01-deepinder-goyal",
+   "date": "2026-12-01",
+   "founder": "Deepinder Goyal",
+   "company": "Zomato (Eternal)",
+   "angle": "Side project",
+   "status": "verified",
+   "cover": "**2008**: TWO BAIN ANALYSTS PUT LUNCH MENUS ONLINE AS A SIDE PROJECT → **18 YEARS** LATER, A **LISTED GIANT** BEHIND ZOMATO AND BLINKIT",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2007**. Delhi. A fresh graduate joins **Bain & Company**. Every lunch hour looks the same: colleagues digging through a pile of paper takeaway menus..."
+    },
+    {
+     "visual": "Photo: a messy stack of takeaway menu flyers on an office desk",
+     "text": "Ordering food is a mess. So he and colleague **Pankaj Chaddah** start putting the menus online. They keep their consulting jobs. It's just a fix for the office. Or is it?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "On **10 July 2008**, **Deepinder Goyal** and Chaddah launch **Foodiebay**, a restaurant-listing website for Delhi NCR. They are still working at Bain."
+    },
+    {
+     "visual": "Photo: two young men working on laptops late at night in a small Delhi flat",
+     "text": "For more than a year it stays a side project. Bain pays the bills and Foodiebay gets every spare hour. Sooner or later, one of them has to give..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**November 2009**. They quit their jobs and go full-time on the website. No salary. No safety net. Just a site people keep coming back to."
+    },
+    {
+     "visual": "Photo: early Zomato logo with the two O's drawn as tomatoes",
+     "text": "**2010**. Info Edge, Naukri's parent company, backs them. The same year Foodiebay becomes **Zomato**, partly to avoid a clash with eBay once they start taking payments."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Listings turn into food delivery. Delivery turns into a stock market listing in **July 2021**. The office side project is now a public company. But the founder isn't done surprising people..."
+    },
+    {
+     "visual": "Photo: Eternal Limited logo on a corporate office wall",
+     "text": "**February 2025**: the parent company is renamed **Eternal**, home to Zomato and Blinkit. Then in **January 2026**, Goyal writes a letter nobody expects."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "On **1 February 2026** he steps down as Group CEO, hands over to Blinkit's Albinder Dhindsa and stays on as Vice Chairman to chase riskier ideas. \"I have spent eighteen years, almost half my life, building this company.\" It started with paper menus."
+    }
+   ],
+   "caption": "It started as a fix for lunch hour at the office.\n\n2007: he joins Bain & Company in Delhi.\nColleagues keep digging through paper takeaway menus.\nHe and Pankaj Chaddah put them online as a side project.\n10 July 2008: Foodiebay goes live while they still work at Bain.\nNov 2009 they quit. In 2010 it becomes Zomato.\n\nZomato lists on the stock market in 2021, and its parent Eternal now runs Zomato and Blinkit.\n\nIn 2026 he steps back as Group CEO after \"eighteen years, almost half my life.\"\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#DeepinderGoyal #Zomato #Eternal #SideProject #IndianStartups #1x1Founders",
+   "sources": [
+    {
+     "title": "From Foodiebay to Zomato: The 12-year Journey That Changed How India Consumes Food (Inc42)",
+     "url": "https://inc42.com/features/from-foodiebay-to-zomato-the-12-year-journey-that-changed-how-india-consumes-food/"
+    },
+    {
+     "title": "Zomato - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zomato"
+    },
+    {
+     "title": "Eternal Limited - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Eternal_Limited"
+    },
+    {
+     "title": "Eternal founder Deepinder Goyal steps down as Group CEO, names Blinkit's Albinder Dhindsa as successor (Business Today)",
+     "url": "https://www.businesstoday.in/technology/news/story/eternal-founder-deepinder-goyal-steps-down-as-group-ceo-names-blinkits-albinder-dhindsa-as-successor-512063-2026-01-21"
+    },
+    {
+     "title": "Deepinder Goyal Steps Down As Eternal Group CEO (Inc42)",
+     "url": "https://inc42.com/buzz/deepinder-goyal-steps-down-as-eternal-group-ceo/"
+    }
+   ],
+   "checks": [
+    "There is no standalone English Wikipedia page for him: 'Deepinder Goyal' redirects to 'Zomato'. That is why wiki is left empty.",
+    "The date he quit Bain varies. Wikipedia says November 2009. Other summaries say 'late 2009' or 'early 2010'. The slide uses November 2009.",
+    "The Eternal Wikipedia page contradicts itself: its lead says founded in 2010 and rebranded to Zomato in 2012. The Zomato page and Inc42 both say Foodiebay launched in 2008 and was renamed in November/late 2010. The Eternal page is also tagged for possible LLM-written text.",
+    "The menu-pile origin is from Inc42 ('a pile of physical menus flyers'). The scanning anecdote appeared only in search snippets, so the slides avoid saying he scanned menus himself.",
+    "Left out because only one source has them: the failed 2005 foodlet.com venture, Info Edge's ₹4.7 crore first cheque (Aug 2010), 1,400 restaurants in year one, and IPO subscription and listing figures.",
+    "The Vice Chairman role was 'subject to shareholder approval' (Jan 2026 reports). Whether shareholders approved it was not checked.",
+    "The Eternal rename date (6 Feb 2025) comes from Wikipedia, which cites The Hindu. The Hindu article itself was not opened.",
+    "The YourStory 'Turning Point' article returned HTTP 403 and was not used."
+   ],
+   "photo": {
+    "src": "img/2026-12-01-deepinder-goyal.jpg",
+    "credit": "Zomato",
+    "license": "Public domain",
+    "from": "https://en.wikipedia.org/wiki/Zomato",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-01-deepinder-goyal/01.jpg",
+    "slides/2026-12-01-deepinder-goyal/02.jpg",
+    "slides/2026-12-01-deepinder-goyal/03.jpg",
+    "slides/2026-12-01-deepinder-goyal/04.jpg",
+    "slides/2026-12-01-deepinder-goyal/05.jpg",
+    "slides/2026-12-01-deepinder-goyal/06.jpg",
+    "slides/2026-12-01-deepinder-goyal/07.jpg",
+    "slides/2026-12-01-deepinder-goyal/08.jpg",
+    "slides/2026-12-01-deepinder-goyal/09.jpg",
+    "slides/2026-12-01-deepinder-goyal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-01-ashok-soota",
+   "date": "2026-12-01",
+   "founder": "Ashok Soota",
+   "company": "Happiest Minds Technologies",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "AT **68**, HE WALKS OUT OF THE COMPANY HE CO-FOUNDED → AT **77**, HIS NEW STARTUP'S IPO IS **151 TIMES OVERSUBSCRIBED**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**January 2011**. Bengaluru. A man in his late 60s tells the stock exchange he's leaving the IT company he co-founded. Most people his age are retiring. He has other plans..."
+    },
+    {
+     "visual": "Photo: a Bengaluru IT campus at dusk",
+     "text": "He once ran **Wipro's** IT business. Then he co-founded **Mindtree** and took it public in **2007**. A career most people would happily retire on. But it ends in a bitter split with his co-founders."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Ashok Soota** doesn't say much about why he's leaving. He only says he'll announce a new venture shortly after he goes. He's **68**. And he's about to start from zero."
+    },
+    {
+     "visual": "Photo: a bare startup office with a few desks in Bengaluru",
+     "text": "**2011**. He founds **Happiest Minds Technologies** in Bengaluru, in the same IT services industry he just left. At an age when most founders are mentoring, he's building again. Can it work a second time?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Nine years of building it up from nothing. Then in **September 2020**, in the middle of a pandemic, he takes it to the stock market. Will investors trust a 77-year-old founder?"
+    },
+    {
+     "visual": "Photo: stock market ticker screen in Mumbai",
+     "text": "Investors bid for more than **351 crore shares** against about **2.3 crore** on offer. The IPO closes **151 times oversubscribed**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "An IIFL analyst says the IPO \"got a boost from the credibility of the founder.\" At **77**, the selling point is his name."
+    },
+    {
+     "visual": "Photo: Ashok Soota smiling with the Happiest Minds team",
+     "text": "That makes it his **second** company to go public, after Mindtree in **2007**. The man who walked out at 68 wasn't finished. He was just starting another chapter."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today he is **Chairman & Chief Mentor** of Happiest Minds. Most people retire at 60. He started his biggest comeback at 68."
+    }
+   ],
+   "caption": "At 68, most people retire. He started a new company.\n\nHe ran Wipro's IT business, then co-founded Mindtree.\nMindtree went public in 2007.\nIn 2011 he left after a bitter split with his co-founders.\nThe same year, at 68, he founded Happiest Minds in Bengaluru.\nIn September 2020, in the middle of the pandemic, he took it to the stock market.\n\nThe IPO was 151 times oversubscribed when he was 77.\n\nIt's never too late to start again.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#AshokSoota #HappiestMinds #LateBloomer #IndianEntrepreneurs #NeverTooLate #1x1Founders",
+   "sources": [
+    {
+     "title": "Ashok Soota is the 'happiest mind' as he hits a second IPO jackpot at the age of 77 (ThePrint / Bloomberg, 11 Sep 2020)",
+     "url": "https://theprint.in/economy/ashok-soota-is-the-happiest-mind-as-he-hits-a-second-ipo-jackpot-at-the-age-of-77/500739"
+    },
+    {
+     "title": "Happiest Minds IPO subscribed 151 times on Day 3 (Business Today, 9 Sep 2020)",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/happiest-minds-ipo-subscribed-151-times-on-day-3/story/415617.html"
+    },
+    {
+     "title": "Root of MindTree, Ashok Soota quits (Oneindia, 29 Jan 2011)",
+     "url": "https://www.oneindia.com/2011/01/29/ashok-soota-ceo-of-mindtree-quits-aid0113.html"
+    },
+    {
+     "title": "ASHOK SOOTA - HappiestMinds",
+     "url": "https://www.happiestminds.com/about-us/leadership-teams/ashok-soota/"
+    },
+    {
+     "title": "Leadership Team - HappiestMinds",
+     "url": "https://happiestminds.com/about-us/leadership-team"
+    }
+   ],
+   "checks": [
+    "His age at founding (68) is worked out, not quoted. ThePrint gives him as 77 in Sept 2020. A search snippet gives his birth date as 12 Nov 1942 and says he founded Happiest Minds 'at 68'. Depending on the exact founding month he could have been 67 or 68.",
+    "The en.wikipedia.org/wiki/Ashok_Soota page returned 404, so wiki is left empty.",
+    "Mindtree's founding year is not stated. Business Standard (search snippet) says 1999, but Oneindia (Jan 2011) says it was 'created by Soota 10 years ago'.",
+    "The split with his co-founders is described as 'acrimonious' in ThePrint/Bloomberg. Soota himself cited personal reasons and gave no official explanation (Oneindia).",
+    "Left out because only one source has them, or only a search snippet: the ₹702 crore issue size, the 123% listing-day gain, the 97% digital revenue share, and Mindtree's IPO being oversubscribed more than 100 times.",
+    "SKAN (his 2021 non-profit for medical research) appears only on the company's own site, so it is left out.",
+    "His current title 'Chairman & Chief Mentor' comes from the Happiest Minds leadership page as it stood in 2026.",
+    "The Business Standard and Deccan Herald articles returned HTTP 403 and were not used."
+   ],
+   "photo": {
+    "src": "img/2026-12-01-ashok-soota.jpg",
+    "credit": "theprint.in",
+    "license": "",
+    "from": "https://theprint.in/economy/ashok-soota-is-the-happiest-mind-as-he-hits-a-second-ipo-jackpot-at-the-age-of-77/500739",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-01-ashok-soota/01.jpg",
+    "slides/2026-12-01-ashok-soota/02.jpg",
+    "slides/2026-12-01-ashok-soota/03.jpg",
+    "slides/2026-12-01-ashok-soota/04.jpg",
+    "slides/2026-12-01-ashok-soota/05.jpg",
+    "slides/2026-12-01-ashok-soota/06.jpg",
+    "slides/2026-12-01-ashok-soota/07.jpg",
+    "slides/2026-12-01-ashok-soota/08.jpg",
+    "slides/2026-12-01-ashok-soota/09.jpg",
+    "slides/2026-12-01-ashok-soota/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-01-ritesh-agarwal",
+   "date": "2026-12-01",
+   "founder": "Ritesh Agarwal",
+   "company": "OYO (PRISM)",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "A **19-YEAR-OLD** COLLEGE DROPOUT FROM SMALL-TOWN ODISHA → A **₹6,650 CRORE IPO** PLAN FOR THE HOTEL COMPANY HE BUILT",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1993**. **Bissam Cuttack**, a small town in Odisha. A boy from a Marwari family grows up a long way from any startup scene, and from any startup money..."
+    },
+    {
+     "visual": "Photo: a quiet small-town street in southern Odisha",
+     "text": "**2011**. He moves to **Delhi** for college. Before long he's building something else: a website to list and book budget stays. He calls it **Oravel Stays**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Ritesh Agarwal** hears about Peter Thiel's fellowship. In his own words: \"I heard about Peter Thiel, searched for him in a cyber cafe, learned about the program, and applied.\" The catch? He has to drop out of college."
+    },
+    {
+     "visual": "Photo: a row of computers in a small Indian cyber cafe",
+     "text": "He makes the top 40 and is flown to the US to pitch. In **2013**, at **19**, he wins the **$100,000** fellowship. He says no fellow before him had come from Asia."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**May 2013**. Oravel relaunches as **OYO Rooms**, a budget hotel brand. Big ambition, tiny team. Would investors really back a 19-year-old dropout?"
+    },
+    {
+     "visual": "Photo: a bright OYO-branded budget hotel entrance",
+     "text": "They do. **Sequoia**, **Lightspeed**, then **SoftBank** come in. By **2018**, OYO has raised **$1 billion** and is one of India's most valuable start-ups."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then everything gets harder. The pandemic hits travel badly and OYO has to restructure. Its earlier IPO attempts never reach the market. Is the boy-wonder story finished?"
+    },
+    {
+     "visual": "Photo: Ritesh Agarwal speaking on stage",
+     "text": "He doesn't give up. On **31 December 2025**, OYO's parent company, now called **PRISM**, files fresh IPO papers with SEBI. It's the company's **third** try at listing."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**2026**: PRISM gets SEBI approval for a **₹6,650 crore** IPO. The boy who looked up Peter Thiel in a cyber cafe is 33 and still runs it. Age wasn't what could stop him. Quitting was."
+    }
+   ],
+   "caption": "He looked up Peter Thiel in a cyber cafe. That search changed his life.\n\nBorn in 1993 in Bissam Cuttack, Odisha.\nMoves to Delhi for college and starts Oravel Stays instead.\nAt 19, wins the Thiel Fellowship, on condition he drops out.\nMay 2013: Oravel becomes OYO Rooms.\nBy 2018, OYO has raised $1 billion. Then the pandemic hits.\n\nIn 2026, OYO's parent PRISM has SEBI approval for a ₹6,650 crore IPO.\n\nNobody is too young to begin, or too far down to get back up.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#RiteshAgarwal #OYO #YoungFounder #IndianStartups #Odisha #1x1Founders",
+   "sources": [
+    {
+     "title": "Ritesh Agarwal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ritesh_Agarwal"
+    },
+    {
+     "title": "Peter Thiel's advice helped this 25-year-old build one of India's most valuable start-ups (CNBC, 30 Jan 2019)",
+     "url": "https://www.cnbc.com/2019/01/30/lessons-from-peter-thiel-helped-ritesh-agarwal-build-indias-oyo.html"
+    },
+    {
+     "title": "OYO Founder Ritesh Agarwal Describes How He Became The First Asian To Get The Thiel Fellowship In 2013 (OfficeChai)",
+     "url": "https://officechai.com/startups/oyo-founder-ritesh-agarwal-describes-how-he-became-the-first-asian-to-get-the-thiel-fellowship-in-2013"
+    },
+    {
+     "title": "How a Teen From Odisha Turned Messy Hotel Rooms Into a Billion-Dollar Brand (The Better India, 6 Mar 2026)",
+     "url": "https://thebetterindia.com/startup/ritesh-agarwal-oyo-rooms-startup-success-story-11173117"
+    },
+    {
+     "title": "Oyo-Parent Prism Files for IPO, Seeks $7+ Billion Valuation (Skift, 31 Dec 2025)",
+     "url": "https://skift.com/2025/12/31/oyo-parent-prism-files-for-ipo-seeks-7-billion-valuation/"
+    },
+    {
+     "title": "PRISM Receives SEBI Approval for IPO Filing (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/business-news/prism-receives-sebi-approval-for-ipo-filing"
+    }
+   ],
+   "checks": [
+    "The Oravel founding year differs: Wikipedia says 2011, The Better India says 2012 ('at just 18'). The slide puts the Delhi move in 2011 and doesn't date Oravel exactly.",
+    "The Thiel 'first' claim differs: The Better India says 'first Indian', while Agarwal himself (OfficeChai) says the first from Asia. The slide uses his own claim, attributed to him.",
+    "The $100,000 grant and the $1 billion raised by 2018 are kept in dollars because that is how they were reported. Converting them to rupees would mean picking an exchange rate.",
+    "The Skift and Entrepreneur IPO articles were seen as search-result titles and snippets, not read in full. The ₹6,650 crore size and the Dec 2025 filing also appear in Wikipedia and several search results (YourStory, Groww, Outlook Business 'third listing bid').",
+    "The exact date of SEBI approval, and whether the IPO had listed by 1 Dec 2026, were not checked. The last slide only says approval came in 2026. Re-check before posting.",
+    "The pandemic restructuring comes from The Better India in general terms only, with no figures, and its sourcing is weak.",
+    "Left out because only one source has them: the SIM-card-selling origin (only in a cited Times of India headline), the Kota coaching years (The Better India only), the first annual profit of ₹229 crore for FY24 (Wikipedia only), and the $24M Series A (CNBC only).",
+    "Age 33 is worked out from his 16 Nov 1993 birth date (Wikipedia and The Better India).",
+    "These source links didn't open when checked: Peter Thiel's advice helped this 25-year-old build one of India's most valuable start-ups (CNBC, 30 Jan 2019). Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2026-12-01-ritesh-agarwal.jpg",
+    "credit": "Steve Jurvetson",
+    "license": "CC BY 2.0",
+    "from": "https://en.wikipedia.org/wiki/Ritesh_Agarwal",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-01-ritesh-agarwal/01.jpg",
+    "slides/2026-12-01-ritesh-agarwal/02.jpg",
+    "slides/2026-12-01-ritesh-agarwal/03.jpg",
+    "slides/2026-12-01-ritesh-agarwal/04.jpg",
+    "slides/2026-12-01-ritesh-agarwal/05.jpg",
+    "slides/2026-12-01-ritesh-agarwal/06.jpg",
+    "slides/2026-12-01-ritesh-agarwal/07.jpg",
+    "slides/2026-12-01-ritesh-agarwal/08.jpg",
+    "slides/2026-12-01-ritesh-agarwal/09.jpg",
+    "slides/2026-12-01-ritesh-agarwal/10.jpg"
+   ]
+  },
   {
    "id": "2026-11-30-patricia-narayan",
    "date": "2026-11-30",
