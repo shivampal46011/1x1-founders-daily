@@ -1,6 +1,138 @@
 {
- "updated": "2026-11-30T19:46",
+ "updated": "2026-12-01T09:32",
  "items": [
+  {
+   "id": "202612010932-meesho",
+   "added": "2026-12-01T09:32",
+   "published": "2026-11-30",
+   "headline": "Peak XV's Mohit Bhatnagar and independent director Rohit Bhagat quit Meesho's board as the stock hits a 52-week high",
+   "company": "Meesho",
+   "founder": "Vidit Aatrey",
+   "summary": "Mohit Bhatnagar, Peak XV's nominee director and on Meesho's board since 2018, and lead independent director Rohit Bhagat both resigned effective November 30, 2026. Peak XV still held 8.89% of Meesho as of September 2026. The same day Meesho joined the MSCI India Index, BNP Paribas and Millennium sold shares worth about ₹1,782 Cr in bulk deals, and the stock touched a 52-week high near ₹275.",
+   "post_idea": "Carousel titled 'The investor who backed Meesho early is stepping off the board'. Slide 1: the exit. Slide 2: Bhatnagar's 8 years on the board, from the Sequoia India days. Slide 3: Meesho now (Q2 FY27 loss down 68% to ₹132.5 Cr, revenue up 34% to ₹4,131.6 Cr). Slide 4: the MSCI entry and ₹1,782 Cr bulk deals. Angle: what happens to early VCs once a startup becomes a public company.",
+   "cover": "MEESHO'S EARLIEST BACKER LEAVES THE BOARD AS THE STOCK HITS A **52-WEEK HIGH**",
+   "why": "Meesho is a name every young Indian knows. A long-time VC leaving the board on the same day as a record share price is a surprising, easy-to-explain story about how startup investing works after an IPO.",
+   "sources": [
+    {
+     "title": "Entrackr: Peak XV's Mohit Bhatnagar, Rohit Bhagat exit Meesho's board",
+     "url": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731"
+    },
+    {
+     "title": "BW Businessworld: Rohit Bhagat, Mohit Bhatnagar Resign From Meesho Board",
+     "url": "https://www.businessworld.in/article/rohit-bhagat-mohit-bhatnagar-resign-from-meesho-board-635832"
+    },
+    {
+     "title": "Inc42: BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals",
+     "url": "https://inc42.com/buzz/bnp-paribas-millennium-sell-meesho-shares-via-%e2%82%b91782-cr-bulk-deals/"
+    },
+    {
+     "title": "Inc42: Peak XV's Mohit Bhatnagar, Rohit Bhagat Resign From Meesho's Board",
+     "url": "https://inc42.com/buzz/peak-xvs-mohit-bhatnagar-rohit-bhagat-resign-from-meeshos-board/"
+    }
+   ],
+   "check": "Bhatnagar gave 'pre-existing commitments' as his only reason. Don't suggest Peak XV is selling its stake; no source says that. The exact 52-week high differs slightly between sources (₹275.35 vs ₹275.52).",
+   "photo": {
+    "src": "img/news-202612010932-meesho.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612010932-qure-ai",
+   "added": "2026-12-01T09:32",
+   "published": "2026-11-30",
+   "headline": "Qure.ai's revenue falls 31% to ₹120 Cr in FY26 while its loss grows 2.5x to ₹223 Cr",
+   "company": "Qure.ai",
+   "founder": "Prashant Warier",
+   "summary": "Healthcare AI startup Qure.ai's operating revenue fell to ₹120.4 Cr in FY26 from ₹175.5 Cr, and its net loss rose from ₹90 Cr to ₹223 Cr. About 97% of revenue came from outside India, and the company spent roughly ₹3.03 for every ₹1 it earned. Qure.ai has raised $121M in total, and founder-CEO Prashant Warier owns 3.55%.",
+   "post_idea": "Reel or carousel titled 'AI hype vs AI revenue'. Show the FY25 vs FY26 numbers side by side, the ₹3.03-to-earn-₹1 stat, and the founder's 3.55% stake after $121M raised. End with the lesson: a hot AI label doesn't guarantee revenue growth.",
+   "cover": "THIS AI STARTUP SPENT **₹3** TO EARN **₹1**",
+   "why": "Reality-check stories about AI startups get shared a lot right now. The numbers are simple to show, and the founder's small stake gives the post a second hook about dilution.",
+   "sources": [
+    {
+     "title": "Entrackr: Qure.ai's revenue plunges to Rs 120 Cr in FY26, losses jump 2.48X to Rs 223 Cr",
+     "url": "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434"
+    },
+    {
+     "title": "NewsBytes: Qure.ai FY26 revenue falls 31.4% to ₹120.4cr, losses ₹223cr",
+     "url": "https://www.newsbytesapp.com/news/business/qureai-fy26-revenue-falls-314-to-rs1204cr-losses-rs223cr/tldr"
+    }
+   ],
+   "check": "Only one source is on the approved list (Entrackr). NewsBytes is a secondary outlet, so look for an ET, Mint or Inc42 report before posting. Sources disagree on FY25 revenue: Entrackr says ₹175.5 Cr, Inc42's company page says ₹190.4 Cr. These numbers come from the Indian company's regulatory filing and may not cover global revenue.",
+   "photo": {
+    "src": "img/news-202612010932-qure-ai.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612010932-powerup-money",
+   "added": "2026-12-01T09:32",
+   "published": "2026-11-30",
+   "headline": "Uni Cards co-founder Prateek Jindal keeps 19.25% of PowerUp Money after a $10M round at a ₹700 Cr valuation",
+   "company": "PowerUp Money",
+   "founder": "Prateek Jindal",
+   "summary": "Regulatory filings analysed by Entrackr show that founder Prateek Jindal still owns 19.25% of wealthtech startup PowerUp Money after its ₹95.75 Cr ($10M) round led by Flourish Ventures. The round values the company at ₹700 Cr post-money, up from ₹450 Cr. Accel, Kae, Blume and Peak XV each hold 14.87%.",
+   "post_idea": "Carousel titled 'Second-time founder math'. Show who owns how much of PowerUp Money (a cap-table pie chart), Jindal's Uni Cards background, and the valuation going from ₹450 Cr to ₹700 Cr. Angle: why VCs back second-time founders quickly, and why Jindal still owns the biggest single stake.",
+   "cover": "HIS SECOND STARTUP IS WORTH **₹700 CR**, AND HE STILL OWNS **19.25%**",
+   "why": "Young audiences love 'who owns how much' breakdowns. A second-time founder story in personal finance, a popular topic, makes it both inspiring and educational.",
+   "sources": [
+    {
+     "title": "Entrackr: Decoding: PowerUp Money founder retains 19.25% stake after Series A at Rs 700 Cr valuation",
+     "url": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469"
+    },
+    {
+     "title": "Entrepreneur India: PowerUp Money Raises USD 10 Mn to Scale AI-Led Wealth Management",
+     "url": "https://india.entrepreneur.com/business-news/powerup-money-raises-usd-10-mn-to-scale-ai-led-wealth-management"
+    },
+    {
+     "title": "Indian Startup News: Uni Cards co-founder Prateek Jindal raises $10 million for his second startup",
+     "url": "https://indianstartupnews.com/funding/uni-cards-co-founder-prateek-jindal-raises-10-million-for-his-second-startup-12778987"
+    }
+   ],
+   "check": "The funding was announced in early November. Only the stake breakdown is new (Nov 30), so lead with the ownership angle, not 'just raised'. Avoid calling it a Series A: reports say the Series A was the $12M Peak XV-led round in December 2025. The founder reportedly told ET the valuation is about $73M, which doesn't neatly match ₹700 Cr.",
+   "photo": {
+    "src": "img/news-202612010932-powerup-money.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612010932-national-startup-advisory-council-dpiit",
+   "added": "2026-12-01T09:32",
+   "published": "2026-11-30",
+   "headline": "Founders of OYO, Lenskart, Groww, Skyroot and Sarvam named to the government's National Startup Advisory Council",
+   "company": "National Startup Advisory Council (DPIIT)",
+   "founder": "Ritesh Agarwal, Peyush Bansal, Harsh Jain, Pawan Kumar Chandana, Vivek Raghavan",
+   "summary": "DPIIT, the government's department for industry and startups, has reconstituted the National Startup Advisory Council and named 29 non-official members for two-year terms. They include Ritesh Agarwal (OYO), Peyush Bansal (Lenskart), Harsh Jain (Groww), Pawan Kumar Chandana (Skyroot), Vivek Raghavan (Sarvam), Sridhar Vembu (Zoho), Zepto CFO Ramesh Bafna and Minimalist's Mohit Yadav.",
+   "post_idea": "Grid-style carousel titled 'The founders now advising the Government of India', with one face and one line per founder: company, what they built, their age when they started. Ask in the caption: 'Who's missing from this list?'",
+   "cover": "**29** FOUNDERS WILL NOW ADVISE THE GOVERNMENT OF INDIA",
+   "why": "It features a line-up of founders the audience already follows, including Shark Tank's Peyush Bansal. Face-grid carousels get a lot of saves, and the 'who's missing' question drives comments.",
+   "sources": [
+    {
+     "title": "Inc42: OYO, Groww, Skyroot, Lenskart, Sarvam Founders Named To National Startup Advisory Council",
+     "url": "https://inc42.com/buzz/govt-reconstitutes-national-startup-advisory-council-founders-of-oyo-groww-skyroot-lenskart-sarvam-named/"
+    },
+    {
+     "title": "Storyboard18: DPIIT Startup Advisory Council gets founders of Zoho, Lenskart, OYO, Groww, Zepto, Minimalist on board",
+     "url": "https://www.storyboard18.com/media-and-entertainment/dpiit-forms-national-startup-advisory-council-to-boost-ecosystem-ws-l-115582.htm"
+    }
+   ],
+   "check": "The date is uncertain. Inc42's listing shows Nov 30, but a Tice News roundup dated Nov 27 already mentions the council, so this may fall outside the 36-hour window. The member count also varies: Inc42 says 29, while some reports say 31. Confirm the full list in DPIIT's notification.",
+   "photo": {
+    "src": "img/news-202612010932-national-startup-advisory-council-dpiit.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/govt-reconstitutes-national-startup-advisory-council-founders-of-oyo-groww-skyroot-lenskart-sarvam-named/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202611301946-rocket-rocket-new-formerly-dhiwise",
    "added": "2026-11-30T19:46",
