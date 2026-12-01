@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-01T09:32",
+ "updated": "2026-12-01T14:30",
  "items": [
+  {
+   "id": "202612011430-soket-ai",
+   "added": "2026-12-01T14:30",
+   "published": "2026-12-01",
+   "headline": "Government leads Soket AI's $27M seed round after VCs said it was 'in the wrong game'",
+   "company": "Soket AI",
+   "founder": "Abhishek Upperwal",
+   "summary": "Bengaluru-based Soket AI, a 20-person startup building Indian foundation models, closed a $27M seed round. About $21M of it is IndiaAI Mission support, mostly Nvidia GPU compute and storage. The other $6M came from Bajaj Finserv, Pennant Technologies and Finvolve. The company has no paying customer yet, and Upperwal says it is in talks to raise more than $200M within four to six months.",
+   "post_idea": "Underdog carousel. Slide 1: the investor quote 'you are actually in the wrong game.' Then the founder's journey from 2019, the 26.3B-parameter Eka-1 model in 22 Indian languages that runs on a MacBook, and how the $27M splits (mostly GPUs, little cash). End with the next goals: a 120B model in Q1 2027 and a $200M+ raise. Angle: when VCs said no, the government said yes.",
+   "cover": "VCs SAID NO. INDIA SAID YES: **$27M** TO BUILD INDIA'S OWN AI",
+   "why": "Sovereign AI and 'India vs OpenAI' is a hot topic for young Indians, and a rejection-to-validation story is very shareable. The detail that 'it runs on a MacBook' is easy to relate to.",
+   "sources": [
+    {
+     "title": "TechCrunch: India leads Soket's $27M round after VCs balked at its AI model ambitions",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+     "title": "Inc42: Soket AI closes $27 Mn seed round, targets 120 Bn parameter model",
+     "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/"
+    }
+   ],
+   "check": "Most of the $27M is in-kind compute, not cash. TechCrunch says about $1.6M is cash and only about $152K has been paid out so far, so don't call it '$27M in the bank'. The $200M+ raise is the founder's target, not a closed round. The two outlets give different GPU counts: TechCrunch says about 1,536 H100s for a year, Inc42 says 1,000, scalable to 1,536. Valuation not disclosed.",
+   "photo": {
+    "src": "img/news-202612011430-soket-ai.jpg",
+    "credit": "techcrunch.com",
+    "license": "",
+    "from": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612011430-travelstack-tech-fabhotels-travelplus",
+   "added": "2026-12-01T14:30",
+   "published": "2026-12-01",
+   "headline": "FabHotels' parent Travelstack sets IPO price band at ₹166–175, opens Dec 4",
+   "company": "Travelstack Tech (FabHotels, TravelPlus)",
+   "founder": "Vaibhav Aggarwal",
+   "summary": "Travelstack Tech, which runs FabHotels, Via and the corporate travel platform TravelPlus, will open its ₹662.65 Cr IPO on December 4. The issue is a ₹200 Cr fresh issue plus a ₹462.65 Cr offer for sale, at ₹166–175 a share, valuing it at about ₹2,755 Cr at the top of the band. FY26 operating revenue rose 35.1% to ₹968.1 Cr, and it swung to a ₹43 Cr profit from a ₹6.3 Cr loss.",
+   "post_idea": "Reel or carousel on 'budget hotels to stock market'. Show how FabHotels grew into a corporate travel business with 528 enterprise clients, including Zepto and Titan. Add a simple 'IPO in 60 seconds' explainer slide: dates Dec 4–8, listing Dec 11, minimum bid ₹14,875. Founders Vaibhav Aggarwal and Adarssh Mnpuria sell part of their stake in the OFS.",
+   "cover": "FROM BUDGET HOTELS TO DALAL STREET: FABHOTELS' **₹662 CR** IPO",
+   "why": "Almost every young traveller has seen or stayed at a FabHotel, and startup IPOs bring lots of comments from retail investors. It has clear dates and a profit turnaround story.",
+   "sources": [
+    {
+     "title": "Inc42: FabHotels Parent Travelstack's IPO To Open On December 4, Price Band Set At ₹166–175",
+     "url": "https://inc42.com/buzz/fabhotels-parent-travelstacks-ipo-to-open-on-december-4-price-band-set-at-%e2%82%b9166-175/"
+    },
+    {
+     "title": "Entrackr: FabHotels parent Travelstack to open IPO on December 4, sets price band at Rs 166-175",
+     "url": "https://entrackr.com/news/fabhotels-parent-travelstack-to-open-ipo-on-december-4-sets-price-band-at-rs-166-175-12856205"
+    },
+    {
+     "title": "Chittorgarh: Travelstack Tech IPO details",
+     "url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+    }
+   ],
+   "check": "The FY26 profit was helped by a ₹37.5 Cr deferred tax credit, so don't call it 'hugely profitable'. The listing date of Dec 11 is tentative. Lot size (85 shares) comes from Chittorgarh only. Don't give buy/avoid advice.",
+   "photo": {
+    "src": "img/news-202612011430-travelstack-tech-fabhotels-travelplus.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fabhotels-parent-travelstacks-ipo-to-open-on-december-4-price-band-set-at-%e2%82%b9166-175/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612011430-ambak",
+   "added": "2026-12-01T14:30",
+   "published": "2026-12-01",
+   "headline": "Home loan startup Ambak raises $15M, co-led by Z47 and Quona Capital",
+   "company": "Ambak",
+   "founder": "Rameshwar Gupta",
+   "summary": "Gurugram-based home loan distribution startup Ambak raised $15M (about ₹138 Cr), co-led by Z47 and Quona Capital. Existing backers Peak XV, AdvantEdge VC and DeVC also invested. Inc42 reports Ambak helped disburse ₹9,000 Cr of home loans in FY26, and the money will go into construction finance, business loans, AI tools and five new cities.",
+   "post_idea": "Carousel: 'This startup helped Indians get ₹9,000 Cr in home loans'. Cover the four co-founders from PB Fintech, Freecharge, CarDekho and ZestMoney, the problem (home loan paperwork is painful), and the plan for 80+ to 200+ lenders. Angle: the unsexy problems are where the money is.",
+   "cover": "**₹9,000 CR** IN HOME LOANS. NOW **$15M** TO GO BIGGER",
+   "why": "Owning a home is a big goal for young Indians, and the 'boring problem, big business' format works well with founder audiences.",
+   "sources": [
+    {
+     "title": "Inc42: Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
+     "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/"
+    },
+    {
+     "title": "Entrackr: Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+     "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227"
+    }
+   ],
+   "check": "The two sources conflict. Inc42 says it was founded in January 2024 and has 80+ lenders. Entrackr says founded 2023, 50+ lenders and 15,000+ customers. Inc42 calls it a Series A, Entrackr only says 'funding round'. The ₹9,000 Cr disbursement figure is from Inc42 only. Valuation not disclosed.",
+   "photo": {
+    "src": "img/news-202612011430-ambak.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612011430-qua",
+   "added": "2026-12-01T14:30",
+   "published": "2026-12-01",
+   "headline": "Bootstrapped sibling-founded fashion label QUA raises its first ₹7 Cr at ~₹20 Cr ARR",
+   "company": "QUA",
+   "founder": "Rupanshi Agarwal",
+   "summary": "QUA was founded in 2019 by siblings Rupanshi, Bharat and Divya Agarwal and stayed bootstrapped until now. It raised a ₹7 Cr seed round led by Spotlight Strategic Partners, which put in ₹5 Cr. Angels include the co-founders of OZiva and MobiKwik. The brand reports about ₹20 Cr ARR, roughly 99% of it from its own website, and is targeting a ₹100 Cr run rate in two years.",
+   "post_idea": "Sibling-founder story carousel. Two engineers and a doctor build a fashion label. They stay bootstrapped for six years and reach ₹20 Cr ARR almost entirely through their own website. Celebrities wear it unpaid, and they finally raise money. End with the founder's quote about 'how do you build desire?'",
+   "cover": "3 SIBLINGS. 0 FUNDING FOR 6 YEARS. **₹20 CR** ARR",
+   "why": "Bootstrapped D2C, sibling founders and celebrity sightings without paid deals all do well with a young audience.",
+   "sources": [
+    {
+     "title": "ImagesBoF: Women's fashion label QUA raises Rs 7 cr in seed funding round led by Spotlight",
+     "url": "https://www.imagesbof.in/womenswear-brand-qua-raises-rs-7-cr-in-seed-funding-round-led-by-spotlight/"
+    }
+   ],
+   "check": "DOES NOT MEET THE 2-SOURCE RULE. Only one source was opened, and it is a republished press release. YourStory's Dec 1 roundup mentions the round but returned 403 when fetched, and Entrackr and Inc42 had nothing. Hold this until a second outlet confirms it. ARR, repeat rate and the unpaid celebrity claims are all from the company.",
+   "photo": {
+    "src": "img/news-202612011430-qua.jpg",
+    "credit": "imagesbof.in",
+    "license": "",
+    "from": "https://www.imagesbof.in/womenswear-brand-qua-raises-rs-7-cr-in-seed-funding-round-led-by-spotlight/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612010932-meesho",
    "added": "2026-12-01T09:32",
