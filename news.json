@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-02T11:16",
+ "updated": "2026-12-02T14:30",
  "items": [
+  {
+   "id": "202612021430-baaz-bikes",
+   "added": "2026-12-02T14:30",
+   "published": "2026-12-02",
+   "headline": "Rapido co-founder backs battery-swap startup Baaz in $5M Series B as revenue jumps nearly 10X",
+   "company": "Baaz Bikes",
+   "founder": "Anubhav Sharma",
+   "summary": "Battery-swapping and EV infrastructure startup Baaz raised $5 million (about ₹45.2 Cr) in a Series B led by BIG Capital. Kalaari Capital and Rapido co-founder Aravind Sanka also invested. Entrackr reports revenue rose from ₹3.75 Cr in FY24 to ₹36.6 Cr in FY26, with about 6,000 scooters and about 380 swap stations, and a target of 25,000+ vehicles and 1,000+ stations by the end of FY28.",
+   "post_idea": "Carousel: '₹3.75 Cr → ₹36.6 Cr in 2 years'. Slide 1 is the revenue jump. Slide 2 explains swapping a battery instead of charging it, for delivery riders. Slide 3 covers a Rapido founder writing a cheque. Slide 4 covers the next stop: Mumbai and Bengaluru.",
+   "cover": "REVENUE UP **10X** IN 2 YEARS. NOW A RAPIDO FOUNDER IS BETTING **$5M** ON IT",
+   "why": "Gig riders and EVs are things young Indians see every day. A founder backing another founder, plus a clear revenue curve, is the kind of growth story this audience likes.",
+   "sources": [
+    {
+     "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital (Entrackr)",
+     "url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216"
+    },
+    {
+     "title": "Baaz Bikes Raises $5 Mn To Expand Into Mumbai, Bengaluru (Inc42)",
+     "url": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/"
+    }
+   ],
+   "check": "Founder count differs: Entrackr names 2 (Anubhav Sharma, Shubham Srivastava) and Inc42 names 4 (adding Karan Singla and Abhijeet Saxena). Inc42 calls this a first close. BIG Capital is described as Vietnam-based by Inc42, while an older Entrackr report says Singapore-based. The FY24→FY26 revenue figures are from Entrackr only.",
+   "photo": {
+    "src": "img/news-202612021430-baaz-bikes.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021430-travelstack-tech-fabhotels",
+   "added": "2026-12-02T14:30",
+   "published": "2026-12-02",
+   "headline": "Anupam Mittal set for a 44X return as FabHotels' parent goes public",
+   "company": "Travelstack Tech (FabHotels)",
+   "founder": "Vaibhav Aggarwal",
+   "summary": "Entrackr's analysis of the Travelstack IPO says Shaadi.com founder and Shark Tank India judge Anupam Mittal will get about 44.1X on his ₹18.16 Cr investment at the ₹175 upper band, which values the company at about ₹2,755 Cr. The IPO has an offer for sale (OFS, existing investors selling shares) of ₹462.65 Cr and a fresh issue of ₹200 Cr. Inc42 separately reports that Travelstack turned profitable in FY26, with ₹43.2 Cr profit on ₹968.1 Cr revenue.",
+   "post_idea": "Reel or carousel: 'The Shark who actually made money'. Show Mittal's ₹18 Cr cheque turning into roughly 44X. Compare returns for Qualcomm (11.9X), Accel (4.75X) and Goldman (2.84X). Close with 'profitable before IPO'. Present it as a new angle, not a repeat of the price-band news.",
+   "cover": "ANUPAM MITTAL'S **44X** RETURN: HOW A **₹18 CR** BET ON FABHOTELS PAID OFF",
+   "why": "Shark Tank India fame plus a huge return multiple is very shareable. It also teaches angel investing and IPO exits in a way young readers will follow.",
+   "sources": [
+    {
+     "title": "FabHotels IPO: Anupam Mittal set for 44X returns as investors offload Rs 463 Cr via OFS (Entrackr)",
+     "url": "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002"
+    },
+    {
+     "title": "FabHotels Parent Travelstack Turns Profitable In FY26, Posts ₹43 Cr Profit (Inc42)",
+     "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-turns-profitable-in-fy26-reports-%e2%82%b943-cr-profit/"
+    }
+   ],
+   "check": "This is a follow-up to the already covered Travelstack price-band story, so make the angle clearly different. The 44X figure comes only from Entrackr's calculation and is a paper return at the upper band, not money realised yet. The Inc42 profit figures came from a feed summary, so confirm them against the full article or the RHP.",
+   "photo": {
+    "src": "img/news-202612021430-travelstack-tech-fabhotels.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021430-ixana",
+   "added": "2026-12-02T14:30",
+   "published": "2026-12-01",
+   "headline": "Ixana raises $16M to build a new wireless layer for AI wearables, with Samsung Next backing",
+   "company": "Ixana",
+   "founder": "Shreyas Sen",
+   "summary": "Deeptech chip startup Ixana raised $16 million led by 10x Founders Fund, with Samsung Next among the participants. It is building a low-power wireless communication layer for wearables. Inc42 reports a $3M seed round in 2022 and 88 customers, and YourStory puts total funding at $19M.",
+   "post_idea": "Explainer carousel: 'Why your smartwatch dies so fast, and the founders fixing it'. Use simple visuals of on-body wireless data transfer. Cover the Samsung Next backing and the jump from a $3M seed to $16M. Present it as an Indian-origin deeptech founders story.",
+   "cover": "SAMSUNG IS BACKING THIS **$16M** BET ON THE FUTURE OF AI WEARABLES",
+   "why": "AI wearables are trending, and deeptech hardware from Indian-origin founders with a global brand behind it makes young engineers aspire.",
+   "sources": [
+    {
+     "title": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables (Inc42)",
+     "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/"
+    },
+    {
+     "title": "Ixana raises $16M to power the next generation of AI wearables (YourStory)",
+     "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+    }
+   ],
+   "check": "Confirm where Ixana is headquartered and how big its India operations are before calling it an Indian startup; founders are Angik Sarkar and Shreyas Sen. The $19M total is from YourStory only and came from a summary. Name the round stage (Series A?) only if confirmed.",
+   "photo": {
+    "src": "img/news-202612021430-ixana.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021430-rapido",
+   "added": "2026-12-02T14:30",
+   "published": "2026-12-01",
+   "headline": "Rapido suspended from operating in Gujarat for 60 days",
+   "company": "Rapido",
+   "founder": "Aravind Sanka",
+   "summary": "The Ahmedabad RTO has suspended Rapido's licence to operate in Gujarat for 60 days, effective December 1. Inc42 reports the suspension runs until February 1. It hits one of India's fastest-growing ride-hailing apps in a major state.",
+   "post_idea": "Single-image news post plus caption: 'Rapido is off the road in Gujarat until Feb 1'. Explain what an aggregator licence is, and frame the lesson that regulation can switch off growth overnight. Keep the tone neutral and factual.",
+   "cover": "RAPIDO BLOCKED IN GUJARAT FOR **60 DAYS**",
+   "why": "Rapido is a household app for students and young commuters, so a sudden ban creates immediate curiosity and comments.",
+   "sources": [
+    {
+     "title": "Rapido barred from operating in Gujarat for 60 days (Entrackr)",
+     "url": "https://entrackr.com/news/rapido-barred-from-operating-in-gujarat-for-60-days-12857053"
+    },
+    {
+     "title": "Ahmedabad RTO Suspends Rapido's Licence To Operate In Gujarat (Inc42)",
+     "url": "https://inc42.com/buzz/ahmedabad-rto-suspends-rapidos-licence-to-operate-in-gujarat/"
+    }
+   ],
+   "check": "Confirm the RTO's stated reason, whether the suspension covers all services (bike taxi, auto, cab), and whether Rapido has responded or appealed. Avoid speculating about the cause.",
+   "photo": {
+    "src": "img/news-202612021430-rapido.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/rapido-barred-from-operating-in-gujarat-for-60-days-12857053",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021430-zetwerk",
+   "added": "2026-12-02T14:30",
+   "published": "2026-12-02",
+   "headline": "Kae Capital sells ₹250 Cr of Zetwerk shares to Capital Group after the listing",
+   "company": "Zetwerk",
+   "founder": "Amrit Acharya",
+   "summary": "Early backer Kae Capital sold about 1.33 Cr Zetwerk shares at ₹188.50 each, roughly a 0.78% stake worth about ₹250 Cr, in a block deal. Funds of US-based Capital Group bought about ₹249.8 Cr worth. Kae's holding falls to about 1.76%, and CNBC-TV18 reports Zetwerk shares closed 3.8% lower at ₹186.89.",
+   "post_idea": "Carousel: 'How early VCs cash out after an IPO'. Explain a block deal in simple terms, show Kae's stake moving from 2.54% to 1.76%, and point out who's buying (a global fund). Close with a learning slide: 'Early investors selling ≠ company failing'.",
+   "cover": "ZETWERK'S EARLY VC JUST CASHED OUT **₹250 CR** IN ONE DAY",
+   "why": "Exits and money made after an IPO are things many young readers don't understand. It's an educational angle on a recently listed manufacturing startup.",
+   "sources": [
+    {
+     "title": "Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr (Inc42)",
+     "url": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/"
+    },
+    {
+     "title": "CNBC-TV18 report via TradingView, 2026-12-01",
+     "url": "https://www.tradingview.com/news/cnbctv:b13ea4df1094b:0/"
+    }
+   ],
+   "check": "The second source is CNBC-TV18 syndicated on TradingView and was seen only in search results, not opened, so swap in a direct CNBC-TV18, ET or Moneycontrol URL if you can. The block deal itself happened on Dec 1 and Inc42 published on Dec 2. Share count is 1.32–1.33 Cr depending on the report. Kae's original investment amount and its return multiple are not confirmed, so don't state a multiple. Confirm Amrit Acharya as the lead founder.",
+   "photo": {
+    "src": "img/news-202612021430-zetwerk.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612021116-indian-startup-ecosystem-entrackr-monthly-report",
    "added": "2026-12-02T11:16",
