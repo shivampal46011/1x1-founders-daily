@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-02T14:30",
+ "updated": "2026-12-02T19:30",
  "items": [
+  {
+   "id": "202612021930-secret-alchemist",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M, double its last round",
+   "company": "Secret Alchemist",
+   "founder": "Ankita Thadani, Akash Valia (co-founder: Samantha Ruth Prabhu)",
+   "summary": "Mumbai-based D2C fragrance brand Secret Alchemist raised $6M (about ₹55.8 Cr), led by its existing investors Unilever Ventures and DSG Consumer Partners. Part of the round is secondary. The brand raised $3M in January 2026, so this round is twice the size, and co-founder Akash Valia says more than half its sales come through its own website.",
+   "post_idea": "Carousel: 'An actor co-founded a perfume brand and Unilever backed it twice in one year.' Slides: founding story, Samantha joining as co-founder in 2024, $500K → $3M → $6M, website-first sales, rivals (House of EM5, Fraganote, AdilQadri), lesson on repeat investors.",
+   "cover": "UNILEVER BACKED SAMANTHA'S PERFUME BRAND TWICE IN ONE YEAR: **$6M** THIS TIME",
+   "why": "A celebrity co-founder plus a fast-growing D2C category young Indians buy into. Getting the same backer to invest again is a clean success story.",
+   "sources": [
+    {
+     "title": "Entrackr: Secret Alchemist raises $6 Mn in fresh funding round",
+     "url": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773"
+    },
+    {
+     "title": "Inc42: D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+     "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/"
+    }
+   ],
+   "check": "No valuation or revenue was disclosed. The founding year differs (Entrackr says 2022, Inc42 says 2021). Inc42's summary box dates the $3M round to Dec 2025, but its body text says Jan 2026.",
+   "photo": {
+    "src": "img/news-202612021930-secret-alchemist.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021930-premji-invest",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Azim Premji commits $1.5 Bn of his own money to a new Premji Invest AI fund",
+   "company": "Premji Invest",
+   "founder": "Azim Premji",
+   "summary": "Wipro founder Azim Premji has reportedly committed $1.5 Bn (over ₹13,959 Cr) to Premji Invest's fifth fund. The fund will focus on AI, chips, hardware and robotics, back about 25 companies and invest up to $600M a year.",
+   "post_idea": "Single image plus caption: 'India's most famous philanthropist is making a $1.5 Bn AI bet.' Then a short carousel on the sectors he is backing and what this means for Indian deep-tech founders.",
+   "cover": "AZIM PREMJI JUST PUT **$1.5 BN** BEHIND AI",
+   "why": "A legendary founder name, a huge number and the AI theme together get shares and saves from ambitious young founders.",
+   "sources": [
+    {
+     "title": "Inc42: Azim Premji Commits $1.5 Bn To Premji Invest's New AI Fund",
+     "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/"
+    }
+   ],
+   "check": "Only one source opened. Inc42 is citing a Bloomberg report, and there is no official Premji Invest statement yet. Find the Bloomberg story or a second outlet (ET, Mint, Moneycontrol) before posting, and call it 'reportedly' until then.",
+   "photo": {
+    "src": "img/news-202612021930-premji-invest.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021930-info-edge-naukri-99acres-jeevansathi-shiksha",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Naukri founder Sanjeev Bikhchandani returns as Info Edge Group CEO from tomorrow",
+   "company": "Info Edge (Naukri, 99acres, Jeevansathi, Shiksha)",
+   "founder": "Sanjeev Bikhchandani",
+   "summary": "Hitesh Oberoi steps down as Info Edge MD and CEO at close of business on Dec 2, after nearly 27 years. Founder Sanjeev Bikhchandani takes over on Dec 3 as Executive Vice Chairman, MD and Group CEO. Market cap grew from about ₹2,500 Cr to ₹80,000 Cr during Oberoi's tenure.",
+   "post_idea": "Carousel 'The founder is back': Naukri's 1997 origin, Oberoi's 27-year run, ₹2,500 Cr → ₹80,000 Cr, Bikhchandani's line 'I'm 63 years old. So, I cannot continue for 20 years.', and what a founder returning means.",
+   "cover": "NAUKRI'S FOUNDER IS BACK AS CEO AFTER A **27-YEAR** RUN TOOK INFO EDGE TO **₹80,000 CR**",
+   "why": "Founder comeback stories with a strong quote do well. Naukri is a name every Indian graduate knows, and the timing works because the change happens tomorrow.",
+   "sources": [
+    {
+     "title": "Inc42: Sanjeev Bikhchandani To Take Over As Info Edge Group CEO, Hitesh Oberoi Steps Down",
+     "url": "https://inc42.com/buzz/sanjeev-bikhchandani-to-take-over-as-info-edge-group-ceo-hitesh-oberoi-steps-down/"
+    },
+    {
+     "title": "Entrepreneur India: Sanjeev Bikhchandani to Take Over as Info Edge Group CEO",
+     "url": "https://india.entrepreneur.com/leadership/sanjeev-bikhchandani-to-take-over-as-info-edge-group-ceo"
+    }
+   ],
+   "check": "The change was announced on 28 Oct 2026; Dec 2–3 is when it takes effect, so frame it as 'from today/tomorrow', not as new news. Only the Inc42 article was opened; the Entrepreneur India link came from search results. The appointment still needs shareholder approval.",
+   "photo": {
+    "src": "img/news-202612021930-info-edge-naukri-99acres-jeevansathi-shiksha.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/sanjeev-bikhchandani-to-take-over-as-info-edge-group-ceo-hitesh-oberoi-steps-down/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021930-zoho-schools-of-learning",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Zoho Schools pauses software training for new students, citing 'poor' job prospects",
+   "company": "Zoho Schools of Learning",
+   "founder": "Sridhar Vembu",
+   "summary": "Zoho Schools of Learning, Zoho's alternative to a college degree, is pausing software development training for students, citing poor job prospects, according to Inc42. TICE separately reports that the school will stop paying monthly stipends to its 2026 intake.",
+   "post_idea": "Reel or text carousel: 'Even Zoho is pausing coding training. What does that tell you about tech jobs and AI?' Ask followers in the comments whether they would still learn to code.",
+   "cover": "ZOHO JUST PAUSED SOFTWARE TRAINING AT ITS OWN SCHOOL. HERE'S WHY",
+   "why": "It speaks to the job fears of students and young engineers, and the AI-and-jobs debate drives a lot of comments.",
+   "sources": [
+    {
+     "title": "Inc42: Zoho Schools Pauses Software Development Training For Students Due To \"Poor\" Job Prospects",
+     "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/"
+    },
+    {
+     "title": "TICE: Startup News Today (Dec 2, 2026)",
+     "url": "https://tice.news/tice-dispatch/startup-news-today-physicswallah-dicv-rocket-ezstays-december-2-2026-12859946"
+    }
+   ],
+   "check": "The Inc42 article body was not opened, only its headline. TICE is not on the approved outlet list. The two outlets describe the change differently (training paused vs stipends stopped). Read the Inc42 article and look for a Zoho or Vembu statement before posting.",
+   "photo": {
+    "src": "img/news-202612021930-zoho-schools-of-learning.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021930-ezstays",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Student housing startup EzStays crosses ₹100 Cr revenue, raises $2M ahead of SME IPO",
+   "company": "EzStays",
+   "founder": "Kumar Gaurav, Abhishek Kumar, Vaibhav Khanna",
+   "summary": "Greater Noida-based EzStays raised $2M from Singapore's Wavemaker Pacific and plans to file its SME IPO DRHP by the end of December 2026. It runs about 8,000 student beds with annual revenue above ₹100 Cr and wants 20,000 beds and six new cities by FY29.",
+   "post_idea": "Carousel 'From PG to IPO': the student housing problem, 8,000 beds, ₹100 Cr+ revenue, an IPO plan instead of chasing big VC rounds, and the expansion map (Indore, Dehradun, Ahmedabad, Mumbai, Pune, Bengaluru).",
+   "cover": "THIS STUDENT HOUSING STARTUP DOES **₹100 CR+** REVENUE AND IS HEADING FOR AN IPO",
+   "why": "Students live in PGs and hostels, so they relate to this. A ₹100 Cr business that is going public without a huge VC round is an aspirational, realistic founder story.",
+   "sources": [
+    {
+     "title": "Entrackr: EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
+     "url": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840"
+    },
+    {
+     "title": "TICE: Startup News Today (Dec 2, 2026)",
+     "url": "https://tice.news/tice-dispatch/startup-news-today-physicswallah-dicv-rocket-ezstays-december-2-2026-12859946"
+    }
+   ],
+   "check": "The second source (TICE) is not on the approved outlet list, so find one more reputable outlet. Revenue is a company claim ('above ₹100 Cr') and no valuation was disclosed. The DRHP is not filed yet.",
+   "photo": {
+    "src": "img/news-202612021930-ezstays.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612021930-paytm-one-97-communications",
+   "added": "2026-12-02T19:30",
+   "published": "2026-12-02",
+   "headline": "Paytm shares fall 4.6% after a Vijay Shekhar Sharma-owned entity plans to sell up to 1.98%",
+   "company": "Paytm (One 97 Communications)",
+   "founder": "Vijay Shekhar Sharma",
+   "summary": "Resilient Asset Management, wholly owned by Vijay Shekhar Sharma, plans to sell up to 1.98% of Paytm in a block deal under its 2023 debenture agreement with Antfin. Antfin keeps the economic value of the sale. Paytm stock fell as much as 4.6% intraday and closed down 3.8% at ₹1,747.",
+   "post_idea": "Explainer carousel: 'Why is VSS's entity selling Paytm shares, and why isn't he getting the money?' Cover the Antfin debenture deal in simple words, the stake falling from 10.20% to about 5.22% if the full sale goes through, and that Sharma's direct stake is unchanged.",
+   "cover": "PAYTM FALLS **4.6%** AS A VSS-OWNED ENTITY MOVES TO SELL **1.98%**",
+   "why": "Paytm is a household name, and investors young and old track the stock. A 'founder selling?' headline gets clicks, and an explainer that clears up the confusion gets saves.",
+   "sources": [
+    {
+     "title": "Inc42: Paytm Shares Fall 4.6% After Vijay Shekhar Sharma-Owned Entity Proposes Stake Sale",
+     "url": "https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/"
+    },
+    {
+     "title": "TICE: Startup News Today (Dec 2, 2026)",
+     "url": "https://tice.news/tice-dispatch/startup-news-today-physicswallah-dicv-rocket-ezstays-december-2-2026-12859946"
+    }
+   ],
+   "check": "Get a second reputable source (ET, Moneycontrol, or the exchange filing), since TICE is not on the approved list. Avoid saying 'founder sells stake': Sharma's direct holding is unchanged and Antfin gets the money. The block deal has not happened yet, and no floor price was disclosed.",
+   "photo": {
+    "src": "img/news-202612021930-paytm-one-97-communications.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612021430-baaz-bikes",
    "added": "2026-12-02T14:30",
