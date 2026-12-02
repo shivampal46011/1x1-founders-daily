@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "stories": [
+  {
+   "id": "2026-12-02-arunachalam-muruganantham",
+   "date": "2026-12-02",
+   "founder": "Arunachalam Muruganantham",
+   "company": "Jayaashree Industries",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "1998: A SCHOOL DROPOUT SEES HIS WIFE USING RAGS → HIS **₹65,000 PAD MACHINE** NOW IN **23 STATES**, AFTER HIS **FAMILY WALKS OUT**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1998. Coimbatore.** A newly married man sees his wife collecting dirty rags and old newspapers. He asks her what they are for..."
+    },
+    {
+     "visual": "Photo: a pile of old cloth rags and folded newspaper on a village floor",
+     "text": "They are for her period. Branded pads cost too much. If the women of the house buy them, she tells him, the family can't afford milk. He has no degree. His father died in an accident, and he left school to work."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Arunachalam Muruganantham**. He decides to make a cheap pad himself, out of cotton. His wife and sisters try it. It doesn't work, and they stop testing for him. Now who will tell him if a pad works?"
+    },
+    {
+     "visual": "Photo: young women students walking outside an Indian medical college",
+     "text": "He gives free pads to girls at a local medical college and asks them for feedback. They are too shy to answer honestly. So he does something no man in his village would do..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He wears the pad himself. He fills a rubber bladder with **animal blood**, ties it to his body and runs a tube to the pad. Then he presses the bladder to copy a period. Soon the whole village knows."
+    },
+    {
+     "visual": "Photo: an empty doorway of a small house in a Tamil Nadu village lane",
+     "text": "The village mocks him and shuts him out. His wife leaves him. Then his mother leaves too. He is alone, and he still hasn't cracked it."
+    },
+    {
+     "visual": "White text slide",
+     "text": "It takes about **2 years** of trying before he learns the big brands' secret: cellulose made from **pine bark**. Then come years more of building a machine that can process it. Can one man without a degree build a factory?"
+    },
+    {
+     "visual": "Photo: a small, simple sanitary-pad-making machine in a workshop",
+     "text": "**About 6–7 years** in, it works. An imported plant costs around **₹3.5 crore**. His machine costs about **₹65,000**. IIT Madras enters it for a national grassroots innovation award, and it wins."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today his low-cost machines are in **23 states**, and Bollywood's Pad Man is based on his story. The man his village mocked got India talking about periods."
+    }
+   ],
+   "caption": "His wife left. His mother left. His village laughed at him. He kept going.\n\n1998: he sees his wife using rags because pads cost too much.\nHe makes cotton pads, and they don't work.\nHe tests them himself with a bladder of animal blood.\nHis family walks out and the village shuts him out.\nYears later he builds a pad machine that costs a tiny fraction of an imported one.\n\nThe win: a ₹65,000 machine, against imported plants costing about ₹3.5 crore, now in 23 states.\n\nSometimes the people who laugh are the reason you can't quit.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Padman #Muruganantham #IndianFounders #MenstrualHygiene #SocialEntrepreneur #1x1Founders",
+   "sources": [
+    {
+     "title": "Arunachalam Muruganantham",
+     "url": "https://en.wikipedia.org/wiki/Arunachalam_Muruganantham"
+    },
+    {
+     "title": "First Account of the Man Who Inspired Twinkle Khanna To Make 'Padman'",
+     "url": "https://india.entrepreneur.com/en-in/lifestyle/first-account-of-the-man-who-wore-sanitary-napkin/305235"
+    },
+    {
+     "title": "India's 'menstruation man' reinvents women's health care",
+     "url": "https://tribune.com.pk/story/1103209/indias-menstruation-man-reinvents-womens-health-care"
+    },
+    {
+     "title": "The Indian man who made sanitary pads available to poor women",
+     "url": "https://aleteia.org/2017/03/20/the-indian-man-who-made-sanitary-pads-available-to-poor-women/"
+    }
+   ],
+   "checks": [
+    "Machine prices come from Wikipedia: ₹65,000 for his machine against ₹35 million (₹3.5 crore) for an imported plant. Express Tribune (2016) gives US$950 against over US$500,000. The scale matches but the figures are not the same.",
+    "The development time varies by source. Entrepreneur (2013 first-person account) says about 7 years, Express Tribune says nearly 6, and Aleteia says 2+ then 4.5 more. I wrote 'about 6–7 years'.",
+    "23 states is from Entrepreneur (2013: 600 machines) and Wikipedia. Express Tribune (2016) says 1,300 machines in 27 states, so 23 may be out of date.",
+    "Blood: Wikipedia and Tribune say 'animal blood'. Only Aleteia says goat blood, so I wrote 'animal blood'.",
+    "His mother leaving is in Entrepreneur and Aleteia. His wife leaving is in Entrepreneur, Tribune and Aleteia. Only Entrepreneur (his own account) mentions a divorce notice, so I left it out.",
+    "Wikipedia says he dropped out at 14, but I couldn't confirm that age elsewhere, so the slides say only that he left school to work.",
+    "His wife's name is spelled Shanthi (Wikipedia) or Shanti (Entrepreneur). It isn't used in the slides.",
+    "I left out Padma Shri (2016) and TIME 100 (2014). They are well known but appeared only on Wikipedia among the pages I opened. YourStory and BBC pages were blocked (403) and are not cited.",
+    "Aleteia is not on the preferred source list. It is used only to back up facts that also appear elsewhere.",
+    "These source links didn't open when checked: India's 'menstruation man' reinvents women's health care. Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2026-12-02-arunachalam-muruganantham.jpg",
+    "credit": "Afnaan Ali Khan",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Arunachalam_Muruganantham",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-02-arunachalam-muruganantham/01.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/02.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/03.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/04.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/05.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/06.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/07.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/08.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/09.jpg",
+    "slides/2026-12-02-arunachalam-muruganantham/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-02-rajni-bector",
+   "date": "2026-12-02",
+   "founder": "Rajni Bector",
+   "company": "Mrs Bectors Food Specialities (Cremica)",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "MARRIED AT **17**, STARTED NEAR 40 WITH **₹300** IN HER BACKYARD → AN IPO THAT DRAWS BIDS WORTH **₹40,000 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1947.** A young girl born in **Karachi** and raised in **Lahore** crosses into India with her family as Partition splits the country. Nobody expects her to build a business..."
+    },
+    {
+     "visual": "Photo: vintage black-and-white wedding portrait of a young Punjabi couple",
+     "text": "At **17**, in 1957, she marries into a business family in **Ludhiana**. For the next two decades her life is home, her husband and three sons. Then the house goes quiet..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The sons leave for boarding school. **Rajni Bector** does something unusual for a housewife of her time: she joins a baking course at **Punjab Agricultural University**."
+    },
+    {
+     "visual": "Photo: an old hand-cranked ice-cream churner in a home backyard",
+     "text": "Friends love her cakes and ice cream. With just **₹300** she buys an oven and churns ice cream in her backyard. But it isn't making money..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her husband backs her with **₹20,000** for a proper ice-cream unit. Her ice cream becomes a hit at Ludhiana's parties and fetes. She names the brand Cremica, from 'cream ka'."
+    },
+    {
+     "visual": "Photo: a bakery production line with rows of fresh buns",
+     "text": "Bread, biscuits and sauces follow. In the 1990s her sons join her. Then a global giant arrives in India looking for a local supplier..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1995.** McDonald's is setting up in India and needs local buns. Cremica wins the contract. A backyard ice-cream business is now supplying one of the world's biggest food chains."
+    },
+    {
+     "visual": "Photo: a stock exchange ticker board showing a new listing",
+     "text": "**December 2020.** Mrs Bectors Food Specialities goes public. The roughly ₹540 crore IPO is subscribed about **198 times**, drawing bids worth around **₹40,000 crore**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **2021**, at about 80, she receives the Padma Shri. She started with ₹300 when she was nearly 40. Who says it's too late?"
+    }
+   ],
+   "caption": "She started a business at nearly 40, with ₹300 and a backyard.\n\nBorn in Karachi, she crossed into India at Partition.\nShe married at 17 and raised three sons in Ludhiana.\nWhen they left for boarding school, she took a baking course.\nHer backyard ice cream turned into Cremica.\nIn 1995 she won the contract to supply McDonald's buns in India.\n\nThe win: a 2020 IPO subscribed about 198 times, with bids worth around ₹40,000 crore.\n\nYour second innings can be bigger than your first.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#MrsBectors #Cremica #WomenEntrepreneurs #LateStarter #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Rajni Bector",
+     "url": "https://en.wikipedia.org/wiki/Rajni_Bector"
+    },
+    {
+     "title": "Ice-Cream in her Backyard to Running an Empire Worth Rs 540 Cr: Meet Mrs Bector",
+     "url": "https://thebetterindia.com/244880/rajni-bector-mrs-bectors-cremica-ipo-biscuits-sauces-bread-ice-cream-women-entrepreneur-success-story-him16"
+    },
+    {
+     "title": "Kitchen biz to baking giant",
+     "url": "https://www.businesstoday.in/magazine/cover-story/story/kitchen-biz-to-baking-giant-244728-2009-09-17"
+    },
+    {
+     "title": "The Pathbreaker",
+     "url": "https://www.outlookbusiness.com/specials/women-of-worth-2017/the-pathbreaker-3970"
+    },
+    {
+     "title": "Success of IPO brings bigger responsibility: Mrs Bector founder",
+     "url": "https://www.tribuneindia.com/news/punjab/success-of-ipo-brings-bigger-responsibility-mrs-bector-founder-190804"
+    }
+   ],
+   "checks": [
+    "Her age at the start is my own arithmetic. Outlook Business gives her birth year as 1940, and Tribune says she married at 17 in 1957, which fits. A 1978 start makes her about 38, so I wrote 'nearly 40'. No article states her age when she started.",
+    "Sources disagree on when the ₹20,000 came. The Better India, Business Today and Outlook put it in 1978. Tribune says her husband spent ₹20,000 on a churner in the mid-1980s and dates her PAU course to the early 1980s. Slides give no year for it.",
+    "The ₹300 start is in The Better India and Tribune, and in a Times of India headline cited on Wikipedia.",
+    "The McDonald's year is 1995 in The Better India and Outlook but 1996 in Business Today (2009).",
+    "IPO: 198 times subscription and about ₹40,000 crore of bids are from Tribune (Dec 2020). Business Standard headlines in search results also say 198 times, but those pages were blocked (403), so they aren't cited.",
+    "'₹540 crore' is worded unclearly in both Tribune and The Better India. It is most likely the IPO size, so I wrote 'roughly ₹540 crore IPO'.",
+    "Padma Shri 2021 is stated on Wikipedia and in a Tribune headline cited there ('Ludhiana businesswoman Rajni Bector bags Padma Shri'). I didn't open that Tribune article myself.",
+    "'About 80' in 2021 comes from the 1940 birth year. Tribune calls her an octogenarian in Dec 2020.",
+    "I have no current revenue or market cap from 2024–26, so none is used."
+   ],
+   "photo": {
+    "src": "img/2026-12-02-rajni-bector.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://thebetterindia.com/244880/rajni-bector-mrs-bectors-cremica-ipo-biscuits-sauces-bread-ice-cream-women-entrepreneur-success-story-him16",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-02-rajni-bector/01.jpg",
+    "slides/2026-12-02-rajni-bector/02.jpg",
+    "slides/2026-12-02-rajni-bector/03.jpg",
+    "slides/2026-12-02-rajni-bector/04.jpg",
+    "slides/2026-12-02-rajni-bector/05.jpg",
+    "slides/2026-12-02-rajni-bector/06.jpg",
+    "slides/2026-12-02-rajni-bector/07.jpg",
+    "slides/2026-12-02-rajni-bector/08.jpg",
+    "slides/2026-12-02-rajni-bector/09.jpg",
+    "slides/2026-12-02-rajni-bector/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-02-paras-chopra",
+   "date": "2026-12-02",
+   "founder": "Paras Chopra",
+   "company": "Wingify (VWO)",
+   "angle": "Side project",
+   "status": "verified",
+   "cover": "A **₹50,000-A-MONTH** JOB AND CODING EVERY NIGHT AND WEEKEND → A **ZERO-FUNDING** COMPANY IN A DEAL WORTH ABOUT **₹1,700 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2009. Delhi.** A fresh engineering graduate has a job paying **₹50,000 a month**. Behind him is a string of startups he tried in college, and every one of them failed..."
+    },
+    {
+     "visual": "Photo: a laptop glowing on a desk in a small bedroom at night",
+     "text": "Every evening after work, and every weekend, he codes. The idea is a simple tool that lets any website test two versions of a page and see which one wins."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Paras Chopra**. After about a year he quits the job, and his parents worry. His goal is tiny: make **₹50,000**, about $1,000, in the first month. Just to prove he isn't a failure."
+    },
+    {
+     "visual": "Photo: an early 2010-style software dashboard showing A/B test results",
+     "text": "**2010.** He launches Visual Website Optimizer from his home in Delhi. Within the first week he's halfway to his goal. By the end of the month..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**$4,000.** That's four times his target in month one. The next month, it doubles. Within **8 months** of launching paid plans, it's making over $25,000 a month."
+    },
+    {
+     "visual": "Photo: two young founders working side by side in a small office",
+     "text": "He runs it alone until **2011**, when co-founder Sparsh Gupta joins. Venture capitalists come calling. He keeps saying no..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "No investors, ever. More than 97% of revenue comes from abroad. In **FY23**, Wingify earns **₹223 crore** in revenue and **₹51 crore** in profit."
+    },
+    {
+     "visual": "Photo: a boardroom handshake over signed papers",
+     "text": "**January 2025.** Private equity firm Everstone buys a majority stake in a deal worth about **$200 million**, roughly ₹1,700 crore. Chopra owned 71% before the sale."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Chopra stays on as a shareholder and board member, while Sparsh Gupta and Everstone run the business. The kid with failed startups learned the real lesson: build it first, then quit."
+    }
+   ],
+   "caption": "He kept his job and built his company at night.\n\nHis college startups all failed.\nAfter work and on weekends, he coded a website testing tool.\nHe quit with a goal of making ₹50,000 in the first month.\nHe made $4,000, four times that.\nHe turned down every VC who came calling.\n\nThe win: a company that never raised outside money, and a 2025 deal worth about ₹1,700 crore.\n\nYou don't need permission or funding to start. You need evenings.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#ParasChopra #Wingify #Bootstrapped #SideProject #IndianSaaS #1x1Founders",
+   "sources": [
+    {
+     "title": "The Wingify Story: How Paras Chopra Outgrew His Humble Ambition Of Earning $1,000 A Month To Build A $18 Mn SaaS Startup",
+     "url": "https://inc42.com/startups/wingify-paras-chopra-saas-startup/"
+    },
+    {
+     "title": "Everstone acquires bootstrapped Indian startup Wingify for $200M",
+     "url": "https://techcrunch.com/2025/01/23/everstone-acquires-bootstrapped-indian-startup-wingify-for-200m/"
+    },
+    {
+     "title": "Wingify posts Rs 51 Cr PAT with Rs 223 Cr revenue in FY23",
+     "url": "https://entrackr.com/2023/10/wingify-posts-rs-51-cr-pat-with-rs-223-cr-revenue-in-fy23"
+    },
+    {
+     "title": "How Wingify has evolved over the years (Paras Chopra, June 2020)",
+     "url": "https://wingify.com/blog/vwo-evolution-10-years"
+    }
+   ],
+   "checks": [
+    "The nights-and-weekends year is stated in Inc42 (2017). Chopra's own blog post confirms he was 'fresh out of college' in 2009 and launched in 2010, but it doesn't mention the job. A search-result summary also described evenings and weekends, but I didn't open that page. Treat this as one strong source plus support.",
+    "The ₹50,000 salary and the ₹50,000 / $1,000 first-month goal both come from Inc42. Inc42 itself also converts ₹50K to $765, so the $1,000 equivalence is loose. The $1,000 goal and the $4,000 first month are confirmed in both Inc42 and Chopra's blog post.",
+    "'Over $25,000 a month within 8 months' is only in Chopra's blog post. 'Doubled the next month' is in Inc42.",
+    "The FY23 figures (₹223 crore revenue, ₹51 crore profit, 97% international) come only from Entrackr. They are 2023 numbers. TechCrunch (Jan 2025) says annualized revenue recently touched $50 million and the company is profitable.",
+    "Deal: TechCrunch says Everstone bought a majority stake for about $200 million, citing sources plus Chopra's confirmation. A Dealroom result says 80% at a $200M valuation, but I didn't open it. ₹1,700 crore is my conversion at about ₹85 per dollar (Jan 2025).",
+    "Never raising outside funding is confirmed by Inc42, TechCrunch, Entrackr and Chopra's blog.",
+    "The wingify.com blog page appears to have had 'VWO' replaced with 'Wingify' in places, so I don't quote it directly. The page title differs from the original VWO URL (which redirects).",
+    "I left out his age, his college name and his current ventures because I didn't confirm them. The YourStory article was blocked (403)."
+   ],
+   "photo": {
+    "src": "img/2026-12-02-paras-chopra.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/startups/wingify-paras-chopra-saas-startup/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-02-paras-chopra/01.jpg",
+    "slides/2026-12-02-paras-chopra/02.jpg",
+    "slides/2026-12-02-paras-chopra/03.jpg",
+    "slides/2026-12-02-paras-chopra/04.jpg",
+    "slides/2026-12-02-paras-chopra/05.jpg",
+    "slides/2026-12-02-paras-chopra/06.jpg",
+    "slides/2026-12-02-paras-chopra/07.jpg",
+    "slides/2026-12-02-paras-chopra/08.jpg",
+    "slides/2026-12-02-paras-chopra/09.jpg",
+    "slides/2026-12-02-paras-chopra/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-02-jyothi-reddy",
+   "date": "2026-12-02",
+   "founder": "Jyothi Reddy",
+   "company": "Key Software Solutions",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "MARRIED AT **16**, EARNING **₹5 A DAY** IN THE FIELDS → CEO OF A **₹100-CRORE** US SOFTWARE FIRM",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Warangal, 1985.** A **16-year-old** girl who spent years of her childhood in an orphanage is married to a farmer. She dreamed of studying further. That dream is about to end..."
+    },
+    {
+     "visual": "Photo: women farm labourers bent over paddy fields in rural Telangana",
+     "text": "By **18**, she is a mother of two daughters. She works other people's fields as a farm labourer for **₹5 a day**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Jyothi Reddy**. Around 1989 she gets a government job teaching villagers at night for ₹120 a month. Later, ₹190. It's small money, but it's a way out..."
+    },
+    {
+     "visual": "Photo: a sewing machine in a bare, rented room",
+     "text": "**1990.** She moves to **Hanamkonda** and rents a room for ₹60 a month. She stitches clothes to survive and studies through an open university."
+    },
+    {
+     "visual": "White text slide",
+     "text": "She earns a degree, then a master's. She becomes a teacher, then a government officer for girl-child development. Then, with a cousin's help, she aims for America. Can a farm labourer make it there?"
+    },
+    {
+     "visual": "Photo: a San Francisco street around the year 2000",
+     "text": "**2000.** She lands in the US. She works in a cassette shop, babysits and even works at a gas station. She takes anything that keeps her there."
+    },
+    {
+     "visual": "White text slide",
+     "text": "She learns IT recruiting from the inside and saves about **$40,000**. Then she puts all of it into a company of her own. What if it fails?"
+    },
+    {
+     "visual": "Photo: a small, plain office in Phoenix, Arizona",
+     "text": "**October 2001. Phoenix, Arizona.** Key Software Solutions opens with just a few employees. At first the business earns nothing, and she babysits to get by."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today her firm reports a turnover of about **$15 million**, roughly ₹100 crore, and she works for orphaned children in India. Her memoir's title says it all: Yet, I Am Not Defeated."
+    }
+   ],
+   "caption": "She earned ₹5 a day in the fields. Today she runs a US software company.\n\nShe spent years of her childhood in an orphanage.\nShe married at 16 and was a mother of two by 18.\nShe taught villagers at night for ₹120 a month.\nShe stitched clothes and studied through an open university.\nShe moved to the US, worked odd jobs and saved about $40,000.\n\nThe win: Key Software Solutions, with a turnover of about $15 million (roughly ₹100 crore).\n\nWhere you start doesn't decide where you finish.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#JyothiReddy #RagsToRiches #WomenWhoLead #IndianFounders #Warangal #1x1Founders",
+   "sources": [
+    {
+     "title": "Unbreakable! (The Week)",
+     "url": "https://www.theweek.in/webworld/features/bounce/jyothi-reddys-journey-from-being-a-farmhand-to-becoming-the-ceo-of-a-us-based-it-company.html"
+    },
+    {
+     "title": "From farm labourer to CEO",
+     "url": "https://gulfnews.com/friday/art-people/from-farm-labourer-to-ceo-1.1717706"
+    },
+    {
+     "title": "How This Woman Fought Against All Odds to Build a $15-million Company",
+     "url": "https://india.entrepreneur.com/entrepreneurs/how-this-woman-entrepreneur-is-rising-above-the-fate/302294"
+    },
+    {
+     "title": "Farm Labourer to CEO of a Billion Dollar Firm: Jyothi Reddy's Incredible Journey",
+     "url": "https://www.thebetterindia.com/336355/jyothi-reddy-inspiring-journey-from-farm-labourer-to-ceo-of-a-billion-dollar-company-usa/"
+    }
+   ],
+   "checks": [
+    "I didn't use the 'billion-dollar company' label. Only The Better India says it, with no source. Entrepreneur (2017), The Week (2016) and Gulf News all give a turnover of about $15 million. These are 2016–17 figures, and nothing newer was found. ₹100 crore is my conversion at about ₹65–67 per dollar (2016–17).",
+    "Founding date: The Week (26 Oct 2001) and Gulf News (Oct 2001) agree. The Better India's '2021' looks like a typo.",
+    "Her age when sent to the orphanage is 10 in The Better India and 9 in Gulf News, so the slides say only 'childhood'.",
+    "Her age for the ₹5 a day work is 18 in The Week and 19 in Gulf News. 'Two daughters by 18' is in both The Better India and Gulf News.",
+    "Savings are $40,000 (Gulf News) or $41,000 (Entrepreneur). I wrote 'about $40,000'.",
+    "Founding staff: three employees (The Week) or two hires (Gulf News), so I wrote 'a few'. Staff numbers today vary (100, 163, 200+), so I left them out.",
+    "The early zero-income period and babysitting are in The Week. Entrepreneur says the company was 'out of business for over a year' at the start.",
+    "US jobs: the cassette shop is in The Week and Gulf News, and the gas station in Gulf News and The Better India. Motels and 'sales girl' appear only in The Better India, so I left them out.",
+    "The memoir title 'Yet, I am Not Defeated' is from The Week. Gulf News gives the Telugu title 'Aina Nenu Odipoledu'.",
+    "Some sources call her Anila Jyothi Reddy (Gulf News). I couldn't confirm an exact Wikipedia page title, so wiki is left empty. The YourStory article was blocked (403)."
+   ],
+   "photo": {
+    "src": "img/2026-12-02-jyothi-reddy.jpg",
+    "credit": "gulfnews.com",
+    "license": "",
+    "from": "https://gulfnews.com/friday/art-people/from-farm-labourer-to-ceo-1.1717706",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-02-jyothi-reddy/01.jpg",
+    "slides/2026-12-02-jyothi-reddy/02.jpg",
+    "slides/2026-12-02-jyothi-reddy/03.jpg",
+    "slides/2026-12-02-jyothi-reddy/04.jpg",
+    "slides/2026-12-02-jyothi-reddy/05.jpg",
+    "slides/2026-12-02-jyothi-reddy/06.jpg",
+    "slides/2026-12-02-jyothi-reddy/07.jpg",
+    "slides/2026-12-02-jyothi-reddy/08.jpg",
+    "slides/2026-12-02-jyothi-reddy/09.jpg",
+    "slides/2026-12-02-jyothi-reddy/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-01-kalpana-saroj",
    "date": "2026-12-01",
