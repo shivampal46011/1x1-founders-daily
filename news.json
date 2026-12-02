@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-01T19:43",
+ "updated": "2026-12-02T11:16",
  "items": [
+  {
+   "id": "202612021116-indian-startup-ecosystem-entrackr-monthly-report",
+   "added": "2026-12-02T11:16",
+   "published": "2026-12-01",
+   "headline": "Indian startup funding rebounds 26% to $857 Mn in November, with AI leading",
+   "company": "Indian startup ecosystem (Entrackr monthly report)",
+   "founder": "",
+   "summary": "Indian startups raised $856.84 million across 73 disclosed deals in November 2026, according to Entrackr. That is up 26.4% from October's $677.8 million but 11.6% below November 2025's $969.17 million. AI was the top sector at $227.15 million across 13 deals, and Bengaluru took $477 million, or 55.7% of the total. GIVA's $100 million was the month's biggest round.",
+   "post_idea": "A 6–7 slide carousel called 'Where India's startup money went in November'. Slide 1: the $857 Mn total and the 26% rebound. Slide 2: the 5 biggest rounds (GIVA $100M, EloElo Group $80M, Bloom $75M, Dreamteam $53M, Style Union $52M). Slide 3: AI vs e-commerce vs fintech. Slide 4: Bengaluru vs Delhi-NCR vs Mumbai. Slide 5: early-stage standouts (Humyn Labs $47M, Bharat Semi $24M, Boba Bhai $18M). Last slide asks: 'Which city should be India's next startup hub?' Angle: deal count fell from 108 to 73 while total money rose, so investors are writing fewer, bigger cheques.",
+   "cover": "INDIAN STARTUPS RAISED **$857 MN** IN NOVEMBER, AND AI TOOK **$227 MN** OF IT",
+   "why": "Monthly money roundups get saved and shared a lot by young founders and students. Recognisable names like GIVA and Boba Bhai, plus a Bengaluru vs Delhi vs Mumbai city fight, drive comments.",
+   "sources": [
+    {
+     "title": "Indian startup funding rebounds 26% to $857 Mn in November (Entrackr)",
+     "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+    },
+    {
+     "title": "Startup News Today: AI Leads India's Startup Revival as Funding Hits $857 Million (TICE)",
+     "url": "https://www.tice.news/tice-dispatch/startup-news-today-ai-funding-rebound-regulatory-shifts-india-12856475"
+    }
+   ],
+   "check": "1) The second source (TICE) is not on the approved outlet list and only repeats Entrackr's numbers, so this really has one independent source. Get a second tracker (Inc42 or Tracxn monthly report) before posting; trackers often differ by tens of millions. 2) Entrackr's own report says 'six' acquisitions in one place and 'five' in another, so leave the M&A count off. 3) Astrobase and Finnable are in the top-deal list but are already-covered stories; leave them off the slides or keep them as passing mentions. 4) SHORTFALL: this is the only story I could fully verify within the search budget. Other leads did not meet the 2-source rule and were left out. Flipkart Group CEO Kalyan Krishnamurthy stepping down 'after over 11 years' appears only in Entrackr's report, with no date, and a search found no second report. NeuralGarage's $3M Series A led by Navam Capital appears only on TICE. Green Aero's $14M Series A and Rapido's Gujarat licence suspension also have only one source each. The Flipkart CEO exit is the strongest lead to chase for a second source.",
+   "photo": {
+    "src": "img/news-202612021116-indian-startup-ecosystem-entrackr-monthly-report.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612011943-physicswallah",
    "added": "2026-12-01T19:43",
