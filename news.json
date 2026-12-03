@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-03T13:06",
+ "updated": "2026-12-03T14:30",
  "items": [
+  {
+   "id": "202612031430-anubal-fusion",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-03",
+   "headline": "Zerodha's Rainmatter co-leads ₹25 Cr round in Indian nuclear fusion startup Anubal Fusion",
+   "company": "Anubal Fusion",
+   "founder": "Pravin Kini, Mukul Jain",
+   "summary": "Anubal Fusion, a two-year-old deeptech startup, has raised ₹25 Cr (about $2.6 Mn) in a round co-led by Rainmatter and Speciale Invest. It is building laser-driven nuclear fusion (inertial confinement) and will use the money for its R&D work with TIFR Hyderabad, an investment in UK-based DiPOLE Systems, and to start making lasers and diode chips in India.",
+   "post_idea": "Carousel: 'India is trying to build an artificial sun'. Slide 1 hook, then what fusion is in one line, the ₹25 Cr round with Nithin Kamath's Rainmatter as backer, the 5-10 year commercial timeline, and how lasers can earn money before fusion works (defence, semiconductors, 3D printing).",
+   "cover": "ZERODHA'S FUND JUST BET **₹25 CR** ON INDIA BUILDING ITS OWN SUN",
+   "why": "Moonshot deeptech plus the Zerodha/Rainmatter name works well with young Indian audiences, and 'artificial sun' is an easy, curiosity-driven hook.",
+   "sources": [
+    {
+     "title": "Entrackr – Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest",
+     "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899"
+    },
+    {
+     "title": "Inc42 – Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D",
+     "url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/"
+    }
+   ],
+   "check": "The 5-10 year commercialisation timeline and the claim that it needs ₹1,000 Cr+ more come from a 2024 Inc42 interview with Kini, not from today's news. Say so if you use them. Neither article explicitly links Rainmatter to Nithin Kamath, though it is widely known as Zerodha's fund.",
+   "photo": {
+    "src": "img/news-202612031430-anubal-fusion.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031430-eternal-zomato-blinkit",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-02",
+   "headline": "Deepinder Goyal opens Ether, the AI platform 'rogue' Zomato engineers secretly built, to all enterprises",
+   "company": "Eternal (Zomato, Blinkit)",
+   "founder": "Deepinder Goyal",
+   "summary": "Deepinder Goyal announced Ether on X: a no-code platform that lets employees build apps, workflows and AI agents in plain language. Inside Eternal, 3,363 employees across 92 teams have used it (per Inc42) to build 5,000+ apps and agents (per PTI). One finance app replaced month-end close software and saves about $200K a year. It is now open to companies with 1,000+ employees.",
+   "post_idea": "Reel/carousel on the story behind it: 'A few rogue engineers got tired of automation requests, so they built a product.' Show the internal numbers (5,000+ apps, $200K saved), then the angle that a food delivery company now sells AI tools.",
+   "cover": "ZOMATO ENGINEERS SECRETLY BUILT AN AI TOOL. IT MADE **5,000+** APPS",
+   "why": "Deepinder is the most-followed founder for this audience. The 'secret side project becomes a product' story plus the AI-replacing-work angle invites shares and debate.",
+   "sources": [
+    {
+     "title": "Inc42 – Eternal Launches Enterprise AI Platform Ether",
+     "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/"
+    },
+    {
+     "title": "People Matters (PTI) – Deepinder Goyal announces launch of enterprise AI platform Ether",
+     "url": "https://www.peoplematters.in/news/business/deepinder-goyal-announces-launch-of-enterprise-ai-platform-ether-53705"
+    },
+    {
+     "title": "Digit – Deepinder Goyal rolls out Ether AI, a secret project developed by Zomato engineers",
+     "url": "https://www.digit.in/news/general/deepinder-goyal-rolls-out-ether-ai-a-secret-project-developed-by-zomato-engineers-here-is-what-it-does.html"
+    }
+   ],
+   "check": "Sources disagree on how long it was used internally: Digit says 9 months, Goyal's post says 'a few months', and Inc42 says since March. Avoid putting a duration on the cover. Goyal stepped down as Eternal CEO in January (he is Vice Chairman per PTI), so don't call him CEO.",
+   "photo": {
+    "src": "img/news-202612031430-eternal-zomato-blinkit.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031430-meesho-lenskart-seller-softbank-vision-fund",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-02",
+   "headline": "SoftBank cashes out ₹3,731 Cr in one day by selling Meesho and Lenskart shares",
+   "company": "Meesho / Lenskart (seller: SoftBank Vision Fund)",
+   "founder": "Vidit Aatrey (Meesho), Peyush Bansal (Lenskart)",
+   "summary": "SoftBank affiliates sold about ₹1,881.6 Cr of Meesho shares (7.35 Cr shares at ₹256) and about ₹1,849.9 Cr of Lenskart shares (2.62 Cr shares at ₹706.65) in block and bulk deals, ₹3,731.5 Cr in total. Its Meesho stake fell to 5.26% from 6.84%. Buyers included Motilal Oswal MF (₹400 Cr) and the Government of Singapore (₹336 Cr). It is SoftBank's third sale of each stock this year.",
+   "post_idea": "Carousel: 'How SoftBank is cashing out of India's newest listed startups'. Show the 2026 sales timeline for both stocks, what it originally invested ($285M in Meesho, $225M in Lenskart, per Inc42), and why VCs sell after an IPO (it isn't always a bad sign).",
+   "cover": "SOFTBANK JUST SOLD **₹3,731 CR** OF MEESHO & LENSKART IN ONE DAY",
+   "why": "Two very well-known consumer brands plus big rupee numbers. Explaining how VCs exit after an IPO teaches something useful, which suits this audience.",
+   "sources": [
+    {
+     "title": "Inc42 – SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
+     "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/"
+    },
+    {
+     "title": "Business Upturn – Meesho block deal: SoftBank sells 1.59% stake for ₹1,881.6 crore",
+     "url": "https://businessupturn.com/business/meesho-block-deal-softbank-sells-1-59-stake-for-rs1-881-6-crore-at-rs256-per-share-motilal-oswal-mf-singapore-government-buy/"
+    },
+    {
+     "title": "Business Line via TradingView – SoftBank cashes out ₹1,882 cr of Meesho, sells 1.58% stake",
+     "url": "https://www.tradingview.com/news/moodys:ca0acb18cadaf:0-softbank-cashes-out-1-882-cr-of-meesho-sells-1-58-stake/"
+    }
+   ],
+   "check": "Of the pages I opened, only Inc42 has the Lenskart ₹1,849.9 Cr leg. Business Upturn and Business Line cover only Meesho, so get a second source for the Lenskart number. Reports differ on the Meesho stake sold (1.58% vs 1.59%), so don't print a percentage. Business Line's date of 'Wednesday' doesn't match Business Upturn's Dec 2 trade date; confirm the trade date on NSE block-deal data.",
+   "photo": {
+    "src": "img/news-202612031430-meesho-lenskart-seller-softbank-vision-fund.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031430-simplismart",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-03",
+   "headline": "Simplismart to raise $42 Mn led by Peak XV; valuation jumps 2.6X to $243 Mn",
+   "company": "Simplismart",
+   "founder": "Amritanshu Jain, Devansh Ghatak",
+   "summary": "Simplismart, an AI inference infrastructure startup founded in 2022 by two ex-Oracle and Google engineers, is raising a ₹396 Cr ($42 Mn) Series C led by Peak XV (₹287 Cr), with Accel and other existing investors joining. Entrackr estimates the post-money valuation at about $243 Mn, up from $95 Mn at Series B. FY26 revenue was ₹3.5 Cr and the loss was ₹23 Cr.",
+   "post_idea": "Carousel: 'Two ex-Google engineers built India's answer to the AI cost problem'. Explain inference costs simply, then the valuation jump and its customers (Tata 1mg, InVideo, Dashtoon). End with a debate slide: ₹3.5 Cr revenue at a ~₹2,281 Cr valuation. Is this the AI premium?",
+   "cover": "₹3.5 CR REVENUE. **$243 MN** VALUATION. WELCOME TO THE AI BOOM",
+   "why": "The AI infrastructure valuation story and its revenue-vs-valuation gap spark comments. It's also a story of young engineer-founders leaving big tech.",
+   "sources": [
+    {
+     "title": "Entrackr (Exclusive) – Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
+     "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115"
+    }
+   ],
+   "check": "ONLY ONE SOURCE: an Entrackr exclusive based on regulatory filings. The round is 'set to' close, not announced by the company, and the valuation is Entrackr's estimate. An earlier StartupFeed report mentioned talks at $300-400 Mn. Wait for the company's announcement or a second outlet before posting, or say 'reportedly'.",
+   "photo": {
+    "src": "img/news-202612031430-simplismart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031430-spinny",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-02",
+   "headline": "IPO-bound Spinny lays off 50 tech staff, saying AI changed how it builds software",
+   "company": "Spinny",
+   "founder": "Niraj Singh",
+   "summary": "Used-car platform Spinny laid off 50 product and tech employees, shrinking those teams from 225 to about 175, per Inc42's sources. Sources say AI agents now write most of the code. A spokesperson confirmed the reorganisation: 'AI has changed how we build software and the team we need for the work ahead is smaller.' Affected staff get severance, extended health cover and faster ESOP vesting. Spinny is preparing a ₹2,500-3,000 Cr IPO.",
+   "post_idea": "Text-heavy carousel on a timely theme: 'AI layoffs have reached Indian startups'. Spinny (50), Swiggy Instamart (~340, already covered, so mention only for context). Use the spokesperson quote as the hero slide, and end with a 'what skills survive' slide for students.",
+   "cover": "AI NOW WRITES MOST OF SPINNY'S CODE. **50** ENGINEERS LET GO",
+   "why": "AI and jobs is the biggest worry for young Indian techies and students. Expect high saves, shares and comment debate.",
+   "sources": [
+    {
+     "title": "Inc42 – Spinny Lays Off 50 Employees Amid Automation Push",
+     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+    },
+    {
+     "title": "NewsBytes – IPO-bound Spinny cuts 50-60 engineers, AI writes nearly 90% code (link failed with 403, NOT opened)",
+     "url": "https://www.newsbytesapp.com/news/business/ipo-bound-spinny-cuts-50-60-engineers-ai-writes-nearly-90-code/tldr"
+    }
+   ],
+   "check": "ONLY ONE SOURCE OPENED (Inc42). The NewsBytes page, reportedly citing ET, failed to load. Its '50-60' and '90% of code' figures are unverified, so don't use them. The AI-as-reason claim comes from unnamed sources. The company's official wording is 'reorganised'. Confirm with ET before posting.",
+   "photo": {
+    "src": "img/news-202612031430-spinny.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031430-indian-startup-ecosystem-inc42-analysis-browsersta",
+   "added": "2026-12-03T14:30",
+   "published": "2026-12-03",
+   "headline": "1,825+ Indian startup employees cashed out $212 Mn through ESOP buybacks in 2026, up 40% on 2025",
+   "company": "Indian startup ecosystem (Inc42 analysis: BrowserStack, Innovaccer, CoinDCX, AstroTalk, Unacademy and others)",
+   "founder": "",
+   "summary": "An Inc42 analysis counts 15 startups that ran ESOP buybacks or liquidity programmes in 2026, covering at least 1,825 employees and about ₹1,975 Cr ($212 Mn). That is roughly 40% more than 2025's ₹1,409 Cr. BrowserStack's $125 Mn buyback was the largest, and at Unacademy 8+ employees received over ₹1 Cr each.",
+   "post_idea": "Carousel: 'Startup ESOPs aren't just paper anymore'. Top buybacks ranked (BrowserStack $125M, Innovaccer ₹600 Cr, CoinDCX ₹111 Cr, Unacademy ₹50 Cr), then 'Unacademy employees who became crorepatis', and finish with how ESOPs work.",
+   "cover": "STARTUP EMPLOYEES JUST CASHED OUT **$212 MN** IN ESOPS THIS YEAR",
+   "why": "It's useful for young professionals deciding between a startup and an MNC, and 'employees became crorepatis' gets a strong emotional reaction.",
+   "sources": [
+    {
+     "title": "Inc42 – Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+     "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/"
+    }
+   ],
+   "check": "ONLY ONE SOURCE: this is Inc42's own count, not a single news event, and the total includes BrowserStack's investor-liquidity portion. Credit Inc42 as 'per Inc42 data'. The individual buybacks were reported separately earlier in the year and can be checked one by one.",
+   "photo": {
+    "src": "img/news-202612031430-indian-startup-ecosystem-inc42-analysis-browsersta.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612031306-razorpay",
    "added": "2026-12-03T13:06",
