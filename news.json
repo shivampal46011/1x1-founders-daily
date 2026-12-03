@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-02T19:30",
+ "updated": "2026-12-03T13:06",
  "items": [
+  {
+   "id": "202612031306-razorpay",
+   "added": "2026-12-03T13:06",
+   "published": "2026-12-03",
+   "headline": "Razorpay files updated IPO papers with a ₹2,700 Cr fresh issue and ₹2,408 Cr revenue in H1 FY27",
+   "company": "Razorpay",
+   "founder": "Harshil Mathur",
+   "summary": "Razorpay filed its updated draft IPO papers (UDRHP) with SEBI on December 3. The IPO has a ₹2,700 Cr fresh issue and an offer for sale of up to 30.64 Cr shares. Co-founders Harshil Mathur and Shashank Kumar will each sell up to 60 lakh shares. Revenue was ₹2,408 Cr in H1 FY27, and the FY26 net loss fell 68% to ₹391.9 Cr on ₹4,400.7 Cr of operating revenue.",
+   "post_idea": "Carousel titled 'From an IIT Roorkee hostel idea to IPO'. Slide 1: the filing. Slides 2–4: Razorpay's growth from 2014, with ₹16 lakh Cr TPV in FY26 and 22.7 lakh businesses onboarded. Slide 5: the loss falling 68%. Slide 6: who sells in the IPO (Tiger, Ribbit, Matrix and the founders). End with the question: 'Would you apply?'",
+   "cover": "RAZORPAY FILES FOR IPO WITH A **₹2,700 CR** FRESH ISSUE",
+   "why": "Razorpay is one of the best-known Indian startup names among young people, and payments touch everyone's daily life. Its IPO is one of the most awaited listings, and the story of two founders building it from scratch works well as a carousel.",
+   "sources": [
+    {
+     "title": "Entrackr: Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
+     "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
+    },
+    {
+     "title": "Inc42: Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+     "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
+    },
+    {
+     "title": "Business Today: Razorpay IPO files updated DRHP with SEBI to launch IPO; check key details",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03"
+    }
+   ],
+   "check": "No source gives the founders' percentage stakes or an IPO valuation. Founding year differs: Inc42 says 2014, while Business Today gives the incorporation date as 2013. There may be a pre-IPO placement of up to ₹540 Cr, which would reduce the fresh issue. No price band or dates have been set yet.",
+   "photo": {
+    "src": "img/news-202612031306-razorpay.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031306-flipkart",
+   "added": "2026-12-03T13:06",
+   "published": "2026-12-03",
+   "headline": "Flipkart names Rohit Bhagat executive chair and CEO; Kalyan Krishnamurthy exits after a decade",
+   "company": "Flipkart",
+   "founder": "",
+   "summary": "Flipkart has appointed former BlackRock Asia-Pacific chairman and PhonePe board chair Rohit Bhagat as executive chair and CEO, effective late February 2027. Kalyan Krishnamurthy, CEO since January 2017, leaves on December 4. CPTO Balaji Thiagarajan will lead in the interim. Flipkart Group posted ₹1.45 lakh Cr operating revenue in FY26, up 18.2%, with a ₹8,468 Cr net loss.",
+   "post_idea": "Single image plus caption: 'India's biggest e-commerce company gets a new boss'. Slide 2 compares the two leaders: Kalyan's 10 years against Bhagat's résumé (BlackRock, Barclays, BCG). Slide 3: what's next, with the IPO reportedly pushed to 2028 or later and a push for profitability. Angle: why a governance-heavy CEO, not an operator?",
+   "cover": "FLIPKART GETS A NEW CEO AFTER **10 YEARS**",
+   "why": "Flipkart is a household name, so a leadership change at the top is big news. The drama, the IPO timeline and the ESOP angle all appeal to young professionals.",
+   "sources": [
+    {
+     "title": "Entrackr: Flipkart appoints Rohit Bhagat as executive chair and CEO",
+     "url": "https://entrackr.com/news/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo-12861720"
+    },
+    {
+     "title": "Inc42: Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy",
+     "url": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/"
+    }
+   ],
+   "check": "This is linked to an already-covered story (Bhagat quitting Meesho's board), but it is a separate event. Inc42 cites unnamed sources saying Walmart asked Krishnamurthy to step down; Walmart denies any link to its kickback probe. Leave that claim out or attribute it clearly, because it is not confirmed. The 'IPO deferred to 2028' detail is from Inc42's earlier reporting.",
+   "photo": {
+    "src": "img/news-202612031306-flipkart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo-12861720",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031306-farmart",
+   "added": "2026-12-03T13:06",
+   "published": "2026-12-03",
+   "headline": "Agritech FarMart raises $35M Series C; already EBITDA-profitable with a $500M GOV run rate",
+   "company": "FarMart",
+   "founder": "Alekh Sanghera",
+   "summary": "Gurugram-based FarMart raised $35M (about ₹326 Cr) in a Series C. The round was co-led by Impact Fund Denmark, Orios Capital and Belgium's BIO, with General Catalyst, Omidyar Network and Z47 also taking part. Founded in 2016 by Alekh Sanghera and Mehtab Singh Hans, it works with 4.2 million farms, moves about 12 lakh tonnes of food a year, and says it is EBITDA-profitable at a $500M gross order value run rate.",
+   "post_idea": "Reel or carousel titled 'The startup feeding India that you've never heard of'. Cover the scale (4.2M farms, 21 states, 12 lakh tonnes a year), the profitability flex, and Alekh's line 'Food security is one of the defining challenges of our generation.' Angle: unglamorous sectors make real money.",
+   "cover": "FARMART RAISES **$35M** AND IS ALREADY PROFITABLE",
+   "why": "Profitable startups in Bharat-focused, 'boring' sectors are getting attention. It is also a fresh funding story with a strong founder quote and big, easy-to-grasp numbers.",
+   "sources": [
+    {
+     "title": "Entrackr: Agrifood services platform FarMart raises $35 Mn in Series C round",
+     "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927"
+    },
+    {
+     "title": "Inc42: FarMart Nets $35 Mn To Scale AI Stack",
+     "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/"
+    }
+   ],
+   "check": "Neither source gives a valuation or company-wide revenue. The $500M GOV and EBITDA profitability are company claims. The ₹ conversion differs slightly between sources (₹326 Cr vs ₹325.3 Cr). Inc42 spells the founder's name both 'Sangera' and 'Sanghera'.",
+   "photo": {
+    "src": "img/news-202612031306-farmart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612031306-incred-holdings-incred-finance",
+   "added": "2026-12-03T13:06",
+   "published": "2026-12-03",
+   "headline": "Bhupinder Singh's InCred sets IPO for Dec 9 after cutting its fresh issue 40% to ₹750 Cr",
+   "company": "InCred Holdings (InCred Finance)",
+   "founder": "Bhupinder Singh",
+   "summary": "Lending unicorn InCred filed its RHP. The IPO opens December 9, closes December 11, and is expected to list on December 16. The fresh issue is down from ₹1,250 Cr to ₹750 Cr, and the OFS from 9.9 Cr to 5.72 Cr shares, with KKR selling 4 Cr shares. H1 FY27 revenue rose 33% to ₹1,607.4 Cr and profit after tax rose 65% to ₹320.4 Cr. Founder Bhupinder Singh is the largest shareholder with 15.77%.",
+   "post_idea": "Carousel titled 'Ex-Deutsche Bank banker to lending unicorn IPO in 9 years'. Cover Bhupinder Singh's 2017 founding, the profit growth, and the cap table (KKR, Zerodha and the Kamath brothers each hold about 1.44%). Then: why the IPO size was cut. End with an IPO-week calendar slide.",
+   "cover": "INCRED'S IPO OPENS DEC 9 WITH PROFIT UP **65%**",
+   "why": "A profitable unicorn going public is a timely IPO-week story. Zerodha and the Kamaths on the cap table add a hook young investors will relate to.",
+   "sources": [
+    {
+     "title": "Entrackr: InCred cuts fresh issue size to Rs 750 Cr in RHP; investors trim OFS",
+     "url": "https://entrackr.com/news/incred-cuts-fresh-issue-size-to-rs-750-cr-in-rhp-investors-trim-ofs-12861973"
+    },
+    {
+     "title": "Inc42: InCred Holdings' IPO To Open On December 9, KKR To Offload 4 Cr Shares",
+     "url": "https://inc42.com/buzz/incred-holdings-ipo-to-open-on-december-9-kkr-to-offload-4-cr-shares/"
+    }
+   ],
+   "check": "No price band or valuation has been announced; wait for it before posting. Neither source confirms Bhupinder Singh's Deutsche Bank background, so verify it before using it on the cover or slides. The financials and shareholding come from Entrackr only. Inc42's story says it will be updated.",
+   "photo": {
+    "src": "img/news-202612031306-incred-holdings-incred-finance.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/incred-cuts-fresh-issue-size-to-rs-750-cr-in-rhp-investors-trim-ofs-12861973",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612021930-secret-alchemist",
    "added": "2026-12-02T19:30",
