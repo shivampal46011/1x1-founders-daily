@@ -1,6 +1,368 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "stories": [
+  {
+   "id": "2026-12-03-dharampal-gulati",
+   "date": "2026-12-03",
+   "founder": "Dharampal Gulati",
+   "company": "MDH (Mahashian Di Hatti)",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "PARTITION REFUGEE WITH **₹1,500** AND A TONGA IN 1947 -> **₹1,500 CRORE** SPICE EMPIRE AND THE **PADMA BHUSHAN**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Sialkot**, 1933. A boy leaves school before finishing **Class 5**. He tries woodwork, soap, cloth, rice. Nothing works..."
+    },
+    {
+     "visual": "Photo: archival black-and-white photo of Partition refugees on the move, 1947",
+     "text": "So he joins his father's spice shop, Mahashian Di Hatti. Then **1947** comes. Partition. The family leaves everything behind..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**September 1947**. Dharampal Gulati reaches **Delhi** with **₹1,500** in his pocket. He spends ₹650 of it on one thing..."
+    },
+    {
+     "visual": "Photo: vintage horse-drawn tonga on an old Delhi street",
+     "text": "A **tonga**. He drives passengers from New Delhi Railway Station to Qutab Road for **two annas** a ride. It lasts only a few days..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He puts his money into a tiny wooden shop on Ajmal Khan Road, **Karol Bagh**. Back to the only trade his family knows: spices. Can a refugee rebuild from a khokha?"
+    },
+    {
+     "visual": "Photo: old Delhi spice market with sacks of red chilli and turmeric",
+     "text": "He opens a second shop in **Chandni Chowk**. In **1959** he buys land in **Kirti Nagar**, and MDH officially begins. Then he does something no owner does..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He becomes the face of his own ads, the smiling 'MDH Dadaji' on TV. In **2017** he is FMCG's highest-paid CEO, with a **₹21 crore** salary. But the money doesn't stay with him..."
+    },
+    {
+     "visual": "Photo: Dharampal Gulati in his red turban, smiling",
+     "text": "He gives nearly **90%** of his salary to charity, through a trust that runs a hospital and schools. In **2019**, India gives him the **Padma Bhushan**. But time is running out..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "He dies on 3 December 2020, aged **97**, leaving behind a **₹1,500 crore** spice business. He came to Delhi with ₹1,500. He left ₹1,500 crore."
+    }
+   ],
+   "caption": "He came to Delhi with ₹1,500. He left behind a ₹1,500 crore empire.\n\nHe left school before finishing Class 5.\nPartition took everything his family had.\nHe drove a tonga in Delhi for two annas a ride.\nA tiny wooden shop in Karol Bagh became MDH.\nHe gave nearly 90% of his salary to charity.\n\nThe tonga driver built a ₹1,500 crore spice business and won the Padma Bhushan in 2019.\n\nRemembering MDH Dadaji, who died on this day in 2020.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #MDH #IndianFounders #RagsToRiches #IndianEntrepreneur #FounderStory",
+   "sources": [
+    {
+     "title": "'MDH Dadaji' Gulati, who drove tonga for livelihood before embarking on Rs 1,500-cr empire journey",
+     "url": "https://www.tribuneindia.com/news/business/mdh-dadaji-gulati-who-drove-tonga-for-livelihood-before-embarking-on-rs-1-500-cr-empire-journey-179435"
+    },
+    {
+     "title": "MDH owner Mahashay Dharampal Gulati, the tongawala who turned crorepati, dies at 97",
+     "url": "https://theprint.in/india/mdh-owner-mahashay-dharampal-gulati-the-tongawala-who-turned-crorepati-dies-at-97/556587"
+    },
+    {
+     "title": "MDH owner 'Mahashay' Dharampal Gulati passes away at 97",
+     "url": "https://www.businesstoday.in/current/corporate/mdh-masala-owner-dharampal-gulati-dies-at-the-age-of-97/story/423720.html"
+    }
+   ],
+   "checks": [
+    "Sources disagree on the arrival date: Tribune says September 1947, Business Today says 27 September 1947, ThePrint says 'a month after Independence'. The slide uses September 1947.",
+    "The ₹1,500 crore figure is the size of the business as reported at his death in December 2020, not current turnover.",
+    "The ₹21 crore salary is from 2017 (Tribune, Business Today). The ~90% to charity is in all three sources. Hospital size is 250 beds in Tribune and 200 in ThePrint, so the slide gives no number.",
+    "The 1959 Kirti Nagar land is in Tribune and Business Today. ThePrint confirms the Chandni Chowk shop but gives no year (Business Today says 1953), so the slide has no year for it.",
+    "The 'couldn't finish Class 5' detail is in all three. 1933 is from Tribune and Business Today.",
+    "Today, 3 Dec 2026, is the 6th anniversary of his death, so the caption line is deliberate.",
+    "The Deccan Herald obituary could not be opened (403) and is not used."
+   ],
+   "photo": {
+    "src": "img/2026-12-03-dharampal-gulati.jpg",
+    "credit": "President's Secretariat",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Dharampal_Gulati",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-03-dharampal-gulati/01.jpg",
+    "slides/2026-12-03-dharampal-gulati/02.jpg",
+    "slides/2026-12-03-dharampal-gulati/03.jpg",
+    "slides/2026-12-03-dharampal-gulati/04.jpg",
+    "slides/2026-12-03-dharampal-gulati/05.jpg",
+    "slides/2026-12-03-dharampal-gulati/06.jpg",
+    "slides/2026-12-03-dharampal-gulati/07.jpg",
+    "slides/2026-12-03-dharampal-gulati/08.jpg",
+    "slides/2026-12-03-dharampal-gulati/09.jpg",
+    "slides/2026-12-03-dharampal-gulati/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-03-radhakishan-damani",
+   "date": "2026-12-03",
+   "founder": "Radhakishan Damani",
+   "company": "DMart (Avenue Supermarts)",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "COLLEGE DROPOUT QUITS DALAL STREET IN HIS **40s** FOR **1 SUPERMARKET** -> FORBES' **6TH RICHEST INDIAN** IN 2024",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai**. A young man from a **Marwari** family drops out of college after just **one year**. He's in the ball bearing business. Then his father dies..."
+    },
+    {
+     "visual": "Photo: Bombay Stock Exchange building on Dalal Street",
+     "text": "He leaves ball bearings behind and walks onto **Dalal Street** as a broker and investor. A college dropout in India's toughest arena..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Radhakishan Damani becomes one of the sharpest players there. In the early **1990s** he short-sells stocks pumped up by Harshad Mehta, and profits. So why would he ever leave?"
+    },
+    {
+     "visual": "Photo: busy aisle of a neighbourhood grocery store in Navi Mumbai",
+     "text": "**1999**. He runs an Apna Bazaar franchise in **Nerul**. He isn't convinced by its model. But retail has caught his eye..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Around **2000**, in his mid-40s, he quits the stock market to sell groceries. Most people would call it a step down. Is it?"
+    },
+    {
+     "visual": "Photo: DMart store front in Powai, Mumbai",
+     "text": "**2002**. The first DMart opens in **Powai**, Mumbai. No glamour. Just low prices. While rivals chase fast growth, he keeps his focus on profit..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "By **2010**, DMart has **25 stores**. Slow, steady, mostly quiet. Then the trader who quit the market decides to come back to it..."
+    },
+    {
+     "visual": "Photo: stock market ticker screen showing a sharp green spike",
+     "text": "**March 2017**. DMart's parent, Avenue Supermarts, lists on the stock market. On day one the share **more than doubles** its issue price. Overnight, everyone knows his name..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **2024**, Forbes ranks him India's **6th richest** person. A dropout who started his biggest bet in his 40s. Your second act can be your biggest."
+    }
+   ],
+   "caption": "He walked away from the stock market in his 40s to sell groceries.\n\nHe dropped out of college after one year.\nHis father's death pushed him onto Dalal Street.\nHe made money betting against the Harshad Mehta bubble.\nAround 2000 he quit trading for retail.\nThe first DMart opened in Powai in 2002.\n\nOn its 2017 IPO day, DMart's share more than doubled, and in 2024 Forbes ranked him India's 6th richest.\n\nIt's never too late to start the thing you were meant to build.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #DMart #RadhakishanDamani #LateBloomer #IndianEntrepreneur #FounderStory",
+   "sources": [
+    {
+     "title": "Contrarian moves",
+     "url": "https://www.businesstoday.in/amp/magazine/corporate/story/contrarian-moves-81251-2017-04-01"
+    },
+    {
+     "title": "Radhakishan Damani",
+     "url": "https://en.wikipedia.org/wiki/Radhakishan_Damani"
+    },
+    {
+     "title": "RADHAKISHAN DAMANI | Latest News, Updates & Articles on RADHAKISHAN DAMANI - Outlook Business",
+     "url": "https://www.outlookbusiness.com/topic/radhakishan-damani"
+    }
+   ],
+   "checks": [
+    "First store location: Wikipedia and Outlook Business say Powai (2002), but Business Today (Apr 2017) says Thane (2002). The slide uses Powai, the majority view. Consider saying just 'Mumbai'.",
+    "The year he quit the market differs: 2000 per Wikipedia, 2001 per Outlook Business. The slide says 'around 2000'.",
+    "His age is approximate. Wikipedia gives a 1955 birth date (its category says 1954), and other sites say 1956. 'Mid-40s' is our calculation, not a quoted figure.",
+    "The listing-day gain differs: +114% per Business Today, a 102% premium per Outlook Business. The slide says 'more than doubles'.",
+    "The 6th-richest ranking is Forbes India 2024 ($31.5bn, with family), confirmed by Outlook and Wikipedia. Wikipedia also lists US$14.8bn as of Sept 2026 (Forbes), so his wealth has dropped since. No rupee net-worth figure is used.",
+    "Left out because only one source had them: the single-room home in Mumbai, 'owns rather than leases stores', 110 stores in 2017, and a current store count (DMart's site did not load).",
+    "Stock market and Damani claims are about public figures and ranks only, with no quotes. He gives almost no interviews, so no quotes exist to use."
+   ],
+   "photo": {
+    "src": "img/2026-12-03-radhakishan-damani.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/amp/magazine/corporate/story/contrarian-moves-81251-2017-04-01",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-03-radhakishan-damani/01.jpg",
+    "slides/2026-12-03-radhakishan-damani/02.jpg",
+    "slides/2026-12-03-radhakishan-damani/03.jpg",
+    "slides/2026-12-03-radhakishan-damani/04.jpg",
+    "slides/2026-12-03-radhakishan-damani/05.jpg",
+    "slides/2026-12-03-radhakishan-damani/06.jpg",
+    "slides/2026-12-03-radhakishan-damani/07.jpg",
+    "slides/2026-12-03-radhakishan-damani/08.jpg",
+    "slides/2026-12-03-radhakishan-damani/09.jpg",
+    "slides/2026-12-03-radhakishan-damani/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-03-vineeta-singh",
+   "date": "2026-12-03",
+   "founder": "Vineeta Singh",
+   "company": "SUGAR Cosmetics",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "SAYS NO TO A **₹1 CRORE JOB** AT 23, **2 FAILED STARTUPS** -> **₹500 CRORE** REVENUE WITH SUGAR COSMETICS",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2006**. A **23-year-old** MBA student gets an offer from a multinational bank. Salary: **₹1 crore** a year. She says no..."
+    },
+    {
+     "visual": "Photo: red-brick campus of IIM Ahmedabad",
+     "text": "She wants to build her own company. Her first idea, a **lingerie brand**, dies because she can't raise the money. Does she give up?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2007**. Vineeta Singh and four IIM Ahmedabad batchmates start **Quetzal**, a recruitment and background-verification business. It doesn't work out..."
+    },
+    {
+     "visual": "Photo: open beauty subscription box with makeup products",
+     "text": "**2012**. With her husband Kaushik Mukherjee, she starts **Fab Bag**, a monthly beauty subscription box. It doesn't last either..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Two startups behind her that are counted as failures. The ₹1 crore job is long gone. Most people would play it safe now. She bets again..."
+    },
+    {
+     "visual": "Photo: row of SUGAR Cosmetics lipsticks",
+     "text": "**2015**. She and Kaushik launch **SUGAR Cosmetics**. Her third startup. A homegrown makeup brand in a market full of global giants. Can it survive?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "It grows into one of India's best-known homegrown beauty brands. The woman who walked away from a bank salary now runs a company bigger than she could have dreamed..."
+    },
+    {
+     "visual": "Photo: Vineeta Singh on stage at a business event",
+     "text": "SUGAR's revenue crosses **₹500 crore** in **FY23**. But growth isn't a straight line..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today she's still co-founder and CEO of SUGAR, pushing through the ups and downs. She turned down ₹1 crore a year to build something of her own."
+    }
+   ],
+   "caption": "At 23, she turned down a ₹1 crore job. Then she failed. Twice.\n\nHer first idea, a lingerie brand, never got funded.\nIn 2007 she started Quetzal with IIM-A batchmates.\nIn 2012 came Fab Bag, a beauty subscription box.\nBoth are described as failures.\nIn 2015 she bet on a third startup: SUGAR Cosmetics.\n\nSUGAR's revenue crossed ₹500 crore in FY23.\n\nRejection isn't the end of the story. Quitting is.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #VineetaSingh #SugarCosmetics #WomenFounders #IndianEntrepreneur #FounderStory",
+   "sources": [
+    {
+     "title": "MPW Repeat Winners: Vineeta Singh and the path towards excellence for SUGAR Cosmetics",
+     "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/mpw-repeat-winners-vineeta-singh-and-the-path-towards-excellence-for-sugar-cosmetics-453618-2024-11-14"
+    },
+    {
+     "title": "Vineeta Singh",
+     "url": "https://en.wikipedia.org/wiki/Vineeta_Singh"
+    },
+    {
+     "title": "VINEETA SINGH | Latest News, Updates & Articles on VINEETA SINGH - Outlook Business",
+     "url": "https://www.outlookbusiness.com/topic/vineeta-singh"
+    }
+   ],
+   "checks": [
+    "The ₹1 crore offer: Business Today says 'at 23, a multinational bank'. Wikipedia and Outlook name Deutsche Bank and Wikipedia dates it to her 2006 summer internship. Some lower-quality sites wrongly say the offer came from Quetzal, so we ignored them.",
+    "Calling Quetzal and Fab Bag failures follows Outlook Business ('after the failure of her last two ventures') and Wikipedia (Quetzal 'failed to succeed'). Business Today says 'three failed ventures', counting the lingerie idea. In interviews she calls Fab Bag her second attempt and is gentler about it. No source gives the exact way either venture closed, so the slides don't describe it.",
+    "Revenue: ₹500 crore+ in FY23 per Business Today (Nov 2024). Wikipedia says 'just above ₹500 crore' in early 2024. IMPORTANT: Wikipedia, citing ET, says FY25 revenue fell to about ₹415 crore with a net loss of about ₹108 crore, and the IPO was pushed back. This was not confirmed in a second source, so it's not stated on the slides, but slides 8 and 9 hint at the ups and downs. Do NOT claim SUGAR is still growing.",
+    "Slide 7's 'one of India's best-known homegrown beauty brands' is our wording, based on Business Today's reporting (45,000+ outlets; she calls it a top-3 cosmetics firm). It is not a ranking.",
+    "Left out because only one opened source had them: the L Catterton $50M round (2022), the condition that funding needed her husband to join full-time, the Ironman/Comrades runs, and the ₹3 crore FY17 revenue. Shark Tank India is also left off the slides because only Wikipedia confirmed it."
+   ],
+   "photo": {
+    "src": "img/2026-12-03-vineeta-singh.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/amp/magazine/deep-dive/story/mpw-repeat-winners-vineeta-singh-and-the-path-towards-excellence-for-sugar-cosmetics-453618-2024-11-14",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-03-vineeta-singh/01.jpg",
+    "slides/2026-12-03-vineeta-singh/02.jpg",
+    "slides/2026-12-03-vineeta-singh/03.jpg",
+    "slides/2026-12-03-vineeta-singh/04.jpg",
+    "slides/2026-12-03-vineeta-singh/05.jpg",
+    "slides/2026-12-03-vineeta-singh/06.jpg",
+    "slides/2026-12-03-vineeta-singh/07.jpg",
+    "slides/2026-12-03-vineeta-singh/08.jpg",
+    "slides/2026-12-03-vineeta-singh/09.jpg",
+    "slides/2026-12-03-vineeta-singh/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-03-prafull-billore",
+   "date": "2026-12-03",
+   "founder": "Prafull Billore",
+   "company": "MBA Chai Wala",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "FAILS CAT AT **20**, STARTS A TEA STALL WITH **₹8,000** -> **₹3 CRORE** TURNOVER AS **MBA CHAI WALA**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2017**. A **20-year-old** from **Madhya Pradesh** gets his CAT result. Not enough, again. His family wants him to join any college..."
+    },
+    {
+     "visual": "Photo: young man with a backpack on a busy Ahmedabad street",
+     "text": "Instead he lands in **Ahmedabad** and takes a job at **McDonald's**. Long shifts. Small pay. But one idea won't leave his head..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Prafull Billore borrows about **₹8,000** from his father, telling him it's for a course. It goes into a tea stall near **IIM Ahmedabad** instead. What if his parents find out?"
+    },
+    {
+     "visual": "Photo: small roadside chai stall at night with kulhad cups",
+     "text": "The stall opens. His first customers: just **five**. His earnings: **₹150**. Is this what life after CAT looks like?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He calls it 'Mr Billore Ahmedabad Chai Wala'. It soon becomes **MBA Chai Wala**. Business picks up. Then trouble arrives..."
+    },
+    {
+     "visual": "Photo: empty roadside spot where a tea stall once stood",
+     "text": "Rival tea vendors don't like the newcomer. Local goons force his stall to **shut down**. Back to zero?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He doesn't quit. He walks out of the MBA course he joined, goes all in on chai and starts again at a **new spot**. Can a dropout's stall become a brand?"
+    },
+    {
+     "visual": "Photo: MBA Chai Wala café with its signboard",
+     "text": "**2019**: a proper **300 sq ft** restaurant. **FY2019-20**: a turnover of **₹3 crore**, with around 20 staff. And he's still in his early 20s..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today MBA Chai Wala is a chain of cafés and franchises, and IIMs invite him to speak to their students. The CAT said no. His customers said yes."
+    }
+   ],
+   "caption": "He failed CAT. So he opened a tea stall near IIM Ahmedabad.\n\nAt 20, his CAT score wasn't enough. Again.\nHe worked shifts at McDonald's in Ahmedabad.\nHe borrowed about ₹8,000 from his father to start a chai stall.\nDay one: five customers, ₹150.\nLocal goons forced the stall to shut. He started again.\n\nMBA Chai Wala hit a ₹3 crore turnover in FY2019-20.\n\nOne exam doesn't decide your life.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #MBAChaiWala #PrafullBillore #YoungFounder #IndianEntrepreneur #FounderStory",
+   "sources": [
+    {
+     "title": "'My Dream Is To Sell Tea Across India': MBA Dropout Who Became a Millionaire",
+     "url": "https://www.thebetterindia.com/245300/startup-mba-chaiwala-prafull-billore-millionaire-ahmedabad-success-story-viral-video-india-ros174/"
+    },
+    {
+     "title": "This chaiwala in Gujarat knew the success mantra, ditched MBA. Then Harvard came knocking",
+     "url": "https://theprint.in/pageturner/excerpt/this-chaiwala-in-gujarat-knew-the-success-mantra-ditched-mba-then-harvard-came-knocking/641327"
+    },
+    {
+     "title": "Youth who failed to get MBA seat, sets up tea stall with Rs 8,000 and achieves Rs 3 crore turnover in 4 years",
+     "url": "https://www.theweekendleader.com/Travel/2935/chai-garam.html"
+    }
+   ],
+   "checks": [
+    "Seed money differs: ₹8,000 from his father per The Better India and The Weekend Leader, but ₹15,000 per ThePrint (an excerpt from Supriya Paul's book). The slides say 'about ₹8,000'. ThePrint and Weekend Leader agree he told his father it was for a course.",
+    "First sale: Better India and Weekend Leader say 5 cups / ₹150 on day one. ThePrint says no customers on day one and ₹150 from five customers on day two. The slide avoids saying 'day one', but the caption does say 'Day one'. Change the caption to 'His first sales' if you want it airtight.",
+    "Location: Better India puts the stall outside IIM Ahmedabad. Weekend Leader only says his PG room was just outside IIM-A. The slide says 'near IIM Ahmedabad'.",
+    "Start year: 2017 per ThePrint (CAT result) and Weekend Leader (opened 25 July 2017). Some other sites say 2016.",
+    "The ₹3 crore turnover is from FY2019-20 (Better India, Weekend Leader), so it's six years old. No newer verified turnover or outlet count was found, and the YourStory pages with later figures could not be opened (403). Slide 9's 'chain of cafés and franchises' is from ThePrint (2021).",
+    "Speaking at IIMs: ThePrint says IIMs and Harvard invited him; Weekend Leader confirms the IIM Ahmedabad invitation. Harvard is left off the slides because only one source confirmed it.",
+    "McDonald's pay figures conflict (₹37/day vs ~₹32/hour), so no pay figure is given. The wiki field is empty because no Wikipedia page was verified."
+   ],
+   "photo": {
+    "src": "img/2026-12-03-prafull-billore.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://www.thebetterindia.com/245300/startup-mba-chaiwala-prafull-billore-millionaire-ahmedabad-success-story-viral-video-india-ros174/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-03-prafull-billore/01.jpg",
+    "slides/2026-12-03-prafull-billore/02.jpg",
+    "slides/2026-12-03-prafull-billore/03.jpg",
+    "slides/2026-12-03-prafull-billore/04.jpg",
+    "slides/2026-12-03-prafull-billore/05.jpg",
+    "slides/2026-12-03-prafull-billore/06.jpg",
+    "slides/2026-12-03-prafull-billore/07.jpg",
+    "slides/2026-12-03-prafull-billore/08.jpg",
+    "slides/2026-12-03-prafull-billore/09.jpg",
+    "slides/2026-12-03-prafull-billore/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-02-arunachalam-muruganantham",
    "date": "2026-12-02",
