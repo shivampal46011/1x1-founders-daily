@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-03T19:30",
+ "updated": "2026-12-04T14:30",
  "items": [
+  {
+   "id": "202612041430-flipkart-owned-by-walmart",
+   "added": "2026-12-04T14:30",
+   "published": "2026-12-04",
+   "headline": "Walmart opens a fresh Flipkart ESOP buyback and plans to make it a yearly event",
+   "company": "Flipkart (owned by Walmart)",
+   "founder": "Sachin Bansal & Binny Bansal (founders, no longer at the company)",
+   "summary": "An internal note sent to employees says Walmart will buy back Flipkart shares from current employees. Employees were told they could sell up to about 14% of their vested shares, though ESOP experts quoted by Moneycontrol expect actual participation to be around 5–8%. Walmart is also moving pay for director-level staff and above towards more fixed salary and cash and less ESOP from April, to stop senior employees leaving, and says it wants to make liquidity 'an annual event'.",
+   "post_idea": "Carousel titled 'What are ESOPs actually worth?' Slide 1: the 14% buyback. Slide 2: the line from the note, 'It is our intention and aspiration to make liquidity an annual event.' Slide 3: Flipkart buybacks have now produced more than $1.5 Bn for employees. Slide 4: why senior staff are now getting more cash and less equity. Last slide asks: 'Would you take ESOPs or a higher salary at your first startup job?'",
+   "cover": "FLIPKART EMPLOYEES CAN NOW SELL UP TO **14%** OF THEIR SHARES — AND WALMART WANTS TO DO IT **EVERY YEAR**",
+   "why": "Young professionals argue about ESOPs versus cash all the time. Flipkart is a name everyone knows, and the story has a strong tension: employees who waited years for an IPO that keeps getting delayed. It also connects to the CEO change people are already following.",
+   "sources": [
+    {
+     "title": "Entrackr – Walmart to buy back Flipkart employees' shares under ESOP liquidity programme",
+     "url": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752"
+    },
+    {
+     "title": "CNBC-TV18 (via TradingView) – Walmart announces Flipkart ESOP buyback, rejigs employee salaries",
+     "url": "https://www.tradingview.com/news/cnbctv:832251166094b:0/"
+    },
+    {
+     "title": "People Matters – Flipkart plans fresh ESOP buyback and salary hikes to retain senior employees",
+     "url": "https://www.peoplematters.in/news/performance-management/flipkart-plans-fresh-esop-buyback-and-salary-hikes-to-retain-senior-employees-53748"
+    }
+   ],
+   "check": "The total buyback size and the buyback price were not disclosed. Write 'up to ~14%' (one report gives 14.3%) and mention that experts expect only 5–8% to be bought back. The $1.5 Bn+ cumulative figure comes from the CNBC-TV18 piece, whose full text is behind a paywall. Do not repeat the Rohit Bhagat CEO angle, which you have already covered.",
+   "photo": {
+    "src": "img/news-202612041430-flipkart-owned-by-walmart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612041430-neuralgarage-visualdub-drama",
+   "added": "2026-12-04T14:30",
+   "published": "2026-12-01",
+   "headline": "NeuralGarage, the AI startup that edits actors' expressions after the shoot, raises $3M Series A",
+   "company": "NeuralGarage (VisualDub, DRAMA)",
+   "founder": "",
+   "summary": "Bengaluru-based NeuralGarage raised a $3M Series A led by Navam Capital and co-led by existing investor Exfinity Ventures, with family offices and angel investors also joining. The company makes VisualDub, which lip-syncs dubbed video, and has launched DRAMA, a tool that lets filmmakers change actors' facial expressions after shooting. It plans to expand across India and launch in the US.",
+   "post_idea": "Reel. Hook: 'This Bengaluru startup can change an actor's expression AFTER the shoot.' Show a before/after lip-sync clip, explain how dubbed films will look in any language, then reveal the $3M round.",
+   "cover": "THIS BENGALURU STARTUP CAN CHANGE AN ACTOR'S EXPRESSION **AFTER** THE SHOOT — JUST RAISED **$3M**",
+   "why": "AI combined with Bollywood and OTT gets people sharing. It's easy to show on screen and plays to the 'Indian startup builds world-class AI' pride.",
+   "sources": [
+    {
+     "title": "Inc42 – NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+     "url": "https://inc42.com/?p=582822"
+    },
+    {
+     "title": "exchange4media – NeuralGarage raises $3 million in Series A led by Navam Capital and Exfinity Ventures",
+     "url": "https://www.exchange4media.com/industry-briefing-news/neuralgarage-raises-3-million-in-series-a-led-by-navam-capital-and-exfinity-ventures-160845.html"
+    }
+   ],
+   "check": "TWO PROBLEMS: (1) The round is dated around Dec 1, which is outside the 36-hour window. (2) The article pages timed out, so the details above come from search snippets and a weekly roundup, not from articles I read in full. Open both URLs before using this. Founder names and client counts (reported as 82+ or ~100) still need confirming.",
+   "photo": {
+    "src": "img/news-202612041430-neuralgarage-visualdub-drama.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/?p=582822",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612041430-away-ai",
+   "added": "2026-12-04T14:30",
+   "published": "2026-12-01",
+   "headline": "Ex-Cleartrip founder's Away AI raises $1.1M for AI agents that negotiate your flight fares",
+   "company": "Away AI",
+   "founder": "Sukesh Shetty (co-founder & CEO), with Anuraag Prabhakar and Pratik Daigavane",
+   "summary": "Bengaluru-based Away AI raised a $1.1M seed round led by IndiaQuotient. The app uses AI agents to negotiate flight fares through a network of 500+ online and offline travel partners. The money will go towards that partner network, its AI engine and marketing.",
+   "post_idea": "Single-image post or Reel: 'Your next flight ticket might be negotiated by an AI agent.' Explain how offline travel agents hold cheaper fares and how Away AI taps into them, then reveal the funding.",
+   "cover": "AN AI AGENT THAT **BARGAINS** FOR YOUR FLIGHT TICKET — BENGALURU STARTUP RAISES **$1.1M**",
+   "why": "Everyone wants cheaper flights, and AI agents are a hot topic. It's a small round, but the idea is easy to relate to.",
+   "sources": [
+    {
+     "title": "StartupTalky – Away AI raises $1.1 million in seed funding led by IndiaQuotient",
+     "url": "https://startuptalky.com/news/away-ai-raises-1-1-million-seed-indiaquotient/"
+    },
+    {
+     "title": "PhocusWire – Flight booking startup Away AI seed funding",
+     "url": "https://www.phocuswire.com/news/finance/flight-booking-startup-away-ai-seed-funding"
+    },
+    {
+     "title": "Entrepreneur India – Startup Roundup: NeuralGarage Raises USD 3 Mn Series A; Away AI Raises USD 1.1 Mn Seed",
+     "url": "https://india.entrepreneur.com/?p=102105"
+    }
+   ],
+   "check": "TWO PROBLEMS: (1) Dated around Dec 1, outside the 36-hour window. (2) None of the three pages would load, so these facts come from search snippets only, and none of these outlets is on your preferred list. Shetty's Cleartrip background comes from a YourStory Hindi interview that refused automated access (HTTP 403). Verify before use; this is the weakest of the three.",
+   "photo": {
+    "src": "img/news-202612041430-away-ai.jpg",
+    "credit": "startuptalky.com",
+    "license": "",
+    "from": "https://startuptalky.com/news/away-ai-raises-1-1-million-seed-indiaquotient/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612031930-razorpay",
    "added": "2026-12-03T19:30",
