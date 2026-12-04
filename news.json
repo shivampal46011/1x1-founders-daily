@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-04T14:30",
+ "updated": "2026-12-04T19:36",
  "items": [
+  {
+   "id": "202612041936-prism-oyo",
+   "added": "2026-12-04T19:36",
+   "published": "2026-12-04",
+   "headline": "OYO parent PRISM fast-tracks its IPO, could launch as early as next week",
+   "company": "PRISM (OYO)",
+   "founder": "Ritesh Agarwal",
+   "summary": "OYO's parent PRISM may file its red herring prospectus (RHP) and launch its IPO as early as next week, months ahead of its earlier Jan–Mar 2027 plan. The fresh issue is now up to ₹3,350 Cr, nearly 50% smaller than the ₹6,650 Cr in its June draft papers. In FY26 PRISM made ₹994 Cr profit on ₹9,358 Cr revenue, but ₹678 Cr of that profit is a deferred tax credit.",
+   "post_idea": "Carousel: 'From near-collapse to IPO'. Slides: OYO's two shelved IPO attempts (2021 and 2023–24), the swing to profit, why the issue was cut in half, and what happens next week. End with a question: would you subscribe?",
+   "cover": "OYO'S IPO IS FINALLY HERE: **₹3,350 CR** ISSUE AFTER **2** FAILED ATTEMPTS",
+   "why": "Ritesh Agarwal is the best-known young Indian founder for this audience. A comeback story with a third IPO attempt, a big profit and a deadline next week makes people talk and share.",
+   "sources": [
+    {
+     "title": "Entrackr: OYO parent PRISM fast-tracks IPO, to file RHP next week",
+     "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028"
+    },
+    {
+     "title": "Inc42: OYO Parent PRISM To Launch IPO Next Week",
+     "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/"
+    }
+   ],
+   "check": "Both outlets rely on unnamed sources. PRISM has not announced IPO dates, price band or the final issue size, so check for the RHP filing before posting. The $7–8 Bn valuation is Inc42's figure from earlier talk, not confirmed. Mention that ₹678 Cr of the FY26 profit is a one-time tax credit.",
+   "photo": {
+    "src": "img/news-202612041936-prism-oyo.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612041936-magic-inc",
+   "added": "2026-12-04T19:36",
+   "published": "2026-12-04",
+   "headline": "Unacademy's Gaurav Munjal raises $11M for new consumer AI startup Magic at a $55M valuation",
+   "company": "Magic Inc",
+   "founder": "Gaurav Munjal",
+   "summary": "A few months after upGrad bought Unacademy for a fraction of its $3.5 Bn peak, co-founder Gaurav Munjal has raised $11M for a new consumer AI company, Magic Inc, at a $55M post-money valuation, according to Inc42. Peak XV led the round with Blume, Activate and 3one4 Capital. Angels reportedly include Kunal Shah, Lalit Keshre, Harsh Jain, the Razorpay founders, Varun Alagh and Samay Raina. Magic is expected to buy the language app Airlearn from upGrad, and co-founder Roman Saini is set to become the majority shareholder.",
+   "post_idea": "Reel or carousel: 'He sold Unacademy at a 90%+ discount. Now he's back.' Quote his line on X: 'We raised at a peak, but sold at a fraction of that. I'm not going to dress these facts up.' Then the new round, the angel list (Samay Raina, Kunal Shah and others) and the Airlearn plan.",
+   "cover": "SOLD UNACADEMY AT A LOSS. NOW RAISED **$11M** FOR HIS NEXT BET",
+   "why": "A founder comeback after a public fall, with famous angels like Samay Raina and Kunal Shah. Every young aspirant knows Unacademy, so the redemption angle will travel.",
+   "sources": [
+    {
+     "title": "Inc42: Gaurav Munjal's New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+     "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+    },
+    {
+     "title": "Indian Startup News (citing Moneycontrol): Gaurav Munjal plans to buy Airlearn from upGrad, eyes $10 million",
+     "url": "https://indianstartupnews.com/news/months-after-unacademys-sale-gaurav-munjal-plans-to-buy-airlearn-from-upgrad-eyes-10-million-12865565"
+    }
+   ],
+   "check": "The amount differs: Inc42 says $11M at $55M post-money, while Moneycontrol (via Indian Startup News) says about $10M and lists most angels as 'may join'. Magic is still being incorporated and the Airlearn deal isn't done. No official announcement yet, so say 'reportedly'. Indian Startup News isn't on the preferred outlet list; the Moneycontrol original wasn't opened.",
+   "photo": {
+    "src": "img/news-202612041936-magic-inc.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612041936-vahdam-india",
+   "added": "2026-12-04T19:36",
+   "published": "2026-12-04",
+   "headline": "ITC in talks to buy Bala Sarda's tea brand Vahdam at a ₹1,200 Cr valuation",
+   "company": "Vahdam India",
+   "founder": "Bala Sarda",
+   "summary": "FMCG giant ITC has reportedly signed an exclusivity pact to buy D2C tea and wellness brand Vahdam at a valuation of about ₹1,200 Cr, with a final deal expected within a month. Bala Sarda founded Vahdam in 2015, when he was in his early twenties. Inc42 reports about ₹350 Cr in FY26 revenue and a ₹31.8 Cr net profit, with around 90% of sales from North America, the UK and Europe. Sachin Tendulkar and Abhishek Bachchan are shareholders.",
+   "post_idea": "Carousel: 'The Indian tea brand that conquered America before India'. Cover Sarda's story, 180+ countries, Walmart and Costco shelves, profitability, and the ₹1,200 Cr ITC exit. Lesson slide: build where the customers pay.",
+   "cover": "HE SOLD INDIAN TEA TO THE WORLD. NOW ITC MAY BUY IT FOR **₹1,200 CR**",
+   "why": "A young founder, a desi product gone global, a profitable D2C brand, a big-company acquirer and celebrity investors. It's an aspirational 'chai to crores' story.",
+   "sources": [
+    {
+     "title": "Inc42: ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+     "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/"
+    },
+    {
+     "title": "Free Press Journal: ITC In Talks To Acquire Premium Tea Brand Vahdam India At ₹1,200 Crore Valuation",
+     "url": "https://www.freepressjournal.in/business/itc-in-talks-to-acquire-premium-tea-brand-vahdam-india-at-1200-crore-valuation"
+    }
+   ],
+   "check": "All reports trace back to an Economic Times story citing unnamed people. ITC said it doesn't comment on market speculation, so this isn't a confirmed deal: frame it as 'in talks' or 'reportedly'. Free Press Journal isn't on the preferred list, and the ET original couldn't be opened. Sarda's age wasn't in the sources; don't print a number without checking. The FY26 revenue and profit figures come from Inc42.",
+   "photo": {
+    "src": "img/news-202612041936-vahdam-india.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612041936-travelstack-tech-fabhotels-travelplus",
+   "added": "2026-12-04T19:36",
+   "published": "2026-12-04",
+   "headline": "FabHotels parent Travelstack's IPO gets a slow start, 15% subscribed on Day 1 after ₹298 Cr anchor round",
+   "company": "Travelstack Tech (FabHotels, TravelPlus)",
+   "founder": "Vaibhav Aggarwal",
+   "summary": "Travelstack's ₹662.65 Cr IPO was only about 15% subscribed by late afternoon on Day 1 (BSE data cited by Inc42), with QIBs at about 24% and retail at about 9%. The day before, it raised ₹298.2 Cr from anchor investors at the top of the ₹166–175 band, with HDFC Mutual Fund taking about a quarter. The issue closes Dec 8.",
+   "post_idea": "Short update or story slide, a follow-up to the earlier Travelstack posts. Angle: 'Big funds are in, retail is waiting'. Show the anchor round next to Day 1 numbers, add FY26 profit (₹43.2 Cr vs a loss a year earlier), and ask the audience to vote apply or skip.",
+   "cover": "FABHOTELS IPO: **₹298 CR** FROM BIG FUNDS, ONLY **15%** SUBSCRIBED ON DAY 1",
+   "why": "Retail IPO-watchers follow live subscription numbers closely. The gap between big-fund money and slow retail interest makes a good hook for discussion.",
+   "sources": [
+    {
+     "title": "Inc42: Travelstack IPO Subscribed 15% On Day 1 Till Now",
+     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
+    },
+    {
+     "title": "Inc42: Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+     "url": "https://inc42.com/buzz/travelstack-raises-%E2%82%B9298-cr-from-anchor-investors-ahead-of-ipo/"
+    },
+    {
+     "title": "HDFC Sky: Travelstack Tech IPO Subscription Status Day 1: 0.15x",
+     "url": "https://hdfcsky.com/news/travelstack-tech-ipo-subscription-status-day-1"
+    }
+   ],
+   "check": "This follows up already-covered Travelstack stories (price band, Anupam Mittal's 44X), so use it only as a short update. The figures are intraday: Inc42's own summary box said 9% at 15:31 and its body said 15% at 16:09, so use the final Day 1 number from BSE or NSE. Only the first Inc42 link was opened in full. The anchor article and HDFC Sky were seen in search results only, and HDFC Sky isn't a preferred outlet.",
+   "photo": {
+    "src": "img/news-202612041936-travelstack-tech-fabhotels-travelplus.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612041430-flipkart-owned-by-walmart",
    "added": "2026-12-04T14:30",
