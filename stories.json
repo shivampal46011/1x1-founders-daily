@@ -1,6 +1,394 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "stories": [
+  {
+   "id": "2026-12-05-arokiaswamy-velumani",
+   "date": "2026-12-05",
+   "founder": "Arokiaswamy Velumani",
+   "company": "Thyrocare Technologies",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "QUIT A SAFE GOVT JOB WITH **~₹1 LAKH OF PF SAVINGS** -> SOLD A MAJORITY STAKE FOR **₹4,546 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1959**. A village near **Coimbatore**. His parents are landless farmers. His mother raises buffaloes and sells their milk to keep the family going. He is the eldest of four children..."
+    },
+    {
+     "visual": "Photo: dry farmland and a small village home in rural Tamil Nadu",
+     "text": "After his B.Sc, he gets his first job as a chemist at Gemini Capsules, a small pharma company in Coimbatore. A few years later, the company **shuts down**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "So **Arokiaswamy Velumani** applies to **BARC, Mumbai**. In **1982** he gets in as an assistant. A government job feels like luxury. Over the years he rises to scientist and earns a doctorate in thyroid biochemistry. Then he gets restless..."
+    },
+    {
+     "visual": "Photo: Bhabha Atomic Research Centre campus, Mumbai",
+     "text": "Thyroid testing is his speciality, and few people outside big institutions can do it. After about 15 years at BARC, he makes his decision. In **1995**, he **resigns**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His starting capital is his provident fund, about **₹1 lakh**. He rents a tiny lab space in **Byculla**. His wife Sumathi quits her State Bank of India job to help run it. Will it work?"
+    },
+    {
+     "visual": "Photo: a small diagnostic lab with blood sample tubes on a rack",
+     "text": "Instead of opening his own centres, he uses franchise partners to collect samples across India and tests them in his Mumbai lab. Over the years Thyrocare grows to **more than 1,000** franchised centres."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**February 2016**. Just as the company is about to list, Sumathi, his partner from day one, dies of **pancreatic cancer**."
+    },
+    {
+     "visual": "Photo: stock market ticker board showing a listing day",
+     "text": "**April 2016**. The Thyrocare IPO is oversubscribed about **73 times**. The farmer's son from Coimbatore now runs a listed company. But he isn't done yet..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**June 2021**. PharmEasy's parent, API Holdings, agrees to buy **66.1%** of Thyrocare from him and his affiliates for **₹4,546 crore**. It all began with one provident fund and one big leap."
+    }
+   ],
+   "caption": "He quit a government job at BARC with about ₹1 lakh in PF savings.\n\nBorn in 1959 to landless farmers near Coimbatore.\nHis first employer shut down within a few years.\nHe spent about 15 years at BARC, becoming an expert in thyroid testing.\nIn 1995 he resigned, and his wife left SBI to help him.\nHe lost her to cancer in 2016, just before the IPO.\n\nIn 2021, he agreed to sell 66.1% of Thyrocare for ₹4,546 crore.\n\nSometimes a secure job is the biggest risk of all.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Thyrocare #Velumani #IndianFounders #StartupIndia #Entrepreneurship #1x1Founders",
+   "sources": [
+    {
+     "title": "Arokiaswamy Velumani (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Arokiaswamy_Velumani"
+    },
+    {
+     "title": "Born to landless farmers and raised in poverty, he built a Rs 3,600 crore company from scratch (The Weekend Leader)",
+     "url": "https://www.theweekendleader.com/Success/2546/poverty-to-prosperity.html"
+    },
+    {
+     "title": "Bl**dy good business (Business Today, 2009)",
+     "url": "https://www.businesstoday.in/magazine/cover-story/story/bldy-good-business-244720-2009-09-17"
+    },
+    {
+     "title": "PharmEasy to acquire 66.1 pc stake in Thyrocare for Rs 4,546 Cr from Dr A Velumani, affiliates (YourStory)",
+     "url": "https://yourstory.com/2021/06/pharmeasy-acquire-b2b-diagnostics-solution-provider-thyrocare/amp"
+    },
+    {
+     "title": "PharmEasy buys 66% stake in Thyrocare Tech, triggers open offer (Business Standard)",
+     "url": "https://www.business-standard.com/amp/article/news-cm/pharmeasy-buys-66-stake-in-thyrocare-tech-triggers-open-offer-121062800562_1.html"
+    }
+   ],
+   "checks": [
+    "Founding year: Weekend Leader and Business Today say he quit and started in 1995; Wikipedia says Thyrocare was set up in 1996.",
+    "Seed money: Weekend Leader says ₹1 lakh of PF; Business Today (2009) says ₹95,000. The cover hedges with '~₹1 lakh'.",
+    "Time at BARC: Wikipedia says 14 years, Weekend Leader 'nearly 15'. The story says 'about 15'.",
+    "Byculla is named only by Weekend Leader (plus search-result snippets), not by Business Today or Wikipedia.",
+    "₹4,546 crore / 66.1% deal (June 2021) is confirmed by several search results (YourStory, Business Standard, Medical Dialogues), but those pages were not opened in full. YourStory blocks automated fetches.",
+    "The ₹150 first salary appears in only one source (Weekend Leader), so it was left out.",
+    "IPO oversubscription: Wikipedia says 72.86x, Weekend Leader says 73x."
+   ],
+   "photo": {
+    "src": "img/2026-12-05-arokiaswamy-velumani.jpg",
+    "credit": "theweekendleader.com",
+    "license": "",
+    "from": "https://www.theweekendleader.com/Success/2546/poverty-to-prosperity.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-05-arokiaswamy-velumani/01.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/02.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/03.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/04.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/05.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/06.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/07.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/08.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/09.jpg",
+    "slides/2026-12-05-arokiaswamy-velumani/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-05-jaswantiben-jamnadas-popat",
+   "date": "2026-12-05",
+   "founder": "Jaswantiben Jamnadas Popat",
+   "company": "Shri Mahila Griha Udyog Lijjat Papad",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "7 HOMEMAKERS, **₹80 BORROWED** ON A MUMBAI TERRACE -> **45,000 WOMEN** AND A **₹1,600 CRORE** PAPAD BRAND",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**15 March 1959**. A building terrace in **Girgaum, Mumbai**. Seven Gujarati homemakers gather with one plan: make papad and sell it. They have no money to start..."
+    },
+    {
+     "visual": "Photo: an old Mumbai residential building terrace with papad drying in the sun",
+     "text": "So they borrow **₹80**. They buy what they need and roll papad by hand. At the end of day one, they have **4 packets**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "One of the seven is **Jaswantiben Jamnadas Popat**. They sell their first packets to a local merchant. But will anyone keep buying papad made on a terrace?"
+    },
+    {
+     "visual": "Photo: women's hands rolling papad on wooden boards",
+     "text": "They do. In the first year, sales come to about **₹6,000**. Word spreads through the neighbourhood, and within months more women join in."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Every member is an owner, not an employee. The women call each other 'sisters'. And the papad gets a name: **Lijjat**, Gujarati for 'tasty'."
+    },
+    {
+     "visual": "Photo: a vintage Lijjat Papad packet with the rabbit logo",
+     "text": "The terrace becomes branches. By **2013**, WIPO counts **40,000+** members and turnover of about **₹650 crore**. Not one big investor. Just women working from home."
+    },
+    {
+     "visual": "White text slide",
+     "text": "For millions of Indian homes, Lijjat becomes the papad on the plate. Then, decades after that terrace, one of the original seven gets a call from the government..."
+    },
+    {
+     "visual": "Photo: Padma Shri award ceremony at Rashtrapati Bhavan",
+     "text": "**January 2021**. Jaswantiben, now around **90**, is awarded the **Padma Shri** in Trade and Industry."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Lijjat says it has about **45,000** women members and over **₹1,600 crore** in turnover (2019 figure). It started with ₹80 and seven women who refused to wait for permission."
+    }
+   ],
+   "caption": "Seven women. One terrace. ₹80 borrowed.\n\nIt's 1959 in Girgaum, Mumbai.\nDay one: 4 packets of papad.\nFirst year sales: about ₹6,000.\nEvery woman who joins becomes an owner.\nIn 2021, founder Jaswantiben Popat receives the Padma Shri.\n\nToday: about 45,000 women and over ₹1,600 crore in turnover (2019).\n\nThe best businesses are sometimes rolled out by hand.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#LijjatPapad #WomenEntrepreneurs #IndianFounders #WomenEmpowerment #MadeInIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Shri Mahila Griha Udyog Lijjat Papad (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad"
+    },
+    {
+     "title": "Jaswantiben Jamnadas Popat (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jaswantiben_Jamnadas_Popat"
+    },
+    {
+     "title": "Pappadums and the Path to Empowerment (WIPO)",
+     "url": "https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment"
+    },
+    {
+     "title": "From $1 to $200m: An Indian success story (Al Jazeera)",
+     "url": "https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story"
+    },
+    {
+     "title": "Rs 80 Loan to Rs 1,600 Crore Icon: The 7 Women Behind India's Favourite Lijjat Papad (The Better India)",
+     "url": "https://thebetterindia.com/232694/make-in-india-manufacturing-favourite-brands-90s-lijjat-papad-women-empowerment-history-inspiring-gop94"
+    }
+   ],
+   "checks": [
+    "The exact date (15 March 1959) is from Wikipedia only. The other sources just say 1959.",
+    "First-year sales: Wikipedia says ₹6,196, The Better India says about ₹6,000. The story says 'about ₹6,000'.",
+    "Early growth disagrees: 25 women in 3 months (Wikipedia, WIPO) vs 200 in 3–4 months (The Better India). The story just says 'more women join'.",
+    "Lender: Wikipedia names social worker Chhaganlal Karamsi Parekh. The Better India places the borrowing differently, so the lender's name was left out.",
+    "₹1,600 crore turnover is a 2019 figure and is marked [citation needed] on Wikipedia. WIPO gives ₹650 crore for 2013.",
+    "The 1962 naming contest (₹5 prize) appears only on Wikipedia, so it was left out. 'Lijjat = tasty' is confirmed by Wikipedia and WIPO.",
+    "Her age at the Padma Shri (~90) is worked out from her birth year (1930) on Wikipedia; no source states it directly.",
+    "The lists of the seven founders differ slightly (The Better India names Chutadben Gawade instead of Diwaliben Lukka).",
+    "Wikipedia says Jaswantiben died on 21 September 2023, but that is a single source, so the story doesn't mention it."
+   ],
+   "photo": {
+    "src": "img/2026-12-05-jaswantiben-jamnadas-popat.jpg",
+    "credit": "en.wikipedia.org",
+    "license": "",
+    "from": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/01.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/02.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/03.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/04.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/05.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/06.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/07.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/08.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/09.jpg",
+    "slides/2026-12-05-jaswantiben-jamnadas-popat/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-05-karsanbhai-patel",
+   "date": "2026-12-05",
+   "founder": "Karsanbhai Patel",
+   "company": "Nirma",
+   "angle": "Side project",
+   "status": "verified",
+   "cover": "A GOVT LAB JOB + A **BACKYARD DETERGENT AT ₹3 A KG** -> **35% OF INDIA'S DETERGENT MARKET**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1969**, **Gujarat**. Washing powder is a luxury. Hindustan Lever's Surf costs around **₹13 a kg**. Most families can't afford it. A young chemist thinks he can do better..."
+    },
+    {
+     "visual": "Photo: a small backyard in an Ahmedabad home with buckets and powder sacks",
+     "text": "After work, he mixes a yellow detergent powder in his **backyard** and packs it by hand at home. It's his own after-office business, with no team and no investors."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Karsanbhai Patel**. He has a B.Sc in chemistry and a government job at Gujarat's **Department of Mining and Geology**. He doesn't want to give up a safe salary. Not yet..."
+    },
+    {
+     "visual": "Photo: a man cycling through an old Gujarat neighbourhood with packets tied to the carrier",
+     "text": "He gets on his **bicycle** and sells the packets door to door for about **₹3 a kg**, roughly a third of what the big brands charge."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He names the powder after his daughter **Nirupama**: **Nirma**. She later dies in an accident, but her name ends up in homes all over India."
+    },
+    {
+     "visual": "Photo: vintage yellow Nirma detergent packet",
+     "text": "The side business keeps growing. After about **3 years**, he is confident enough to do it. He **quits his job** and sets up a small workshop near Ahmedabad."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then comes the jingle a whole generation still hums: 'Washing powder Nirma'. **Within a decade**, Nirma is the **largest-selling detergent in India**."
+    },
+    {
+     "visual": "Photo: Nirma University campus in Ahmedabad",
+     "text": "In **1995** he starts the Nirma Institute of Technology, which grows into Nirma University. In **2010**, he receives the **Padma Shri**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Nirma goes on to hold about **35%** of India's detergent market. He appears on Forbes India's rich lists. It all began after office hours, on a bicycle."
+    }
+   ],
+   "caption": "He kept his government job and built a detergent empire after office hours.\n\nIn 1969, Surf costs around ₹13 a kg.\nA government chemist mixes a cheaper powder in his backyard.\nHe sells it door to door by bicycle for about ₹3 a kg.\nHe names it after his daughter Nirupama: Nirma.\nAfter about 3 years, he quits his job.\n\nNirma goes on to take about 35% of India's detergent market.\n\nYour side project might be your real job.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Nirma #KarsanbhaiPatel #SideHustle #IndianFounders #MadeInIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Karsanbhai Patel (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Karsanbhai_Patel"
+    },
+    {
+     "title": "Nirma (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nirma"
+    },
+    {
+     "title": "How a Brilliant Gujarati Created 'Sabki Pasand Nirma' in His Backyard (The Better India)",
+     "url": "https://thebetterindia.com/171504/gujarat-nirma-karsanbhai-patel-make-in-india"
+    },
+    {
+     "title": "From selling detergent door to door on his bicycle to competing with Unilever and P&G: meet Nirma founder Karsanbhai Patel (Business Today visual story)",
+     "url": "https://businesstoday.in/visualstories/corporates/from-selling-detergent-door-to-door-on-his-bicycle-to-competing-with-unilever-and-pg-meet-nirma-founder-karsanbhai-patel-and-know-the-tragic-story-behind-the-iconic-nirma-girl-61616-10-09-2023"
+    }
+   ],
+   "checks": [
+    "Price: Karsanbhai's Wikipedia page and The Better India say ₹3; the Nirma Wikipedia page says ₹3.50 per kg. The story says 'about ₹3'.",
+    "Surf's price: about ₹13/kg (both Wikipedia pages) vs ₹10–15 (The Better India).",
+    "Job title differs: 'lab technician' (Karsanbhai Wikipedia, which also lists an earlier job at New Cotton Mills) vs 'chemist' at the Dept of Mining and Geology (Nirma Wikipedia, The Better India).",
+    "Timing of sales: 'after-office business' (Wikipedia) vs selling 'on his way to the office', 15 km by bicycle (Nirma Wikipedia). The story avoids naming the time of day or the distance.",
+    "Nirupama's death in an accident: The Better India, plus the Business Today visual story title as seen in search results (that page was not opened in full).",
+    "The 35% detergent market share has no year in either source (Wikipedia, The Better India), so the slide doesn't date it.",
+    "Karsanbhai's Wikipedia page is tagged as needing more citations. Birthplace differs (Patan vs Ruppur), so it was left out.",
+    "No reliable company revenue figure with a year was found, so none is used. Business Standard and YourStory pages were blocked (HTTP 403)."
+   ],
+   "photo": {
+    "src": "img/2026-12-05-karsanbhai-patel.jpg",
+    "credit": "en.wikipedia.org",
+    "license": "",
+    "from": "https://en.wikipedia.org/wiki/Nirma",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-05-karsanbhai-patel/01.jpg",
+    "slides/2026-12-05-karsanbhai-patel/02.jpg",
+    "slides/2026-12-05-karsanbhai-patel/03.jpg",
+    "slides/2026-12-05-karsanbhai-patel/04.jpg",
+    "slides/2026-12-05-karsanbhai-patel/05.jpg",
+    "slides/2026-12-05-karsanbhai-patel/06.jpg",
+    "slides/2026-12-05-karsanbhai-patel/07.jpg",
+    "slides/2026-12-05-karsanbhai-patel/08.jpg",
+    "slides/2026-12-05-karsanbhai-patel/09.jpg",
+    "slides/2026-12-05-karsanbhai-patel/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-05-raghunandan-srinivas-kamath",
+   "date": "2026-12-05",
+   "founder": "Raghunandan Srinivas Kamath",
+   "company": "Naturals Ice Cream",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "A FRUIT VENDOR'S SON, IN MUMBAI AT **AGE 14** -> A **₹300 CRORE** ICE CREAM BRAND WITH **135 OUTLETS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "A village near **Mangaluru**, Karnataka. A boy helps his father, a fruit vendor, pick, sort and store ripe mangoes. That skill will matter later. Right now, the family has very little..."
+    },
+    {
+     "visual": "Photo: a fruit cart piled with ripe mangoes in coastal Karnataka",
+     "text": "At **14**, he's in **Mumbai**. He leaves school behind and works at his elder brother's eatery, where homemade ice cream is part of the menu."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Raghunandan Srinivas Kamath**. He wants his own place, with ice cream made from real fruit the way his father taught him to choose it. But would people come just for ice cream?"
+    },
+    {
+     "visual": "Photo: a tiny ice cream shop front in old Juhu, Mumbai",
+     "text": "**1984**. He opens the first **Naturals** shop in **Juhu**. It's small, with only a few staff and a handful of flavours."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He isn't sure ice cream alone will pull in customers. So he sells **spicy pav bhaji** as the main dish, with ice cream as the add-on. People come for the bhaji..."
+    },
+    {
+     "visual": "Photo: a plate of pav bhaji next to a cup of fruit ice cream",
+     "text": "...and stay for the ice cream. The real-fruit flavours win over Juhu, and Naturals becomes the main event."
+    },
+    {
+     "visual": "White text slide",
+     "text": "One shop becomes many. By **2020**, Naturals has about **135 outlets** across India. The fruit vendor's son is now known as India's 'Ice Cream Man'."
+    },
+    {
+     "visual": "Photo: a modern Naturals Ice Cream outlet with a fruit-flavour menu board",
+     "text": "In **2020**, Naturals reports a retail turnover of **₹300 crore**. All of it traces back to a small shop in Juhu."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **May 2024** he dies after a brief illness. His family continues to run Naturals. He took a mango seller's eye for ripe fruit and built a brand on it."
+    }
+   ],
+   "caption": "A mango seller's son built one of India's most loved ice cream brands.\n\nHe grew up near Mangaluru, sorting fruit with his father.\nAt 14 he was in Mumbai, working at his brother's eatery.\nIn 1984 he opened a small shop in Juhu.\nHe sold pav bhaji to get people through the door.\nThe real-fruit ice cream did the rest.\n\nBy 2020: about 135 outlets and ₹300 crore in retail turnover.\n\nWhat your parents teach you might become your biggest edge.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#NaturalsIceCream #RagsToRiches #IndianFounders #Mumbai #Entrepreneurship #1x1Founders",
+   "sources": [
+    {
+     "title": "Mango vendor's son who made a Rs 400-crore company: Remembering Naturals founder Raghunandan Srinivas Kamath (Business Today)",
+     "url": "https://www.businesstoday.in/india/story/mango-vendors-son-who-made-a-rs-400-crore-company-remembering-naturals-founder-raghunandan-srinivas-kamath-430127-2024-05-19"
+    },
+    {
+     "title": "Naturals Ice Cream: How a Fruit Vendor's Son Built a Rs 300 Crore Empire (The Better India)",
+     "url": "https://www.thebetterindia.com/272141/naturals-ice-cream-raghunandan-kamath-success-story"
+    },
+    {
+     "title": "Remembering the Ice Cream Man: Raghunandan Srinivas Kamath (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/news-and-trends/remembering-the-ice-cream-man-raghunandan-srinivas-kamath/474561"
+    }
+   ],
+   "checks": [
+    "Move to Mumbai at 14: Business Today says he went alone by train; The Better India says his family moved. The slide says only that he is in Mumbai at 14.",
+    "First-shop details disagree: 5 flavours / 6 staff (The Better India), 10 flavours / 4 staff (Entrepreneur), about 12 flavours (Business Today). The story says 'a handful' and 'a few staff'.",
+    "₹300 crore is retail turnover for FY2020/2020 (The Better India, Entrepreneur). Business Today's ₹400 crore is an estimate of the company's worth with no year, so it isn't used.",
+    "Outlets: 135 (Business Today, The Better India) vs 'over 100 across 11 states' (Entrepreneur).",
+    "Exact date of death (May 18, 2024) and age 75 come only from Entrepreneur. Business Today confirms the death, so the slide says only 'May 2024'.",
+    "Father: mango vendor (Business Today, Entrepreneur) vs fruit vendor (The Better India).",
+    "Only three sources could be opened. YourStory was blocked (403) and The Week timed out.",
+    "No English Wikipedia page for the founder was confirmed (there is a company page, 'Natural Ice Cream'), so wiki is left empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-05-raghunandan-srinivas-kamath.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/india/story/mango-vendors-son-who-made-a-rs-400-crore-company-remembering-naturals-founder-raghunandan-srinivas-kamath-430127-2024-05-19",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-05-raghunandan-srinivas-kamath/01.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/02.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/03.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/04.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/05.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/06.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/07.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/08.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/09.jpg",
+    "slides/2026-12-05-raghunandan-srinivas-kamath/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-03-dharampal-gulati",
    "date": "2026-12-03",
