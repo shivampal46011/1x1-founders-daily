@@ -1,6 +1,144 @@
 {
- "updated": "2026-12-04T19:36",
+ "updated": "2026-12-05T19:30",
  "items": [
+  {
+   "id": "202612051930-mosaic-wellness-man-matters-be-bodywise-little-joy",
+   "added": "2026-12-05T19:30",
+   "published": "2026-12-05",
+   "headline": "Kedaara Capital buys into Mosaic Wellness, the profitable maker of Man Matters and Be Bodywise",
+   "company": "Mosaic Wellness (Man Matters, Be Bodywise, Little Joys)",
+   "founder": "Revant Bhate",
+   "summary": "PE firm Kedaara Capital has bought a stake in Mosaic Wellness by purchasing shares from existing investors. No new money went to the company, and the sellers gave up less than 10% of their holdings. Mosaic's revenue grew 71% to ₹1,259 Cr in FY26 from ₹736 Cr in FY25, it turned profitable in FY26, and it expects more than ₹1,700 Cr in FY27.",
+   "post_idea": "Carousel titled 'From ₹333 Cr to ₹1,259 Cr in 2 years'. Slides: the 2020 founding by Revant Bhate and Dhyanesh Shah, starting with men's hair loss and sexual health, which people were embarrassed to talk about; the revenue chart for FY24, FY25 and FY26; becoming profitable; the Kedaara deal. Last slide: 'Taboo categories = huge markets'.",
+   "cover": "THE BRAND SELLING HAIR-LOSS FIXES NOW MAKES **₹1,259 CR** A YEAR AND IS PROFITABLE",
+   "why": "Young men know Man Matters and Be Bodywise from Instagram ads. A D2C brand growing fast and making a profit shows Indian consumer startups can be profitable, which goes against the usual cash-burn story.",
+   "sources": [
+    {
+     "title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal (Inc42)",
+     "url": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/"
+    },
+    {
+     "title": "Kedaara Capital invests in Mosaic Wellness (Entrackr)",
+     "url": "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362"
+    }
+   ],
+   "check": "The deal size (about ₹550 Cr) and valuation (about ₹7,000 Cr) come only from Inc42, which credits an ET report. Entrackr gives neither figure. Don't put the valuation on the cover unless ET confirms it. The FY26 profit amount was not disclosed.",
+   "photo": {
+    "src": "img/news-202612051930-mosaic-wellness-man-matters-be-bodywise-little-joy.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612051930-interlatent",
+   "added": "2026-12-05T19:30",
+   "published": "2026-12-05",
+   "headline": "Madhuri Dixit's son Ryan Nene's AI startup Interlatent gets into Y Combinator",
+   "company": "Interlatent",
+   "founder": "Ryan Nene",
+   "summary": "Interlatent was co-founded by Ryan Nene, son of actor Madhuri Dixit, with Sean Ahn and Daniel Shin. It is in Y Combinator's Winter 2027 batch, and Inc42 notes that YC invests $500K in each company it accepts. The startup's product, Ivy, lets users describe what they want to find in video footage and builds a custom vision model for it, for uses like robotics, tracking a ball in sports, and clipping livestreams.",
+   "post_idea": "Reel or carousel: 'A Bollywood star's son skipped films and built an AI startup'. Show what Ivy does in simple words, explain what Y Combinator is (the accelerator behind Airbnb and Stripe) and why getting in is hard, and say Nene has been CTO in San Francisco since May 2026. Angle: building something of your own instead of going into the family business.",
+   "cover": "MADHURI DIXIT'S SON JUST GOT INTO **Y COMBINATOR**",
+   "why": "A celebrity name plus YC plus AI gets attention and shares. Young viewers will like that he chose to build a tech company over acting.",
+   "sources": [
+    {
+     "title": "Madhuri Dixit's Son Ryan Nene's AI Startup Interlatent Secures Y Combinator Backing (Inc42)",
+     "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
+    }
+   ],
+   "check": "ONLY ONE SOURCE. Inc42 is the only outlet I could confirm, and it cites Madhuri Dixit's own post on X. Interlatent's YC directory page returned 404. Wait for a second outlet such as ET or Mint, or YC's directory, before posting. The $500K is YC's standard deal, not a confirmed amount for Interlatent.",
+   "photo": {
+    "src": "img/news-202612051930-interlatent.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612051930-indian-startup-ecosystem-picsee-jiviai-punch-capmi",
+   "added": "2026-12-05T19:30",
+   "published": "2026-12-05",
+   "headline": "16 Indian startups shut down in 2026: Inc42's year-end list",
+   "company": "Indian startup ecosystem (PicSee, JiviAI, Punch, CapMint, Medial, Alle and others)",
+   "founder": "",
+   "summary": "Inc42 counts 16 Indian startup shutdowns in 2026, across ecommerce, insurtech, Web3, fintech, spiritual tech and AI. They include Koo co-founder Mayank Bidawatka's PicSee, his second closure, which is returning about 65% of the roughly ₹33 Cr it raised; JiviAI, which shut despite 3.5 Mn installs; Medial, a founder social network that appeared on Shark Tank India; and the ₹1-brokerage app Punch. Large companies also closed side businesses, including Swiggy's SNACC, Pocket FM's Pocket TV and Dream Sports' Dream Money.",
+   "post_idea": "Carousel titled '2026's startup graveyard: what went wrong'. One slide per shutdown with a one-line lesson, such as installs don't equal a business (JiviAI), or returning investors' money is honourable (PicSee). Leave Rocket out, since you've already covered it. Close with 'Save this before you start up'.",
+   "cover": "**16** INDIAN STARTUPS SHUT DOWN IN 2026. HERE'S WHAT WENT WRONG",
+   "why": "Posts about failures get saved and shared a lot, and the year-end timing fits. Medial being a Shark Tank India startup adds familiarity for young viewers.",
+   "sources": [
+    {
+     "title": "Burn, Bust & Broken Bets: India's Startup Shutdowns In 2026 (Inc42)",
+     "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/"
+    }
+   ],
+   "check": "ONLY ONE SOURCE (Inc42's own analysis). Each shutdown was reported separately earlier in the year, but I didn't open those reports. Confirm the 2–3 you put on slides, especially PicSee's 65% capital return and JiviAI's 3.5 Mn installs, with a second outlet. Rocket is already covered.",
+   "photo": {
+    "src": "img/news-202612051930-indian-startup-ecosystem-picsee-jiviai-punch-capmi.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612051930-infra-market-hella-infra-market-shalimar-paints",
+   "added": "2026-12-05T19:30",
+   "published": "2026-12-04",
+   "headline": "Infra.Market moves closer to the stock market as exchanges approve Shalimar Paints share swap",
+   "company": "Infra.Market (Hella Infra Market) / Shalimar Paints",
+   "founder": "Souvik Sengupta",
+   "summary": "BSE and NSE have approved listed Shalimar Paints issuing up to 41.70 Cr equity shares and 81.12 Cr preference shares (CCPS) to Infra.Market's shareholders, priced at no less than ₹85 each. The deal is worth about ₹10,440 Cr, and Infra.Market investors will get 314 Shalimar shares for every 100 they hold. The combined company had pro forma FY26 revenue of ₹19,839 Cr. Infra.Market had SEBI approval for a ₹5,000 Cr IPO in January 2026 but didn't go ahead with it.",
+   "post_idea": "Explainer carousel: 'How Infra.Market is listing without an IPO'. Explain a reverse merger in simple words: a big unlisted startup merges into a small listed company it already controls (Infra.Market holds about 52.85% of Shalimar). Show the ₹19,839 Cr revenue next to Shalimar's roughly ₹650 Cr market cap. Angle: the side door to the stock market.",
+   "cover": "A **₹19,839 CR** STARTUP IS LISTING THROUGH A SMALL PAINT COMPANY",
+   "why": "It teaches something most young readers haven't heard of (listing through a reverse merger instead of an IPO), with big numbers. It also fits your ongoing IPO coverage.",
+   "sources": [
+    {
+     "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap (Inc42)",
+     "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/"
+    },
+    {
+     "title": "Shalimar Paints Clears ₹10,440 Crore Infra.Market Share Swap (Multibagg, Nov 16 background)",
+     "url": "https://www.multibagg.ai/market-pulse/articles/shalimar-paints-infra-market-swap-cmwjhb8qs00at2ntkcmpvh7c1"
+    }
+   ],
+   "check": "Only Inc42 reports the exchange approval itself (it cites Shalimar's Dec 4 filing). The second source is an older background piece from a less established site, not one of the listed outlets. Check against Shalimar's BSE filing. The founder name (Souvik Sengupta, co-founded with Aaditya Sharda) is from my own knowledge, not these articles. The ₹650 Cr market cap is from Oct 6, 2026.",
+   "photo": {
+    "src": "img/news-202612051930-infra-market-hella-infra-market-shalimar-paints.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612051930-phonepe-flipkart-financial-services",
+   "added": "2026-12-05T19:30",
+   "published": "2026-12-04",
+   "headline": "Flipkart asks RBI to move its lending business to PhonePe ahead of PhonePe's IPO",
+   "company": "PhonePe / Flipkart Financial Services",
+   "founder": "Sameer Nigam",
+   "summary": "Flipkart has reportedly asked the RBI for permission to transfer its NBFC lending licence, held by Flipkart Financial Services, to PhonePe. Walmart, which owns a majority of both companies, is said to be behind the move. The unit's loan book is about ₹500 Cr across roughly 20 lakh loan accounts, and its 30–40 staff are expected to move. PhonePe reportedly plans to file updated IPO papers by the end of December for an offer for sale of up to ₹12,000 Cr.",
+   "post_idea": "Short explainer: 'Why Walmart is handing Flipkart's lending licence to PhonePe'. Explain how adding loans to India's biggest UPI app helps its valuation before the IPO. Frame it as an IPO-countdown post.",
+   "cover": "FLIPKART'S **₹500 CR** LOAN BOOK COULD MOVE TO PHONEPE BEFORE ITS IPO",
+   "why": "Almost everyone in the audience uses PhonePe, and its IPO is one of the most-watched listings. This is a fresh angle that isn't about the Flipkart stories you've already covered.",
+   "sources": [
+    {
+     "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report (Inc42)",
+     "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/"
+    }
+   ],
+   "check": "This is an unconfirmed report. Inc42 is passing on a Moneycontrol story, and neither company has confirmed it. I couldn't open Moneycontrol (blocked) or find a second outlet. Present it as 'reportedly', and only after you've opened the Moneycontrol article. The ₹12,000 Cr IPO size and timing are also from reports.",
+   "photo": {
+    "src": "img/news-202612051930-phonepe-flipkart-financial-services.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612041936-prism-oyo",
    "added": "2026-12-04T19:36",
