@@ -1,6 +1,388 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "stories": [
+  {
+   "id": "2026-12-06-krishna-yadav",
+   "date": "2026-12-06",
+   "founder": "Krishna Yadav",
+   "company": "Shri Krishna Pickles",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "SOLD BOTH HOUSES, MOVED TO DELHI WITH **₹500** AND **3 KIDS** -> BUILT A **₹5 CRORE** PICKLE BUSINESS",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Bulandshahr, Uttar Pradesh**. A husband loses his job as a traffic police officer. A vehicle business fails. The family sells **both their houses**. And still, nothing is left..."
+    },
+    {
+     "visual": "Photo: A mother with three small children at a crowded Delhi bus stand, 1990s feel",
+     "text": "She leaves for **Delhi** with **₹500** and **three children**. No job, no plan. Just the hope that a big city has room for one more family. Two months pass with no work..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Krishna Yadav**. She and her husband start **sharecropping** a field and growing vegetables. But the vegetables are hard to sell. Something has to change."
+    },
+    {
+     "visual": "Photo: A small old TV in a modest home showing a farming programme",
+     "text": "Then she watches a TV programme about turning farm produce into value-added products. She signs up at the **Krishi Vigyan Kendra** in Ujwa, Delhi, and learns to make pickles and murabba. Would anyone buy them?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2002**. She starts making pickles at home, with **karonda** among the first. She and the children make them. Grocery shops refuse to stock a stranger's pickles..."
+    },
+    {
+     "visual": "Photo: A small roadside table with glass pickle jars and earthen water pots beside a Delhi road",
+     "text": "So they set up a **small table on the roadside**. Her husband sells there. She offers passers-by free water from earthen pots and hands out samples. One taste at a time, people start coming back."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The table becomes a shop in **Najafgarh**. The kitchen becomes **Shri Krishna Pickles**: more than **250 varieties** of pickles, chutneys, juices and murabba. But can a woman from a village really go further?"
+    },
+    {
+     "visual": "Photo: A woman in a saree receiving an award on stage",
+     "text": "In **2014** she wins the **N.G. Ranga Farmer Award** for Diversified Agriculture. The Ministry of Women and Child Development later honours her with the **Nari Shakti** award. The woman who came with ₹500 is now in the spotlight..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today she runs a **five-storey facility in Delhi**, with an annual turnover reported at about **₹5 crore**. She came with ₹500 and three children. She built an empire out of jars on a roadside."
+    }
+   ],
+   "caption": "She came to Delhi with ₹500 and three kids. Today her pickles turn over crores.\n\nHer husband lost his job and the family sold both houses.\nIn Delhi they sharecropped a field, but the vegetables wouldn't sell.\nA TV programme sent her to a Krishi Vigyan Kendra to learn pickle-making.\nShops refused her jars, so they sold from a roadside table.\nFree water and free samples brought customers back.\n\nToday Shri Krishna Pickles makes 250+ products with a reported ₹5 crore annual turnover.\n\nThe roadside was her first shop. It was never the last.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #KrishnaYadav #WomenEntrepreneurs #IndianFounders #RagsToRiches #StartupIndia",
+   "sources": [
+    {
+     "title": "Started With Few Jars on The Roadside, How a Homemaker Built Her Pickle Empire Earning Rs 5 Crore",
+     "url": "https://www.thebetterindia.com/358846/uttar-pradesh-krishna-yadav-pickle-business-delhi-earn-crores-woman-empowerment"
+    },
+    {
+     "title": "Once home maker on brink of penury, now owner of Rs 5-crore pickle business",
+     "url": "https://www.onmanorama.com/lifestyle/women/2024/06/26/home-maker-on-brink-penury-now-owner-rs-5-crore-pickle-business.html"
+    },
+    {
+     "title": "Krishna Yadav - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Krishna_Yadav"
+    }
+   ],
+   "checks": [
+    "The ₹500 is reported differently: The Better India says she moved 'with only Rs 500 in her pocket', Onmanorama says she borrowed Rs 500 from a friend, and Wikipedia says she borrowed money without giving an amount. The story only says she left with ₹500.",
+    "Only The Better India gives the cause as the husband losing his traffic police job. Wikipedia says his car business failed, and Onmanorama only mentions a mid-1990s financial crisis. The slide mentions both the job loss and the business failure.",
+    "Turnover: ₹5 crore according to The Better India (Jul 2024) and Onmanorama (Jun 2024); Wikipedia says 40 million INR (₹4 crore). No year is given, and the figure is self-reported, not audited.",
+    "The N.G. Ranga Farmer Award (2014) appears only in The Better India (Zee News also mentions it, but I only saw that in a search snippet). The Nari Shakti award year conflicts: Onmanorama says 2015, Wikipedia's lead says 2016 and its awards box says 2015. The slide gives no year.",
+    "Variety count: The Better India says 250+ in 2024, Wikipedia says 150+ in 2013. The 2002 start comes from Wikipedia. The Better India confirms karonda as an early product.",
+    "Spelling: 'Shri Krishna Pickles' (The Better India) vs 'Sree Krishna Pickles' (Onmanorama)."
+   ],
+   "photo": {
+    "src": "img/2026-12-06-krishna-yadav.jpg",
+    "credit": "President's Secretariat",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Krishna_Yadav",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-06-krishna-yadav/01.jpg",
+    "slides/2026-12-06-krishna-yadav/02.jpg",
+    "slides/2026-12-06-krishna-yadav/03.jpg",
+    "slides/2026-12-06-krishna-yadav/04.jpg",
+    "slides/2026-12-06-krishna-yadav/05.jpg",
+    "slides/2026-12-06-krishna-yadav/06.jpg",
+    "slides/2026-12-06-krishna-yadav/07.jpg",
+    "slides/2026-12-06-krishna-yadav/08.jpg",
+    "slides/2026-12-06-krishna-yadav/09.jpg",
+    "slides/2026-12-06-krishna-yadav/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-06-chandubhai-virani",
+   "date": "2026-12-06",
+   "founder": "Chandubhai Virani",
+   "company": "Balaji Wafers",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "RAN A CINEMA CANTEEN FOR **₹1,000 A MONTH** RENT -> BUILT A **₹5,000 CRORE** WAFER BRAND THAT **SAID NO TO PEPSICO**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1972. Jamnagar district, Gujarat**. A farmer gives his sons **₹20,000** to invest wisely. The youngest of the three is just **15**. They put everything into farm equipment..."
+    },
+    {
+     "visual": "Photo: Dry cracked farmland in rural Gujarat",
+     "text": "The venture fails. **Every rupee is gone**. With nothing left in the village, the three brothers head to the city."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1974, Rajkot**. **Chandubhai Virani** takes a job at a cinema. He serves in the canteen, sticks up film posters and works the door. Could a cinema job ever turn into something bigger?"
+    },
+    {
+     "visual": "Photo: A vintage single-screen cinema hall in Rajkot with a small snack counter",
+     "text": "The brothers get a contract to run the cinema canteen at **₹1,000 a month** rent. They sell snacks to every show. But one item keeps letting them down..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Their **wafer supplier** keeps failing: late deliveries, bad supply. They change suppliers again and again. Then comes the turning point: **why not make our own wafers?**"
+    },
+    {
+     "visual": "Photo: Potato slices frying in a large kadhai in a small home shed",
+     "text": "In a shed at home, Chandubhai starts frying wafers with about **₹10,000**. The audiences love them. He names them after the **Balaji temple** just outside the cinema. Can a home kitchen keep up?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1989**. They open their first proper factory at **Aji GIDC, Rajkot**, at the time Gujarat's biggest potato wafer plant. More factories follow. Then a global giant comes knocking..."
+    },
+    {
+     "visual": "Photo: Shelves of colourful Balaji wafer packets in a Gujarat kirana store",
+     "text": "**2014**. Turnover is about **₹1,000 crore**, and **PepsiCo makes an offer**. Chandubhai is fine with selling a small stake, but not more. The offer never goes through. **He says no.**"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Balaji Wafers turns over about **₹5,000 crore** (FY2023) and employs around **7,000 people**. The man who once served snacks between shows now makes the snack."
+    }
+   ],
+   "caption": "He once served snacks in a cinema canteen. Then he said no to PepsiCo.\n\nAt 15 he watched his family's ₹20,000 disappear into a failed venture.\nHe worked at a Rajkot cinema serving in the canteen and sticking up posters.\nThe brothers rented the canteen for ₹1,000 a month.\nTheir wafer supplier kept failing, so they fried their own at home.\nPepsiCo came calling in 2014, and he refused to sell.\n\nToday Balaji Wafers turns over about ₹5,000 crore and employs around 7,000 people.\n\nSometimes your biggest problem is your business idea.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #BalajiWafers #ChandubhaiVirani #RagsToRiches #GujaratiBusiness #IndianFounders",
+   "sources": [
+    {
+     "title": "More chips, less air: How Gujarat's Balaji Wafers, which turned down Pepsi offer, became a snack giant",
+     "url": "https://theprint.in/economy/more-chips-less-air-how-gujarats-balaji-wafers-which-turned-down-pepsi-offer-became-a-snack-giant/1877754"
+    },
+    {
+     "title": "How a 10th-pass canteen worker built a Rs 1,800 crore turnover potato wafers brand starting with just Rs 10,000",
+     "url": "https://www.theweekendleader.com/Success/2608/a-humble-billionaire.html"
+    },
+    {
+     "title": "This cinema hall 'snack-seller' now runs a Rs 5,000 cr company",
+     "url": "https://www.businesstoday.in/visualstories/business/this-cinema-hall-snack-seller-now-runs-a-rs-5000-cr-company-111111-04-03-2024"
+    },
+    {
+     "title": "Balaji Wafers - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Balaji_Wafers"
+    },
+    {
+     "title": "From Financial Struggles to Rs 4,000 Crore: The Balaji Wafers Story",
+     "url": "https://yourstory.com/2023/10/chandubhai-virani-balaji-wafers-success-story"
+    }
+   ],
+   "checks": [
+    "The ₹20,000 in 1972 comes from The Weekend Leader and Wikipedia (Wikipedia says it came from selling land). The Weekend Leader says the brothers lost it on farm tools and fertiliser; Wikipedia says farm equipment.",
+    "The cinema is spelled 'Astron' (The Weekend Leader, Wikipedia) and 'Astoria' (ThePrint), so the slides don't name it. The ₹90 salary appears only in The Weekend Leader and is left out.",
+    "Canteen contract timing differs: 'after a year' (The Weekend Leader), 'within two years' of 1974 (ThePrint), 1976 (Business Today). The ₹1,000 rent is confirmed by The Weekend Leader and Business Today.",
+    "Supplier trouble as the reason for making wafers is confirmed by The Weekend Leader, ThePrint and Business Today. The ₹10,000 home start comes from The Weekend Leader (which dates it 1982) and from YourStory, which is AI-generated and a weak source.",
+    "First factory: 1989 at Aji GIDC (The Weekend Leader, Wikipedia, YourStory). Business Today says 1982, which conflicts.",
+    "PepsiCo: ThePrint and Business Today both say 2014 at ~₹1,000 crore turnover. Wikipedia cites a 2013 Mint report that PepsiCo was 'exploring an offer'.",
+    "Turnover: ₹5,000 crore as of March 2023 (ThePrint, Business Today) and ₹5,010 crore for FY2023 in Wikipedia's body citing ET. Older figures: ₹1,800 crore (2017) and ₹4,000 crore (FY21, YourStory). Employees: 7,000 (ThePrint, Business Today) vs 5,000 (The Weekend Leader 2017) vs 1,987 (Wikipedia via Tracxn).",
+    "There is no English Wikipedia page for Chandubhai Virani himself, so 'wiki' is empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-06-chandubhai-virani.jpg",
+    "credit": "theprint.in",
+    "license": "",
+    "from": "https://theprint.in/economy/more-chips-less-air-how-gujarats-balaji-wafers-which-turned-down-pepsi-offer-became-a-snack-giant/1877754",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-06-chandubhai-virani/01.jpg",
+    "slides/2026-12-06-chandubhai-virani/02.jpg",
+    "slides/2026-12-06-chandubhai-virani/03.jpg",
+    "slides/2026-12-06-chandubhai-virani/04.jpg",
+    "slides/2026-12-06-chandubhai-virani/05.jpg",
+    "slides/2026-12-06-chandubhai-virani/06.jpg",
+    "slides/2026-12-06-chandubhai-virani/07.jpg",
+    "slides/2026-12-06-chandubhai-virani/08.jpg",
+    "slides/2026-12-06-chandubhai-virani/09.jpg",
+    "slides/2026-12-06-chandubhai-virani/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-06-g-r-gopinath",
+   "date": "2026-12-06",
+   "founder": "G. R. Gopinath",
+   "company": "Air Deccan",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "LEFT THE ARMY AT **28** TO FARM SILK -> BUILT AN AIRLINE FLYING **350 FLIGHTS A DAY**, INDIA'S **FIRST LOW-COST AIRLINE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1951. Gorur, Hassan district, Karnataka**. A school teacher's son, one of eight children, is taught at home by his father. Nobody in this village dreams of airplanes..."
+    },
+    {
+     "visual": "Photo: A young cadet in uniform at a military school parade ground",
+     "text": "**1962**: he gets into **Sainik School, Bijapur**, then the NDA and IMA. He becomes an Army officer and fights in the **1971 Bangladesh Liberation War**. A safe career lies ahead. He walks away."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Captain G.R. Gopinath** takes **early retirement at 28** after about eight years in the Army. He goes back to the land and starts an ecologically sustainable **sericulture (silk) farm**. Would the risk pay off?"
+    },
+    {
+     "visual": "Photo: Mulberry fields and silkworm trays on a Karnataka farm",
+     "text": "The farm wins him the **Rolex Laureate Award** in **1996**. But he is restless. He runs an **Enfield motorcycle dealership** and opens a hotel. Nothing feels big enough..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In the **mid-1990s** he starts **Deccan Aviation**, a charter helicopter service, with an Army friend. Flying VIPs is a business. But he keeps asking: why can only the rich fly?"
+    },
+    {
+     "visual": "Photo: A small turboprop plane on a regional Indian runway at sunrise",
+     "text": "**2003**. Now **past 50**, he launches **Air Deccan**, India's **first low-cost airline**, inspired by Southwest and Ryanair. The idea: make flying affordable for the common man. Critics are sure it will fail..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "At its peak, Air Deccan has **43 aircraft**, flies **350 flights a day** to **60+ destinations**, and holds about **22%** of India's market. Ordinary Indians are boarding planes. Then the money runs short..."
+    },
+    {
+     "visual": "Photo: Airport departure board showing many regional Indian cities",
+     "text": "**2007**. Vijay Mallya's group buys in and merges Air Deccan into **Kingfisher Airlines**. By **2009** Gopinath sells most of his stake. The airline he built is no longer his."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today, at **75**, his story lives on in his memoir *Simply Fly*, the 2020 film **Soorarai Pottru** and its 2024 Hindi remake **Sarfira**. He lost the airline. India kept the low fares."
+    }
+   ],
+   "caption": "A village teacher's son who made flying affordable for millions of Indians.\n\nHe fought in the 1971 war and left the Army at 28.\nHe farmed silk, sold Enfields and ran a hotel.\nIn the mid-1990s he started a helicopter charter company.\nIn 2003, past 50, he launched Air Deccan, India's first low-cost airline.\nIt merged with Kingfisher in 2007.\n\nAt its peak, Air Deccan ran 350 flights a day to 60+ destinations.\n\nIt's never too late to start the thing you were meant to build.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #CaptainGopinath #AirDeccan #SooraraiPottru #LateStarter #IndianFounders",
+   "sources": [
+    {
+     "title": "G. R. Gopinath - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/G._R._Gopinath"
+    },
+    {
+     "title": "How G. R. Gopinath Got Air Deccan to Fly",
+     "url": "https://knowledge.wharton.upenn.edu/article/how-g-r-gopinath-got-air-deccan-to-fly/"
+    },
+    {
+     "title": "From fighting for the country to making it fly- meet the man who made low-cost flights a reality in India",
+     "url": "https://yourstory.com/2017/04/capt-gopinath-air-deccan"
+    },
+    {
+     "title": "From Riding a Bullock Cart To Owning an Airline: The True Story of Capt. Gopinath",
+     "url": "https://www.thebetterindia.com/241067/amazon-prime-soorarai-pottru-captain-gopinath-air-deccan-inspiring-success-story-ros174/amp/"
+    }
+   ],
+   "checks": [
+    "'Past 50' at the 2003 launch and '75' today are worked out from his birth date (13 Nov 1951, Wikipedia; The Better India also says 1951). No source states either age directly.",
+    "Early retirement at 28 comes from Wikipedia and The Better India. YourStory instead ties 28 to the age he started the sericulture farm. About eight years in the Army comes from Wharton, YourStory and The Better India.",
+    "Deccan Aviation's founding year varies: 1995 and 1997 (both in Wikipedia), 1996 (The Better India, YourStory intro), 1997 (YourStory body). So the slide says 'mid-1990s'. Only Wikipedia names the friend (Capt. K.J. Samuel), so he isn't named.",
+    "The hotel's location is in Hassan per Wikipedia; The Better India gives no place, so the slide doesn't name it. The Rolex Laureate Award (1996) comes from Wikipedia and YourStory.",
+    "Peak figures (43 aircraft, 350 daily flights, 60+/61 destinations, 22% share) come from YourStory, citing Indiatimes, and The Better India. Wikipedia says 69 cities at the time of the 2007 UB deal.",
+    "₹1 fares appear only in YourStory (citing Business Standard) and are left out.",
+    "Wikipedia says the merger was in 2007 and he sold most of his stake in 2009. The Better India says he was forced to sell in 2007.",
+    "Simply Fly's year: 2010 (Wikipedia, YourStory) vs 2011 (The Better India). The Sarfira remake (2024) appears only in Wikipedia. Soorarai Pottru is confirmed by Wikipedia and The Better India."
+   ],
+   "photo": {
+    "src": "img/2026-12-06-g-r-gopinath.jpg",
+    "credit": "Ranjit Bhaskar of Al Jazeera English",
+    "license": "CC BY-SA 2.0",
+    "from": "https://en.wikipedia.org/wiki/G._R._Gopinath",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-06-g-r-gopinath/01.jpg",
+    "slides/2026-12-06-g-r-gopinath/02.jpg",
+    "slides/2026-12-06-g-r-gopinath/03.jpg",
+    "slides/2026-12-06-g-r-gopinath/04.jpg",
+    "slides/2026-12-06-g-r-gopinath/05.jpg",
+    "slides/2026-12-06-g-r-gopinath/06.jpg",
+    "slides/2026-12-06-g-r-gopinath/07.jpg",
+    "slides/2026-12-06-g-r-gopinath/08.jpg",
+    "slides/2026-12-06-g-r-gopinath/09.jpg",
+    "slides/2026-12-06-g-r-gopinath/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-06-anubhav-dubey",
+   "date": "2026-12-06",
+   "founder": "Anubhav Dubey",
+   "company": "Chai Sutta Bar",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "QUIT UPSC PREP WITH **₹3 LAKH** AND ONE CHAI STALL -> **600+ OUTLETS** AND **₹150 CRORE** A YEAR",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2016, Delhi**. A young man from **Rewa, Madhya Pradesh** is preparing for **UPSC**. His father wants him to become an IAS officer. But his heart isn't in it..."
+    },
+    {
+     "visual": "Photo: A cramped Delhi study room with stacked UPSC books and a single desk lamp",
+     "text": "He has already sat the **CA exam and failed**. Now he is sure he won't clear UPSC either. Stuck between his family's expectations and his own dream, he waits for a sign."
+    },
+    {
+     "visual": "White text slide",
+     "text": "It comes as a phone call. **Anubhav Dubey**'s childhood friend **Anand Nayak** reminds him of the business they dreamed of as schoolboys. Anubhav leaves Delhi for **Indore**."
+    },
+    {
+     "visual": "Photo: A small rented shop front opposite a hostel on an Indore street",
+     "text": "With about **₹3 lakh** in savings, they rent a small shop **opposite a hostel** in **Indore**. The idea: a tea stall where young people want to hang out. Will anyone come?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "There is **no money for marketing, interiors or branding**. They do the shop up themselves. They name it **Chai Sutta Bar**. Opening day arrives..."
+    },
+    {
+     "visual": "Photo: Friends crowding around a tiny chai counter at night, music playing",
+     "text": "Day one: they give tea away **free**. It doesn't draw people in. So they call their friends to fill the place and look busy. Slowly, real customers start walking in."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The **turning point** is the **kulhad**. Tea is served only in clay cups, and that becomes the brand. Today they get through about **4.5 lakh kulhads a day**. But can a tea stall really scale?"
+    },
+    {
+     "visual": "Photo: Rows of clay kulhads filled with steaming chai on a wooden counter",
+     "text": "The company is **bootstrapped**. Outlets spread across India, then abroad, including **Dubai**. Two exam rejects are now building one of India's best-known chai brands."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Chai Sutta Bar has **600+ stores** and annual revenue reported at over **₹150 crore**. He couldn't clear UPSC. He served India its chai instead."
+    }
+   ],
+   "caption": "He couldn't crack CA or UPSC. So he sold chai, and built a ₹150 crore brand.\n\nHe was preparing for UPSC in Delhi while his father dreamed of an IAS son.\nA call from his childhood friend Anand Nayak changed everything.\nThey opened a tiny tea shop in Indore with about ₹3 lakh in savings.\nNo money for branding, so they did the interiors themselves.\nThe kulhad became their identity.\n\nToday Chai Sutta Bar has 600+ stores and reported annual revenue of over ₹150 crore.\n\nOne exam doesn't decide your life.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #ChaiSuttaBar #AnubhavDubey #YoungFounder #IndoreStartup #IndianFounders",
+   "sources": [
+    {
+     "title": "Startup stories: How two young men tried to make drinking tea cool with an investment of Rs 3 lakh",
+     "url": "https://scroll.in/article/1082343/startup-stories-how-two-young-men-tried-to-make-drinking-tea-cool-with-an-investment-of-rs-3-lakh"
+    },
+    {
+     "title": "Failed CAT, CA & Started Selling Chai; Now This Startup Earns Crores Every Year",
+     "url": "https://www.thebetterindia.com/305806/indore-friends-fail-ca-cat-create-startup-chai-sutta-bar-to-earn-crores"
+    },
+    {
+     "title": "'Agar ye bhi nahi kar paya toh...': Chai Sutta Bar's Anubhav Dubey inspiring journey from failed UPSC attempts to being a co-founder",
+     "url": "https://businesstoday.in/latest/trends/story/agar-ye-bhi-nahi-kar-paya-toh-chai-sutta-bars-anubhav-dubey-inspiring-journey-from-failed-upsc-attempts-to-being-a-co-founder-468348-2025-03-18"
+    },
+    {
+     "title": "Anubhav Dubey - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anubhav_Dubey"
+    }
+   ],
+   "checks": [
+    "Birth year is unclear: 1993 (Scroll) vs 1996 (Wikipedia). The Better India said he was 29 in Dec 2022. So no age is used on the slides.",
+    "The CA failure is in The Better India (his own words) and in DNA and Zee headlines seen in search results. Scroll and Wikipedia confirm the UPSC prep in Delhi. Business Today confirms the fear of not clearing UPSC. The father's IAS wish comes from Scroll only.",
+    "₹3 lakh is confirmed by Scroll, The Better India and Wikipedia. The Better India says it was Anand's savings; Scroll says money 'they had saved up'.",
+    "First outlet: 'outside a girls' hostel' (Scroll, Wikipedia) vs 'opposite a student hostel' (The Better India), so the slide just says 'hostel'.",
+    "The free tea on day one and friends filling the shop come from The Better India and Scroll. The no-money-for-branding detail is in both; the handwritten wooden plank sign is only in Scroll and is left out. Going to Indore without telling his family is only in The Better India and is left out.",
+    "4.5 lakh kulhads a day is in Scroll and The Better India. The 1,500 potter families figure is only in The Better India and is left out.",
+    "Store count: 400+ in 190 cities (The Better India, Dec 2022), 600 stores (Scroll, May 2025), about 700 (Wikipedia, citing a 2023 TimesNow piece). The slide uses '600+'.",
+    "The ₹150 crore revenue is from The Better India (Dec 2022) and a TimesNow headline cited by Wikipedia (2023). It is a self-reported figure from 2022-23, not current or audited. Rahul Patidar joined as a partner later (Business Today) and isn't mentioned in the story."
+   ],
+   "photo": {
+    "src": "img/2026-12-06-anubhav-dubey.jpg",
+    "credit": "scroll.in",
+    "license": "",
+    "from": "https://scroll.in/article/1082343/startup-stories-how-two-young-men-tried-to-make-drinking-tea-cool-with-an-investment-of-rs-3-lakh",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-06-anubhav-dubey/01.jpg",
+    "slides/2026-12-06-anubhav-dubey/02.jpg",
+    "slides/2026-12-06-anubhav-dubey/03.jpg",
+    "slides/2026-12-06-anubhav-dubey/04.jpg",
+    "slides/2026-12-06-anubhav-dubey/05.jpg",
+    "slides/2026-12-06-anubhav-dubey/06.jpg",
+    "slides/2026-12-06-anubhav-dubey/07.jpg",
+    "slides/2026-12-06-anubhav-dubey/08.jpg",
+    "slides/2026-12-06-anubhav-dubey/09.jpg",
+    "slides/2026-12-06-anubhav-dubey/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-05-arokiaswamy-velumani",
    "date": "2026-12-05",
