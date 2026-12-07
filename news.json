@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-07T14:30",
+ "updated": "2026-12-07T19:45",
  "items": [
+  {
+   "id": "202612071945-comify",
+   "added": "2026-12-07T19:45",
+   "published": "2026-12-07",
+   "headline": "Lenskart invests in an AI startup started by its own former executive, and it was a customer first",
+   "company": "Comify",
+   "founder": "Anurag Srivastava",
+   "summary": "Peyush Bansal's Lenskart is the investor in the first funding round of Comify, an AI customer-engagement startup founded in 2025 by ex-Lenskart executive Anurag Srivastava. The amount was not disclosed. Comify says it reached 50 million customers and made over 1 billion decisions in its first year. Lenskart's head of tech and product, Ramneek Khurana, joins Comify's board.",
+   "post_idea": "Single image plus caption, or a Reel: 'He left Lenskart. Then Lenskart invested in him.' Angle: your old employer can become your first customer and investor. Use Khurana's line 'We were Comify's customers before we were its investors' as the quote card. Close with a tip on leaving a job without burning bridges.",
+   "cover": "HE QUIT LENSKART TO BUILD AN AI STARTUP. NOW LENSKART IS HIS INVESTOR. **50 MN** CUSTOMERS IN YEAR **1**",
+   "why": "The 'ex-employee backed by old boss' story is aspirational for young professionals thinking of starting up. Lenskart and Peyush Bansal are well-known names from Shark Tank India.",
+   "sources": [
+    {
+     "title": "Inc42: Lenskart Backs AI Customer Engagement Startup Comify",
+     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
+    },
+    {
+     "title": "Entrackr: Lenskart backs AI customer engagement startup Comify in maiden funding round",
+     "url": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060"
+    }
+   ],
+   "check": "Investment amount is undisclosed, so don't put a number on it. Entrackr names Suraj Prajapati as a co-founder; Inc42 names only Anurag Srivastava. '50 Mn customers' is the company's own claim and likely means end-customers reached through brand clients. Don't say Peyush Bansal invested personally: the investor is Lenskart.",
+   "photo": {
+    "src": "img/news-202612071945-comify.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612071945-razorpay",
+   "added": "2026-12-07T19:45",
+   "published": "2026-12-07",
+   "headline": "Razorpay's IPO filing shows ₹16 lakh crore in payments in FY26, making it India's largest payment gateway",
+   "company": "Razorpay",
+   "founder": "Harshil Mathur",
+   "summary": "Razorpay's updated IPO filing says its platform processed ₹16,167.46 billion (about $182.9 Bn) in payments in FY26, up from ₹14,631.74 billion in FY25, across 4.52 billion transactions. Citing a Redseer report, the filing calls Razorpay India's largest payment gateway/aggregator by online payment value in FY26. Entrackr reports FY26 revenue of ₹4,401 Cr, up 16.9%, and a loss that narrowed to ₹392 Cr from ₹1,225 Cr.",
+   "post_idea": "Carousel 'From IIT Roorkee hostel to ₹16 lakh crore': 2014 founding, the YC moment, the numbers (4.52 billion transactions, roughly 12 million a day on average), the loss shrinking from ₹1,225 Cr to ₹392 Cr, and the IPO ahead. Use a 'how big is ₹16 lakh crore?' comparison graphic.",
+   "cover": "EVERY TIME YOU PAY ONLINE, THERE'S A GOOD CHANCE IT'S RAZORPAY: **₹16 LAKH CR** PROCESSED IN ONE YEAR",
+   "why": "Gen Z uses Razorpay checkout every day without knowing it. The huge number plus the run-up to the IPO make it easy to share.",
+   "sources": [
+    {
+     "title": "Entrackr: Razorpay crosses $100 Bn in platform TPV within nine years of inception: DRHP",
+     "url": "https://entrackr.com/news/razorpay-crosses-100-bn-in-platform-tpv-within-nine-years-of-inception-drhp-12874002"
+    },
+    {
+     "title": "SEBI: Razorpay Software Limited, abridged prospectus for the updated DRHP-I dated December 2, 2026",
+     "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf"
+    }
+   ],
+   "check": "The SEBI document confirms the FY26 TPV (₹16,167.46 bn), revenue (₹44,007.33 mn, i.e. ₹4,401 Cr) and the 'largest PAPG by online TPV' line. Entrackr's '$100 Bn within nine years' and 'fastest Indian platform' claims are NOT in the abridged document I checked, so treat them as Entrackr-only. The ₹392 Cr loss figure is from Entrackr only. Several Razorpay IPO stories are already covered, so frame this around scale, not the IPO filing itself. Co-founder: Shashank Kumar.",
+   "photo": {
+    "src": "img/news-202612071945-razorpay.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/razorpay-crosses-100-bn-in-platform-tpv-within-nine-years-of-inception-drhp-12874002",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612071945-licious-delightful-gourmet",
+   "added": "2026-12-07T19:45",
+   "published": "2026-12-07",
+   "headline": "Licious crosses ₹1,100 Cr in revenue, but its loss grows 28% to ₹279 Cr",
+   "company": "Licious (Delightful Gourmet)",
+   "founder": "Abhay Hanjura",
+   "summary": "Meat and seafood D2C unicorn Licious grew operating revenue 46.1% to ₹1,164.3 Cr in FY26, from ₹797.2 Cr. Net loss rose 28% to ₹279.4 Cr from ₹218.3 Cr, as total expenses jumped 38.2% to ₹1,464.8 Cr. The company is targeting ₹1,800 Cr in revenue in FY27.",
+   "post_idea": "Breakdown carousel 'Where Licious' ₹1,465 Cr went': materials ₹750 Cr, employees ₹258 Cr, transport ₹116 Cr, ads ₹94 Cr. Angle: growth vs profit. Is the jump to offline stores and dark stores worth it? End with 'Growth or profit — which would you choose?'",
+   "cover": "LICIOUS NOW EARNS **₹1,164 CR**, BUT IT LOST **₹279 CR** DOING IT",
+   "why": "Posts that break down a well-known consumer brand's money do well. The growth-vs-loss tension starts debate in the comments.",
+   "sources": [
+    {
+     "title": "Inc42: Licious' FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr",
+     "url": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/"
+    },
+    {
+     "title": "BW Retailworld: Licious' FY26 Revenue Rises 47% To Rs 1,166 Cr",
+     "url": "https://bwretailworld.com/companies/licious-fy26-revenue-rises-47-to-rs-1166-cr"
+    }
+   ],
+   "check": "The audited net loss (₹279.4 Cr) and expense breakdown come from Inc42 only; I couldn't find a second outlet with the full results. The BW Retailworld link (seen in search results, not opened) is an earlier report of the company's own claim of ₹1,166 Cr revenue and the ₹1,800 Cr FY27 target. That roughly matches the audited ₹1,164.3 Cr, but the loss figure isn't confirmed elsewhere. Earlier reports cited an EBITDA burn of ₹187 Cr, which is a different metric from net loss. Co-founder: Vivek Gupta.",
+   "photo": {
+    "src": "img/news-202612071945-licious-delightful-gourmet.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612071430-prism-oyo-formerly-oravel-stays",
    "added": "2026-12-07T14:30",
