@@ -1,6 +1,119 @@
 {
- "updated": "2026-12-06T19:30",
+ "updated": "2026-12-07T09:30",
  "items": [
+  {
+   "id": "202612070930-trackk",
+   "added": "2026-12-07T09:30",
+   "published": "2026-12-07",
+   "headline": "Gen Z investing app Trackk raises $8M Series A led by Z47, with Samay Raina investing",
+   "company": "Trackk",
+   "founder": "Vedant Gupte",
+   "summary": "Trackk, an investing app founded in 2021 by Vedant Gupte, Siddharth Thakkar and Aryan Jain, raised $8M in a Series A led by Z47. Comedian Samay Raina and Scapia founder Anil Goteti joined as angels, and Lightspeed and Info Edge Ventures invested again. Nearly 90% of its users are Gen Z, 75–80% of new users are investing for the first time, and the round comes just months after a $3.7M seed in May.",
+   "post_idea": "Carousel. Slide 1: Samay Raina's face plus the cover line. Then: what Trackk is, its 20–24-year-old average user, and the CEO's quote 'We don't want the first experience of a user to be F&O and them blowing up the entire capital that they have'. Next, its plan to limit F&O until users hit certain milestones. Close with 'we will be directly competing with Groww, Angel One and Zerodha'. Angle: a startup that wants to stop Gen Z from losing money in F&O.",
+   "cover": "SAMAY RAINA BACKS A GEN Z INVESTING APP THAT JUST RAISED **$8M**",
+   "why": "A celebrity investor (Samay Raina) plus a product made for the audience itself. F&O losses are a hot topic among young Indians, and it's a David-vs-Goliath story against Groww and Zerodha.",
+   "sources": [
+    {
+     "title": "Invest Tech Trackk Raises $8 Mn To Fuel Expansion (Inc42)",
+     "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/"
+    },
+    {
+     "title": "Z47 leads $8 Mn Series A round in investment platform Trackk (Entrackr)",
+     "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
+    },
+    {
+     "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47 (YourStory)",
+     "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
+    }
+   ],
+   "check": "No total user count or revenue was disclosed, so don't claim one. Only the Inc42 article was read in full; the Entrackr and YourStory pieces were seen as headlines and search snippets. Total funding of about $11.7M comes from a search snippet citing Mint and wasn't verified; $3.7M seed + $8M Series A adds up to $11.7M.",
+   "photo": {
+    "src": "img/news-202612070930-trackk.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612070930-atomberg-technologies",
+   "added": "2026-12-07T09:30",
+   "published": "2026-12-07",
+   "headline": "Atomberg's IPO opens December 11; fresh issue cut to ₹425 Cr, and the founders aren't selling",
+   "company": "Atomberg Technologies",
+   "founder": "Manoj Kumar Meena & Sibabrata Das",
+   "summary": "Fan and appliance maker Atomberg has filed its red herring prospectus (RHP, the final IPO document). Its IPO runs December 11–15, with anchor bidding on December 10. The fresh issue is down to ₹425 Cr from ₹450 Cr in the draft papers, and the offer for sale is down to 7.12 Cr shares from 7.65 Cr. A91 is the biggest seller with 3.48 Cr shares. Co-founders Manoj Kumar Meena and Sibabrata Das are not selling any shares.",
+   "post_idea": "Founder story carousel: two IIT Bombay grads who took on India's ceiling-fan giants with an energy-saving BLDC fan, now going public. Slides: the problem with old fans, the product, the IPO numbers, and 'founders keep every share' as the closing hook. Post on December 10–11 to ride IPO week. Say 'IPO week' if PRISM's dates aren't confirmed.",
+   "cover": "THE FAN STARTUP THAT TOOK ON INDIA'S GIANTS IS GOING PUBLIC WITH A **₹425 CR** FRESH ISSUE",
+   "why": "Atomberg fans are in many young people's homes, and it's a classic engineer-founder underdog story. A busy IPO week alongside InCred and Fibe will keep IPOs trending.",
+   "sources": [
+    {
+     "title": "Atomberg's IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr (Inc42)",
+     "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/"
+    },
+    {
+     "title": "Atomberg files DRHP for Rs 450 Cr fresh issue; A91, Temasek, Jungle Ventures, and others to take partial exit (Entrackr)",
+     "url": "https://entrackr.com/news/atomberg-files-drhp-for-rs-450-cr-fresh-issue-a91-temasek-jungle-ventures-and-others-to-take-partial-exit-12400767"
+    },
+    {
+     "title": "IPO-bound Atomberg looks beyond appliances with ₹100 crore R&D push (Business Standard)",
+     "url": "https://www.business-standard.com/companies/start-ups/atomberg-ipo-rd-investment-consumer-appliances-drhp-126111300864_1.html"
+    }
+   ],
+   "check": "Only Inc42 reports the December 11 date and the ₹425 Cr cut, and its story was still being updated. Entrackr and Business Standard only back up the earlier draft-filing figures (₹450 Cr, 7.65 Cr shares). The price band and valuation weren't out yet, so add them once announced. FY26 revenue of ₹1,293.8 Cr (up 34.8%) and a net loss of ₹148.9 Cr came from search snippets, not opened pages, so check them in the RHP before using. The IIT Bombay detail in the post idea is general background, not from these sources, so verify it too.",
+   "photo": {
+    "src": "img/news-202612070930-atomberg-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612070930-breethr",
+   "added": "2026-12-07T09:30",
+   "published": "2026-12-07",
+   "headline": "Bootstrapped Indian startup Breethr gets $1.6M in preorders for a $1,299 all-in-one AC",
+   "company": "Breethr",
+   "founder": "Abhinav Gupta",
+   "summary": "Breethr, a bootstrapped Indian startup, has taken $1.6M in preorders for its P1. The P1 is one connected system that cools, heats, controls humidity, filters, and brings in fresh outdoor air. It sells for $1,299 in the US, is made in-house in India, and ships in phases from December 2026 to March 2027, starting with 1,200 units. The company is aiming for 20,000 units by summer 2027.",
+   "post_idea": "Made-in-India hardware story, as a reel or carousel: 'No VC money, $1.6M in preorders.' Show what the P1 does, the US price, the founder's 14 years in air quality, and his 'iPhone moment for air-conditioning' line. Angle: an Indian hardware startup selling to US buyers first and taking on Dyson.",
+   "cover": "NO VC MONEY. **$1.6M** IN PREORDERS. AN INDIAN STARTUP WANTS TO TAKE ON DYSON",
+   "why": "Bootstrapped plus made in India plus going global is the founder fantasy this audience loves. The 'iPhone moment' quote is easy to share, and pollution and heat make air products relevant to Indians.",
+   "sources": [
+    {
+     "title": "Bootstrapped Breethr targets 20,000 all-in-one AC sales by summer 2027 after $1.6 Mn in preorders (Entrackr)",
+     "url": "https://entrackr.com/interview/bootstrapped-breethr-targets-20000-all-in-one-ac-sales-by-summer-2027-after-16-mn-in-preorders-12872478"
+    }
+   ],
+   "check": "SINGLE SOURCE: this fails the 2+ source rule. It's an Entrackr interview, and no second outlet could be found. All figures are company-reported and unaudited: $1.6M in preorders, the 20,000-unit target, and the $1,299 price. Hold it until there's a second source, or credit it clearly as 'per an Entrackr interview'.",
+   "photo": {
+    "src": "img/news-202612070930-breethr.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/interview/bootstrapped-breethr-targets-20000-all-in-one-ac-sales-by-summer-2027-after-16-mn-in-preorders-12872478",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612070930-indian-startup-ecosystem-livspace-flipkart-freshwo",
+   "added": "2026-12-07T09:30",
+   "published": "2026-12-07",
+   "headline": "Indian startups and tech firms cut over 4,300 jobs in 2026, led by Livspace's 1,000",
+   "company": "Indian startup ecosystem (Livspace, Flipkart, Freshworks, Swiggy Instamart, Innovaccer, Zomato, Zupee, Krutrim and others)",
+   "founder": "",
+   "summary": "Inc42's year-end tally says Indian startups and tech firms cut over 4,300 jobs in 2026, with many companies pointing to AI. Livspace made the biggest cut at about 1,000 people (around 12%) as part of a push to become 'AI-native'. Freshworks (about 500), Flipkart (about 400–500), Even Healthcare (about 350), Swiggy Instamart (about 340) and Innovaccer (340) followed.",
+   "post_idea": "Year-end data carousel, '2026: The Year AI Took the Pink Slip Pen': one company per slide with its headcount cut and percentage, then Livspace's quote 'We are choosing to lean into the future of work rather than clinging to legacy operational models'. End with a slide on skills that stay AI-proof. Avoid repeating Spinny, which you've already covered.",
+   "cover": "**4,300+** STARTUP JOBS GONE IN 2026. AI WAS THE REASON GIVEN MOST OFTEN",
+   "why": "Job security and AI are the biggest worries for young Indian graduates. Year-end lists get saved and shared, and it pairs well with your earlier year-end shutdowns and exits posts.",
+   "sources": [
+    {
+     "title": "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026 (Inc42)",
+     "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
+    }
+   ],
+   "check": "SINGLE SOURCE: this fails the 2+ source rule. It's an Inc42 compilation, and only part of the article could be read. Many per-company numbers are approximate ('about'). Find the original report for each company you name before posting. It also overlaps with stories you've already covered: Spinny's 50 layoffs and the 2026 shutdowns list."
+  },
   {
    "id": "202612061930-social-worth-technologies-fibe-formerly-earlysalar",
    "added": "2026-12-06T19:30",
