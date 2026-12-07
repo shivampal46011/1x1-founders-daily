@@ -1,6 +1,407 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "stories": [
+  {
+   "id": "2026-12-07-ramesh-babu",
+   "date": "2026-12-07",
+   "founder": "Ramesh Babu",
+   "company": "Ramesh Tours & Travels",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "A MAID'S SON LIVING ON **₹5 A DAY** -> A BARBER WHO OWNS **400+ CARS**, INCLUDING A **ROLLS-ROYCE**",
+   "slides": [
+    {
+     "visual": "Photo: Old street-level view of Brigade Road, Bengaluru, with small shopfronts",
+     "text": "**1979, Bengaluru.** A barber named Gopal dies. He leaves behind a small salon on **Brigade Road** and a son who is about **7** years old..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "An uncle takes over the salon and pays the family **₹5 a day**. The boy's mother works as a domestic help. On most days the family eats one meal, made from whatever she brings home from work."
+    },
+    {
+     "visual": "Photo: A boy cycling through a quiet Bengaluru lane at dawn with a bundle of newspapers",
+     "text": "His name is **Ramesh Babu**. While still in school he delivers newspapers and milk on a bicycle. He finishes his SSLC, then studies PUC at night college while working as an office boy. But the salon is still his father's..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "So he goes to his uncle and asks for the salon back, and he gets it. He watches the barber he hires. Then one day a customer asks him to do the cut himself. Can he?"
+    },
+    {
+     "visual": "Photo: An old white Maruti Omni van parked outside a small salon",
+     "text": "**1993.** He wants a car, so he buys a Maruti van on a loan. Then the EMIs start to scare him. He can't keep paying, but he can't let the van go either..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "So he **rents it out**. Customers from his salon start hiring it. Back then almost nobody is investing in cars like this. One van turns into a few cars, and the few cars into a fleet."
+    },
+    {
+     "visual": "Photo: A black Mercedes sedan parked on a Bengaluru street",
+     "text": "**2001.** Someone asks him to send a Mercedes. He borrows one and it breaks down halfway through the trip. The embarrassment stays with him. In **2004** he buys his own Mercedes. Then he aims higher..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2011.** He buys a **Rolls-Royce Ghost**. The road tax runs into **₹3.78 crore** and it nearly bankrupts him. He gives up his wife's jewellery to pay. People tell him to sell the car. Does he?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "He doesn't sell the car, and the business recovers. By **2017** he has **400+ cars**, and he still cuts hair at his salon for **₹150**. Of the haircuts he says: \"It keeps me humble.\""
+    }
+   ],
+   "caption": "He grew up on ₹5 a day. Today he drives a Rolls-Royce to his own salon.\n\nHis father died when he was about 7 and left behind a small salon.\nHis mother worked as a domestic help, and some days they ate only once.\nHe took the salon back from his uncle and learned to cut hair.\nIn 1993 he bought a Maruti van on a loan he couldn't repay, so he rented it out.\nIn 2011 he bought a Rolls-Royce and almost went broke paying ₹3.78 crore in road tax.\nBy 2017 he had a fleet of 400+ cars, BMWs, Jaguars and Mercedes among them.\nHe still gives haircuts, because it keeps him humble.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #RameshBabu #RagsToRiches #Bengaluru #IndianEntrepreneur #SelfMade",
+   "sources": [
+    {
+     "title": "Meet Ramesh Babu, the Billionaire Barber Who Owns 400+ Cars, Including BMWs, Jaguars & a Rolls Royce (The Better India, 7 Mar 2017)",
+     "url": "https://thebetterindia.com/90491/ramesh-babu-billionaire-barber"
+    },
+    {
+     "title": "From barber to billionaire! (Deccan Chronicle, 13 Feb 2016)",
+     "url": "https://www.deccanchronicle.com/nation/current-affairs/130216/from-barber-to-billionaire.html"
+    },
+    {
+     "title": "This Barber Used to Have a Maruti Omni, Now He Owns a Rolls Royce (The Quint, 27 Apr 2016)",
+     "url": "https://www.thequint.com/tech-and-auto/car-and-bike/this-barber-used-to-have-a-maruti-omni-now-he-owns-a-rolls-royce"
+    }
+   ],
+   "checks": [
+    "Year of the first car: The Better India and The Quint say 1993, Deccan Chronicle says 1994. I used 1993.",
+    "Model of the first car: 'Maruti van' (TBI), 'Maruti Omni' (Quint), 'Maruti car / Maruthi van' (DC).",
+    "Who first helped him rent the car out differs by source: an Intel contract through his mother's employers (TBI), his aunt (Quint), or Ms Nandini (DC). I left out names and only said salon customers rented it (TBI).",
+    "Jewellery: TBI says he mortgaged his wife's jewellery, DC says he sold it. The slide says 'gives up' to cover both.",
+    "The ₹3.78 crore road tax figure is only in Deccan Chronicle. The 2011 Rolls-Royce purchase year is only in The Better India.",
+    "Fleet size changes over time: 378 cars in 2016 (Quint, DC), 400+ in 2017 (TBI). Later media reports of 500–600 cars could not be verified (Onmanorama returned a 403). I did not use any figure after 2017.",
+    "The ₹150 haircut price is from 2017 (TBI). DC (2016) says he cuts hair three days a week. I could not confirm his status in 2026.",
+    "The 'billionaire' label is media shorthand. No verified net worth exists, so I did not use one.",
+    "The father's death in 1979 (TBI) and 'when he was seven' (DC) agree, since DC gives his age as 45 in Feb 2016.",
+    "I could not confirm that a Wikipedia page exists, so wiki is left empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-07-ramesh-babu.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://thebetterindia.com/90491/ramesh-babu-billionaire-barber",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-07-ramesh-babu/01.jpg",
+    "slides/2026-12-07-ramesh-babu/02.jpg",
+    "slides/2026-12-07-ramesh-babu/03.jpg",
+    "slides/2026-12-07-ramesh-babu/04.jpg",
+    "slides/2026-12-07-ramesh-babu/05.jpg",
+    "slides/2026-12-07-ramesh-babu/06.jpg",
+    "slides/2026-12-07-ramesh-babu/07.jpg",
+    "slides/2026-12-07-ramesh-babu/08.jpg",
+    "slides/2026-12-07-ramesh-babu/09.jpg",
+    "slides/2026-12-07-ramesh-babu/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-07-richa-kar",
+   "date": "2026-12-07",
+   "founder": "Richa Kar",
+   "company": "Zivame",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "A TABOO HER OWN FAMILY WAS UNEASY ABOUT + **₹30 LAKH** -> INDIA'S ONLINE LINGERIE BRAND IN **20,000+ PIN CODES**",
+   "slides": [
+    {
+     "visual": "Photo: A young Indian woman at an office desk late at night, looking at sales charts on a laptop",
+     "text": "**March 2011.** A BITS Pilani engineer works as an SAP consultant. While tracking a US client's sales she sees that almost a **quarter** of Victoria's Secret's sales happen online. In India, nobody is doing this..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In India, buying lingerie means embarrassment at a shop counter, often with people watching. She already has a partner for a grocery start-up. She drops that plan. Is she really going to sell lingerie online?"
+    },
+    {
+     "visual": "Photo: A middle-class family home in Jamshedpur",
+     "text": "Her name is **Richa Kar**, and she comes from a middle-class family in **Jamshedpur**. By **April 2011** she is serving her notice at SAP. The harder conversation is the one at home..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her father and relatives are against it. Her mother isn't comfortable telling friends and relatives what her daughter will be selling. Richa sets herself one rule: she won't ask her parents for money."
+    },
+    {
+     "visual": "Photo: Young friends coding together on laptops in a cramped room",
+     "text": "She raises **₹30 lakh** from friends and family. Her boyfriend, now her husband, Kedar Gavane, is her first investor. Friends build the website for free. On **25 August 2011**, **Zivame** goes live. The name means 'radiant me'."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Even payment gateway companies hold up their approvals because her brief says 'lingerie'. When the receptionist quits, Richa answers the phones herself, under the receptionist's name, 'Sindhu'. Then the money starts to run out..."
+    },
+    {
+     "visual": "Photo: A woman packing boxes in a small warehouse",
+     "text": "**Two months** after launch, the credit cards are maxed out. \"Our only option was to find investments,\" she says. IDG Ventures and Kalaari Capital invest. When the systems crash in 2012, she packs boxes in the warehouse herself."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Zivame launches its own brands and opens fitting lounges. **Ratan Tata** invests. By **2016** it delivers to **20,000+ pin codes**. The brand her family worried about is now in homes across India. But can a founder stay in charge forever?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **2017** she steps down as CEO and stays on the board. In **2020**, **Reliance Brands** buys into Zivame. It started as something her own family was uneasy talking about. Today it's a brand women across India buy without a second thought."
+    }
+   ],
+   "caption": "Her own family was uneasy about what she wanted to sell. She built it anyway.\n\nIn 2011 she noticed that almost a quarter of Victoria's Secret's sales were online.\nShe quit SAP and dropped a grocery start-up idea to sell lingerie online in India.\nHer father and relatives opposed it, so she promised never to ask them for money.\nShe launched Zivame with ₹30 lakh from friends and family.\nPayment gateways stalled her. Two months in, her credit cards were maxed out.\nBy 2016 Zivame delivered to 20,000+ pin codes, with Ratan Tata among its investors.\nShe made a once-whispered topic something women could shop for openly.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #RichaKar #Zivame #WomenFounders #IndianStartups #WomenInBusiness",
+   "sources": [
+    {
+     "title": "Bold and Beautiful (Outlook Business, 3 Nov 2016)",
+     "url": "https://www.outlookbusiness.com/specials/outstanding-women/bold-and-beautiful-3133"
+    },
+    {
+     "title": "How Zivame Has Been Pushing the Boundaries in This Niche Category (Entrepreneur India, 7 Mar 2017)",
+     "url": "https://india.entrepreneur.com/en-in/entrepreneurs/how-zivame-has-been-pushing-the-boundaries-in-this-niche/290145"
+    },
+    {
+     "title": "This Jamshedpur woman went against family, started lingerie brand that caught Mukesh Ambani, Ratan Tata's eye (DNA India, Jul 2023)",
+     "url": "https://www.dnaindia.com/business/report-this-jamshedpur-woman-went-against-family-lingerie-brand-zivame-that-caught-mukesh-ambani-ratan-tata-richa-kar-3052010"
+    },
+    {
+     "title": "Zivame CEO Richa Kar resigns; to continue as board member (People Matters)",
+     "url": "https://www.peoplematters.in/news/business/zivame-ceo-richa-kar-resigns-to-continue-as-board-member-15214"
+    },
+    {
+     "title": "Reliance Brands buys stake in lingerie retailer Zivame (The Week, 28 Jul 2020)",
+     "url": "https://www.theweek.in/news/biz-tech/2020/07/28/reliance-brands-buys-stake-in-lingerie-retailer-zivame.amp.html"
+    }
+   ],
+   "checks": [
+    "Starting capital: Outlook Business (2016) says ₹30 lakh from friends and family. Several later DNA and other reports say ₹35 lakh. I used ₹30 lakh, the older, detailed source.",
+    "The family's reaction is paraphrased, not quoted. Outlook says her mother was uncomfortable telling people what Zivame sold. DNA says her father and relatives were strongly opposed. Some outlets say her mother later backed her, but I could not confirm that well enough to use it.",
+    "Popular posts say landlords refused her office space. Outlook says the opposite (she described the business as 'apparel' and got the office). I did not use that claim. The payment-gateway delays are from Outlook.",
+    "The quote 'our only option was to find investments' is verbatim from Outlook Business.",
+    "The '20,000+ pin codes' figure is from 2016 (Outlook).",
+    "Ratan Tata's investment is in Outlook and Entrepreneur India. Its amount and date are unclear, so I left them out.",
+    "Reliance: in July 2020 Reliance Brands bought Unilazer's ~15% stake (The Week, Business Today). Reports in Nov 2020 describe more stake buying. Whether Reliance now owns all of Zivame is unconfirmed, so the slide only says 'buys into'.",
+    "Valuation and net-worth figures in DNA and other outlets (₹749 cr, ₹750 cr, ₹1,300 cr, ₹1,600 cr) conflict, so I did not use them.",
+    "The 'embarrassment at the counter' framing comes from DNA and other profiles describing why she started. It is a general description, not a scene from her life.",
+    "I could not confirm what she is doing in 2026."
+   ],
+   "photo": {
+    "src": "img/2026-12-07-richa-kar.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/specials/outstanding-women/bold-and-beautiful-3133",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-07-richa-kar/01.jpg",
+    "slides/2026-12-07-richa-kar/02.jpg",
+    "slides/2026-12-07-richa-kar/03.jpg",
+    "slides/2026-12-07-richa-kar/04.jpg",
+    "slides/2026-12-07-richa-kar/05.jpg",
+    "slides/2026-12-07-richa-kar/06.jpg",
+    "slides/2026-12-07-richa-kar/07.jpg",
+    "slides/2026-12-07-richa-kar/08.jpg",
+    "slides/2026-12-07-richa-kar/09.jpg",
+    "slides/2026-12-07-richa-kar/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-07-girish-mathrubootham",
+   "date": "2026-12-07",
+   "founder": "Girish Mathrubootham",
+   "company": "Freshworks",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "A **BROKEN TV** + **₹35 LAKH** OF SAVINGS -> A NASDAQ-LISTED COMPANY THAT MADE **500+ EMPLOYEES CROREPATIS**",
+   "slides": [
+    {
+     "visual": "Photo: A cracked flat-screen TV lying in packing material in a Chennai apartment",
+     "text": "**Chennai.** A man moving home opens the box his TV came in. It has been damaged in transit. He calls the insurance company, expecting help..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The insurer refuses to pay. Chasing them shows him how bad customer service can be. He knows this problem well, because he has been building helpdesk software since **2004**. What if someone did it properly?"
+    },
+    {
+     "visual": "Photo: Portrait of a smiling Indian tech founder in a casual shirt",
+     "text": "His name is **Girish Mathrubootham**. He joined AdventNet, later Zoho, in **2001** as a presales engineer. Nine years later he is VP of Product Management at ManageEngine. It's a comfortable, well-paid job..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then he reads a Hacker News thread about Zendesk, a US helpdesk company, raising prices by **60% to 300%**. One comment in it feels, in his words, \"like a slap on my face.\" Can a company from India do better?"
+    },
+    {
+     "visual": "Photo: Two men walking out of a corporate office building in Chennai",
+     "text": "He is **36**, married with two sons, and has a home loan and school fees to pay. He hasn't told anyone about his plan, \"not even my wife.\" In **October 2010**, he and his colleague Shan Krishnasamy both resign."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He puts in **₹35 lakh** of his own savings. There's no outside funding and he takes no salary. The logo and website cost about **$450**. The office rent is about **$160 a month**. Will anyone actually pay?"
+    },
+    {
+     "visual": "Photo: A small team celebrating around laptops in a modest office",
+     "text": "**Freshdesk** signs up **200 customers in its first 200 days**. It grows into **Freshworks**, and by **2018** it's a unicorn, a company valued at $1 billion or more. Then comes the biggest test..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**September 2021.** Freshworks lists on **Nasdaq**, the first Indian SaaS company to do so. More than **500** of its employees in India become crorepatis, and about **70** of them are under 30."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "He hands over as CEO in **May 2024** and leaves the Freshworks board in **December 2025** to focus on **Together Fund**, which backs new founders. One rude comment on the internet ended up making 500 people crorepatis."
+    }
+   ],
+   "caption": "A broken TV and one rude internet comment changed his life.\n\nHis TV arrived damaged, and the insurer refused to pay.\nA Hacker News comment about helpdesk software felt like \"a slap on my face.\"\nAt 36, with a home loan and two kids, he quit Zoho in October 2010.\nHe put in ₹35 lakh of his own savings and took no salary.\nFreshdesk signed up 200 customers in 200 days and became Freshworks.\nIn September 2021 it listed on Nasdaq, and 500+ employees in India became crorepatis.\nHe bet his own savings, and hundreds of his employees became crorepatis.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #GirishMathrubootham #Freshworks #SaaS #Chennai #IndianStartups",
+   "sources": [
+    {
+     "title": "The Freshdesk story: How it started (Freshworks blog, first-person account by Girish Mathrubootham)",
+     "url": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog"
+    },
+    {
+     "title": "Girish Mathrubootham – EY Entrepreneur of the Year 2021 winner (EY India)",
+     "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2021/girish-mathrubootham"
+    },
+    {
+     "title": "From Being Spurned For A Loan To Creating A Unicorn: The Girish Mathrubootham Story (Inc42, 29 Jan 2020)",
+     "url": "https://inc42.com/buzz/the-girish-mathrubootham-story-from-being-spurned-by-relatives-to-creating-a-unicorn/"
+    },
+    {
+     "title": "Over 500 Freshworks employees in India turn crorepatis; 'great sense of fulfilment,' says CEO Girish Mathrubootham (YourStory, Sep 2021)",
+     "url": "https://yourstory.com/2021/09/freshworks-ipo-nasdaq-employee-wealth-creation-girish-mathrubootham"
+    },
+    {
+     "title": "Freshworks Appoints Dennis Woodside as CEO, Girish Mathrubootham to be Executive Chairman (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/news-and-trends/freshworks-appoints-dennis-woodside-as-ceo-girish/473570"
+    },
+    {
+     "title": "Girish Mathrubootham to Exit Freshworks, Shift Focus to Together Fund (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/news-and-trends/girish-mathrubootham-to-exit-freshworks-shift-focus-to/496747"
+    }
+   ],
+   "checks": [
+    "The broken TV and the insurer refusing to pay are confirmed by EY. A Business Standard headline ('How a damaged TV set and shoddy insurance service sparked a $1.5 bn startup') matches, but the page returned a 403 so I could not read the details. The year, the brand and how long the claim took are left out. Several blogs give details that could not be verified.",
+    "The quotes 'like a slap on my face' and 'not even my wife', his age (36), the two sons, the mortgage and school fees, the October 2010 resignations, the ~$450 logo and site, the ~$160/month office, and taking no salary all come from his own first-person Freshworks blog post, written around late 2010.",
+    "The ₹35 lakh savings and '200 customers in 200 days' are from EY only.",
+    "The 2018 unicorn status and Nasdaq listing in 2021 are from EY. The 500+ crorepatis and ~70 under 30 are from YourStory, Sept 2021, and match Inc42, Deccan Herald and The Better India headlines.",
+    "CEO handover: Dennis Woodside became CEO effective May 2024 (Entrepreneur India, Inc42). He left as executive chairman and board member on 1 Dec 2025 (Entrepreneur India, Outlook Business, People Matters), according to reports from Sept 2025.",
+    "The EY page's own revenue figures look wrong ('INR30 crores' ARR), so I did not use them.",
+    "The Inc42 headline says 'spurned for a loan', but the article says his father borrowed from relatives for his education. I did not use that claim.",
+    "Some profiles say his hometown is Trichy. Inc42 describes Chennai as his base and hometown. The slides only use Chennai."
+   ],
+   "photo": {
+    "src": "img/2026-12-07-girish-mathrubootham.jpg",
+    "credit": "freshworks.com",
+    "license": "",
+    "from": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-07-girish-mathrubootham/01.jpg",
+    "slides/2026-12-07-girish-mathrubootham/02.jpg",
+    "slides/2026-12-07-girish-mathrubootham/03.jpg",
+    "slides/2026-12-07-girish-mathrubootham/04.jpg",
+    "slides/2026-12-07-girish-mathrubootham/05.jpg",
+    "slides/2026-12-07-girish-mathrubootham/06.jpg",
+    "slides/2026-12-07-girish-mathrubootham/07.jpg",
+    "slides/2026-12-07-girish-mathrubootham/08.jpg",
+    "slides/2026-12-07-girish-mathrubootham/09.jpg",
+    "slides/2026-12-07-girish-mathrubootham/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-07-ashish-hemrajani",
+   "date": "2026-12-07",
+   "founder": "Ashish Hemrajani",
+   "company": "BookMyShow (Bigtree Entertainment)",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "**150 STAFF CUT TO 6** IN A **138 SQ FT** FLAT -> BOOKMYSHOW SELLING **10 MILLION+ TICKETS A MONTH**",
+   "slides": [
+    {
+     "visual": "Photo: A lone backpacker sitting under a huge tree in a green South African valley with a small radio",
+     "text": "**1999, Storms River, South Africa.** A young adman from JWT is backpacking on a break from work. He sits under a big tree with a radio. Then a jingle comes on..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The radio jingle is selling tickets for a **rugby match**. Back home in India, buying a ticket means standing in a queue. What if people could book tickets without going to the box office?"
+    },
+    {
+     "visual": "Photo: Three young Indian men in late-90s office wear around a desktop computer",
+     "text": "His name is **Ashish Hemrajani**. With college friends **Parikshit Dar** and **Rajesh Balpande**, and **₹25,000** in seed money, he starts **Bigtree Entertainment**. It's named after the tree he sat under."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They sign up **200 cinemas** and launch **IndyaTickets.com** in **2000**. Investors come in. The team grows to **150** people, with call centres and staff delivering tickets to people's homes. Then the dotcom bubble bursts..."
+    },
+    {
+     "visual": "Photo: An empty office floor with unplugged computers and stacked chairs",
+     "text": "**2001–2002.** The internet bubble bursts. Investors pull out. Hemrajani has to cut his team from **150 people to just 6**. Most companies like his are shutting down for good."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They move from a **2,500 sq ft** office to a **138 sq ft** apartment in **Bandra**. Headhunters keep calling with job offers. \"I clung on to our company steadfastly,\" he says. Is it stubbornness, or belief?"
+    },
+    {
+     "visual": "Photo: A busy multiplex box office in Mumbai in the 2000s",
+     "text": "To stay alive, they sell ticketing software and run call centres for multiplexes like **PVR**. For years the work is unglamorous, but the company survives. Then **2007** arrives..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Network18 invests about **₹35 crore**. In **August 2007** the company relaunches as **BookMyShow**, selling tickets online for movies, sports and events. In **2008** a recession hits and staff take pay cuts. They survive again."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Before the pandemic, BookMyShow sells **10–15 million** movie tickets a month. In **2024**, **13 million** people try to book on it for Coldplay's Mumbai shows. He still leads it as CEO. Six people in a tiny Bandra flat refused to give up."
+    }
+   ],
+   "caption": "He went from 150 employees to 6. Then he built BookMyShow.\n\nIn 1999 a rugby ticket jingle on a radio in South Africa gave him the idea.\nHe started Bigtree Entertainment with ₹25,000 and two college friends.\nThe dotcom crash forced him to cut his team from 150 to 6.\nThey moved into a 138 sq ft apartment in Bandra while headhunters kept calling.\nThey survived by selling software to multiplexes, then relaunched as BookMyShow in 2007.\nBefore the pandemic it sold 10–15 million movie tickets a month.\nThe ones who outlast the crash are the ones who win.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #AshishHemrajani #BookMyShow #Comeback #Mumbai #IndianStartups",
+   "sources": [
+    {
+     "title": "How BookMyShow survived the dotcom boom, bust, and the winter (YourStory, Oct 2016)",
+     "url": "https://yourstory.com/2016/09/techsparks-bookmyshow-surviving-the-winter"
+    },
+    {
+     "title": "The perfect script (Outlook Business, 19 Sep 2014)",
+     "url": "https://www.outlookbusiness.com/enterprise-3/big-idea-14/the-perfect-script-66"
+    },
+    {
+     "title": "Can BookMyShow Rise From The Ashes Again? (Inc42, 21 Jun 2021)",
+     "url": "https://inc42.com/features/can-bookmyshow-rise-from-the-ashes"
+    },
+    {
+     "title": "'We were underprepared for...': BookMyShow CEO on Coldplay ticketing row (Business Today, 29 Jan 2025)",
+     "url": "https://www.businesstoday.in/amp/india/story/we-were-underprepared-for-the-bots-bookmyshow-ceo-on-coldplay-ticketing-row-462362-2025-01-29"
+    },
+    {
+     "title": "BookMyShow Buckles Under Coldplay Onsale In India As 13 Million Try To Secure Tickets (Pollstar, 26 Sep 2024)",
+     "url": "https://news.pollstar.com/2024/09/26/bookmyshow-buckles-under-coldplay-onsale-in-india-as-13-million-try-to-secure-tickets/"
+    }
+   ],
+   "checks": [
+    "The South Africa trip, rugby jingle, tree name, ₹25,000 seed money, JWT job and 200 cinemas / IndyaTickets.com launch in 2000 are only confirmed in Outlook Business (2014). Some popular retellings say 1997. Outlook says 1999.",
+    "The cut from 150 to 6 is confirmed by YourStory (his own words at TechSparks 2016), Inc42 (2021) and Outlook Business. The 2,500 sq ft to 138 sq ft Bandra move is his own account (YourStory).",
+    "The quote 'I clung on to our company steadfastly' is verbatim from Outlook Business. A Hindustan Times piece (via PressReader) also says the founders got job offers but stayed.",
+    "2007 is told differently. Outlook describes Network18 investing ~₹35 crore and the rebrand to BookMyShow. YourStory has Hemrajani describing a near slump sale in 2007 and buying the company back from NewsCorp. I left out the buyback because the two accounts don't line up.",
+    "The August 2007 relaunch and 2008 pay cuts are confirmed by Inc42, and Outlook also mentions the 2008 salary cuts.",
+    "'10–15 million movie tickets a month' is the pre-pandemic figure (Inc42, 2021). YourStory (2016) gives an average of 7.8 million a month in FY16 and Hemrajani's own claim of 12–15 million.",
+    "The 13 million figure is what BookMyShow said about the Coldplay Mumbai sale in Sept 2024 (Pollstar). The sale also brought an EOW probe and complaints about bots. Hemrajani admitted the platform was 'underprepared' for bots (Business Today, Jan 2025). The outcome of the probe could not be confirmed.",
+    "He was still CEO as of Jan 2025 (Business Today, The News Minute). I could not confirm his role in Dec 2026.",
+    "Parikshit Dar and Rajesh Balpande are named as co-founders in Outlook. Inc42 quotes Dar as cofounder."
+   ],
+   "photo": {
+    "src": "img/2026-12-07-ashish-hemrajani.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/enterprise-3/big-idea-14/the-perfect-script-66",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-07-ashish-hemrajani/01.jpg",
+    "slides/2026-12-07-ashish-hemrajani/02.jpg",
+    "slides/2026-12-07-ashish-hemrajani/03.jpg",
+    "slides/2026-12-07-ashish-hemrajani/04.jpg",
+    "slides/2026-12-07-ashish-hemrajani/05.jpg",
+    "slides/2026-12-07-ashish-hemrajani/06.jpg",
+    "slides/2026-12-07-ashish-hemrajani/07.jpg",
+    "slides/2026-12-07-ashish-hemrajani/08.jpg",
+    "slides/2026-12-07-ashish-hemrajani/09.jpg",
+    "slides/2026-12-07-ashish-hemrajani/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-06-krishna-yadav",
    "date": "2026-12-06",
