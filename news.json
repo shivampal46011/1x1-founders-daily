@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-07T19:45",
+ "updated": "2026-12-08T09:37",
  "items": [
+  {
+   "id": "202612080937-arkle-energy",
+   "added": "2026-12-08T09:37",
+   "published": "2026-12-08",
+   "headline": "Hyderabad startup ARKLE Energy raises ₹20 Cr to build batteries meant to last 25 years",
+   "company": "ARKLE Energy",
+   "founder": "Jeevith Reddy",
+   "summary": "ARKLE Energy, a Hyderabad battery-storage startup founded in 2023, raised a ₹20 Cr seed round with Gruhas and existing investor pi Ventures, plus T-Hub and Sarmad Salim Dange. That brings its total institutional funding to ₹24 Cr. The money will expand its plant from 10 MWh to 100 MWh a year. The company says its batteries last about 25 years and give 6–12 hours of discharge, and it makes about 88% of the system in-house.",
+   "post_idea": "A Reel or carousel on 'India's answer to lithium-ion': why batteries that last 25 years matter for solar and data centres. Use the CEO's line that 'this round builds our 100 MWh plant, and it is the point where we start thinking in gigawatt-hours', a 25-person team, five systems already running, and a 10X capacity jump.",
+   "cover": "THIS HYDERABAD STARTUP IS BUILDING BATTERIES THAT LAST **25 YEARS**, AND JUST RAISED **₹20 CR**",
+   "why": "Made-in-India deeptech with a clear 'beat lithium' hook. A small team aiming big does well with young builders and engineering students.",
+   "sources": [
+    {
+     "title": "Inc42: ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+     "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/"
+    },
+    {
+     "title": "Entrackr: ARKLE Energy raises Rs 20 Cr in seed round led by Gruhas",
+     "url": "https://entrackr.com/snippets/arkle-energy-raises-rs-20-cr-in-seed-round-led-by-gruhas-12875655"
+    }
+   ],
+   "check": "The co-founder names differ: Inc42 says Jeevith Reddy and Aditya Singh, Entrackr names Varad Latkar. Confirm on LinkedIn or the company site. Inc42 says Gruhas and pi Ventures co-led the round, while Entrackr says Gruhas led it. Entrackr also mentions a deployment at DRDO, which Inc42 doesn't. The 25-year battery life is the company's claim.",
+   "photo": {
+    "src": "img/news-202612080937-arkle-energy.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612080937-atomberg-technologies",
+   "added": "2026-12-08T09:37",
+   "published": "2026-12-08",
+   "headline": "Atomberg sets IPO price band at ₹120–127, valuing it at about $752 Mn; founders gave up a ₹192.5 Cr bonus",
+   "company": "Atomberg Technologies",
+   "founder": "Manoj Kumar Meena",
+   "summary": "Atomberg set the price band for its ₹1,329.4 Cr IPO at ₹120–127 a share, which values it at about ₹6,969 Cr ($752 Mn) at the top end. The issue opens December 11 and closes December 15. Separate H1 FY27 results show a ₹15.9 Cr net profit on ₹963.6 Cr revenue, up 47.8%. That profit came from a ₹93 Cr one-time gain after the promoters gave up a ₹192.5 Cr cash bonus. Without that gain, the company made a ₹77.2 Cr loss before tax.",
+   "post_idea": "A carousel titled 'The fan startup that's going public at about ₹7,000 Cr'. Go from IIT Bombay grads making energy-saving fans in 2012 to a ₹963 Cr half-year. Twist slide: the founders gave up ₹192.5 Cr in bonuses, and that turned the books into a profit. Final slide: the founders are selling zero shares. Is that conviction or optics?",
+   "cover": "ATOMBERG'S FOUNDERS GAVE UP A **₹192.5 CR** BONUS BEFORE AN IPO AT A **$752 MN** VALUATION",
+   "why": "Most Indian homes know the brand. The bonus twist starts debate, and it teaches young readers how to read IPO numbers. This is a new angle on a story the audience already knows.",
+   "sources": [
+    {
+     "title": "Inc42: Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+     "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/"
+    },
+    {
+     "title": "Inc42: IPO-Bound Atomberg Posts ₹15.9 Cr Profit In H1 FY27, Revenue Jumps 47%",
+     "url": "https://inc42.com/buzz/ipo-bound-atomberg-posts-%e2%82%b915-9-cr-profit-in-h1-fy27-revenue-jumps-47/"
+    },
+    {
+     "title": "Entrackr: Atomberg cuts IPO size ahead of December 11 launch",
+     "url": "https://entrackr.com/news/atomberg-cuts-ipo-size-ahead-of-december-11-launch-12872773"
+    }
+   ],
+   "check": "This follows up the Atomberg IPO story already covered, so lead with the price band and the bonus waiver, not the IPO date. The price band, the $752 Mn valuation and the H1 FY27 profit and bonus waiver are only confirmed by Inc42. Entrackr confirms the IPO dates, the size cut and the use of funds, but not these. Check them against the RHP or an exchange filing before posting. Inc42's advertising-spend line contradicts itself, so leave it out. The 'IIT Bombay grads' detail isn't in the sources I opened, so verify it or drop it.",
+   "photo": {
+    "src": "img/news-202612080937-atomberg-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612080937-bigbasket-innovative-retail-concepts-tata-digital",
+   "added": "2026-12-08T09:37",
+   "published": "2026-12-07",
+   "headline": "BigBasket shuts its bbDaily milk-subscription service in 18 cities to focus on quick commerce",
+   "company": "BigBasket (Innovative Retail Concepts, Tata Digital)",
+   "founder": "Hari Menon",
+   "summary": "BigBasket will shut bbDaily, its morning milk and grocery subscription service, in 18 cities including Bengaluru, Mumbai, Delhi NCR, Chennai and Ahmedabad from December 11. bbDaily staff are moving to its quick-commerce arm, BB Now. The move comes as BigBasket's FY26 net loss widened 66% to ₹3,073 Cr.",
+   "post_idea": "A carousel lesson: 'Quick commerce just ended the 7 AM milk subscription.' Cover bbDaily's 2018 launch on the RainCan acquisition, co-founder Hari Menon's admission 'I was in denial of the idea of quick commerce', his exit as CEO in June, and the ₹3,073 Cr loss. Ask: 'Would you still subscribe, or just order in 10 minutes?'",
+   "cover": "BIGBASKET SHUTS ITS 7 AM MILK SERVICE IN **18 CITIES** AS LOSSES HIT **₹3,073 CR**",
+   "why": "Everyone uses quick-commerce apps. A founder admitting he was wrong is a strong hook, and it is a clear lesson about markets changing under a company.",
+   "sources": [
+    {
+     "title": "Inc42: BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push",
+     "url": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/"
+    }
+   ],
+   "check": "This item does not meet the 2-source rule yet: I could only open Inc42. Inc42 says Financial Express reported it first, but I couldn't open the Financial Express article, and Entrackr, Mint, BusinessLine and Business Standard either had nothing or could not be fetched. Find a second source before posting, or drop this item. The ₹3,073 Cr loss comes from Tata Sons' FY26 annual report, as cited by Inc42. Hari Menon's quote is from an earlier LinkedIn post, not this week.",
+   "photo": {
+    "src": "img/news-202612080937-bigbasket-innovative-retail-concepts-tata-digital.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612071945-comify",
    "added": "2026-12-07T19:45",
