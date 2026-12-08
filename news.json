@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-08T14:30",
+ "updated": "2026-12-08T19:41",
  "items": [
+  {
+   "id": "202612081941-slice-slice-small-finance-bank",
+   "added": "2026-12-08T19:41",
+   "published": "2026-12-08",
+   "headline": "slice raises $100M at a $570M valuation, and its half-year profit is up nearly 10X",
+   "company": "slice (slice Small Finance Bank)",
+   "founder": "Rajan Bajaj",
+   "summary": "slice, the former credit-card fintech that is now a licensed small finance bank, raised $100 Mn (about ₹925 Cr) in two tranches. Goodwater Capital and Neo Group led the round, and the second tranche values it at ₹5,300 Cr ($570 Mn). Net profit for H1 FY27 rose to about ₹64 Cr from ₹6.6 Cr, and deposits grew from ₹1,695 Cr to ₹7,352 Cr in two years.",
+   "post_idea": "A carousel on the fall and comeback. Slide 1: unicorn in 2021. Slide 2: regulation in 2022 breaks its card model. Slide 3: it buys North East Small Finance Bank and becomes a bank. Slide 4: profit up 10X, deposits up 4X. Slide 5: Rajan Bajaj's line, \"Everybody needs a bank, but very few love their bank. AI will change that.\" End with: 'Is a down round really a failure?'",
+   "cover": "FROM UNICORN TO DOWN ROUND TO **10X** PROFIT: SLICE RAISES **$100M**",
+   "why": "slice was a Gen Z favourite for credit cards. A founder who survives a regulatory shock, rebuilds as a bank and comes back profitable is a strong story about not quitting. It also shows young readers that a lower valuation is not the end.",
+   "sources": [
+    {
+     "title": "Inc42: slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+    },
+    {
+     "title": "Entrackr: slice announces $100 Mn funding at $570 Mn valuation",
+     "url": "https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260"
+    }
+   ],
+   "check": "Inc42 calls this about a 54% cut from a $1.25 Bn peak. Earlier reports put the 2021 valuation at about $1.4–1.5 Bn, so say 'below its unicorn valuation' rather than an exact percentage. Of the $100 Mn, the first $~50 Mn tranche closed in September at $450 Mn, and part of the round is a secondary sale. The second tranche still needs regulatory and shareholder approval.",
+   "photo": {
+    "src": "img/news-202612081941-slice-slice-small-finance-bank.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081941-nurture-aerospace",
+   "added": "2026-12-08T19:41",
+   "published": "2026-12-08",
+   "headline": "OfBusiness co-founder Nitin Jain leaves to co-found a defence drone startup",
+   "company": "Nurture Aerospace",
+   "founder": "Mohit Bafna (founder); Nitin Jain (new co-founder)",
+   "summary": "Nitin Jain co-founded OfBusiness and its lending arm Oxyzo. OfBusiness made ₹724 Cr in net profit in FY26 and is preparing for an IPO. Jain has now joined 2025-founded Nurture Aerospace as a co-founder, where he will lead operations, strategy and fundraising. The startup has built more than 20 drone designs, and its kamikaze drones and ground robots are being trialled by the Indian Army.",
+   "post_idea": "A reel or carousel built on the question 'Why would a co-founder of a $5 Bn company start again?' Contrast IIT Delhi, London banking and building OfBusiness with going all in on defence tech. Use his quote: \"Systems where drones and ground robots work together as one are still an empty space in the market.\" Add a final slide on India's defence-tech boom.",
+   "cover": "HE CO-FOUNDED A **$5 BN** COMPANY. NOW HE'S BUILDING DRONES FOR THE ARMY",
+   "why": "Defence tech and drones are hot topics, and a successful founder starting over draws attention. It plays on national pride, ambition and 'starting from zero again'.",
+   "sources": [
+    {
+     "title": "Inc42: Ex-OfBusiness CBO Nitin Jain Joins Nurture Aerospace As Cofounder",
+     "url": "https://inc42.com/buzz/ex-ofbusiness-cbo-nitin-jain-joins-nurture-aerospace-as-cofounder/"
+    },
+    {
+     "title": "Entrackr: Former OfBusiness co-founder Nitin Jain joins Nurture Aerospace as co-founder",
+     "url": "https://entrackr.com/snippets/ofbusiness-co-founder-nitin-jain-joins-nurture-aerospace-as-co-founder-12876937"
+    }
+   ],
+   "check": "The two outlets differ on OfBusiness's valuation. Entrackr says it has 'a reported valuation of around $5 billion', while Inc42 cites an IPO target of $6–9 Bn. Use 'about $5 Bn (reported)'. Neither report says whether Jain is fully leaving OfBusiness, so don't say he quit it.",
+   "photo": {
+    "src": "img/news-202612081941-nurture-aerospace.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ex-ofbusiness-cbo-nitin-jain-joins-nurture-aerospace-as-cofounder/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081941-shark-tank-india-sony-info-edge-ventures",
+   "added": "2026-12-08T19:41",
+   "published": "2026-12-08",
+   "headline": "Info Edge Ventures partner Kitty Agarwal joins Shark Tank India Season 6 as a shark",
+   "company": "Shark Tank India (Sony) / Info Edge Ventures",
+   "founder": "",
+   "summary": "Kitty Agarwal, a partner at Info Edge Ventures (the VC arm of the company behind Naukri), will be a judge on Shark Tank India Season 6. Inc42 says Agarwal brings 'an institutional investor's perspective'. Agarwal is the second new shark announced, after OZiva co-founder Aarti Gill.",
+   "post_idea": "A 'Meet the new shark' carousel covering who Kitty Agarwal is, Info Edge Ventures' early-stage consumer focus, and the full Season 6 panel. Angle: for the first time, a professional VC joins the founder sharks, so pitches may face harder questions on numbers. End by asking which shark readers would pitch to.",
+   "cover": "SHARK TANK INDIA S6 GETS A PROFESSIONAL VC AS ITS **2ND** NEW SHARK",
+   "why": "Shark Tank India is reliably the biggest engagement driver for a young Indian audience. With a new season coming, a new face on the panel gets curiosity, comments and shares.",
+   "sources": [
+    {
+     "title": "Inc42: Info Edge Ventures' Partner Kitty Agarwal Joins Shark Tank India Season 6 As A Judge",
+     "url": "https://inc42.com/buzz/info-edge-ventures-partner-kitty-agarwal-joins-shark-tank-india-season-6-as-a-judge/"
+    },
+    {
+     "title": "Indian Broadcasting World: Kitty Agarwal joins 'Shark Tank India' S6",
+     "url": "https://www.indianbroadcastingworld.com/kitty-agarwal-joins-shark-tank/"
+    }
+   ],
+   "check": "I only read the Inc42 summary bullets, not the full article body. The second source is a broadcasting trade site, not on the preferred list, and I only saw it in search results, with no date shown. Before posting, confirm against Sony LIV's or Sony TV's official announcement and get the premiere date. Kitty Agarwal's pronouns aren't stated in what I read, so check before writing captions.",
+   "photo": {
+    "src": "img/news-202612081941-shark-tank-india-sony-info-edge-ventures.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/info-edge-ventures-partner-kitty-agarwal-joins-shark-tank-india-season-6-as-a-judge/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081941-curefoods",
+   "added": "2026-12-08T19:41",
+   "published": "2026-12-08",
+   "headline": "Ankit Nagori's Curefoods raises ₹125 Cr to open more Krispy Kreme stores while its IPO is on hold",
+   "company": "Curefoods",
+   "founder": "Ankit Nagori",
+   "summary": "Curefoods, the cloud-kitchen company behind EatFit, CakeZone, Nomad Pizza and Krispy Kreme India, raised ₹125 Cr from BlackSoil Capital. The money will go to working capital and new Krispy Kreme outlets at airports, multiplexes and theatres. FY26 revenue rose 23% to ₹916.2 Cr, but net loss grew to ₹192.2 Cr. SEBI approved its ₹800 Cr IPO, but the IPO is now on hold.",
+   "post_idea": "A carousel titled 'The Flipkart exec who now sells you doughnuts'. Ankit Nagori was an early Flipkart employee, then co-founded Cult.fit, then started Curefoods. Show its brands in a grid, then ₹916 Cr revenue against a ₹192 Cr loss. Angle: why a founder with SEBI approval in hand chooses to wait on the IPO and raise from a lender instead.",
+   "cover": "₹**916 CR** REVENUE, ₹**192 CR** LOSS: WHY CUREFOODS IS BETTING ON DOUGHNUTS",
+   "why": "Everyone knows Krispy Kreme and EatFit. Food brands and founders with famous earlier jobs do well with young readers, and 'big revenue, bigger loss, IPO paused' is a clear business lesson.",
+   "sources": [
+    {
+     "title": "Entrackr: Curefoods raises Rs 125 Cr from BlackSoil",
+     "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579"
+    },
+    {
+     "title": "StartupTalky: Daily Indian Funding Roundup & Key News, 8 December 2026",
+     "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026/"
+    }
+   ],
+   "check": "StartupTalky is not on the preferred outlet list. Look for an Inc42, ET or Moneycontrol report before posting. BlackSoil is a venture-debt firm and neither report says whether this is debt or equity, so call it 'raises from BlackSoil', not 'equity funding'. Nagori's Flipkart and Cult.fit background is well known but did not appear in these articles.",
+   "photo": {
+    "src": "img/news-202612081941-curefoods.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612081430-navi-navi-limited",
    "added": "2026-12-08T14:30",
