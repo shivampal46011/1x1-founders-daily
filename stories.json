@@ -1,6 +1,398 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "stories": [
+  {
+   "id": "2026-12-08-chandra-shekhar-ghosh",
+   "date": "2026-12-08",
+   "founder": "Chandra Shekhar Ghosh",
+   "company": "Bandhan Bank",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "**2001**: A SMALL SET-UP IN **KONNAGAR** → **2015**: A FULL-FLEDGED BANK. BUILT BY A **SWEET SHOP OWNER'S SON**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1960**, **Tripura**. A boy is born into a family that runs a small sweet shop. Even as a student, he helps his father behind the counter..."
+    },
+    {
+     "visual": "Photo: a traditional Indian sweet shop counter stacked with sandesh",
+     "text": "He keeps studying and earns a master's in **statistics** from **Dhaka University**. But a degree alone doesn't tell him where his life is going..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then **Chandra Shekhar Ghosh** joins **BRAC**, Bangladesh's largest NGO. He works there for years. Later, he credits BRAC, Grameen Bank and ASA for what he learned. What will he do with those lessons?"
+    },
+    {
+     "visual": "Photo: village women at a self-help group meeting in rural West Bengal",
+     "text": "Back in India, he works with several NGOs. The last one is the **Village Welfare Society**. Then he stops working for other people's dreams..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2001**. He starts **Bandhan** as a not-for-profit in **Konnagar**, West Bengal. It makes small loans to poor women and starts as a tiny set-up. Can something this small ever become a bank?"
+    },
+    {
+     "visual": "Photo: Chandra Shekhar Ghosh portrait",
+     "text": "Bandhan grows and becomes a non-banking finance company. Then he applies for something far bigger: a **banking licence**..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2014**. The **Reserve Bank of India** gives Bandhan in-principle approval to set up a universal bank. A lender that began as an NGO in **West Bengal** is about to become a bank."
+    },
+    {
+     "visual": "Photo: a Bandhan Bank branch with its signboard",
+     "text": "**23 August 2015**. **Bandhan Bank** opens for business. The sweet shop owner's son becomes its MD & CEO and leads it for nearly **9 years**. But every chapter ends..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **July 2024**, he steps down as MD & CEO and moves to a group-level role at Bandhan. He started by lending small amounts. He ended up building a bank."
+    }
+   ],
+   "caption": "He helped at his father's sweet shop. Then he built a bank.\n\nBorn in Tripura in 1960 to a family that ran a sweet shop.\nEarned a master's in statistics from Dhaka University.\nSpent years at BRAC, Bangladesh's largest NGO.\nIn 2001, started Bandhan in Konnagar to lend small amounts to poor women.\nGot RBI's in-principle nod for a bank in 2014.\nOn 23 August 2015, Bandhan Bank opened for business.\nHe led it as MD & CEO for nearly 9 years, until July 2024.\nWhere you start doesn't decide where you end up.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #BandhanBank #IndianFounders #Microfinance #RagsToRiches #Entrepreneurship",
+   "sources": [
+    {
+     "title": "Chandra Shekhar Ghosh - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Ghosh"
+    },
+    {
+     "title": "From shop assistant to founder of bank (The Daily Star)",
+     "url": "https://www.thedailystar.net/frontpage/shop-assistant-ceo-bank-1358839"
+    },
+    {
+     "title": "Bandhan: From Micro-finance to Banking, an Altruistic Enterprise (The Quint)",
+     "url": "https://www.thequint.com/amp/story/news/india/bandhan-from-micro-finance-to-banking-an-altruistic-enterprise"
+    },
+    {
+     "title": "Funding dreams: Chandra Sekhar Ghosh (Business Today)",
+     "url": "https://www.businesstoday.in/magazine/trends/story/funding-dreams-chandra-sekhar-ghosh-129948-2008-01-21"
+    },
+    {
+     "title": "A Grassroots Financier (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/en-in/finance/a-grassroots-financier/272172"
+    },
+    {
+     "title": "Bandhan Bank's CS Ghosh bids adieu as MD & CEO (YourStory/PTI)",
+     "url": "https://yourstory.com/2024/07/bandhan-banks-cs-ghosh-bids-adieu-as-md-ceo"
+    }
+   ],
+   "checks": [
+    "Sources disagree on his birthplace: Wikipedia says Bishalgarh, Tripura, and The Daily Star says Agartala. The slide says only 'Tripura'.",
+    "They also disagree on where the sweet shop was: Tripura (Wikipedia), Agartala (Quint), Comilla in Bangladesh (Daily Star), or a shop in Konnagar (Business Today 2008). The slides don't name a location.",
+    "The NBFC year varies: The Quint says 2006 and The Daily Star says 2009. Wikipedia says the NBFC was acquired in 2006 and the loan book moved over in 2009. The slides give no year.",
+    "Left out because only one source has it (The Daily Star): the ₹2 lakh savings plus ₹2 lakh borrowed from a relative, the 3-person first office, and the ₹500/₹5 street-vendor interest story.",
+    "'Rags to riches' is a loose label. Sources describe a 'lower middle class' sweet shop family and, in one source, a refugee family. The slides don't say he was poor.",
+    "Wikipedia gives 9 July 2024 as his last day. YourStory/PTI (10 July 2024) confirms the retirement and a group-level executive role. Wikipedia calls him Chairman of Bandhan Group now.",
+    "No customer or business-size figures are used. The only figures found were old (2008, 2015, 2016, 2017) and each came from a single source."
+   ],
+   "photo": {
+    "src": "img/2026-12-08-chandra-shekhar-ghosh.jpg",
+    "credit": "Shusrita Das",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Ghosh",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-08-chandra-shekhar-ghosh/01.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/02.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/03.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/04.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/05.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/06.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/07.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/08.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/09.jpg",
+    "slides/2026-12-08-chandra-shekhar-ghosh/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-08-sachin-bansal",
+   "date": "2026-12-08",
+   "founder": "Sachin Bansal",
+   "company": "Flipkart",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "**2007**: **₹4 LAKH** AND A FLAT IN **KORAMANGALA** → **2018**: WALMART PAYS **$16 BILLION** FOR 77% OF IT",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2005**, **IIT Delhi**. Two young men with the same surname meet for the first time. Years later, both are working at **Amazon**..."
+    },
+    {
+     "visual": "Photo: IIT Delhi main building",
+     "text": "Amazon is a big, safe name on any CV. Then they make a risky call: they **quit** to build their own online bookstore..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**October 2007**. **Sachin Bansal** and **Binny Bansal** launch **Flipkart**. Starting money: about **₹4 lakh**. Office: a small flat in **Koramangala**, Bengaluru. Staff: just the two of them. Will anyone order?"
+    },
+    {
+     "visual": "Photo: a laptop on a cluttered desk in a small apartment",
+     "text": "Late **October 2007**. The first order comes in, from VVK Chandra in **Mahbubnagar**. One problem: the book he wants is hard to find anywhere..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Their vendors say it's unavailable. So the two hunt across **Bengaluru** until they find a copy. It ships, and their first customer is happy. But one order isn't a business..."
+    },
+    {
+     "visual": "Photo: books wrapped in brown parcels ready for courier",
+     "text": "By the end of **2007**, Flipkart has completed only **20 shipments**. Twenty, in the whole year. Would you keep going?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They keep going. Over the next decade, the two-man bookstore grows into a company valued at close to **$20 billion**. Then the world's biggest retailer comes calling..."
+    },
+    {
+     "visual": "Photo: Walmart and Flipkart logos side by side, May 2018",
+     "text": "**May 2018**. **Walmart** buys about **77%** of Flipkart for **$16 billion**. Binny stays on. Sachin sells his entire stake and leaves the company he started. What next?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Sachin Bansal leads **Navi**, his financial services group. It all started with **₹4 lakh**, one small flat and one book that was hard to find."
+    }
+   ],
+   "caption": "They left Amazon to sell books from a flat.\n\nThey met at IIT Delhi in 2005 and later both worked at Amazon.\nThey quit and launched Flipkart in October 2007 with about ₹4 lakh.\nThe first order was a book their vendors couldn't supply, so they hunted it down themselves.\nIn all of 2007 they completed just 20 shipments.\nThey kept going for a decade.\nIn May 2018, Walmart bought about 77% of Flipkart for $16 billion.\nTwenty shipments in year one. A $16 billion deal eleven years later.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #Flipkart #SachinBansal #BinnyBansal #IndianStartups #StartupStory",
+   "sources": [
+    {
+     "title": "Sachin Bansal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sachin_Bansal"
+    },
+    {
+     "title": "Flipkart-Walmart deal: How 2 IITians created $20 bn company from handing bookmarks outside bookstores (Business Today)",
+     "url": "https://www.businesstoday.in/amp/latest/economy-politics/story/flipkart-walmart-deal-how-two-iitians-created-usd-20-billion-company-distributing-bookmarks-outside-bookstores-107420-2018-05-09"
+    },
+    {
+     "title": "Indias Impossible Dreamers Win Big Selling Flipkart (Global Finance)",
+     "url": "https://gfmag.com/magazine/june-2018/indias-impossible-dreamers-win-big-selling-flipkart"
+    },
+    {
+     "title": "Books to Billions: How Sachin and Binny Bansal Built Flipkart to 100+ Million Customers (HackerNoon)",
+     "url": "https://hackernoon.com/books-to-billions-how-sachin-and-binny-bansal-built-flipkart-to-100-million-customers-06c53235"
+    }
+   ],
+   "checks": [
+    "The cover and slide 8 use US dollars ($16 billion; close to $20 billion valuation) because every source reports the deal in USD. No sourced rupee figure was found. Add one only if you can cite it.",
+    "Starting capital varies: ₹4 lakh (Wikipedia, HackerNoon) versus savings plus ₹10,000 a month from parents for 18 months (Global Finance).",
+    "HackerNoon says they moved into the Koramangala 2BHK in 2008. Wikipedia, Business Today and Global Finance place the Koramangala flat at the start. Some sources also give September 2007 as the start and October 2007 as the website launch.",
+    "Left out because only one source has it: the book title (John Wood's 'Leaving Microsoft to Change the World', Business Today only), handing out bookmarks outside Gangaram Book Stores (Business Today only), and their ages of 26 and 25 (Global Finance only).",
+    "The '20 shipments in 2007' figure comes from Business Today and HackerNoon. It counts shipments, not books sold.",
+    "Wikipedia calls Sachin both 'managing director' and 'Co-founder and CEO' of Navi Group, so the slide just says he 'leads' it.",
+    "Two Flipkart Stories pages (first customer, 447-C house) returned 404 and were not used. YourStory and Quartz blocked access."
+   ],
+   "photo": {
+    "src": "img/2026-12-08-sachin-bansal.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/amp/latest/economy-politics/story/flipkart-walmart-deal-how-two-iitians-created-usd-20-billion-company-distributing-bookmarks-outside-bookstores-107420-2018-05-09",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-08-sachin-bansal/01.jpg",
+    "slides/2026-12-08-sachin-bansal/02.jpg",
+    "slides/2026-12-08-sachin-bansal/03.jpg",
+    "slides/2026-12-08-sachin-bansal/04.jpg",
+    "slides/2026-12-08-sachin-bansal/05.jpg",
+    "slides/2026-12-08-sachin-bansal/06.jpg",
+    "slides/2026-12-08-sachin-bansal/07.jpg",
+    "slides/2026-12-08-sachin-bansal/08.jpg",
+    "slides/2026-12-08-sachin-bansal/09.jpg",
+    "slides/2026-12-08-sachin-bansal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-08-ghazal-alagh",
+   "date": "2026-12-08",
+   "founder": "Ghazal Alagh",
+   "company": "Mamaearth (Honasa Consumer)",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "**2016**: A NEW MOM AND **6 BABY PRODUCTS** → **FY25**: **₹2,067 CRORE** IN REVENUE",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2016**. A corporate trainer and her husband have just become parents. They go looking for chemical-free products for their baby. They find very few..."
+    },
+    {
+     "visual": "Photo: a mother reading the label on a baby shampoo bottle",
+     "text": "Most baby brands they see contain toxins like **parabens** and **phthalates**. Toxin-free options are hard to find in **India**. So what do you do when the product you need doesn't exist?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "You make it yourself. **Ghazal Alagh** has started things before. She is a BCA graduate and a former corporate trainer at **NIIT**, and she has run a startup selling custom diet plans. Now she takes on something much bigger..."
+    },
+    {
+     "visual": "Photo: Ghazal and Varun Alagh together",
+     "text": "With her husband **Varun Alagh**, she co-founds **Mamaearth** in **2016**. The promise is simple: toxin-free care for babies."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They launch with just **6 products** for babies, including shampoo, body wash, lotion and mosquito repellent. They sell only online. Would parents trust a brand nobody has heard of?"
+    },
+    {
+     "visual": "Photo: a shelf of Mamaearth products",
+     "text": "Parents do. The six products grow into a full personal-care range, and the brand moves from websites into stores. Then the couple starts building more brands..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Under parent company **Honasa Consumer**, they add The Derma Co. and Aqualogica. A brand born from one new mother's search becomes a listed company. But growth is never a straight line..."
+    },
+    {
+     "visual": "Photo: Ghazal Alagh speaking on a stage",
+     "text": "**FY25**. Revenue grows about **8%**, but profit falls to about **₹73 crore**, down from about **₹110 crore** a year earlier. Even big brands have hard years. What matters is what you build next."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **FY25**, Honasa makes **₹2,067 crore** in operating revenue. It started with a mother who couldn't find safe products for her baby. Sometimes the gap you find is your business."
+    }
+   ],
+   "caption": "She couldn't find safe products for her baby, so she made them.\n\nIn 2016, Ghazal Alagh and her husband became new parents.\nMost baby brands they saw contained parabens and phthalates.\nShe'd been an NIIT corporate trainer and had run a diet-plan startup.\nThey launched Mamaearth with just 6 baby products, sold only online.\nIt grew into Honasa Consumer, with The Derma Co. and Aqualogica.\nIn FY25, Honasa made ₹2,067 crore in operating revenue.\nThe problem in front of you can be your business.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #Mamaearth #GhazalAlagh #WomenInBusiness #WomanFounder #D2CIndia",
+   "sources": [
+    {
+     "title": "Mother Knows Best (Business Today)",
+     "url": "https://www.businesstoday.in/specials/coolest-start-ups-2019/story/mother-knows-best-208923-2019-06-24"
+    },
+    {
+     "title": "The Mama Shark (Entrepreneur India)",
+     "url": "https://india.entrepreneur.com/en-in/entrepreneurs/the-mama-shark/418641"
+    },
+    {
+     "title": "Ghazal Alagh and Varun Alagh | EY - India",
+     "url": "https://ey.com/en_in/entrepreneur-of-the-year/finalists-2022/ghazal-alagh-and-varun-alagh"
+    },
+    {
+     "title": "Mamaearth-parent Honasa posts Rs 533 Cr revenue in Q4 FY25; Profit falls 17% (Entrackr)",
+     "url": "https://entrackr.com/fintrackr/mamaearth-parent-honasa-posts-rs-533-cr-revenue-in-q4-fy25-profit-falls-17-9193014"
+    },
+    {
+     "title": "Mamaearth Q4: Profit Falls 18% to INR 25 Cr (Inc42)",
+     "url": "https://inc42.com/buzz/mamaearth-q4-profit-falls-18-to-inr-25-cr"
+    }
+   ],
+   "checks": [
+    "Varun Alagh co-founded Mamaearth. The story centres Ghazal but names him on slide 4.",
+    "FY25 figures (year ended March 2025): operating revenue ₹2,067 crore, net profit about ₹73 crore against about ₹110 crore in FY24 (Entrackr, Inc42, both 22 May 2025). Newer FY26 figures may exist; check before posting.",
+    "There is no English Wikipedia page at 'Ghazal Alagh' (the fetch returned 404), so wiki is left empty.",
+    "Left out because only one source has it: FY19 revenue of ₹25 crore (Business Today), FY22 revenue of ₹964 crore and 140 products (EY), the 'unicorn' label and 'importing products' (Entrepreneur), and her art background (Entrepreneur).",
+    "Some online accounts say her son had a skin condition. None of the sources I opened say this, so it isn't used. Business Today names the child (Agastya) but mentions no condition.",
+    "'Listed company' rests on Entrackr reporting a market cap of ₹8,944 crore in May 2025. The IPO date and price were not checked, so they are not given.",
+    "Her Shark Tank India role was not covered in the sources I opened, so it isn't mentioned."
+   ],
+   "photo": {
+    "src": "img/2026-12-08-ghazal-alagh.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/specials/coolest-start-ups-2019/story/mother-knows-best-208923-2019-06-24",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-08-ghazal-alagh/01.jpg",
+    "slides/2026-12-08-ghazal-alagh/02.jpg",
+    "slides/2026-12-08-ghazal-alagh/03.jpg",
+    "slides/2026-12-08-ghazal-alagh/04.jpg",
+    "slides/2026-12-08-ghazal-alagh/05.jpg",
+    "slides/2026-12-08-ghazal-alagh/06.jpg",
+    "slides/2026-12-08-ghazal-alagh/07.jpg",
+    "slides/2026-12-08-ghazal-alagh/08.jpg",
+    "slides/2026-12-08-ghazal-alagh/09.jpg",
+    "slides/2026-12-08-ghazal-alagh/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-08-m-p-ramachandran",
+   "date": "2026-12-08",
+   "founder": "M. P. Ramachandran",
+   "company": "Jyothy Labs (Ujala)",
+   "angle": "Bootstrapped",
+   "status": "verified",
+   "cover": "**₹5,000** BORROWED FROM HIS BROTHER → A **₹3,012 CRORE** COMPANY. IT STARTED IN HIS **KITCHEN**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Kerala**. A commerce graduate takes a job as an **accountant**. Ledgers, numbers, routine. Then one day he reads something that changes his life..."
+    },
+    {
+     "visual": "Photo: an old chemical industry journal open on a desk",
+     "text": "It's a **chemical industry journal**. It says **purple dyes** help textile makers get the most brilliant whites. He decides to try it himself..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**M. P. Ramachandran** turns his **kitchen** into a lab. For nearly **a year** he boils, dilutes and tests, batch after batch. Will it ever work?"
+    },
+    {
+     "visual": "Photo: steel vessels on a home kitchen stove with purple liquid",
+     "text": "It works. He has a fabric whitener. But making it for real needs money and a place to make it..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1983**. His brother lends him **₹5,000**. He sets up a makeshift factory on family land in **Thrissur, Kerala**. He names the company **Jyothy**, after his daughter. The product: **Ujala**."
+    },
+    {
+     "visual": "Photo: a purple Ujala bottle beside crisp white clothes",
+     "text": "Ujala catches on across India. By **2013**, it holds about **72.6%** of the fabric whitener market. But he isn't done..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2011**. Jyothy Labs takes over **Henkel India**, the Indian business of a German multinational. A company that began with a ₹5,000 loan is now buying a global giant's Indian arm. Will the bet pay off?"
+    },
+    {
+     "visual": "Photo: Jyothy M.R., Chairperson and MD of Jyothy Labs",
+     "text": "His daughter **Jyothy M.R.** now leads the company as Chairperson and MD. Exo, Maxo, Margo and Henko sit beside Ujala."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Ramachandran is Chairman Emeritus of a **₹3,012 crore** company. It all began with a borrowed **₹5,000** and a year of experiments in his kitchen."
+    }
+   ],
+   "caption": "He borrowed ₹5,000 from his brother and started in his kitchen.\n\nHe was a commerce graduate working as an accountant.\nA chemical industry journal said purple dyes made whites brighter.\nFor nearly a year he experimented in his kitchen.\nIn 1983, with ₹5,000 from his brother, he set up a makeshift factory in Kerala.\nHe named the company Jyothy, after his daughter, and the product Ujala.\nToday Jyothy Labs is a ₹3,012 crore company, led by his daughter Jyothy M.R.\nBig brands can start very small.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #Ujala #JyothyLabs #Bootstrapped #KeralaEntrepreneur #MadeInIndia",
+   "sources": [
+    {
+     "title": "M. P. Ramachandran - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/M._P._Ramachandran"
+    },
+    {
+     "title": "Who is MP Ramachandran? Borrowed Rs 5000 from brother, named company after daughter, now runs Rs 30000000000 empire, his business is… (News24)",
+     "url": "https://news24online.com/business/who-is-mp-ramachandran-borrowed-rs-5000-from-brother-named-company-after-daughter-now-runs-rs-30000000000-empire-his-business-is/851203/"
+    },
+    {
+     "title": "Jyothy M.R. on learning the trade by watching her father build Jyothy Labs (Business Today)",
+     "url": "https://www.businesstoday.in/magazine/profile/story/jyothy-mr-on-learning-the-trade-by-watching-her-father-build-jyothy-labs-564265-2026-10-28"
+    },
+    {
+     "title": "Will Jyothy-Henkel give consumer products giants a tough fight? (Business Today)",
+     "url": "https://www.businesstoday.in/magazine/features/story/jyothy-henkel-consumer-products-giants-competition-130665-2013-09-23"
+    }
+   ],
+   "checks": [
+    "The ₹3,012 crore figure comes from Business Today (Nov 2026 print edition), which doesn't say which year it refers to. It most likely means revenue. News24 (May 2026) says about ₹3,000 crore. Other outlets quote ₹1,800 crore (older) or a market cap of about ₹16,900 crore. These are different measures from different years.",
+    "The 72.6% Ujala market share is a 2013 figure from Business Today, also seen in a 2013 India Today search snippet. Business Today 2026 says Ujala's share is 55% in Kerala and the south. That is a different scope, so don't present 72.6% as current.",
+    "Henkel India deal: the year 2011 is confirmed by Business Today 2013 and News24. The ₹850 crore price and ₹500 crore debt appear only in Business Today, so they are left out.",
+    "Wikipedia says the company is named after his first daughter, and Business Today says Jyothy M.R. is Chairperson and MD. No source explicitly says she is that daughter, so slide 8 doesn't claim it. News24 spells the name 'Jyoti'.",
+    "Left out because only one source has it: the six-woman door-to-door sales team (News24; also in a YourStory article marked AI-generated, which was excluded), first-year sales of ₹40,000 (Wikipedia), Bombay as where he worked (Wikipedia), and a 1986 first ad (not found in any source opened).",
+    "His employer as an accountant and his exact age in 1983 are not stated anywhere. Business Today 2013 calls him '67-year-old', which suggests about 37 in 1983, but that is arithmetic, so no age is given.",
+    "Wikipedia names his hometown as Kandanassery, Thrissur. News24 puts the 1983 unit in Thrissur, and Wikipedia says 'family land in Kerala'."
+   ],
+   "photo": {
+    "src": "img/2026-12-08-m-p-ramachandran.jpg",
+    "credit": "news24online.com",
+    "license": "",
+    "from": "https://news24online.com/business/who-is-mp-ramachandran-borrowed-rs-5000-from-brother-named-company-after-daughter-now-runs-rs-30000000000-empire-his-business-is/851203/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-08-m-p-ramachandran/01.jpg",
+    "slides/2026-12-08-m-p-ramachandran/02.jpg",
+    "slides/2026-12-08-m-p-ramachandran/03.jpg",
+    "slides/2026-12-08-m-p-ramachandran/04.jpg",
+    "slides/2026-12-08-m-p-ramachandran/05.jpg",
+    "slides/2026-12-08-m-p-ramachandran/06.jpg",
+    "slides/2026-12-08-m-p-ramachandran/07.jpg",
+    "slides/2026-12-08-m-p-ramachandran/08.jpg",
+    "slides/2026-12-08-m-p-ramachandran/09.jpg",
+    "slides/2026-12-08-m-p-ramachandran/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-07-ramesh-babu",
    "date": "2026-12-07",
