@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-08T09:37",
+ "updated": "2026-12-08T14:30",
  "items": [
+  {
+   "id": "202612081430-navi-navi-limited",
+   "added": "2026-12-08T14:30",
+   "published": "2026-12-08",
+   "headline": "Sachin Bansal's Navi raises another $100M from Elevation Capital and Prosus",
+   "company": "Navi (Navi Limited)",
+   "founder": "Sachin Bansal",
+   "summary": "Navi, the fintech company Flipkart co-founder Sachin Bansal started in 2018, raised $100 million in a Series B round led by Elevation Capital and existing investor Prosus. Elevation Capital also gets a board seat. Navi has now raised $200 million from outside investors this year, after Prosus put in $100 million in August. Its lending arm, Navi Finserv, made ₹237.6 Cr in net profit in Q2 FY27, 9.4X more than a year earlier, and Navi handles over 110 crore UPI transactions a month.",
+   "post_idea": "Comeback carousel: 'He sold Flipkart. Then he built Navi.' Slide 1: Bansal's Flipkart exit. Slide 2: he funded Navi himself and took his first outside investor money only in 2026. Slides 3–4: the numbers (₹237.6 Cr quarterly profit, 9.4X growth, 110 crore UPI transactions a month, India's 4th-largest UPI app by its own claim). Slide 5: his quote 'India is at an exciting point in its financial services journey.' End with a question: second act or bigger than Flipkart?",
+   "cover": "SACHIN BANSAL'S SECOND ACT JUST RAISED **$100 MN** MORE",
+   "why": "Sachin Bansal is one of the best-known Indian founders, and young readers love a founder-comeback story. A profitable fintech with a UPI app they may use themselves makes it easy to relate to.",
+   "sources": [
+    {
+     "title": "Inc42: Sachin Bansal's Navi Bags $100 Mn From Elevation Capital, Prosus",
+     "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
+    },
+    {
+     "title": "Entrackr: Navi raises additional $100 Mn from Elevation Capital and Prosus",
+     "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014"
+    },
+    {
+     "title": "YourStory: Navi raises additional $100M from Elevation Capital, Prosus",
+     "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
+    }
+   ],
+   "check": "No valuation was given for the new round. Inc42 says Prosus's earlier 8.6% stake implied about $1.2 Bn, while another report says about $1.3 Bn, so don't put a valuation on the cover. The 9.4X profit growth is for the lending arm Navi Finserv only, from unaudited standalone results. Sources disagree on founders: Inc42 and YourStory name Sachin Bansal and Ankit Agarwal, while Entrackr names only Bansal. The '4th-largest UPI app' claim comes from Navi itself. Inc42 says its story will be updated. A Business Standard story exists but its page wouldn't load (403): https://business-standard.com/amp/companies/start-ups/navi-raises-100-mn-in-series-b-round-led-by-elevation-capital-prosus-126120800410_1.html",
+   "photo": {
+    "src": "img/news-202612081430-navi-navi-limited.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081430-unbound",
+   "added": "2026-12-08T14:30",
+   "published": "2026-12-08",
+   "headline": "Shravin Bharti Mittal's Unbound closes a $200M fund to back AI and fintech startups in India and the US",
+   "company": "Unbound",
+   "founder": "Shravin Bharti Mittal",
+   "summary": "Unbound, the investment firm started by Shravin Bharti Mittal (son of Airtel's Sunil Bharti Mittal), closed its third fund at $200 million. It is registered in Abu Dhabi, and its investors include sovereign wealth funds from Singapore and the UAE. The fund plans to put about $10 million each into 10–12 enterprise AI and fintech companies at Series B and C, mainly in India and the US. Unbound says nine of its portfolio companies are valued at $1 Bn or more, including Databricks, Perplexity and Cars24.",
+   "post_idea": "'Next-gen billionaire' carousel: the Airtel heir who went his own way and built a VC firm that backed Perplexity, Databricks and Cars24. Slides: who he is, the $200M fund, what he's looking for (Series B/C, AI + fintech, $10M cheques), and his quote 'We have to find the best business. That is the game.' End with a tip for founders on what Series B investors look for.",
+   "cover": "AIRTEL HEIR SHRAVIN MITTAL'S FIRM JUST RAISED **$200 MN** TO BET ON INDIAN AI",
+   "why": "A famous family name, big-name AI companies like Perplexity, and money set aside for India's AI startups make it both aspirational and useful for young founders.",
+   "sources": [
+    {
+     "title": "Inc42: Shravin Bharti Mittal's Unbound Closes $200 Mn Fund III For AI, Fintech Bets",
+     "url": "https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets/"
+    },
+    {
+     "title": "The National: UK billionaire Shravin Bharti Mittal on why his firm Unbound is bullish about UAE base",
+     "url": "https://www.thenationalnews.com/business/economy/2026/12/07/uk-billionaire-shravin-bharti-mittal-on-why-his-firm-unbound-is-bullish-about-uae-base/"
+    },
+    {
+     "title": "Business Standard: Shravin Bharti Mittal's Unbound closes $200 mn fund for AI, fintech deals",
+     "url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-closes-200-mn-fund-for-ai-fintech-deals-126120701451_1.html"
+    }
+   ],
+   "check": "The Business Standard page wouldn't load (403); the details were checked against Inc42 and The National, both of which I read. The story first broke on Dec 7, so it is near the edge of the 36-hour window. The National says the fund will be formally announced at Abu Dhabi Finance Week. Inc42 doesn't say exactly how much of the fund goes to India, only 'a significant share.' This is a fund announcement, not a startup raise, so frame it that way.",
+   "photo": {
+    "src": "img/news-202612081430-unbound.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081430-premji-invest",
+   "added": "2026-12-08T14:30",
+   "published": "2026-12-08",
+   "headline": "TK Kurien to step down as CEO of Premji Invest; CFO Ravi Kiran Vadapally takes over in April 2027",
+   "company": "Premji Invest",
+   "founder": "Azim Premji",
+   "summary": "Premji Invest, which manages about $20 Bn of Azim Premji's money, said CEO TK Kurien will step down and CFO Ravi Kiran Vadapally will become CEO and managing partner from April 1, 2027. Kurien will mentor Vadapally until December 31, 2027 and stay involved in US investment decisions. Premji says the firm's assets grew eightfold under Kurien. Its investments include Flipkart, Lenskart, Policybazaar and Anthropic.",
+   "post_idea": "'The man behind Azim Premji's money' carousel: Kurien's path from GE to Wipro to running a $20 Bn fund, with the 8X growth in assets as the hook. Then the handover: the CFO who joined in 2016 now becomes CEO. Slide on the portfolio (Flipkart, Lenskart, Anthropic). Lesson slide: how a finance hire rose to the top job.",
+   "cover": "THE MAN WHO GREW AZIM PREMJI'S MONEY **8X** IS STEPPING DOWN",
+   "why": "Azim Premji is admired across India, and a famous $20 Bn fund that backs Flipkart, Lenskart and Anthropic draws curiosity. The CFO-to-CEO rise is a career story young readers can relate to.",
+   "sources": [
+    {
+     "title": "Inc42: TK Kurien To Step Down As Premji Invest CEO, CFO Ravi Kiran Vadapally To Succeed",
+     "url": "https://inc42.com/buzz/tk-kurien-to-step-down-as-premji-invest-ceo-cfo-ravi-kiran-vadapally-to-succeed/"
+    },
+    {
+     "title": "BW Businessworld: Premji Invest CEO TK Kurien To Step Down",
+     "url": "https://www.businessworld.in/article/premji-invest-ceo-tk-kurien-to-step-down-637199"
+    }
+   ],
+   "check": "I read the full Inc42 article. The BW Businessworld page came back empty when opened; I saw it only in search results, so a second reputable source (Moneycontrol, ET or Mint) still needs to be opened. One social post citing Moneycontrol said 'December 2027'; that is the end of the mentorship period, and the CEO handover is April 1, 2027. The 8X figure is Premji's own claim, given as a paraphrase, not a direct quote. Premji Invest's $1.5 Bn AI fund was already covered, so don't repeat it as the hook.",
+   "photo": {
+    "src": "img/news-202612081430-premji-invest.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/tk-kurien-to-step-down-as-premji-invest-ceo-cfo-ravi-kiran-vadapally-to-succeed/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612081430-peak-xv-partners-surge",
+   "added": "2026-12-08T14:30",
+   "published": "2026-12-08",
+   "headline": "Peak XV launches Future Founders Fellowship, placing 12 IIT and BITS students inside AI startups like Sarvam",
+   "company": "Peak XV Partners (Surge)",
+   "founder": "",
+   "summary": "Peak XV Partners, which manages over $10 Bn across 16 funds, launched the Future Founders Fellowship for student entrepreneurs. Its first cohort of 12 students from IIT Delhi, IIT Bombay, IIT Madras, IIT Kanpur, IIT Kharagpur and BITS Pilani will work full-time, in person, in Bengaluru for eight weeks. They'll be at Peak XV-backed startups such as Sarvam, Digantara, Plum and TrueFoundry, with a stipend and weekly sessions with founders and investors. The fellowship is open to 2nd- to 4th-year students.",
+   "post_idea": "Useful 'save this post' carousel for students: 'India's top VC will pay you to work inside an AI startup.' Slides: what it is, who can apply (2nd–4th year students at the 6 partner colleges), which startups take fellows (Sarvam, Digantara, Plum…), what you get (stipend, time with founders), and how to get ready for the next intake. End with: tag a friend from IIT or BITS.",
+   "cover": "INDIA'S TOP VC WILL PAY **12** STUDENTS TO WORK INSIDE AI STARTUPS",
+   "why": "It speaks directly to a young, student-heavy audience and is practical and easy to share. Startups like Sarvam are aspirational names for Gen Z.",
+   "sources": [
+    {
+     "title": "Entrackr: Peak XV launches Future Founders Fellowship for student entrepreneurs",
+     "url": "https://entrackr.com/snippets/peak-xv-launches-future-founders-fellowship-for-student-entrepreneurs-12875696"
+    },
+    {
+     "title": "Peak XV / Surge official page: Future Founders Fellowship",
+     "url": "https://surge.peakxv.com/futurefoundersfellowship"
+    }
+   ],
+   "check": "I read the full Entrackr article. The official Peak XV page was checked only through search results and was not opened. The stipend amount isn't disclosed. Directory listings say applications for the current intake closed in August 2026, so don't call it 'apply now.' Check the dates for the next intake on Peak XV's page. I couldn't find any other news coverage, so this is one news source plus the company's own page.",
+   "photo": {
+    "src": "img/news-202612081430-peak-xv-partners-surge.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/peak-xv-launches-future-founders-fellowship-for-student-entrepreneurs-12875696",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612080937-arkle-energy",
    "added": "2026-12-08T09:37",
