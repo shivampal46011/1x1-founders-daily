@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-08T19:41",
+ "updated": "2026-12-09T09:30",
  "items": [
+  {
+   "id": "202612090930-phonepe",
+   "added": "2026-12-09T09:30",
+   "published": "2026-12-09",
+   "headline": "PhonePe makes its first-ever profit, ₹201 Cr in H1 FY27, months before its IPO",
+   "company": "PhonePe",
+   "founder": "Sameer Nigam (co-founders Rahul Chari, Burzin Engineer)",
+   "summary": "PhonePe made a consolidated net profit of ₹201.2 Cr in the six months to September 30, 2026. A year earlier it lost ₹1,249.7 Cr in the same period. Revenue rose about 25% to ₹4,889 Cr, and lending revenue grew about 143% to ₹901.9 Cr. The numbers come from an addendum to its draft IPO papers, and both outlets say the profit has no adjustments or one-time gains.",
+   "post_idea": "A 5-slide carousel called 'From ₹1,250 Cr loss to ₹201 Cr profit in one year'. Slide 1 is the swing. Slide 2 covers founding in 2015 and the UPI dominance. Slide 3 shows lending as the new money-maker (now 18.4% of revenue). Slide 4 shows costs down nearly 20%. Slide 5 covers the IPO next, with the caption question 'Would you buy PhonePe shares?'",
+   "cover": "PHONEPE JUST MADE ITS FIRST EVER PROFIT: **₹201 CR**",
+   "why": "Nearly every young Indian uses PhonePe for UPI. The 'free app finally makes money' story is easy to follow, and the upcoming IPO keeps people engaged.",
+   "sources": [
+    {
+     "title": "YourStory: Ahead of IPO, PhonePe posts maiden profit of Rs 201 Cr",
+     "url": "https://yourstory.com/2026/12/phonepe-turns-profitable"
+    },
+    {
+     "title": "Inc42: PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
+     "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/"
+    }
+   ],
+   "check": "The year-ago loss is ₹1,249.7 Cr per YourStory and Inc42. Reuters, in a syndicated copy I did not open, reportedly says ₹1,444 Cr. Use YourStory and Inc42's figure. The Business Standard version (business-standard.com/amp/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html) blocked access, so I couldn't read it. The IPO timing (Jan–Mar 2027) and the $12–15 Bn valuation are only reported, not confirmed.",
+   "photo": {
+    "src": "img/news-202612090930-phonepe.jpg",
+    "credit": "yourstory.com",
+    "license": "",
+    "from": "https://yourstory.com/2026/12/phonepe-turns-profitable",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612090930-ixigo-le-travenues-technology-confirmtkt",
+   "added": "2026-12-09T09:30",
+   "published": "2026-12-08",
+   "headline": "ConfirmTkt founders leave ixigo nearly 6 years after selling their train-booking app to it",
+   "company": "ixigo (Le Travenues Technology) / ConfirmTkt",
+   "founder": "Dinesh Kumar Kotha, Sripad Vaidya",
+   "summary": "ConfirmTkt co-founders Dinesh Kumar Kotha (CEO of ixigo trains and ConfirmTkt) and Sripad Vaidya (COO) have resigned to 'pursue opportunities outside the company', according to a regulatory filing. ixigo is combining its bus and train businesses into one Ground Transportation Business. AbhiBus's Lenin Koduru becomes CEO and Rohit Sharma becomes COO. ixigo bought ConfirmTkt in 2021, and the founders stay in operating roles until February 26, 2027.",
+   "post_idea": "A 'Life after the exit' founder story as a reel or carousel. It covers two founders who built the app that predicts whether your waitlisted ticket will confirm, sold it to ixigo in 2021, stayed well past their lock-in, and are now leaving. End with 'What do you think they build next?'",
+   "cover": "THEY SOLD CONFIRMTKT TO IXIGO. **6 YEARS** LATER, THEY'RE WALKING AWAY",
+   "why": "ConfirmTkt is a name students and train travellers know. Founder exits after an acquisition, with a hint of a new startup, get a lot of comments.",
+   "sources": [
+    {
+     "title": "Inc42: Confirmtkt Cofounders Exit ixigo As Company Unifies Bus, Train Businesses",
+     "url": "https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/"
+    },
+    {
+     "title": "Business Standard: Stocks to watch: SpiceJet, Swiggy, Ixigo, SML Mahindra, Infosys, Tata Steel",
+     "url": "https://business-standard.com/amp/markets/news/stocks-to-watch-spicejet-swiggy-ixigo-sml-mahindra-infosys-tata-steel-126120900090_1.html"
+    }
+   ],
+   "check": "Only Inc42 was fully read. The Business Standard page showed up in search with ixigo in its headline but blocked access, so it isn't independently confirmed. Check ixigo's BSE/NSE filing from Dec 8 before posting. Nothing is reported about what the founders will do next, so don't guess.",
+   "photo": {
+    "src": "img/news-202612090930-ixigo-le-travenues-technology-confirmtkt.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612090930-hesper-ai",
+   "added": "2026-12-09T09:30",
+   "published": "2026-12-07",
+   "headline": "Two BITS Pilani grads raise $1.5M from Y Combinator and Afore for an AI that processes insurance claims",
+   "company": "Hesper AI",
+   "founder": "Nitish Badu, Pankaj Dhariwal",
+   "summary": "Hesper AI, founded in 2026 by BITS Pilani alumni Nitish Badu and Pankaj Dhariwal, raised $1.5M (about ₹13.5 Cr) in pre-seed funding. Afore Capital put in $1M and Y Combinator $500K as part of the Fall 2026 batch. Its AI agents check claims for US insurers. With one customer, it says it cut adjusters' time per claim by 82% and flagged $230,000 of questionable claims within three weeks.",
+   "post_idea": "A carousel called 'From BITS Pilani to YC in year one'. Cover the founders, the boring-but-huge problem (insurance claims paperwork), the 82% and $230K proof points, and a paying Nasdaq-listed insurer as a customer. Angle: you don't need a flashy consumer app to raise from YC.",
+   "cover": "2 BITS GRADS. YC-BACKED. THEIR AI CUTS CLAIM TIME BY **82%**",
+   "why": "College-to-YC stories motivate students. The 'unsexy B2B problem, real revenue' angle teaches something while staying aspirational.",
+   "sources": [
+    {
+     "title": "Entrackr: Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
+     "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308"
+    },
+    {
+     "title": "YourStory: Startup news and updates: Daily roundup (December 8, 2026)",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-8-2026"
+    }
+   ],
+   "check": "Entrackr published at 17:40 IST on Dec 7, just outside the 36-hour window; YourStory carried it on Dec 8. The company is headquartered in New York, so call it 'Indian-founded'. The 82% and $230K figures are the company's own claims from one customer.",
+   "photo": {
+    "src": "img/news-202612090930-hesper-ai.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612090930-earthen-energy",
+   "added": "2026-12-09T09:30",
+   "published": "2026-12-08",
+   "headline": "Bengaluru-made 'heat battery' startup EarthEn Energy raises $4.2M seed",
+   "company": "EarthEn Energy",
+   "founder": "Manas Pathak, Palash Panja",
+   "summary": "EarthEn Energy raised a $4.2M seed round led by Transition VC, with industrial families and family offices joining. Founded in 2021, it makes thermal batteries that store factories' waste heat in ceramic pebbles for 4–24 hours and release it later as steam or hot air. It builds them at a 13,000 sq ft plant in Bengaluru for India, the UAE and Europe. It says it has received about $3.5M in non-dilutive grants, including from the US DOE and NSF.",
+   "post_idea": "An explainer reel: 'Factories throw away heat. This startup puts it in a battery.' Use simple visuals (pebbles, steam, factory), then the founders, the funding, and payback in under 3 years. Angle: climate tech you can actually picture.",
+   "cover": "THIS STARTUP STORES FACTORY HEAT IN A BATTERY. JUST RAISED **$4.2M**",
+   "why": "A new, visual idea with a climate angle and 'Made in Bengaluru' manufacturing. It works well as a Reel for curious young viewers.",
+   "sources": [
+    {
+     "title": "Entrackr: EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+     "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137"
+    },
+    {
+     "title": "YourStory: Startup news and updates: Daily roundup (December 8, 2026)",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-8-2026"
+    }
+   ],
+   "check": "YourStory calls it US-headquartered with operations in India. The ~90% efficiency and 'payback under 3 years' figures are company claims, each reported by only one outlet.",
+   "photo": {
+    "src": "img/news-202612090930-earthen-energy.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612090930-venture-catalysts-ashv-holdings",
+   "added": "2026-12-09T09:30",
+   "published": "2026-12-08",
+   "headline": "Angel network Venture Catalysts moves into the stock market with a ₹300 Cr small-cap fund",
+   "company": "Venture Catalysts (Ashv Holdings)",
+   "founder": "Anuj Golecha, Apoorv Ranjan Sharma (co-founders also include Anil Jain, Gaurav Jain)",
+   "summary": "Venture Catalysts, which has backed 400+ startups including BharatPe, InsuranceDekho and Renee Cosmetics, launched Ashv Holdings. It is a SEBI-registered Category III fund that will invest an initial ₹300 Cr in 20–25 listed small- and micro-cap companies. It is run with investor Hem Shah and the 15-member InVed Research team.",
+   "post_idea": "A short static post or 3-slide carousel: 'Why startup investors are now buying stocks'. Explain the shift from private startups to listed small-caps as more startups go public. Keep it simple for beginners.",
+   "cover": "THE INVESTORS BEHIND BHARATPE NOW WANT TO BUY STOCKS: **₹300 CR** FUND",
+   "why": "It links startups and the stock market, two things the Gen Z investing crowd follows. It's a secondary pick to fill out the feed.",
+   "sources": [
+    {
+     "title": "Entrackr: Venture Catalysts launches Rs 300 Cr fund, enters listed equities",
+     "url": "https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440"
+    },
+    {
+     "title": "Inc42: Venture Catalysts Enters Listed Equities Space With Launch Of ₹300 Cr Fund",
+     "url": "https://inc42.com/buzz/venture-catalysts-enters-listed-equities-space-with-launch-of-%e2%82%b9300-cr-fund/"
+    }
+   ],
+   "check": "The two outlets differ. Entrackr says the network was built since 2016 and manages over ₹5,000 Cr; Inc42 says it started in 2015 with over $500 Mn AUM. Leave AUM and founding year off the cover. Inc42's founder list names 'Udit Sharma', who Entrackr says is an InVed partner, so confirm the co-founder names before tagging anyone.",
+   "photo": {
+    "src": "img/news-202612090930-venture-catalysts-ashv-holdings.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612081941-slice-slice-small-finance-bank",
    "added": "2026-12-08T19:41",
