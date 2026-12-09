@@ -1,6 +1,395 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "stories": [
+  {
+   "id": "2026-12-09-ashok-khade",
+   "date": "2026-12-09",
+   "founder": "Ashok Khade",
+   "company": "DAS Offshore",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "COBBLER'S SON EARNING **₹90 A MONTH** AT A SHIPYARD -> **₹350 CRORE** OFFSHORE COMPANY AND A **PADMA SHRI**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1975**. A young man from **Ped village, Sangli** walks into Mazagon Dock in Mumbai. He is one of six children. His father works as a cobbler..."
+    },
+    {
+     "visual": "Photo: a cobbler at work on a Mumbai pavement, archival black and white",
+     "text": "His mother works as a farm labourer. Money is always tight. At the shipyard he starts as a welding apprentice on about **₹90 a month**. But he doesn't plan to stay there."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Ashok Khade**. He moves up to draughtsman and earns a mechanical engineering diploma while still working. Then the shipyard sends him abroad..."
+    },
+    {
+     "visual": "Photo: a submarine hull in a shipyard dry dock",
+     "text": "**West Germany**. He works on India's submarine programme. He spends about **15 years** with Mazagon Dock in all. Then he makes the call most people never make..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He quits. With his brothers Datta and Suresh he starts **DAS Offshore**, a small fabrication contractor. No big investors back them. Who will trust three brothers with no track record?"
+    },
+    {
+     "visual": "Photo: cranes and ship hulls at Mazagon Dock, Mumbai",
+     "text": "His old employer does. A contractor abandons a Mazagon Dock job halfway through. DAS bids and wins it, a **₹1.82 crore** contract. The former apprentice is now the shipyard's supplier..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Job by job, DAS grows from fabrication into full engineering projects: offshore platforms, jackets, subsea pipelines. ONGC becomes a client. How far can a cobbler's son go?"
+    },
+    {
+     "visual": "Photo: an offshore oil platform at sea",
+     "text": "**270+ offshore projects** for ONGC. Operating income of **₹357 crore** in FY2025, up from ₹185 crore a year earlier. Then, in **2026**, the whole country hears his name..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Dr Ashok Khade holds the **Padma Shri** for trade and industry. He once earned ₹90 a month at a shipyard. That shipyard went on to become his first client."
+    }
+   ],
+   "caption": "He started as a welding apprentice on ₹90 a month.\n\nOne of six children. His father was a cobbler.\nJoined Mazagon Dock in 1975 and studied for a diploma while working.\nWorked on India's submarine programme in West Germany.\nAfter about 15 years he left to start DAS Offshore with his two brothers.\nHis first big break: a ₹1.82 crore job that another contractor had abandoned.\n\nToday: 270+ ONGC offshore projects, ₹357 crore operating income in FY2025, and a Padma Shri in 2026.\n\nWhere you start doesn't decide where you end up.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#AshokKhade #DASOffshore #PadmaShri #IndianFounders #RagsToRiches #1x1Founders",
+   "sources": [
+    {
+     "title": "Ashok Khade - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ashok_Khade"
+    },
+    {
+     "title": "From ₹90 Job To ₹350 Crore Business (Channel I'M, 14 Sep 2026)",
+     "url": "https://en.channeliam.com/2026/09/14/ashok-khade-das-offshore-entrepreneurial-journey/"
+    },
+    {
+     "title": "Who is Ashok Khade? Son of cobbler who started with just Rs 90 a month, then built Rs 350-crore firm; Awarded Padma Shri, know what his business is (News24, 10 Sep 2026)",
+     "url": "https://news24online.com/business/who-is-ashok-khade-son-of-cobbler-started-with-rs-90-then-built-rs-350-crore-firm-awarded-padma-shri/921791/"
+    }
+   ],
+   "checks": [
+    "Founding year differs: Wikipedia says 1993 (citing ET 2011), while Channel I'M and News24 say 1992 (citing the 2026 Padma profile). The slides leave the year out.",
+    "First role differs: Channel I'M and News24 (citing ET 2011) say welding apprentice on about ₹90 a month; Wikipedia says apprentice draftsman.",
+    "News24 calls the ₹1.82 crore Mazagon Dock job DAS's 'first project'. Channel I'M calls it 'one of its early breakthroughs'. The slides only call it his first client, which both support.",
+    "₹357.18 crore operating income is for FY2025 (Channel I'M, citing CRISIL). News24 gives ₹353 crore with no year. The cover rounds to ₹350 crore.",
+    "Left out because only one source had them: the flour-in-rainwater anecdote, Capt PV Nair backing the bid, and the 4,500 employees figure (Wikipedia, from 2011).",
+    "The YourStory 2018 article returned 403 and could not be read."
+   ],
+   "photo": {
+    "src": "img/2026-12-09-ashok-khade.jpg",
+    "credit": "en.channeliam.com",
+    "license": "",
+    "from": "https://en.channeliam.com/2026/09/14/ashok-khade-das-offshore-entrepreneurial-journey/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-09-ashok-khade/01.jpg",
+    "slides/2026-12-09-ashok-khade/02.jpg",
+    "slides/2026-12-09-ashok-khade/03.jpg",
+    "slides/2026-12-09-ashok-khade/04.jpg",
+    "slides/2026-12-09-ashok-khade/05.jpg",
+    "slides/2026-12-09-ashok-khade/06.jpg",
+    "slides/2026-12-09-ashok-khade/07.jpg",
+    "slides/2026-12-09-ashok-khade/08.jpg",
+    "slides/2026-12-09-ashok-khade/09.jpg",
+    "slides/2026-12-09-ashok-khade/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-09-kanika-tekriwal",
+   "date": "2026-12-09",
+   "founder": "Kanika Tekriwal",
+   "company": "JetSetGo",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "A CANCER DIAGNOSIS AND **₹5,600** -> A PRIVATE JET BUSINESS WORTH ABOUT **₹420 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Bhopal**. A girl from a Marwari family grows up here, in her parents' hometown. She goes on to study at Coventry University in the UK. Her dream is in the sky..."
+    },
+    {
+     "visual": "Photo: an empty hospital corridor in soft light",
+     "text": "Then, in her early **20s**, comes the diagnosis: **Stage 2 Hodgkin's lymphoma**. Doctors give her little hope. She later recalls being told she might survive \"four months or four days.\""
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Kanika Tekriwal**. She finds a doctor in Mumbai and gets through treatment. She survives, and she comes out with one lesson..."
+    },
+    {
+     "visual": "Photo: a young woman looking out at a runway through an airport window",
+     "text": "Surviving cancer makes her realise that \"life is short.\" So she stops waiting. In **2014** she starts **JetSetGo**, a private aviation company..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her starting investment is just **₹5,600**. She owns no aircraft. The idea is to make flying private as easy as booking a cab. Who takes a young woman seriously in aviation?"
+    },
+    {
+     "visual": "Photo: a private jet on a tarmac at dusk",
+     "text": "Some big names do. Cricketer **Yuvraj Singh** and businessman Puneet Dalmia back her. JetSetGo grows into one of India's largest private jet fleets, with helicopters too..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2015** the BBC names her one of its 100 inspiring women. In **2016** she makes the Forbes 30 Under 30 list. The biggest stage is still to come..."
+    },
+    {
+     "visual": "Photo: a brightly lit TV studio set",
+     "text": "**Shark Tank India**. Doctors once gave her months to live. Now she sits on the panel and judges other founders' dreams. So what is her own company worth?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Reports in 2026 value JetSetGo at around **₹420 crore**, and she says she has put in only ₹5,600 to date. Cancer gave her a deadline. She used it to build a company."
+    }
+   ],
+   "caption": "Doctors gave her \"four months or four days.\"\n\nDiagnosed with Stage 2 Hodgkin's lymphoma in her early 20s.\nSurvived it, and decided life was too short to wait.\nStarted JetSetGo in 2014 with ₹5,600 and no aircraft.\nYuvraj Singh became one of her backers.\nBBC 100 Women in 2015, Forbes 30 Under 30 in 2016.\n\nToday JetSetGo runs one of India's largest private jet fleets and is valued at about ₹420 crore (2026 reports). She also sits on the Shark Tank India panel.\n\nShe used her second chance to build something.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#KanikaTekriwal #JetSetGo #WomenFounders #CancerSurvivor #SharkTankIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Kanika Tekriwal Defied Cancer & Glass Ceilings to Launch the 'Uber of the Skies' (The Better India, 15 Mar 2017)",
+     "url": "https://thebetterindia.com/91513/kanika-tekriwal-foudner-jetsetgo/amp"
+    },
+    {
+     "title": "All about Kanika Tekriwal, aancer survivor who built a ₹420 crore aviation empire with just ₹5,600 (Business Today, 31 Jul 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/all-about-kanika-tekriwal-aancer-survivor-who-built-a-rs420-crore-aviation-empire-with-just-rs5600-546303-2026-07-31"
+    },
+    {
+     "title": "Kanika Tekriwal: ₹5,600 To ₹420 Crore (Channel I'M, 2 Aug 2026)",
+     "url": "https://en.channeliam.com/2026/08/02/kanika-tekriwal-success-story-jetsetgo/"
+    },
+    {
+     "title": "Kanika Tekriwal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kanika_Tekriwal"
+    },
+    {
+     "title": "JetSetGo - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/JetSetGo"
+    }
+   ],
+   "checks": [
+    "Founding year conflicts: 2014 (Business Today, Channel I'M, JetSetGo Wikipedia), 2013 (The Better India), 2012 (Kanika Tekriwal Wikipedia). 2014 is the majority.",
+    "Age at diagnosis conflicts: The Better India says 22, while she says 21 in a Shark Tank quote (Business Today). The slides say 'early 20s'.",
+    "₹420 crore is unclear: Business Today and Channel I'M treat it as the business's size or value, while Wikipedia calls it her net worth. No filing or ranking list confirms it. It is worded as '2026 reports'.",
+    "The ₹5,600 figure is her own claim, reported by Business Today and Channel I'M.",
+    "The 'four months or four days' quote is her own Shark Tank India statement as reported by Business Today. The Better India separately confirms that early doctors offered little hope.",
+    "The 'life is short' quote is from Vogue India 2022, as cited by Business Today (the second source on her treatment and recovery is The Better India). The slides avoid naming the outlet.",
+    "Fleet size differs (JetSetGo Wikipedia lists 12 aircraft; her Wikipedia page says ten jets), so no number is used.",
+    "The Wikipedia page on her carries a 'promotional content' warning.",
+    "Co-founder Sudheer Perla appears only on JetSetGo's Wikipedia page, so he is left out.",
+    "The two YourStory articles returned 403."
+   ],
+   "photo": {
+    "src": "img/2026-12-09-kanika-tekriwal.jpg",
+    "credit": "Niti Aayog",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Kanika_Tekriwal",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-09-kanika-tekriwal/01.jpg",
+    "slides/2026-12-09-kanika-tekriwal/02.jpg",
+    "slides/2026-12-09-kanika-tekriwal/03.jpg",
+    "slides/2026-12-09-kanika-tekriwal/04.jpg",
+    "slides/2026-12-09-kanika-tekriwal/05.jpg",
+    "slides/2026-12-09-kanika-tekriwal/06.jpg",
+    "slides/2026-12-09-kanika-tekriwal/07.jpg",
+    "slides/2026-12-09-kanika-tekriwal/08.jpg",
+    "slides/2026-12-09-kanika-tekriwal/09.jpg",
+    "slides/2026-12-09-kanika-tekriwal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-09-suhas-gopinath",
+   "date": "2026-12-09",
+   "founder": "Suhas Gopinath",
+   "company": "Globals Inc",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "**14**-YEAR-OLD RUNNING A CYBER CAFE FOR FREE INTERNET -> CALLED THE **WORLD'S YOUNGEST CEO** AT **17**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Bengaluru**. A schoolboy strikes a barter deal with an internet cafe. He runs the cafe while the owner is at lunch. His payment is free internet..."
+    },
+    {
+     "visual": "Photo: rows of old CRT computers in an early-2000s Indian cyber cafe",
+     "text": "He uses those hours to teach himself how to build websites. Before he finishes school, he is freelancing for companies in the US. Then one of them asks for his CV..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Suhas Gopinath**. The reply crushes him: they won't work with a **14**-year-old schoolboy. So he decides that if no one will hire him, he will be his own boss."
+    },
+    {
+     "visual": "Photo: a teenage boy at a desktop computer late at night",
+     "text": "In **2000**, at 14, he starts **Globals Inc**, an IT company. He is still in school. Then things go wrong at home..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He fails his **maths** exam. His mother bans him from the cyber cafe. The business he built on a borrowed keyboard now has no keyboard at all..."
+    },
+    {
+     "visual": "Photo: a busy Bengaluru street in the early 2000s",
+     "text": "He doesn't quit. Globals keeps building websites for clients. At **17**, three years after founding it, he takes over as CEO. Then people start noticing..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He is hailed as the **world's youngest CEO**. In **2005** he is the youngest of 175 people to receive Karnataka's Rajyotsava Award. The world stage is next..."
+    },
+    {
+     "visual": "Photo: Davos, Switzerland, under snow",
+     "text": "The **World Economic Forum** names him a Young Global Leader for 2008-09. At 14 he was too young to be hired. Now he is on a global list."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Suhas Gopinath is still founder and CEO of **Globals Inc**, which he started with a cyber cafe deal. He was too young to be hired, but not too young to build."
+    }
+   ],
+   "caption": "He was rejected for being 14, so he became the boss.\n\nHe ran a Bengaluru internet cafe at lunchtime in exchange for free internet.\nTaught himself to build websites and freelanced for US companies.\nOne company turned him down because he was a schoolboy.\nHe started Globals Inc in 2000 at 14, then failed a maths exam and got banned from the cafe.\n\nCEO at 17, hailed as the world's youngest CEO, Rajyotsava Award at 18 and a WEF Young Global Leader.\n\nYou're never too young to start.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#SuhasGopinath #GlobalsInc #YoungestCEO #YoungFounder #Bengaluru #1x1Founders",
+   "sources": [
+    {
+     "title": "Suhas Gopinath - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Suhas_Gopinath"
+    },
+    {
+     "title": "Goafest 2015: 'Identify employees with most passion and light the fire in their belly': Suhas Gopinath (Campaign India, Apr 2015)",
+     "url": "https://www.campaignindia.in/article/goafest-2015-identify-employees-with-most-passion-and-light-the-fire-in-their-b/422489"
+    },
+    {
+     "title": "These days, tech skills could get outdated by the next job interview, says Suhas Gopinath of Globals inc. (Gulf News, 11 Dec 2021)",
+     "url": "https://gulfnews.com/business/markets/these-days-tech-skills-could-get-outdated-by-the-next-job-interview-says-suhas-gopinath-of-globals-inc-1.1639125453548"
+    },
+    {
+     "title": "Suhas Gopinath (IUE Magazine interview, June 2013)",
+     "url": "https://www.iuemag.com/june2013/suhas-gopinath.php"
+    }
+   ],
+   "checks": [
+    "'Youngest CEO' is hedged on Wikipedia ('thought to be, for a time, the youngest CEO'). Gulf News says he 'was recognized as the world's youngest CEO'. The slides say 'hailed as', not that it's a confirmed record.",
+    "Founding at 14 in 2000 comes from Wikipedia and Gulf News. CEO at 17 comes from Wikipedia and Campaign India.",
+    "There are two versions of the cafe deal: Campaign India says he ran the cafe while the owner was at lunch, and IUE says he worked there after school. Both say he got free internet in return.",
+    "The maths failure appears in IUE (failed maths paper, then his mother banned the cafe) and Campaign India (failed his class 10 maths prelim). Only IUE mentions the cafe ban.",
+    "His Wikipedia page has a deletion nomination and a cleanup banner. IUE's footer warns it may contain AI-generated content. Treat both with care.",
+    "Left out because sources conflict or only one has it: US registration (IUE says $100; Education World, which I couldn't open, reportedly says Rs 15,000 in San Jose), US freelancers twice his age, the fake 'Michael' email account, and HappyEMI (Gulf News only).",
+    "'Today' rests on Gulf News (Dec 2021) and a 2026 LinkedIn listing seen only in search results. Check before posting.",
+    "The 2005 Rajyotsava Award was age 18 by his 1986 birth year (Wikipedia and IUE). Wikipedia and IUE also both list WEF Young Global Leader 2008-09; the WEF page itself returned 403."
+   ],
+   "photo": {
+    "src": "img/2026-12-09-suhas-gopinath.jpg",
+    "credit": "Suhas_gopinath1_full.jpg: Suhas Gopinath\nderivative work: Off2riorob (talk)",
+    "license": "CC BY 2.0",
+    "from": "https://en.wikipedia.org/wiki/Suhas_Gopinath",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-09-suhas-gopinath/01.jpg",
+    "slides/2026-12-09-suhas-gopinath/02.jpg",
+    "slides/2026-12-09-suhas-gopinath/03.jpg",
+    "slides/2026-12-09-suhas-gopinath/04.jpg",
+    "slides/2026-12-09-suhas-gopinath/05.jpg",
+    "slides/2026-12-09-suhas-gopinath/06.jpg",
+    "slides/2026-12-09-suhas-gopinath/07.jpg",
+    "slides/2026-12-09-suhas-gopinath/08.jpg",
+    "slides/2026-12-09-suhas-gopinath/09.jpg",
+    "slides/2026-12-09-suhas-gopinath/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-09-ravi-modi",
+   "date": "2026-12-09",
+   "founder": "Ravi Modi",
+   "company": "Manyavar (Vedant Fashions)",
+   "angle": "Bootstrapped",
+   "status": "verified",
+   "cover": "**₹10,000** BORROWED FROM HIS MOTHER -> A WEDDING-WEAR BRAND VALUED AT **₹33,124 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Kolkata**. At **13**, a boy starts spending his days in his father's small clothing shop in AC Market. He watches every customer and every sale. But he wants more than the counter..."
+    },
+    {
+     "visual": "Photo: a crowded Kolkata market lane lined with clothing shops",
+     "text": "He wants to build something of his own. So he borrows **₹10,000** from his mother to start selling ready-made kurta-pyjamas. Will anyone buy them?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Ravi Modi**. He is about 22. He doesn't open a showroom. He sells to shops across several Indian states, one retailer at a time..."
+    },
+    {
+     "visual": "Photo: stacks of folded kurtas in a small warehouse",
+     "text": "The brand is **Manyavar**, men's ethnic wear for weddings and festivals. For years it sells through other people's stores. He wants a door of his own..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2008**. The first Manyavar store opens, in **Bhubaneswar**, not Mumbai or Delhi. To grow from there, he doesn't load up on debt. He picks a different model..."
+    },
+    {
+     "visual": "Photo: a Manyavar storefront lit up at night",
+     "text": "Franchise partners run most of the stores while Manyavar builds the brand. It's an asset-light model. Forbes reports the company has no debt and plenty of cash. Then comes **February 2022**..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Vedant Fashions, Manyavar's parent company, lists on the stock market. FY22 revenue is about **₹1,041 crore**. And the boy from the shop counter?"
+    },
+    {
+     "visual": "Photo: a groom in a cream sherwani at an Indian wedding",
+     "text": "He wins **EY Entrepreneur of the Year 2022** for consumer products and retail. By September 2022 Manyavar has **626 outlets** in 235 Indian cities, plus 14 abroad. One number is still to come..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In November 2022, Vedant Fashions is valued at **₹33,124 crore**, and Ravi Modi is its chairman. He started at one shop counter with ₹10,000 from his mother. Now 600+ stores carry his brand."
+    }
+   ],
+   "caption": "He started with ₹10,000 borrowed from his mother.\n\nWorked in his father's Kolkata clothing shop from age 13.\nSold kurta-pyjamas to shops across several states.\nOpened the first Manyavar store in Bhubaneswar in 2008.\nGrew through franchise partners, with no debt.\nVedant Fashions listed on the stock market in February 2022.\n\nFY22 revenue of ₹1,041 crore and a ₹33,124 crore market value (Nov 2022).\n\nOne shop counter, ₹10,000, and patience.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#RaviModi #Manyavar #VedantFashions #Bootstrapped #KolkataBusiness #1x1Founders",
+   "sources": [
+    {
+     "title": "El hombre que hizo fortuna vendiendo ropa barata para bodas indias (Forbes España, 16 Oct 2022)",
+     "url": "https://forbes.es/forbes-ricos/188600/el-hombre-que-hizo-fortuna-vendiendo-ropa-barata-para-bodas-indias/"
+    },
+    {
+     "title": "Ravi Modi - EY Entrepreneur of the Year 2022 winners",
+     "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2022/ravi-modi"
+    },
+    {
+     "title": "Ravi Modi - Ashoka University",
+     "url": "https://www.ashoka.edu.in/profile/ravi-modi/"
+    },
+    {
+     "title": "Meet man, who once worked as salesman, started business with Rs 10000, now runs Rs 32000 crore company, Kohli is his... (DNA India, Nov 2023)",
+     "url": "https://www.dnaindia.com/business/report-manyavar-ravi-modi-who-worked-as-salesman-started-business-with-rs-10000-now-runs-rs-32000-cr-firm-virat-kohli-3068019"
+    },
+    {
+     "title": "The Man Who Turned Rs.10,000 Borrowed into Rs.26,000 Crore Legacy (YourStory, 24 Nov 2023)",
+     "url": "https://yourstory.com/2023/11/ravi-modi-manyavar-vedant-fashion-journey"
+    }
+   ],
+   "checks": [
+    "₹33,124 crore is the market cap as of November 2022 (EY). DNA gave ₹27,660 crore in Nov 2023 and YourStory gave ₹26,000 crore. The value moves with the share price, so check the current figure before posting.",
+    "Start year conflicts: Forbes España says Manyavar launched in 1999 with the ₹10,000 from his mother. DNA and several others say Vedant Fashions was founded in 2002. The slides leave the year out.",
+    "'Bootstrapped' rests on Forbes India calling him a 'Bootstrapped Boss' (cited by Ashoka University; I couldn't read the Forbes India piece directly) and on Forbes España reporting no debt. I could not confirm whether outside private equity came in before the IPO. Don't claim 'zero outside money'.",
+    "The ₹10,000 is backed by EY (seed capital) plus Forbes España, DNA and YourStory (borrowed from his mother). The YourStory piece is tagged as AI-generated, so it is only a supporting source.",
+    "FY22 revenue: EY says ₹1,041 crore and Forbes España says ₹1,040 crore. The 626 outlets in 235 cities plus 14 abroad is EY's September 2022 figure. Forbes España (Oct 2022) said 590 stores.",
+    "The IPO in February 2022 is from Forbes España; DNA confirms 2022. The Business Standard IPO page returned 403.",
+    "Left out because only one source had them: selling 80 of 100 kurta sets in a week at 19, kurtas at ₹200 each, and 'never sold at a discount'. His net worth ($3.75 bn, Oct 2022) is also left out because it is in dollars and is dated.",
+    "No English Wikipedia page was found for him (the URL returned 404), so 'wiki' is empty.",
+    "His age of about 22 at the start comes from the Ashoka profile (a summary, not verbatim text). It fits Forbes España (age 45 in Oct 2022, start in 1999)."
+   ],
+   "photo": {
+    "src": "img/2026-12-09-ravi-modi.jpg",
+    "credit": "forbes.es",
+    "license": "",
+    "from": "https://forbes.es/forbes-ricos/188600/el-hombre-que-hizo-fortuna-vendiendo-ropa-barata-para-bodas-indias/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-09-ravi-modi/01.jpg",
+    "slides/2026-12-09-ravi-modi/02.jpg",
+    "slides/2026-12-09-ravi-modi/03.jpg",
+    "slides/2026-12-09-ravi-modi/04.jpg",
+    "slides/2026-12-09-ravi-modi/05.jpg",
+    "slides/2026-12-09-ravi-modi/06.jpg",
+    "slides/2026-12-09-ravi-modi/07.jpg",
+    "slides/2026-12-09-ravi-modi/08.jpg",
+    "slides/2026-12-09-ravi-modi/09.jpg",
+    "slides/2026-12-09-ravi-modi/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-08-chandra-shekhar-ghosh",
    "date": "2026-12-08",
