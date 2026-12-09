@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-09T14:30",
+ "updated": "2026-12-09T19:30",
  "items": [
+  {
+   "id": "202612091930-p-tal",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "Shark Tank-backed P-TAL raises ₹15.78 Cr, and its valuation is up 75%",
+   "company": "P-TAL",
+   "founder": "Aditya Agrawal",
+   "summary": "P-TAL, the handmade brass and copper kitchenware brand that got ₹1 Cr on Shark Tank India Season 3, has raised ₹15.78 Cr more in an extension of its pre-Series A round. Zerodha's Rainmatter put in ₹5 Cr and Venture Catalysts ₹3.55 Cr. Entrackr estimates the valuation rose from about ₹120 Cr to ₹210 Cr. FY26 revenue grew 40% to ₹29.86 Cr, but the net loss more than tripled to ₹9.4 Cr.",
+   "post_idea": "Carousel titled 'From Shark Tank to ₹210 Cr'. Slide 1: the pitch moment. Slide 2: three founders reviving traditional Indian metal craft. Slide 3: revenue of ₹21 Cr in FY25 vs ₹30 Cr in FY26. Slide 4: Rainmatter's backing. Last slide: the loss, which shows the cost of growing fast.",
+   "cover": "SHARK TANK BRAND NOW WORTH **₹210 CR**, UP **75%**",
+   "why": "Shark Tank alumni stories are the easiest win with a young Indian audience. It's also a 'Made in India' craft brand that Nithin Kamath's Rainmatter backs, so it carries both national pride and a big-investor name.",
+   "sources": [
+    {
+     "title": "Entrackr: Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
+     "url": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723"
+    },
+    {
+     "title": "Entrackr (background, 2025): Kitchenware brand P-Tal raises $3 Mn led by VC Grid and Rainmatter",
+     "url": "https://entrackr.com/snippets/kitchenware-brand-p-tal-raises-3-mn-led-by-vc-grid-and-rainmatter-10495972"
+    },
+    {
+     "title": "Inc42 (background): D2C Brand P-TAL In Talks To Raise INR 30 Cr Funding",
+     "url": "https://inc42.com/buzz/d2c-startup-p-tal-in-talks-to-raise-inr-30-cr-funding/"
+    }
+   ],
+   "check": "Only one outlet has the new round so far: an Entrackr exclusive based on regulatory filings. The ₹210 Cr valuation is Entrackr's estimate, not a company figure. The other two links are older background, not a second source for today's news. Older reports value the September 2025 round at ₹170–175 Cr, not ₹120 Cr, so say 'about 75% higher, per Entrackr'. Some outlets disagree on the Shark Tank season (3 vs 4), but Entrackr says Season 3. Wait for a second outlet before posting.",
+   "photo": {
+    "src": "img/news-202612091930-p-tal.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091930-sid-s-farm",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "Sid's Farm grows revenue 46% to ₹237 Cr, but its loss doubles to ₹55 Cr",
+   "company": "Sid's Farm",
+   "founder": "Kishore Indukuri",
+   "summary": "Hyderabad dairy brand Sid's Farm grew revenue from operations 45.7% to ₹237.4 Cr in FY26, up from ₹162.9 Cr. Its net loss more than doubled to ₹55.3 Cr from ₹26.7 Cr, as ad spending rose 3.5X to ₹25.1 Cr. It had about ₹6 Cr in cash and bank balance at year-end, after raising ₹81 Cr in a pre-Series B in July 2026.",
+   "post_idea": "Founder story carousel: an engineer quits a US chip job (Intel) and starts with 20 cows, and now it's a ₹237 Cr milk brand. End on the tension: growth costs money, with a 2X loss and a 3.5X ad bill.",
+   "cover": "20 COWS TO **₹237 CR** — BUT LOSSES JUST **DOUBLED**",
+   "why": "The quit-a-foreign-job-to-start-a-dairy-farm story gets shared a lot in India. The honest 'growth vs burn' angle also makes it a lesson post, not just good news.",
+   "sources": [
+    {
+     "title": "Entrackr: Sid's Farm revenue grows 46% to Rs 237 Cr in FY26; losses double",
+     "url": "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199"
+    },
+    {
+     "title": "Inc42 (background): How Sid's Farm Grew To ₹167.58 Cr By Making Freshness The Differentiator",
+     "url": "https://inc42.com/startups/how-sids-farm-grew-to-%E2%82%B9167-58-cr-by-making-freshness-the-differentiator/"
+    }
+   ],
+   "check": "Only one outlet has the FY26 numbers so far (Entrackr, from filings). The Inc42 link is background only. Entrackr gives FY25 revenue as ₹162.9 Cr, but older Inc42 and Entrackr reports say about ₹167.6–168 Cr, so check which base is right. Entrackr doesn't name the founder in this story. Kishore Indukuri and the '20 cows' and Intel details come from earlier coverage, so confirm them before using.",
+   "photo": {
+    "src": "img/news-202612091930-sid-s-farm.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091930-swara-baby-products-firstcry-parent-brainbees-solu",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "FirstCry's sister company Swara Baby lists flat after a weak IPO",
+   "company": "Swara Baby Products (FirstCry parent Brainbees Solutions)",
+   "founder": "",
+   "summary": "Swara Baby Products listed at ₹111 on BSE, the same as its IPO price, and at ₹112.10 on NSE, about 1% higher. The IPO had been cut from ₹1,000 Cr to ₹631.69 Cr and was still only 0.66X subscribed. The company is profitable: FY26 revenue was ₹1,163.9 Cr and net profit ₹95.6 Cr.",
+   "post_idea": "Single image or Reel: 'A profitable company. A ₹1,163 Cr business. And the market still said no.' Explain in three beats why IPO investors stayed away, as a lesson about valuations and timing in a crowded December IPO month.",
+   "cover": "₹1,000 CR IPO DREAM ENDS IN A **0%** LISTING GAIN",
+   "why": "December is full of startup IPOs (Atomberg, Fibe, OYO, InCred), and young retail investors are watching. A flat debut by a FirstCry-linked company is a sharp contrast story.",
+   "sources": [
+    {
+     "title": "Entrackr: Swara Baby Products makes flat debut on bourses after weak IPO response",
+     "url": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384"
+    },
+    {
+     "title": "Outlook Money: Swara Baby Products Shares Make Flat Debut On BSE, List At 1% Premium On NSE",
+     "url": "https://www.outlookmoney.com/invest/swara-baby-products-ipo-listing-share-price-financial-performance"
+    },
+    {
+     "title": "Zee Business: Swara Baby Products shares debut flat after 0.66 times subscription",
+     "url": "https://www.zeebiz.com/markets/stocks/news-swara-baby-products-shares-debut-flat-after-066-times-subscription-what-anil-singhvi-says-406698"
+    }
+   ],
+   "check": "This follows the IPO-cut story you've already covered, so present it as the listing-day result. The Outlook Money and Zee Business pages appeared in search results with matching details, but only the Entrackr article was opened in full. The cover's '₹1,000 CR' was the original planned size, not what was raised. Check the closing price before posting, since one report had it at ₹109.10 by late morning.",
+   "photo": {
+    "src": "img/news-202612091930-swara-baby-products-firstcry-parent-brainbees-solu.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091930-phonepe-flipkart-finance",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "PhonePe to buy Flipkart's lending company for just ₹56.7 Cr",
+   "company": "PhonePe / Flipkart Finance",
+   "founder": "Sameer Nigam",
+   "summary": "PhonePe will buy 100% of Flipkart Finance for ₹56.7 Cr. The agreement was signed on December 3 and the RBI application filed on December 4. PhonePe's own lending revenue rose 142.7% to ₹901.9 Cr in H1 FY27, as it heads toward an IPO at a targeted $12–15 Bn valuation.",
+   "post_idea": "Quick-hit Reel or static post: 'Flipkart sells its lending arm to PhonePe for ₹56.7 Cr, about the price of a Mumbai sea-view flat.' Then explain why the deal makes sense as a 'sibling deal' (both are owned by Walmart) and how lending is now nearly a fifth of PhonePe's revenue.",
+   "cover": "PHONEPE BUYS FLIPKART'S LENDING ARM FOR **₹56.7 CR**",
+   "why": "PhonePe and Flipkart are household names. The small price set against PhonePe's $12–15 Bn IPO target is a surprising, easy-to-share comparison.",
+   "sources": [
+    {
+     "title": "Inc42: PhonePe To Acquire Flipkart's Lending Arm For ₹56.7 Cr",
+     "url": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/"
+    },
+    {
+     "title": "Entrackr: PhonePe to acquire Flipkart's lending arm for Rs 56.7 Cr ahead of IPO",
+     "url": "https://entrackr.com/news/phonepe-to-acquire-flipkarts-lending-arm-for-rs-567-cr-ahead-of-ipo-12879645"
+    }
+   ],
+   "check": "Close to two stories you've already covered: 'Flipkart asks RBI to move its lending business to PhonePe' and the PhonePe profit story. The new part is the ₹56.7 Cr price and the signed deal. Only post it as a follow-up, or skip it. The Entrackr link was seen on its homepage but not opened in full. The deal still needs RBI approval. Don't use the flat-price comparison as a fact.",
+   "photo": {
+    "src": "img/news-202612091930-phonepe-flipkart-finance.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091930-mindgrove-technologies",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "IIT Madras chip startup Mindgrove: 'We have sold zero chips' but plans to ship up to 5 lakh",
+   "company": "Mindgrove Technologies",
+   "founder": "Shashwath TR",
+   "summary": "Chennai's Mindgrove, an IIT Madras-incubated chip startup, expects to start commercial shipments in January–March 2027 and to ship 1.5–5 lakh chips in FY27. Its first production run at TSMC should finish this month. It has raised $10.3 Mn and has about 20 months of cash left. FY26 income was ₹6 Cr, all government DLI reimbursements, and the net loss was ₹9.8 Cr.",
+   "post_idea": "'Made-in-India chip' carousel: a four-year-old startup gets a run at TSMC, the factory that makes Apple's chips. Use the founder's honest line 'We have sold zero chips' as the hook, then show the countdown to first shipments.",
+   "cover": "**0** CHIPS SOLD SO FAR. UP TO **5 LAKH** BY MARCH?",
+   "why": "Semiconductors, IIT, TSMC and 'India building its own chips' are national-pride topics. The founder's frank quote makes it feel real and relatable for young builders.",
+   "sources": [
+    {
+     "title": "Inc42: Mindgrove Targets Commercial Chip Shipments By March 2027",
+     "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/"
+    }
+   ],
+   "check": "Only one source. No second reputable outlet covering this was found, so this does NOT meet the 2-source rule yet. The shipment numbers are company targets, and an investor's blog cites a different target (up to 2 million chips). Hold until a second outlet covers it, or frame it as 'targets'. FY26 'income' is government reimbursements, not chip sales.",
+   "photo": {
+    "src": "img/news-202612091930-mindgrove-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091930-makemytrip",
+   "added": "2026-12-09T19:30",
+   "published": "2026-12-09",
+   "headline": "MakeMyTrip founder Deep Kalra: India shouldn't build frontier AI models",
+   "company": "MakeMyTrip",
+   "founder": "Deep Kalra",
+   "summary": "Speaking at the TiE Delhi-NCR Summit, MakeMyTrip founder Deep Kalra said India should focus on AI applications instead of frontier models, which he called 'super expensive'. He said: 'I can definitely tell you we shouldn't be building frontier models.' MakeMyTrip itself returned to a net profit of $1.8 Mn in Q2 FY27, on $2.72 Bn in gross bookings.",
+   "post_idea": "Bold-statement quote card with Kalra's photo, then a 'Do you agree?' carousel comparing his view with the push for Indian AI models (Sarvam, Krutrim). Ask the audience to vote in the comments.",
+   "cover": "\"WE SHOULDN'T BE BUILDING FRONTIER MODELS\" — DEEP KALRA",
+   "why": "A big founder taking a clear side in the India AI debate gets lots of comments and shares from students and young techies.",
+   "sources": [
+    {
+     "title": "Inc42: India Should Focus On AI Applications, Not Frontier Models: MakeMyTrip's Deep Kalra",
+     "url": "https://inc42.com/buzz/india-should-focus-on-ai-applications-not-frontier-models-makemytrips-deep-kalra/"
+    }
+   ],
+   "check": "Only one source; no second outlet was found, so this does NOT meet the 2-source rule yet. Inc42 published it on Dec 9, but says the remarks were made 'last week' at TiE Delhi-NCR, so it's slightly older than 36 hours. Check the quote against the event video before using it on a card.",
+   "photo": {
+    "src": "img/news-202612091930-makemytrip.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/india-should-focus-on-ai-applications-not-frontier-models-makemytrips-deep-kalra/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612091430-basil",
    "added": "2026-12-09T14:30",
