@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-09T09:30",
+ "updated": "2026-12-09T14:30",
  "items": [
+  {
+   "id": "202612091430-basil",
+   "added": "2026-12-09T14:30",
+   "published": "2026-12-09",
+   "headline": "Lunchbox brand Basil raises ₹60 Cr Series A led by Vertex Ventures, less than 2 years after launch",
+   "company": "Basil",
+   "founder": "Harini Rajagopalan",
+   "summary": "Basil is a Bengaluru kids' lifestyle brand founded in February 2024 by ex-Amazon and ex-Uber executives Harini Rajagopalan and Mahesh Muraleedharan. It raised ₹60 Cr in a Series A led by Vertex Ventures SEA & India, and existing investor Prime Venture Partners joined. Its first product was a steel lunchbox. It grew 5X between FY25 and FY26 to an annual run-rate of ₹80 Cr, serves more than 3 lakh families and is targeting ₹200 Cr ARR by the end of FY27.",
+   "post_idea": "Carousel titled 'From one lunchbox to ₹80 Cr run-rate in 2 years'. Slide 1: the Bento OG steel lunchbox. Then: they researched with 900+ parents, the 5X growth, the 5 design patents, and the ₹200 Cr target. End on the founder quote: 'We started with lunchboxes. Eventually, we want to build a multi-category kids brand.'",
+   "cover": "A LUNCHBOX BRAND JUST RAISED **₹60 CR**. IT'S NOT EVEN **2** YEARS OLD",
+   "why": "A simple, relatable product most young Indians grew up carrying, a fast founder story and big numbers. It shows that boring everyday categories can build real brands, and it has a woman founder-CEO angle.",
+   "sources": [
+    {
+     "title": "Entrackr: Kids' lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+     "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174"
+    },
+    {
+     "title": "Inc42: D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/"
+    },
+    {
+     "title": "YourStory: Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
+     "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures"
+    }
+   ],
+   "check": "The ₹80 Cr figure is an annual run-rate, not audited revenue. Total funding is reported as ₹81.4 Cr (Entrackr, YourStory) and about $8.5 Mn (Inc42). The ₹200 Cr ARR target is reported only by Inc42.",
+   "photo": {
+    "src": "img/news-202612091430-basil.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091430-eternal-zomato-blinkit-swiggy-instamart",
+   "added": "2026-12-09T14:30",
+   "published": "2026-12-09",
+   "headline": "Eternal hits record high and passes ITC in market value; Swiggy jumps ~10% on report Instamart will exit 10 cities",
+   "company": "Eternal (Zomato, Blinkit) / Swiggy (Instamart)",
+   "founder": "Deepinder Goyal",
+   "summary": "Eternal shares rose nearly 7% to a record of about ₹404 on BSE. Its market value went up about ₹24,000 Cr in one session to ₹3.90 lakh Cr (about $42 Bn), moving it past ITC to become India's 22nd most valuable company. Swiggy rose as much as about 10% after Inc42 reported that Instamart plans to leave around 10 Tier-II/III cities to cut cash burn. Even after the jump, Swiggy is still about 51% below its ₹390 IPO price.",
+   "post_idea": "Side-by-side 'Quick-commerce war scorecard' carousel. Show Eternal's $42 Bn and its pass of ITC against Swiggy, still about half its IPO price. Then the reasons: Blinkit's price premium over the cheapest rival fell from about 28% to 12% (Kotak), and Instamart is pulling back from smaller cities. Ask the audience: 'Is the quick-commerce discount war ending?'",
+   "cover": "ZOMATO'S PARENT IS NOW WORTH MORE THAN ITC: **$42 BN**",
+   "why": "Zomato, Blinkit and Swiggy are apps the audience uses every day. A startup passing a 115-year-old cigarettes-to-FMCG giant makes a shareable 'new India vs old India' moment, and the Swiggy contrast adds tension.",
+   "sources": [
+    {
+     "title": "Inc42: Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn",
+     "url": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/"
+    },
+    {
+     "title": "Business Today: Eternal pips ITC, adds Rs 24,000 crore in market cap; here's why",
+     "url": "https://www.businesstoday.in/markets/stocks/story/eternal-pips-itc-adds-rs-24000-crore-in-market-cap-heres-why-572111-2026-12-09"
+    },
+    {
+     "title": "Business Today: Eternal shares rise 7%, hit record high; here's why",
+     "url": "https://www.businesstoday.in/markets/stocks/story/eternal-shares-rise-7-hit-record-high-heres-why-572077-2026-12-09"
+    },
+    {
+     "title": "Inc42: Swiggy Jumps Nearly 10% Amid Instamart's Plans To Exit 10 Cities",
+     "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/"
+    }
+   ],
+   "check": "Share prices change during the day. Inc42 has ₹404.65 and Business Today has ₹403.95, and market cap was reported as ₹3.86 lakh Cr at 11:30 and ₹3.90 lakh Cr at 13:05, so recheck closing figures before posting. The Instamart 10-city exit is based on unnamed sources: Swiggy has not confirmed it and only said it is 'recalibrating' in some smaller markets, so present it as a report. Deepinder Goyal is listed as founder from general knowledge; the articles don't name him.",
+   "photo": {
+    "src": "img/news-202612091430-eternal-zomato-blinkit-swiggy-instamart.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612091430-mela-ventures",
+   "added": "2026-12-09T14:30",
+   "published": "2026-12-08",
+   "headline": "Mindtree founders' VC firm Mela Ventures raises ₹440 Cr first close of its second fund, targeting ₹1,000 Cr",
+   "company": "Mela Ventures",
+   "founder": "Krishnakumar Natarajan",
+   "summary": "Mela Ventures is a Bengaluru VC firm co-founded by Mindtree founders Krishnakumar Natarajan and Parthasarathy N S. It closed the first ₹440 Cr of its second fund, which is targeting ₹1,000 Cr, and has ₹523 Cr in signed commitments so far. The target is about 3X the size of its ₹320 Cr first fund. More than 90% of the money is from Indian investors. It plans to back 16–20 deeptech and enterprise-tech startups with first cheques of $2–4 Mn.",
+   "post_idea": "'IT founders turned VCs' carousel: how the people who built Mindtree are now funding India's deeptech. Show Fund I at ₹320 Cr against Fund II at ₹1,000 Cr, the cheque size, and what they look for (B2B deeptech, products that already work). End with a CTA: 'Building in deeptech? This is who to pitch.'",
+   "cover": "MINDTREE'S FOUNDERS ARE NOW BACKING STARTUPS WITH A **₹1,000 CR** FUND",
+   "why": "Useful for the many aspiring founders in the audience (who's writing cheques and for how much). It also ties into the popular 'founder comes back to fund the next generation' theme and 'Indian money backing Indian deeptech'.",
+   "sources": [
+    {
+     "title": "Entrackr: Mela Ventures raises Rs 440 Cr in first close of second fund, targets Rs 1,000 Cr corpus",
+     "url": "https://entrackr.com/snippets/mela-ventures-raises-rs-440-cr-in-first-close-of-second-fund-targets-rs-1000-cr-corpus-12875768"
+    },
+    {
+     "title": "YourStory: Mela Ventures raises Rs 440 Cr as first close of Fund II",
+     "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii"
+    }
+   ],
+   "check": "₹1,000 Cr is a target, not money raised; only ₹440 Cr has closed. Entrackr says the ₹523 Cr in signed commitments is 'subject to milestones'. The Mindtree co-founder detail comes from YourStory.",
+   "photo": {
+    "src": "img/news-202612091430-mela-ventures.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/mela-ventures-raises-rs-440-cr-in-first-close-of-second-fund-targets-rs-1000-cr-corpus-12875768",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612090930-phonepe",
    "added": "2026-12-09T09:30",
