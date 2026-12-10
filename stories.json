@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "stories": [
+  {
+   "id": "2026-12-10-n-r-narayana-murthy",
+   "date": "2026-12-10",
+   "founder": "N. R. Narayana Murthy",
+   "company": "Infosys",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "**1 FAILED STARTUP** AND **₹10,000** FROM HIS WIFE → INFOSYS, WITH **₹1,78,803 CRORE** IN ANNUAL REVENUE",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mid-1970s**. An engineer from **Sidlaghatta**, Karnataka, with a master's from **IIT Kanpur**, starts his first company. It sells computer algorithms to Indian businesses. But India isn't ready for it..."
+    },
+    {
+     "visual": "Photo: a 1970s Indian office with an old mainframe computer",
+     "text": "The company is called **Softronics**. It gets very little traction. In about **a year and a half**, it **fails**. He shuts it down and takes a job..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "That engineer is N. R. Narayana Murthy. He joins Patni Computer Systems in **Pune**. There he meets the people who will change his life. But he has already failed once..."
+    },
+    {
+     "visual": "Photo: archival black-and-white portrait of a young Narayana Murthy",
+     "text": "**1981**. Murthy wants to try again. **Six** colleagues, most of them from Patni, agree to join him. But a company needs money, and he has very little..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His wife, Sudha Murty, gives him **₹10,000**. That is the starting capital for the whole company. Seven engineers, one failed startup behind their leader. Is it enough?"
+    },
+    {
+     "visual": "Photo: Narayana Murthy and Sudha Murty together",
+     "text": "On **2 July 1981**, Infosys is incorporated in **Pune**. Murthy later says: “When you are running your enterprise, you cannot have a ‘Plan B’.” So what happens when there's no Plan B?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Murthy leads Infosys as CEO for **21 years**, from 1981 to 2002. The company that started on ₹10,000 grows into one of India's biggest IT firms. But how big?"
+    },
+    {
+     "visual": "Photo: Infosys campus in Bengaluru",
+     "text": "In the year to March **2026**, Infosys reports revenue of **₹1,78,803 crore** and **3,28,594** employees. All of it started after one company failed..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today, at **80**, Murthy is Infosys's chairman emeritus, often called the father of Indian IT. His first company failed. His second started with his wife's ₹10,000. Sometimes the comeback is the company."
+    }
+   ],
+   "caption": "His first startup failed. His second started with ₹10,000 from his wife.\n\nMid-1970s: Narayana Murthy launches Softronics.\nAbout a year and a half later, it shuts down.\nHe takes a job at Patni Computer Systems in Pune.\n1981: six colleagues join him and Sudha Murty puts in ₹10,000.\nHe leads Infosys as CEO for 21 years.\nFY2026: Infosys reports ₹1,78,803 crore in revenue and 3.28 lakh employees.\nFailing once didn't end his story. It started it.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#NarayanaMurthy #Infosys #IndianFounders #StartupIndia #ComebackStory #1x1Founders",
+   "sources": [
+    {
+     "title": "N. R. Narayana Murthy",
+     "url": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy"
+    },
+    {
+     "title": "Infosys",
+     "url": "https://en.wikipedia.org/wiki/Infosys"
+    },
+    {
+     "title": "Infosys Founder Narayana Murthy warns entrepreneurs from making these mistakes",
+     "url": "https://yourstory.com/2021/01/infosys-founder-narayana-murthy-warns-entrepreneur"
+    },
+    {
+     "title": "'Only investment I have done is Rs 10,000': Sudha Murty says took a 'little bit of risk' on Narayana Murthy",
+     "url": "https://www.businesstoday.in/latest/corporate/story/only-investment-i-have-done-is-rs-10000-sudha-murty-says-took-a-little-bit-of-risk-on-narayana-murthy-421600-2024-03-15"
+    }
+   ],
+   "checks": [
+    "Softronics: YourStory says it was founded in the mid-1970s and shut because the market wasn't ready. Wikipedia says it failed after about a year and a half. No exact year was found.",
+    "Sources disagree on whether the ₹10,000 was a loan or a contribution. Business Today calls it a loan; Wikipedia calls it initial capital. The Infosys Wikipedia page instead says 'initial capital of $250'. The slides only say 'gives him ₹10,000'.",
+    "Left out: the widely reported detail that Sudha had ₹10,250 and kept ₹250. Only Business Today confirmed it (the Business Standard page was blocked, HTTP 403). Also left out the 'five years at Patni' figure, which only YourStory gives.",
+    "The founding date of 2 July 1981 comes from Infosys's Wikipedia page. Some web reports say 7 July 1981.",
+    "The revenue (₹1,78,803 crore) and employee count (3,28,594) are for FY ending 31 March 2026, from Wikipedia's infobox only. Check them against Infosys's annual report before posting.",
+    "Murthy's 21 years as CEO (1981–2002) and his chairman emeritus title come from Wikipedia only. Age 80 is calculated from his birth date, 20 August 1946.",
+    "The 'Plan B' quote is from a 2021 talk to NMIMS students, as reported by YourStory."
+   ],
+   "photo": {
+    "src": "img/2026-12-10-n-r-narayana-murthy.jpg",
+    "credit": "ps482207",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-10-n-r-narayana-murthy/01.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/02.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/03.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/04.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/05.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/06.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/07.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/08.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/09.jpg",
+    "slides/2026-12-10-n-r-narayana-murthy/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-10-harsh-jain",
+   "date": "2026-12-10",
+   "founder": "Harsh Jain",
+   "company": "Dream11 (Dream Sports)",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "**150 INVESTOR REJECTIONS** → AN **$8 BILLION** COMPANY. THEN ONE LAW WIPED OUT **95%** OF ITS REVENUE",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2008**. Two childhood friends, both about **22**. One got hooked on fantasy football at school in the **UK**. Back in India, there's no fantasy cricket platform. So they build their own..."
+    },
+    {
+     "visual": "Photo: two young friends watching a cricket match on TV",
+     "text": "The first money comes from friends and family. Then it runs out. From 2008 to 2012, they can't find a business model that works. By 26, they've lost a couple of million dollars..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The friends are Harsh Jain and Bhavit Sheth. Their company is Dream11. In **2012**, they move from free-to-play to a **freemium** model. Now they need investors..."
+    },
+    {
+     "visual": "Photo: a young founder pitching to investors in a boardroom",
+     "text": "Indian VCs tell them fantasy sports is an American idea. American VCs tell them to go back to India. The answer keeps coming back the same: no..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They hear it about **150 times**. Harsh says **2012 to 2014** was the hardest stretch for raising money. Most founders would quit long before rejection number 150. They don't..."
+    },
+    {
+     "visual": "Photo: Dream11 app open on a phone during a cricket match",
+     "text": "**2014**. Kalaari Capital and Think Investments write the first VC cheque. In **2019**, Dream11 becomes India's first fantasy sports platform to hit a unicorn valuation. And it keeps growing..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2021**. Parent company Dream Sports raises **$840 million** at an **$8 billion** valuation, about **₹59,000 crore**. The 150 rejections are a story they laugh about now. Then, in **August 2025**, a new law arrives..."
+    },
+    {
+     "visual": "Photo: an empty cricket stadium at night",
+     "text": "India bans real-money online games. Paid contests stop on **22 August 2025**. Harsh says **95%** of revenue and **100%** of profits are gone. Does he take it to court?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "No. Dream11 says it will follow the law, with no mass layoffs. In **December 2025** it starts relaunching as a free sports-watching app for about **250 million** users. They rebuilt from zero once. Now they're doing it again."
+    }
+   ],
+   "caption": "150 investors said no. Then the government wiped out 95% of their revenue.\n\n2008: Harsh Jain and Bhavit Sheth build a fantasy cricket platform.\nFour years go by without a business model that works.\nAbout 150 VCs turn them down.\n2014: the first VC cheque. 2019: unicorn.\nAugust 2025: a real-money gaming ban removes 95% of revenue.\nAt their peak: an $8 billion valuation (about ₹59,000 crore) in 2021.\nSome founders get knocked down twice and still choose to rebuild.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#HarshJain #Dream11 #IndianFounders #StartupIndia #NeverGiveUp #1x1Founders",
+   "sources": [
+    {
+     "title": "Founders go through a lot of rejection: Harsh Jain, Dream11",
+     "url": "https://yourstory.com/2023/03/founders-rejection-harsh-jain-dream11-fantasy-gaming"
+    },
+    {
+     "title": "An Indian tech unicorn's founders share 3 tips for success — including a 'hit by a bus' plan",
+     "url": "https://www.cnbc.com/2022/12/27/founders-of-billion-dollar-company-from-india-share-tips-for-success.html"
+    },
+    {
+     "title": "Dream11 vows no layoffs after real-money gaming ban wipes 95% revenue",
+     "url": "https://www.peoplematters.in/news/leadership/dream11-vows-no-layoffs-after-real-money-gaming-ban-wipes-95percent-revenue-43138"
+    },
+    {
+     "title": "Dream11 Pivots to 'Second-Screen' Sports Entertainment After Real-Money Gaming Ban",
+     "url": "https://www.outlookbusiness.com/start-up/news/dream11-pivots-to-second-screen-sports-entertainment-after-real-money-gaming-ban"
+    }
+   ],
+   "checks": [
+    "Both YourStory and CNBC give the 150 rejections figure, but it comes from the founders' own talks. CNBC dates it to 2012–2014, and YourStory says the first round came in 2014.",
+    "The 2014 first VC round (Kalaari Capital and Think Investments) and the 2019 unicorn year are confirmed only by YourStory. YourStory says 'first fantasy sports platform' to become a unicorn; CNBC says 'first sports tech unicorn' with no year.",
+    "Only CNBC covers these: the UK fantasy football origin, the 2012 freemium change, losing 'a couple millions of dollars' at 26, and the Indian/US VC objections. The 'about 22' age comes from the CNBC video caption.",
+    "$840M raised at an $8B valuation in 2021 is in both YourStory and CNBC. The ₹59,000 crore is my conversion at about ₹74 per $ (2021 rate), not a figure from the sources.",
+    "Both PeopleMatters and Outlook Business confirm 95% of revenue and 100% of profits lost. The 22 August 2025 stop date for paid contests is from PeopleMatters, which cites Livemint.",
+    "The layoff wording differs: PeopleMatters quotes 'not interested in doing any layoffs', while Outlook says 'no mass layoffs'. Only Outlook (December 2025) says they won't challenge the law in court. Inc42 and Storyboard18 reported the same in search results, but I didn't open them.",
+    "About 250 million users and the second-screen relaunch come from Outlook Business, 4 December 2025. I found no 2026 update on how the pivot is going, so check Dream11's current status before posting.",
+    "Wiki left empty because the page title wasn't verified."
+   ],
+   "photo": {
+    "src": "img/2026-12-10-harsh-jain.jpg",
+    "credit": "yourstory.com",
+    "license": "",
+    "from": "https://yourstory.com/2023/03/founders-rejection-harsh-jain-dream11-fantasy-gaming",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-10-harsh-jain/01.jpg",
+    "slides/2026-12-10-harsh-jain/02.jpg",
+    "slides/2026-12-10-harsh-jain/03.jpg",
+    "slides/2026-12-10-harsh-jain/04.jpg",
+    "slides/2026-12-10-harsh-jain/05.jpg",
+    "slides/2026-12-10-harsh-jain/06.jpg",
+    "slides/2026-12-10-harsh-jain/07.jpg",
+    "slides/2026-12-10-harsh-jain/08.jpg",
+    "slides/2026-12-10-harsh-jain/09.jpg",
+    "slides/2026-12-10-harsh-jain/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-10-phanindra-sama",
+   "date": "2026-12-10",
+   "founder": "Phanindra Sama",
+   "company": "redBus",
+   "angle": "Side project",
+   "status": "verified",
+   "cover": "**1 MISSED BUS** HOME FOR DIWALI → A COMPANY SOLD FOR A REPORTED **₹800 CRORE** IN **8 YEARS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**October 2005**, **Bengaluru**. A 24-year-old engineer wants to go home to **Hyderabad** for **Diwali**. He goes from travel agent to travel agent. Every one of them says the same thing: sold out..."
+    },
+    {
+     "visual": "Photo: a crowded Bengaluru bus stand at night",
+     "text": "He spends Diwali alone. But one thought won't leave him. He later says: “I was not convinced that all the buses were full.” What if the buses aren't the problem?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "The engineer is Phanindra Sama, a senior designer at Texas Instruments. He thought there were **5** buses to Hyderabad each evening. There are **50**. Nobody can see them all in one place..."
+    },
+    {
+     "visual": "Photo: three young engineers around a laptop in a small flat",
+     "text": "He calls two friends from **BITS Pilani**, Charan Padmaraju and Sudhakar Pasupunuri. They keep their jobs and work on the idea on the side. Then mentors tell them they're building the wrong thing..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**February 2006**. They win a **TiE** business-plan contest. The advice: stop selling software to bus operators and sell seats to travellers. In **August 2006**, all three **quit their jobs**..."
+    },
+    {
+     "visual": "Photo: a young founder handing a printed bus ticket to a passenger",
+     "text": "They start with about **₹5 lakh** and **2** bus operators. Operators don't trust them. The founders hand out business cards outside offices and deliver the first tickets themselves. Will anyone pay?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Seedfund becomes their first venture investor. In the year to March **2010**, redBus reports revenue of **₹60 crore**. The Diwali problem is now a real business. Then a bigger player comes calling..."
+    },
+    {
+     "visual": "Photo: the redBus app on a phone at a bus station",
+     "text": "**June 2013**. ibibo Group, owned by Naspers and Tencent, buys redBus. The price isn't disclosed, but reports put it at about **₹800 crore**. redBus is selling over **1 million** tickets a month."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "The founders fully exit in **2014**. Today redBus is part of MakeMyTrip and runs in countries from Malaysia to Colombia. It all began with one sold-out bus home."
+    }
+   ],
+   "caption": "He couldn't get a bus home for Diwali. So he built redBus.\n\nOctober 2005: every agent in Bengaluru says Hyderabad buses are sold out.\nPhanindra Sama spends Diwali alone, convinced the buses can't all be full.\nWith two BITS Pilani friends, he works on the idea alongside his job.\nAugust 2006: they quit and launch with about ₹5 lakh and 2 bus operators.\nThey deliver the first tickets themselves.\nJune 2013: ibibo buys redBus for a reported ₹800 crore.\nSometimes your biggest frustration is the business idea.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#PhanindraSama #redBus #IndianFounders #StartupIndia #SideProject #1x1Founders",
+   "sources": [
+    {
+     "title": "redBus: Moving India's Transportation Industry in a New Direction",
+     "url": "https://knowledge.wharton.upenn.edu/article/redbus-moving-indias-transportation-industry-in-a-new-direction/"
+    },
+    {
+     "title": "Virtual ride, real success",
+     "url": "https://www.businesstoday.in/magazine/new-business/story/virtual-ride-real-success-127259-2008-07-24"
+    },
+    {
+     "title": "All aboard!",
+     "url": "https://www.outlookbusiness.com/big-idea/all-aboard-449"
+    },
+    {
+     "title": "Tencent, Naspers JV Ibibo Buys Redbus To Grow Its Online Travel Empire In India",
+     "url": "https://techcrunch.com/2013/06/21/tencent-naspers-india-jv-ibibo-buys-redbus-to-grow-its-online-travel-empire/"
+    },
+    {
+     "title": "Updated: Ibibo Group Acquires Online Bus Booking Portal redBus.in",
+     "url": "https://www.medianama.com/2013/06/223-ibibo-group-redbus-in/"
+    },
+    {
+     "title": "redBus",
+     "url": "https://en.wikipedia.org/wiki/RedBus"
+    }
+   ],
+   "checks": [
+    "The October 2005 Diwali story (Bengaluru to Hyderabad, Texas Instruments) is in Wharton, Business Today and Outlook Business. Inc42 wrongly says Diwali 2006.",
+    "Spending Diwali alone is from Wharton. Business Today says he spent the holiday planning the website. The quote 'I was not convinced that all the buses were full' is from Outlook Business, and the 5-vs-50 buses line is from Business Today.",
+    "Starting capital is disputed: Outlook Business and Wikipedia say ₹5 lakh, while Business Today says the trio pooled ₹30,000 (out of ₹7 lakh in combined savings). Seats at launch also vary (Wharton: 10 a day; Business Today: 2 to 4), so the slides say only '2 bus operators'.",
+    "The ₹60 crore revenue for the year to March 2010 is from Wharton only (2010 article).",
+    "The acquisition price was never disclosed. TechCrunch, MediaNama and Inc42 cite NextBigWhat's estimate of about ₹800 crore ($135–138M). Other estimates were $100M (Times of India) and about ₹600 crore (Business Standard, seen only in search results). MediaNama links a 2014 Naspers figure of $101M for 100%, which I didn't open.",
+    "Over 1 million tickets a month in 2013 is from TechCrunch.",
+    "The founders' full exit in 2014, the MakeMyTrip ownership (since 2017) and the international markets are from Wikipedia only. I couldn't confirm Phanindra Sama's current role, so it's left out.",
+    "Wiki left empty: en.wikipedia.org/wiki/Phanindra_Sama returned 404."
+   ],
+   "photo": {
+    "src": "img/2026-12-10-phanindra-sama.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/magazine/new-business/story/virtual-ride-real-success-127259-2008-07-24",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-10-phanindra-sama/01.jpg",
+    "slides/2026-12-10-phanindra-sama/02.jpg",
+    "slides/2026-12-10-phanindra-sama/03.jpg",
+    "slides/2026-12-10-phanindra-sama/04.jpg",
+    "slides/2026-12-10-phanindra-sama/05.jpg",
+    "slides/2026-12-10-phanindra-sama/06.jpg",
+    "slides/2026-12-10-phanindra-sama/07.jpg",
+    "slides/2026-12-10-phanindra-sama/08.jpg",
+    "slides/2026-12-10-phanindra-sama/09.jpg",
+    "slides/2026-12-10-phanindra-sama/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-10-shradha-sharma",
+   "date": "2026-12-10",
+   "founder": "Shradha Sharma",
+   "company": "YourStory",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "“YOU WON'T SURVIVE **6 MONTHS**” → **18 YEARS** LATER, **1,00,000+ STORIES** AND RATAN TATA AS AN INVESTOR",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "A girl grows up in **Patna**, one of five children. Her father is away with the merchant navy. She goes to **Delhi** to study history at St Stephen's. Small-town roots, big questions..."
+    },
+    {
+     "visual": "Photo: a young woman with a bag on a railway platform in Patna",
+     "text": "She works at The Times of India and CNBC in **Mumbai**. She keeps noticing the same gap: nobody tells the stories of ordinary people building things. So she decides to..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**August 2008**, **Mumbai**. Shradha Sharma shares her idea with a group of entrepreneurs. The experts say: “You will not survive more than six months. It's a social hobby and nothing more.” Does she listen?"
+    },
+    {
+     "visual": "Photo: a woman typing on a laptop late at night in a small room",
+     "text": "No. On **16 September 2008**, she launches **YourStory**. It starts as a blog with no business model. People ask her: “Who will be interested in stories of such unknown people?”"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Investors think she's running an NGO. Friends won't join. She is ridiculed. She funds it herself for **7 years**. Can a 'social hobby' really become a company?"
+    },
+    {
+     "visual": "Photo: Shradha Sharma speaking on stage",
+     "text": "Her answer: “I chose to be the heroine of my story and not the victim. I used every stone thrown at me.” Then **2015** brings a name nobody expects..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Ratan Tata invests in YourStory, alongside Vani Kola of Kalaari Capital, Karthee Madasamy and T V Mohandas Pai. The 'social hobby' now has India's most respected businessman behind it. But can it scale?"
+    },
+    {
+     "visual": "Photo: a busy newsroom team at work",
+     "text": "By **2020**, YourStory has told more than **1,00,000** stories of founders and changemakers, in **12** Indian languages. The 'unknown people' nobody cared about? They were always the point..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Shradha is still founder and CEO of YourStory, one of the biggest storytellers of India's startup world. They gave her six months. She's at **18 years** and counting."
+    }
+   ],
+   "caption": "Experts told her she wouldn't last six months.\n\nShradha Sharma grows up in Patna and studies history in Delhi.\nAfter jobs at The Times of India and CNBC, she wants to tell ordinary founders' stories.\n2008: she launches YourStory as a blog with no business model.\nInvestors call it an NGO. She funds it herself for 7 years.\n2015: Ratan Tata and others invest.\nBy 2020: more than 1,00,000 stories told.\nThe people nobody wanted to hear about became her whole business.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#ShradhaSharma #YourStory #WomenFounders #IndianFounders #StartupIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "The beginning of a new chapter at YourStory",
+     "url": "https://yourstory.com/2015/08/shradha-sharma-yourstory-story"
+    },
+    {
+     "title": "[Podcast] YourStory's Shradha Sharma on beating the odds and building a disruptive media powerhouse",
+     "url": "https://yourstory.com/2019/03/podcast-yourstory-shradha-sharma-building-media-house-v9s7slh6xy"
+    },
+    {
+     "title": "YourStory: India's premier destination for entrepreneurship journeys",
+     "url": "https://www.orfonline.org/expert-speak/yourstory-india-premier-destination-entrepreneurship-journeys-sharma-yourstory-media"
+    },
+    {
+     "title": "Shradha Sharma: Founder & CEO of YourStory",
+     "url": "https://startuptalky.com/shradha-sharma-yourstory/"
+    }
+   ],
+   "checks": [
+    "Weakest sourcing of the four. Two of the four sources are YourStory itself (one written by Sharma). The independent pages I tried were blocked: Business Standard (403), DeccanHerald (403), Kalaari, and Wikipedia (404). Consider an extra check before posting.",
+    "The 'six months / social hobby' quote is her own account in her 2015 YourStory post. ORF (2020) separately has her recalling naysayers and the 'unknown people' question.",
+    "The 16 September 2008 launch is from her 2015 post. ORF says 2008 and StartupTalky says September 2008.",
+    "The 'started as a blog with no business model' line is from StartupTalky. YourStory's 'our story' page said the same in search results but was blocked when opened (403).",
+    "The 7 years of bootstrapping is from her 2015 post only. One web profile (yovizag, page now dead) said 8 years.",
+    "The 2015 investors (Ratan Tata, Vani Kola, Karthee Madasamy, T V Mohandas Pai) are in her 2015 post and StartupTalky. The amount was never disclosed. The Ken's reported ₹9 crore was seen only in a search snippet, so it's left out.",
+    "'Investors think it's an NGO', friends not joining, being ridiculed, and the 'heroine' quote are all from the 2019 YourStory podcast only. Patna, St Stephen's (History), and The Times of India/CNBC are in both the 2019 podcast and StartupTalky.",
+    "Story count conflicts: ORF (2020) says more than 1,00,000; StartupTalky (2021) says over 40,000. 12 languages is from StartupTalky only (2021).",
+    "Her current role as founder and CEO in December 2026 wasn't freshly confirmed. 18 years is counted from 2008.",
+    "Wiki left empty: en.wikipedia.org/wiki/Shradha_Sharma returned 404."
+   ],
+   "photo": {
+    "src": "img/2026-12-10-shradha-sharma.jpg",
+    "credit": "yourstory.com",
+    "license": "",
+    "from": "https://yourstory.com/2015/08/shradha-sharma-yourstory-story",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-10-shradha-sharma/01.jpg",
+    "slides/2026-12-10-shradha-sharma/02.jpg",
+    "slides/2026-12-10-shradha-sharma/03.jpg",
+    "slides/2026-12-10-shradha-sharma/04.jpg",
+    "slides/2026-12-10-shradha-sharma/05.jpg",
+    "slides/2026-12-10-shradha-sharma/06.jpg",
+    "slides/2026-12-10-shradha-sharma/07.jpg",
+    "slides/2026-12-10-shradha-sharma/08.jpg",
+    "slides/2026-12-10-shradha-sharma/09.jpg",
+    "slides/2026-12-10-shradha-sharma/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-09-ashok-khade",
    "date": "2026-12-09",
