@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-10T14:30",
+ "updated": "2026-12-10T19:30",
  "items": [
+  {
+   "id": "202612101930-ultrahuman",
+   "added": "2026-12-10T19:30",
+   "published": "2026-12-10",
+   "headline": "US patent office rejects all 10 Oura claims behind the ban on Ultrahuman's Ring Air",
+   "company": "Ultrahuman",
+   "founder": "Mohit Kumar",
+   "summary": "In an order dated December 8, the US Patent and Trademark Office (USPTO) rejected all 10 claims in Oura's patent that Ultrahuman challenged. Those claims include the five behind the 2025 US import ban on Ultrahuman's Ring Air. The ban is still in place for now: Oura says the claims can still be enforced, and Ultrahuman's appeal against the ban goes to a US appeals court in the first half of 2027. Ultrahuman was founded in 2019 by Mohit Kumar and Vatsal Singhal, raised $70 Mn in September 2026 and has raised more than $173 Mn in total.",
+   "post_idea": "Carousel in a 'David vs Goliath' style. Slide 1: an Indian ring startup vs the world's biggest smart-ring brand. Then a timeline: 2023 lawsuit → 2025 US ban → Ring PRO keeps selling in the US → December 2026, all 10 challenged claims rejected. End by asking: can Indian hardware startups win global patent fights?",
+   "cover": "AN INDIAN STARTUP JUST BEAT A GLOBAL GIANT ON ALL **10** PATENT CLAIMS IN THE US",
+   "why": "Gen Z knows smart rings, and an Indian hardware brand standing up to a global leader is a strong underdog and national-pride story.",
+   "sources": [
+    {
+     "title": "Inc42: Ultrahuman Gets Breakthrough In Oura Dispute As US Rejects Latter's Patent Claims",
+     "url": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/"
+    },
+    {
+     "title": "Android Authority: Oura's patent dispute that got Ultrahuman's Ring Air banned in the US just lost its teeth",
+     "url": "https://www.androidauthority.com/ultrahuman-victory-against-oura-patent-claim-3745096/"
+    }
+   ],
+   "check": "Don't call it 'ban lifted'. The decision does not end the ITC import ban, and Oura can appeal. Neither article quotes Mohit Kumar. Android Authority is a reputable tech outlet but isn't on our preferred list.",
+   "photo": {
+    "src": "img/news-202612101930-ultrahuman.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101930-ninjacart",
+   "added": "2026-12-10T19:30",
+   "published": "2026-12-10",
+   "headline": "Flipkart puts ₹57 Cr into Ninjacart at a ~$700 Mn valuation, below its 2021 peak",
+   "company": "Ninjacart",
+   "founder": "Thirukumaran Nagarajan",
+   "summary": "According to regulatory filings reported by Entrackr, Flipkart is putting ₹57.28 Cr (about $6 Mn) into agritech startup Ninjacart's ongoing Series D. Entrackr estimates the valuation at about ₹6,485 Cr (~$700 Mn), the same as the July 2026 round and below the $815 Mn of 2021. Ninjacart's FY25 revenue fell to ₹1,634 Cr from ₹2,007 Cr and its loss was ₹256 Cr. It says it turned EBITDA profitable in July 2026 and plans an IPO within two years.",
+   "post_idea": "Reel or carousel: 'The startup that moves your sabzi from farm to store.' Explain the model simply, then show the valuation going down (2021: $815 Mn → 2026: ~$700 Mn) while the company reached EBITDA profit. Lesson: being profitable now matters more than a big valuation.",
+   "cover": "FLIPKART BACKS NINJACART AGAIN, BUT AT **$700 MN**, BELOW ITS **$815 MN** PEAK",
+   "why": "Everyone buys vegetables. Big brand names and a 'valuation down, profits up' twist make it a useful explainer for young people who want to start companies.",
+   "sources": [
+    {
+     "title": "Entrackr: Exclusive: Flipkart set to invest in Ninjacart at $700 Mn valuation",
+     "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
+    },
+    {
+     "title": "Inc42: Ninjacart funding history (July 2026 round of about $6 Mn from Accel and others)",
+     "url": "https://inc42.com/company/ninjacart/funding/"
+    }
+   ],
+   "check": "SINGLE-SOURCE STORY: only Entrackr reports the new Flipkart investment (the Inc42 page only confirms the July round). Flipkart confirmed the investment but not the valuation, and the round hasn't closed. The ~$700 Mn is Entrackr's estimate. Wait for a second outlet before posting.",
+   "photo": {
+    "src": "img/news-202612101930-ninjacart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101930-the-healthy-binge",
+   "added": "2026-12-10T19:30",
+   "published": "2026-12-10",
+   "headline": "Pune brothers' millet chips brand The Healthy Binge raises ₹7.5 Cr seed round",
+   "company": "The Healthy Binge",
+   "founder": "Pranav Korke",
+   "summary": "The Healthy Binge, a Pune millet-snacks brand started by Pranav and Karan Korke about five years ago, raised ₹7.5 Cr in a seed round led by family office Avacado LLC. It says it has reached over 60 lakh consumers, more than 30% buy again, and it runs 500+ vending machines in offices such as Google, Meta and JPMorgan. Next it plans high-protein chips, Korean Sweet Chilli and dosa-flavoured chips, and vrat snacks, with quick commerce as its biggest growth channel.",
+   "post_idea": "Carousel in a 'brothers build a brand' style: 'No palm oil, no maida: two Pune brothers took millet chips to 60 lakh people.' Slides on the vending-machine trick inside big tech offices, quick commerce as the engine, and new flavours. Close with Karan Korke's line: 'Quick commerce is our strongest growth engine.'",
+   "cover": "TWO PUNE BROTHERS SOLD MILLET CHIPS TO **60 LAKH** PEOPLE, AND JUST RAISED **₹7.5 CR**",
+   "why": "A relatable snack brand with a healthy-eating angle, brother founders and a small-city-to-big-tech-office story fits Gen Z interest in D2C brands.",
+   "sources": [
+    {
+     "title": "Entrackr: The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
+     "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345"
+    },
+    {
+     "title": "YourStory: Startup news and updates: daily roundup (December 10, 2026)",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-10-2026"
+    },
+    {
+     "title": "SMEStreet: The Healthy Binge Raises ₹7.5 Crore in Seed Funding Round",
+     "url": "https://smestreet.in/infocus/the-healthy-binge-raises-7-5-crore-seed-funding-12894230"
+    }
+   ],
+   "check": "The ₹100 Cr revenue target conflicts: the articles say 2028, but Karan Korke's quote says 2030, so leave the target out. The 60 lakh consumers and 30% repeat rate are the company's own numbers. One aggregator says Fireside Ventures led the round; Entrackr and YourStory say Avacado LLC.",
+   "photo": {
+    "src": "img/news-202612101930-the-healthy-binge.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612101430-blackbuck-zinka-logistics-solutions",
    "added": "2026-12-10T14:30",
