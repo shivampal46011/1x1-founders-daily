@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-09T19:30",
+ "updated": "2026-12-10T12:17",
  "items": [
+  {
+   "id": "202612101217-oolka",
+   "added": "2026-12-10T12:17",
+   "published": "2026-12-10",
+   "headline": "Oolka raises $45M Series B led by Bessemer to grow its AI credit assistant",
+   "company": "Oolka",
+   "founder": "Utkrishta Kumar",
+   "summary": "Bengaluru personal-finance AI startup Oolka raised $45 Mn (about ₹415 Cr) in a Series B led by Bessemer Venture Partners. Prosus Ventures joined as a new investor, and Accel, Lightspeed and Z47 invested again. Founded in 2024 by former Meesho CBO Utkrishta Kumar, it has more than 1.5 Cr registered users, up from over 60 lakh at its April Series A, and its AI agent Dhruva handled 6 Cr messages in November.",
+   "post_idea": "Carousel: 'From seed to Series B in about 15 months'. Slides: $7M seed (Sep 2025), $14M Series A (Apr 2026), $45M Series B (Dec 2026); 60 lakh to 1.5 Cr users in 8 months; what Dhruva does (fixes everyday credit problems); founder card for Utkrishta Kumar, ex-Meesho CBO.",
+   "cover": "EX-MEESHO CBO RAISES **$45M** FOR AN AI THAT FIXES YOUR CREDIT, **1.5 CR** USERS IN 2 YEARS",
+   "why": "Credit scores and loans are a daily worry for young Indians. The fast funding run, the ex-Meesho founder and the AI angle make a strong ambition story.",
+   "sources": [
+    {
+     "title": "Inc42: Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services",
+     "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
+    },
+    {
+     "title": "Entrackr: Oolka raises $45 Mn in Series B round led by Bessemer",
+     "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364"
+    },
+    {
+     "title": "YourStory: Oolka raises $45M in Series B led by Bessemer Venture Partners",
+     "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
+    },
+    {
+     "title": "Business Standard: Oolka raises $45 million in Series B funding to scale personal finance AI",
+     "url": "https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126120901162_1.html"
+    }
+   ],
+   "check": "I read the full Inc42 article. The Entrackr, YourStory and Business Standard pieces were confirmed only through search results, not opened. The valuation of about $200M appears in one search summary and is unconfirmed, so leave it out. The founder's name comes from Inc42 only.",
+   "photo": {
+    "src": "img/news-202612101217-oolka.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101217-curium",
+   "added": "2026-12-10T12:17",
+   "published": "2026-12-09",
+   "headline": "Princeton researchers who coined 'GEO' raise $9M; their startup hit $2M ARR in 6 months",
+   "company": "Curium",
+   "founder": "Ameet Deshpande",
+   "summary": "Curium came out of stealth with a $9 Mn (₹83.3 Cr) seed round led by General Catalyst and Nexus Venture Partners, with Vicus Ventures also investing. It helps brands get named in answers from AI assistants like ChatGPT. It was founded in 2025 by Ameet Deshpande, Vishvak Murahari and Karthik Narasimhan, who co-wrote the 2023 research paper on Generative Engine Optimisation (GEO). It is based in San Francisco with most of its team in Bengaluru, and says it reached $2 Mn ARR and 20 enterprise clients within six months.",
+   "post_idea": "Reel or carousel: 'SEO is dying. Meet the people who invented GEO.' Explain GEO simply (getting your brand named when someone asks ChatGPT what to buy), then the research-paper-to-startup story, then the numbers: $9M seed, $2M ARR in 6 months, 20 clients (NYSE and HelloFresh among them). End with Deshpande's line: 'We do the O in GEO.'",
+   "cover": "THEY WROTE THE PAPER ON GEO. NOW THEIR STARTUP MAKES **$2M** A YEAR AND JUST RAISED **$9M**",
+   "why": "AI search is a hot topic with students and marketers. The research-paper-to-startup arc and the Bengaluru team make it relatable and easy to share.",
+   "sources": [
+    {
+     "title": "Inc42: Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+     "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/"
+    },
+    {
+     "title": "Analytics India Magazine: Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth",
+     "url": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth"
+    },
+    {
+     "title": "YourStory (via Dailyhunt): GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+     "url": "https://m.dailyhunt.in/news/india/english/yourstory-epaper-yourstory/geo+ai+startup+curium+raises+9m+led+by+general+catalyst+and+nexus+venture+partners-newsid-n2000560887"
+    }
+   ],
+   "check": "It is headquartered in San Francisco, so call it 'Indian-founded with a Bengaluru team', not 'Indian startup'. The $2M ARR is the company's own claim. The 'Princeton' link to the paper comes from AIM's headline; I didn't confirm it independently. Valuation not disclosed.",
+   "photo": {
+    "src": "img/news-202612101217-curium.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101217-table-space-tablespace-technologies",
+   "added": "2026-12-10T12:17",
+   "published": "2026-12-10",
+   "headline": "Table Space gets SEBI nod for ₹800 Cr+ IPO as its loss narrows 74%",
+   "company": "Table Space (Tablespace Technologies)",
+   "founder": "Late Amit Banerji and Karan Chopra",
+   "summary": "SEBI cleared Bengaluru managed-workspace provider Table Space to go public. The IPO has a fresh issue of up to ₹800 Cr plus an offer for sale of up to 6.55 Cr shares, and ₹550 Cr of the fresh money will repay debt. FY26 operating revenue grew 66.3% to ₹2,262.3 Cr, and its net loss narrowed 74% to ₹403.4 Cr from ₹1,554.1 Cr. The company was founded in 2017. Co-founder Amit Banerji died in January 2025, and Karan Chopra and Kunal Mehra now lead it as co-CEOs.",
+   "post_idea": "Carousel: 'The co-working company going public after losing its founder'. Slides: 2017 start, Banerji's death in 2025, co-CEOs take over, revenue up 66%, loss down 74%, ₹800 Cr IPO, clients like Google and IBM, compared with listed rivals Awfis, Smartworks and IndiQube.",
+   "cover": "TABLE SPACE CUT ITS LOSS **74%**, NOW IT'S HEADED FOR AN **₹800 CR** IPO",
+   "why": "An IPO story with an emotional angle: the team carried on after the founder's death. Office space for companies like Google is also easy to picture.",
+   "sources": [
+    {
+     "title": "Inc42: Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
+     "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/"
+    },
+    {
+     "title": "Upstox: Tablespace Technologies receives SEBI approval to launch IPO with fresh issue and OFS component",
+     "url": "https://upstox.com/news/market-news/ipo/tablespace-technologies-receives-sebi-approval-to-launch-ipo-with-fresh-issue-and-ofs-component/article-204735/"
+    },
+    {
+     "title": "Free Press Journal: Table Space Gets Green Light For IPO",
+     "url": "https://www.freepressjournal.in/business/table-space-gets-green-light-for-ipo-can-800-crore-fresh-issue-unlock-its-next-growth-chapter"
+    }
+   ],
+   "check": "Upstox and FPJ are weaker than the preferred outlets, and I saw them only in search results. One report gives the SEBI date as Dec 7; Inc42 says 'Monday'. Price band and dates are not announced. FY26 revenue figures differ by source: ₹2,262.3 Cr operating revenue vs ₹2,477.68 Cr 'normalised'. Use the ₹2,262.3 Cr operating figure.",
+   "photo": {
+    "src": "img/news-202612101217-table-space-tablespace-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101217-paytm-one97-communications-elevation-capital",
+   "added": "2026-12-10T12:17",
+   "published": "2026-12-10",
+   "headline": "Paytm's first big backer Elevation sells ~₹2,000 Cr of shares, its third sale this year",
+   "company": "Paytm (One97 Communications) / Elevation Capital",
+   "founder": "Vijay Shekhar Sharma",
+   "summary": "Elevation Capital, through its affiliates (including the old SAIF Partners funds), sold about 1.17–1.2 Cr Paytm shares at ₹1,709.15 each in a ₹1,999.7 Cr block deal on December 9. Societe Generale, Morgan Stanley and BNP Paribas were among the buyers. Elevation first invested in Paytm in 2007, reportedly putting in more than $100 Mn over the years. It still held nearly 10% at the end of September. Paytm stock is up over 60% in six months, and its Q2 FY27 profit was ₹225 Cr.",
+   "post_idea": "Carousel: 'The investor who backed Paytm in 2007 is still cashing out in 2026'. Timeline: 2007 bet, 2021 IPO crash, 2024 RBI crisis, 2026 profits and the stock up 60% in 6 months. Elevation has sold three times this year: ₹630 Cr in May, ₹2,038 Cr in August, ~₹2,000 Cr now. Lesson: patient capital.",
+   "cover": "THEY BACKED PAYTM IN **2007**. THIS WEEK THEY SOLD SHARES WORTH **₹2,000 CR**",
+   "why": "Paytm's comeback is one of the biggest founder stories of the year. A 19-year investor exit shows how long-term startup investing pays off, which interests young investors.",
+   "sources": [
+    {
+     "title": "Inc42: Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr",
+     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/"
+    },
+    {
+     "title": "IndiaInfoline: Paytm shares fall 3% after Rs 2,000 crore block deal",
+     "url": "https://www.indiainfoline.com/news/companies/paytm-shares-fall-3-after-rs-2000-crore-block-deal"
+    }
+   ],
+   "check": "Morgan Stanley's purchase differs: Inc42 says ₹530.2 Cr (with an obvious '31 Cr shares' typo), another report says ₹352 Cr. Leave out Morgan Stanley's amount. IIFL was seen only in search results. The 'over $100 Mn invested' figure is marked 'reportedly' by Inc42. Avoid stating a return multiple.",
+   "photo": {
+    "src": "img/news-202612101217-paytm-one97-communications-elevation-capital.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612101217-pratilipi",
+   "added": "2026-12-10T12:17",
+   "published": "2026-12-09",
+   "headline": "Pratilipi CEO: 'We expect to become profitable from January 2027' as the storytelling app plans an IPO",
+   "company": "Pratilipi",
+   "founder": "Ranjeet Pratap Singh",
+   "summary": "In a YourStory interview, Pratilipi co-founder and CEO Ranjeet Pratap Singh said the Bengaluru storytelling platform expects to be profitable at a consolidated level from January 2027 and has decided to go public. Pratilipi has more than 21 million stories in 12 Indian languages, over 7.2 lakh authors, about 5 lakh premium subscribers at ₹150 a month, and women make up 70% of readers. It raised $20 Mn in its last round, a Series E led by Jungle Ventures in 2025, at a $100 Mn valuation, down from $265 Mn in 2021.",
+   "post_idea": "Founder story carousel: 'His valuation fell from $265M to $100M. Now he's taking the company public.' Slides: 2014 start with 5 co-founders, regional-language stories, 9 TV shows and 150+ micro-dramas from its stories, 70% women readers, the down round, the profitability target, and the US expansion goal (Singh says 20–50% of revenue could come from the US in FY28).",
+   "cover": "VALUATION FELL FROM **$265M** TO **$100M**. NOW PRATILIPI IS GOING FOR AN IPO",
+   "why": "A comeback after a down round, with Bharat and regional-language appeal and a strong quote from the founder. That mix does well with aspiring founders.",
+   "sources": [
+    {
+     "title": "YourStory: How Pratilipi built for India's evolving storytelling landscape",
+     "url": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo"
+    },
+    {
+     "title": "Entrackr: Pratilipi raises $20 Mn in Series E led by Jungle Ventures",
+     "url": "https://entrackr.com/news/pratilipi-raises-20-mn-in-series-e-led-by-jungle-ventures-8919558"
+    },
+    {
+     "title": "YourStory (2025): Storytelling app Pratilipi bags $20M in Series E funding led by Jungle Ventures",
+     "url": "https://yourstory.com/2025/04/pratilipi-bags-20-million-series-e-funding-jungle-ventures"
+    }
+   ],
+   "check": "The new claims (January 2027 profitability, IPO decision, US revenue goal) come from a single YourStory interview. The other sources only back the 2025 Series E and the valuations. No IPO filing yet, so frame it as 'plans an IPO' and attribute the quotes to Singh. Lowest-priority item.",
+   "photo": {
+    "src": "img/news-202612101217-pratilipi.jpg",
+    "credit": "yourstory.com",
+    "license": "",
+    "from": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612091930-p-tal",
    "added": "2026-12-09T19:30",
