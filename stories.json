@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "stories": [
+  {
+   "id": "2026-12-11-sunil-bharti-mittal",
+   "date": "2026-12-11",
+   "founder": "Sunil Bharti Mittal",
+   "company": "Bharti Airtel",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "**18 YEARS OLD**, **₹20,000**, MAKING BICYCLE CRANKSHAFTS IN LUDHIANA -> BUILT AIRTEL, NOW WORTH **OVER ₹9 LAKH CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1976. Ludhiana.** An 18-year-old who calls himself a 'very poor student' has just graduated. He has **₹20,000**, but not enough money to make a whole bicycle..."
+    },
+    {
+     "visual": "Photo: old Ludhiana metal workshop with workers forging bicycle parts",
+     "text": "So he picks one small part: **bicycle crankshafts**. He forges them in a hot workshop and sells them to bigger cycle makers. Ludhiana is called the 'Manchester of India'. But he wants more..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Sunil Bharti Mittal**, son of politician Sat Pal Mittal. In **1980** he moves into trading and starts importing goods. One product sells especially fast..."
+    },
+    {
+     "visual": "Photo: vintage Suzuki portable generator from the early 1980s",
+     "text": "**Suzuki portable generators** from Japan. The business booms. Then the government changes its import rules. In his words, it 'just went out overnight because the policy changed.' Does he start over?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He does. In the mid-1980s India still dials on rotary phones. He brings in **push-button telephones** and builds Bharti Telecom. Then, in **1992**, India opens up mobile licences..."
+    },
+    {
+     "visual": "Photo: 1990s brick-sized mobile phone",
+     "text": "He bids and wins. In **1995**, **Airtel** goes live in **Delhi**. Can a crankshaft maker from Ludhiana really run a phone network?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "It isn't easy. He later calls **2002, 2009 and 2016** Bharti's 'Mahabharatas': 'three near-death experiences in my business.' The hardest one starts in **2016**..."
+    },
+    {
+     "visual": "Photo: Sunil Mittal speaking on stage",
+     "text": "**Jio** arrives and starts a price war. 'When 10 companies folded up in 2016 to 2018, Airtel actually grew,' he says. The reason? 'It's about people.'"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today, at **69**, he marks **50 years** as an entrepreneur, and Airtel is worth **over ₹9 lakh crore**. It started with one small part, because he couldn't afford to make the whole bicycle."
+    }
+   ],
+   "caption": "He couldn't afford to make a whole bicycle, so he made one part.\n\n1976: 18 years old, ₹20,000, crankshafts in Ludhiana.\nEarly 1980s: a generator import business is wiped out overnight by a policy change.\nMoves into push-button phones instead.\n1995: launches Airtel in Delhi.\n2016: survives the Jio price war while rivals fold.\nToday Airtel is worth over ₹9 lakh crore.\nStart with whatever part you can afford.\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#SunilMittal #Airtel #IndianFounders #StartupIndia #Entrepreneurship #1x1Founders",
+   "sources": [
+    {
+     "title": "Sunil Mittal",
+     "url": "https://en.wikipedia.org/wiki/Sunil_Mittal"
+    },
+    {
+     "title": "From cycles to satellites: Sunil Mittal's inspiring 50-yr journey",
+     "url": "https://www.siasat.com/from-cycles-to-satellites-sunil-mittals-inspiring-50-yr-journey-3577887/"
+    },
+    {
+     "title": "'The question was when, not if': Sunil Mittal recalls 3 'Mahabharatas' that nearly sank Bharti Airtel",
+     "url": "https://www.businesstoday.in/latest/corporate/story/the-question-was-when-not-if-sunil-mittal-recalls-3-mahabharatas-that-nearly-sank-bharti-airtel-561919-2026-10-15"
+    },
+    {
+     "title": "Sunil Bharti Mittal, Bharti Enterprises",
+     "url": "https://www.outlookindia.com/business/sunil-bharti-mittal-bharti-enterprises-news-298637"
+    },
+    {
+     "title": "Meet man, who took Rs 20000 from his father, faced major challenge from Mukesh Ambani's…, built India's fourth largest…",
+     "url": "https://www.india.com/business/meet-man-sunil-mittal-who-took-rs-20000-from-his-father-faced-major-challenge-from-mukesh-ambanis-jio-built-indias-fourth-largest-company-airtel-7654057/"
+    }
+   ],
+   "checks": [
+    "₹20,000 start: Wikipedia and Outlook call it a capital investment. Only India.com says he borrowed it from his father, so the slides say only that he 'has ₹20,000'.",
+    "Not a rags-to-riches story: his father, Sat Pal Mittal, was an MP. Sources disagree on his terms (three Rajya Sabha terms per Wikipedia, 'two-time MP' per India.com). The slides call him 'politician' only.",
+    "Age 18 in 1976 is in Siasat/PTI (his own quote) and India.com. The 1976 graduation from Panjab University is in Wikipedia and Outlook.",
+    "Generator business: Wikipedia says import restrictions ended it in 1983, and Outlook says imports were banned. India.com says 'export' ban, which looks like an error. The quote 'just went out overnight because the policy changed' is from Siasat/PTI.",
+    "Phone business: Outlook says it started in 1984, Wikipedia says mid-1980s (Bharti Telecom founded 1985). The slides say 'mid-1980s'.",
+    "1995 Airtel launch in Delhi: Wikipedia and Siasat. The 1992 licence bid is in Wikipedia, Outlook and India.com.",
+    "'Over ₹9 lakh crore': India.com gives a market cap of ₹9,26,433.31 crore as of March 2025. Siasat (Nov 2026) and Wikipedia (2024) say Airtel's value passed US$100 billion. The Dec 2026 market cap is not verified.",
+    "Age 69 is worked out from his 23 Oct 1957 birth date (Wikipedia, India.com). '50 years as entrepreneur' is from the Nov 2026 PTI piece.",
+    "Left out: the PTI-only detail that a survey predicted 10,000 Delhi subscribers in 10 years and Airtel crossed it in year one (only one source)."
+   ],
+   "photo": {
+    "src": "img/2026-12-11-sunil-bharti-mittal.jpg",
+    "credit": "Prime Minister's Office",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Sunil_Mittal",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-11-sunil-bharti-mittal/01.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/02.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/03.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/04.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/05.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/06.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/07.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/08.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/09.jpg",
+    "slides/2026-12-11-sunil-bharti-mittal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-11-peyush-bansal",
+   "date": "2026-12-11",
+   "founder": "Peyush Bansal",
+   "company": "Lenskart",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "QUIT **MICROSOFT** FOR A COLLEGE WEBSITE IN **2007** -> A **₹7,278 CRORE IPO** IN 2025 BY BETTING EVERYTHING ON GLASSES",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2007.** A young engineer has a job at **Microsoft** in the US. He quits and comes back to **India** to build something of his own. His first idea is very small..."
+    },
+    {
+     "visual": "Photo: laptop on a desk in a Delhi family home, late 2000s",
+     "text": "**SearchMyCampus**: a classifieds website for college students. He keeps trying more online ideas. Then he spots something millions of Indians need but struggle to buy well..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Glasses.** His name is **Peyush Bansal**. In **2010** he starts **Lenskart** with **Amit Chaudhary**, and Sumeet Kapahi joins as co-founder. Lenskart's own story calls him an ex-Microsoft 'techie' with 'no money'..."
+    },
+    {
+     "visual": "Photo: rows of spectacle frames on display",
+     "text": "Early on, his company also runs **WatchKart, JewelsKart and BagsKart**, selling watches, jewellery and bags. Then he makes the hard call: shut them down..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He bets everything on **one product: eyewear**. Lenskart cuts out retailers, makes its own lenses in-house and sells straight to customers through its own stores. Can one category carry a whole company?"
+    },
+    {
+     "visual": "Photo: busy Lenskart store interior",
+     "text": "By **FY25**, Lenskart's revenue is **₹6,652 crore**, with a profit of **₹297 crore**. Peyush is now a familiar face as a judge on Shark Tank India. Then comes the biggest test..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**November 2025.** Lenskart's **₹7,278 crore IPO** is subscribed about **28 times**. Listing day arrives, and the stock opens below its **₹402** issue price..."
+    },
+    {
+     "visual": "Photo: Peyush Bansal at the Lenskart stock market listing ceremony in Mumbai",
+     "text": "It falls as much as **11%**, then climbs back to close at **₹404.55**. Peyush: 'We didn't build Lenskart to reach a valuation.' Then: 'We did it to reach people.'"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today he is Lenskart's chairman, MD and CEO, and the company listed at about **₹70,000 crore**. It began with a small student website. Sometimes focus is the boldest bet."
+    }
+   ],
+   "caption": "He left Microsoft to build a website for college students.\n\n2007: back in India, building SearchMyCampus.\n2010: starts Lenskart with Amit Chaudhary, and Sumeet Kapahi joins.\nShuts down the watch, jewellery and bag sites to bet only on eyewear.\nMakes its own lenses and sells direct.\nNov 2025: listing day opens below the issue price.\nThe ₹7,278 crore IPO was subscribed about 28 times, and Lenskart listed at about ₹70,000 crore.\nPicking one thing is a decision too.\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#PeyushBansal #Lenskart #IndianFounders #StartupIndia #IPO #1x1Founders",
+   "sources": [
+    {
+     "title": "Peyush Bansal",
+     "url": "https://en.wikipedia.org/wiki/Peyush_Bansal"
+    },
+    {
+     "title": "About Us",
+     "url": "https://www.lenskart.com/about-us.html"
+    },
+    {
+     "title": "Lenskart recovers from tepid open to close first day slightly above IPO price",
+     "url": "https://techcrunch.com/2025/11/10/lenskart-recovers-from-tepid-open-to-close-first-day-slightly-above-ipo-price"
+    },
+    {
+     "title": "[Update] Lenskart Ends First Trading Session Slightly Above IPO Price",
+     "url": "https://inc42.com/buzz/lenskart-ends-first-trading-session-slightly-above-ipo-price"
+    },
+    {
+     "title": "Meet man, who quit Microsoft job, now owns company worth Rs 37290 crore, his massive net worth is...",
+     "url": "https://www.dnaindia.com/business/report-meet-man-who-quit-microsoft-job-now-owns-company-worth-rs-37290-crore-his-massive-net-worth-peyush-bansal-3078972"
+    }
+   ],
+   "checks": [
+    "His Microsoft years and role are not confirmed. Wikipedia, DNA and Lenskart's About Us page only say he left a Microsoft job in the US, and Wikipedia says he came back to India in 2007.",
+    "Co-founders: Lenskart's site and DNA name Amit Chaudhary and Sumeet Kapahi. Wikipedia says Lenskart began in 2010 with Chaudhary and Kapahi joined in 2011. TechCrunch also lists Neha Bansal as a co-founder. The slides follow Wikipedia's order.",
+    "Founding year 2010: Lenskart's About Us page, Inc42, Wikipedia and DNA. 'No money' is the company's own wording on its About Us page.",
+    "Shutting WatchKart, JewelsKart and BagsKart to focus on eyewear: Wikipedia. DNA lists the same ventures.",
+    "In-house lens manufacturing and selling direct: Lenskart's About Us page. TechCrunch describes it as vertically integrated from manufacturing to retail stores.",
+    "FY25 figures (year ended March 2025): revenue ₹6,652.5 crore and net profit ₹297.3 crore per Inc42. TechCrunch gives ₹66.53 billion and ₹2.97 billion. TechCrunch notes the profit includes a ₹1.67 billion non-cash gain linked to the Owndays acquisition.",
+    "Listing on 10 Nov 2025: it opened at ₹395 on NSE (₹390 on BSE) against a ₹402 issue price. The intraday fall of up to 11% is from TechCrunch. It closed at ₹404.55 on NSE.",
+    "'About ₹70,000 crore': Inc42 gives the IPO valuation as ₹70,000 crore and the market cap at first close as ₹69,967.31 crore. The Dec 2026 market cap is not verified.",
+    "The quotes are from TechCrunch's report of his remarks at the IPO ceremony.",
+    "He is a Shark Tank India judge since 2021 per Wikipedia. TechCrunch also mentions it."
+   ],
+   "photo": {
+    "src": "img/2026-12-11-peyush-bansal.jpg",
+    "credit": "Amrit6.4james",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Peyush_Bansal",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-11-peyush-bansal/01.jpg",
+    "slides/2026-12-11-peyush-bansal/02.jpg",
+    "slides/2026-12-11-peyush-bansal/03.jpg",
+    "slides/2026-12-11-peyush-bansal/04.jpg",
+    "slides/2026-12-11-peyush-bansal/05.jpg",
+    "slides/2026-12-11-peyush-bansal/06.jpg",
+    "slides/2026-12-11-peyush-bansal/07.jpg",
+    "slides/2026-12-11-peyush-bansal/08.jpg",
+    "slides/2026-12-11-peyush-bansal/09.jpg",
+    "slides/2026-12-11-peyush-bansal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-11-upasana-taku",
+   "date": "2026-12-11",
+   "founder": "Upasana Taku",
+   "company": "MobiKwik",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "**2009**: LEFT **PAYPAL** IN AMERICA TO BUILD INDIA'S OWN WALLET -> **2024**: A **₹572 CRORE IPO** THAT LISTS **58% HIGHER**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Surat, Gujarat.** A schoolgirl finishes her schooling and heads to **Jalandhar**, Punjab, for a BTech in engineering. Her next stop is much further away..."
+    },
+    {
+     "visual": "Photo: Stanford University campus",
+     "text": "**Stanford University**, USA. Then jobs at **HSBC** and **PayPal**. A comfortable life in America. But by **2008**, she realises she no longer wants to work in the corporate world..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Upasana Taku**. She gives up her PayPal job and is back in India by early **2009**. Then she notices something: a PayPal-style wallet doesn't exist here..."
+    },
+    {
+     "visual": "Photo: basic 2009-era mobile phone showing a recharge screen",
+     "text": "Through a friend she meets **Bipin Preet Singh**, who has started **MobiKwik** for mobile recharges. She helps part-time. Six months later she joins full-time as co-founder. They later marry. But will Indians pay from a phone?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "MobiKwik starts with small-ticket **mobile recharges** and slowly grows into a digital wallet. The work takes years. By **2021**, it has over **100 million users**. Then she takes on the IPO..."
+    },
+    {
+     "visual": "Photo: Upasana Taku in a boardroom",
+     "text": "In **2021**, she leads MobiKwik's plan to raise **₹1,900 crore** through an IPO. The company is now a fintech **unicorn**. But that listing never happens..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "She keeps building. Three years later, in **December 2024**, MobiKwik tries the stock market again with a smaller **₹572 crore** issue. Will investors show up this time?"
+    },
+    {
+     "visual": "Photo: MobiKwik listing ceremony at the stock exchange",
+     "text": "They do. Bids come in for **119 times** the shares on offer. On **18 December 2024**, MobiKwik lists at **₹442.25** against a **₹279** issue price, a **58.5%** jump."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today she is co-founder of a listed fintech, only the second to go public after Paytm. She left PayPal to build India's own version. Sometimes the bravest move is coming home."
+    }
+   ],
+   "caption": "She left PayPal in America to build a wallet for India.\n\nSchool in Surat, BTech in Jalandhar, then Stanford.\nWorked at HSBC and PayPal in the US.\nBack in India by early 2009, when a PayPal-style wallet didn't exist here.\nCo-founded MobiKwik with Bipin Preet Singh, starting with phone recharges.\nHer 2021 IPO plan of ₹1,900 crore didn't happen.\nDec 2024: the ₹572 crore IPO lists at a 58.5% premium.\nSome dreams just take a second attempt.\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#UpasanaTaku #MobiKwik #WomenFounders #IndianFounders #Fintech #1x1Founders",
+   "sources": [
+    {
+     "title": "Upasana Taku: Tenacious Leader",
+     "url": "https://www.businesstoday.in/specials/most-powerful-women-in-business/story/upasana-taku-tenacious-leader-315159-2021-12-10"
+    },
+    {
+     "title": "The Payments Promoter: Upasana Taku",
+     "url": "https://india.entrepreneur.com/news-and-trends/the-payments-promoter-upasana-taku/447237"
+    },
+    {
+     "title": "[The Turning Point] How fintech unicorn MobiKwik was started to help mobile phone users make payments on-the-go",
+     "url": "https://yourstory.com/2021/07/the-turning-point-fintech-unicorn-mobikwik-ipo-payments"
+    },
+    {
+     "title": "MobiKwik Shares List At 58.5% Premium Over IPO Issue Price",
+     "url": "https://inc42.com/buzz/mobikwik-shares-list-at-58-5-premium-over-ipo-issue-price"
+    }
+   ],
+   "checks": [
+    "Her college: Business Today says NIT Jalandhar, Entrepreneur says REC Jalandhar, and YourStory says only 'Punjab'. The slides say only 'Jalandhar'.",
+    "Surat schooling is from YourStory. Entrepreneur says she grew up in Gujarat.",
+    "Leaving corporate work 'by 2008' and returning 'by early 2009' are from YourStory. Business Today confirms she gave up her PayPal job in the US. No source gives her HSBC or PayPal dates.",
+    "Founding: YourStory and Inc42 say MobiKwik was founded in 2009 by her and Bipin Preet Singh. YourStory says Bipin started it and she joined full-time after about six months. Entrepreneur says she was fully on board by February 2010.",
+    "Users: 100 million on the platform (Business Today, Dec 2021) and 107 million (YourStory, Jul 2021). Entrepreneur gives 134 million registered users in 2023.",
+    "The 2021 ₹1,900 crore IPO plan is in Business Today and YourStory. Neither source I opened explicitly says it was deferred. That it didn't happen is inferred from the Dec 2024 debut and Inc42 calling MobiKwik the second fintech to list after Paytm.",
+    "Unicorn: Inc42 says October 2021, and YourStory's July 2021 headline already calls it a 'fintech unicorn'. The timing is slightly inconsistent.",
+    "IPO figures are from Inc42: a ₹572 crore fresh issue, 119.38x subscribed, BSE listing at ₹442.25 against ₹279 (+58.5%), NSE listing at ₹440. The current share price and her current title are not verified.",
+    "Left out because only one source has them: giving up her green card against family wishes and the ₹20–40 lakh savings (Entrepreneur only); the 'sole woman in the room' quote, the '<10 million Indians transacted digitally in 2009' quote and the Stanford assistantship story (Business Today only)."
+   ],
+   "photo": {
+    "src": "img/2026-12-11-upasana-taku.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/specials/most-powerful-women-in-business/story/upasana-taku-tenacious-leader-315159-2021-12-10",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-11-upasana-taku/01.jpg",
+    "slides/2026-12-11-upasana-taku/02.jpg",
+    "slides/2026-12-11-upasana-taku/03.jpg",
+    "slides/2026-12-11-upasana-taku/04.jpg",
+    "slides/2026-12-11-upasana-taku/05.jpg",
+    "slides/2026-12-11-upasana-taku/06.jpg",
+    "slides/2026-12-11-upasana-taku/07.jpg",
+    "slides/2026-12-11-upasana-taku/08.jpg",
+    "slides/2026-12-11-upasana-taku/09.jpg",
+    "slides/2026-12-11-upasana-taku/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-11-dadasaheb-bhagat",
+   "date": "2026-12-11",
+   "founder": "Dadasaheb Bhagat",
+   "company": "Ninthmotion and DooGraphics",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "SERVED TEA AS AN **INFOSYS OFFICE BOY**, THEN RESTARTED WITH **3 PEOPLE IN A CATTLE SHED** -> **10,000 USERS IN 6 MONTHS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Beed, Maharashtra.** A young man without a college degree moves to the city. His job: office boy at an **Infosys** guest house, serving tea and water to visitors. He wants more..."
+    },
+    {
+     "visual": "Photo: tray of tea cups in a corporate guest house corridor",
+     "text": "Animation and graphic design catch his interest. He saves money and joins design courses in the evenings. Within a year of finishing them, he lands a design job. But working for others isn't enough..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Dadasaheb Bhagat**. In **Pune** he starts his own company, **Ninthmotion**, doing motion graphics, branding and design templates. It grows to about **6,000 clients**. Then **2020** arrives..."
+    },
+    {
+     "visual": "Photo: empty city office with chairs stacked during lockdown",
+     "text": "**COVID-19.** The lockdown stops everything. He closes his first company's operations and goes back home to **Beed**. No city office, no clients coming in. What now?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He starts again. In **April 2020**, from his hometown, he launches **DooGraphics**, an online drag-and-drop design tool. The idea: 'Made in India' software like Canva. But where does the team work?"
+    },
+    {
+     "visual": "Photo: farm cattle shed turned into a workspace with laptops",
+     "text": "In a **cattle shed** on the family farm. They move the cattle to a neighbour's place and **three people** start working there, with a good 4G signal. Can a startup grow from here?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "It can. Within **six months**, DooGraphics has **10,000 active users**. And he doesn't look for talent in big cities..."
+    },
+    {
+     "visual": "Photo: young people from a village learning design on laptops",
+     "text": "He trains friends and young people from nearby villages as designers. The former office boy is now building a team in his own hometown. Where does he go from here?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today, Dadasaheb Bhagat is the founder and CEO of **two startups**, Ninthmotion and DooGraphics. He once served tea at Infosys. Then a cattle shed became his office."
+    }
+   ],
+   "caption": "He served tea at Infosys. Then he built a design startup from a cattle shed.\n\nOffice boy at an Infosys guest house, from Beed.\nLearned animation and design in evening courses.\nBuilt Ninthmotion in Pune to about 6,000 clients.\nCOVID shut it down, so he went home to Beed.\nRestarted with DooGraphics and 3 people in a cattle shed.\n10,000 active users in 6 months.\nWhere you start doesn't decide where you end up.\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#DadasahebBhagat #DooGraphics #IndianFounders #StartupIndia #MadeInIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Office Boy to Startup Founder: Beed Man Develops 'Made-in-India' Canva from a Shed",
+     "url": "https://thebetterindia.com/238638/pune-startup-lockdown-success-inspiring-indian-version-replacement-canva-dadasaheb-bhagat-him16"
+    },
+    {
+     "title": "This ex-office boy worked at Infosys with Rs 9000 salary, now CEO of two startups, created Indian 'Canva'",
+     "url": "https://www.dnaindia.com/business/report-this-ex-office-boy-worked-at-infosys-with-rs-9000-salary-now-ceo-of-two-startups-created-indian-canva-3056490"
+    },
+    {
+     "title": "From Office Boy to CEO: Dadasaheb Bhagat's success Journey Lauded by PM Modi",
+     "url": "https://yourstory.com/2023/09/dadasaheb-bhagat-office-boy-ceo-success-story"
+    }
+   ],
+   "checks": [
+    "This is the weakest-sourced of the four stories. The Better India (Sep 2020) is the only original reporting with direct quotes. The YourStory piece is labelled 'AI Gen' (author 'Nucleus_AI'), so I used it only as support. Most of the DNA body came through a summary, not the page text. A Zee News story I tried returned 404. Consider one more check (e.g. a founder interview) before posting.",
+    "Age conflict: The Better India says he was 29 in Sep 2020, while DNA says he was born in 1994. I left his age out.",
+    "Salary: the ₹9,000/month figure appears only in DNA's headline among the pages I opened. I left it out.",
+    "Ninthmotion founding year: DNA says 2015, but it's the only source. I left it out. The ~6,000 clients figure is in both The Better India and DNA. DNA/YourStory name BBC Studios and 9XM as clients, but I left those out.",
+    "Office boy serving tea/water: DNA and YourStory. The Better India confirms he was an office boy at Infosys.",
+    "Evening/night courses: DNA and YourStory. The Better India confirms he saved money for a certificate course and got a job within a year.",
+    "Cattle shed, 3 people, April 2020 launch, 'Made in India' quote: The Better India. DNA and YourStory confirm the cattle shed with 4G. 10,000 active users in six months is in all three.",
+    "Left out: PM Modi praise. DNA's subhead and the AI-generated YourStory say he was praised, but I couldn't confirm a Mann Ki Baat episode or date. The car accident is only in DNA (summary) and YourStory (AI-generated). Eight staff and DPIIT recognition are in The Better India only.",
+    "Latest verified status dates from 2023 (DNA calls him CEO of two startups). Current user numbers, revenue or headcount are not verified."
+   ],
+   "photo": {
+    "src": "img/2026-12-11-dadasaheb-bhagat.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://thebetterindia.com/238638/pune-startup-lockdown-success-inspiring-indian-version-replacement-canva-dadasaheb-bhagat-him16",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-11-dadasaheb-bhagat/01.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/02.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/03.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/04.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/05.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/06.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/07.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/08.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/09.jpg",
+    "slides/2026-12-11-dadasaheb-bhagat/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-10-n-r-narayana-murthy",
    "date": "2026-12-10",
