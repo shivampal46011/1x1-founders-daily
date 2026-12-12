@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-12T09:30",
+ "updated": "2026-12-12T14:38",
  "items": [
+  {
+   "id": "202612121438-raphe-mphibr",
+   "added": "2026-12-12T14:38",
+   "published": "2026-12-11",
+   "headline": "Drone maker Raphe mPhibr becomes India's first defence-tech unicorn at a $2.25 Bn valuation",
+   "company": "Raphe mPhibr",
+   "founder": "Vivek Mishra",
+   "summary": "Noida drone maker Raphe mPhibr raised ₹200 Cr (about $21.6 Mn) in an oversubscribed Series C. General Catalyst and other existing investors took part. The round values it at $2.25 Bn, up from about $900 Mn a year ago, making it India's 144th unicorn and its first in defence tech. Inc42 reports it has built about 1,900 drones, supplied more than 300 logistics drones to the Army and had drones in use during Operation Sindoor.",
+   "post_idea": "Carousel titled 'From a US PhD lab to India's first defence unicorn'. Slide 1 is the valuation jump ($900 Mn to $2.25 Bn in a year). Then the founder brothers building their first drone prototype during doctoral studies in the US and coming back to India. Then the products (Bharat drone, mR10 swarm, mR20 high-altitude logistics) and customers (Army, Navy, Air Force, BSF, CRPF, ITBP). End with the plan to raise $400–500 Mn by 2027.",
+   "cover": "THESE BROTHERS LEFT THEIR US PHDS TO BUILD DRONES. NOW THEIR STARTUP IS WORTH **$2.25 BN**",
+   "why": "Young Indian audiences respond strongly to deeptech, patriotism and 'came back to build in India' stories. Being India's first defence-tech unicorn is a clear milestone, and the link to Operation Sindoor will get people talking.",
+   "sources": [
+    {
+     "title": "Inc42: Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
+     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/"
+    },
+    {
+     "title": "Inc42: From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+    },
+    {
+     "title": "BW Disrupt: Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+     "url": "https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934"
+    }
+   ],
+   "check": "Only one outlet has reported this independently. Both opened sources are Inc42. The BW Disrupt page loaded empty, and other coverage seems to repeat Inc42. No company filing or press release is linked, and Inc42's weekly roundup gives the valuation as $2.3 Bn. Founder names also differ between reports (Vivek, Vikash Mishra and Nitin Katiyar in Inc42; Vivek and Ankit Mishra elsewhere), so confirm them with the company or a filing before naming anyone. Revenue was not disclosed. Wait for ET, Moneycontrol or a company statement before posting.",
+   "photo": {
+    "src": "img/news-202612121438-raphe-mphibr.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612121438-incred-holdings",
+   "added": "2026-12-12T14:38",
+   "published": "2026-12-11",
+   "headline": "InCred's ₹1,494 Cr IPO closes 4.41X subscribed: big funds bid 13X, retail doesn't fill its quota",
+   "company": "InCred Holdings",
+   "founder": "",
+   "summary": "Lending group InCred's ₹1,494 Cr IPO (₹750 Cr fresh issue plus ₹744 Cr sold by KKR and Moore Strategic Ventures) closed 4.41X subscribed on December 11. Institutional buyers bid 13.05X their quota, but retail investors bid for only 88% of theirs. At the top of the ₹123–130 price band InCred is valued at about ₹9,475 Cr (about $1 Bn), and it is set to list on December 16.",
+   "post_idea": "Single image or 3-slide carousel titled 'Big money vs small money'. Show the gap: institutions 13X, retail 0.88X. Explain what QIB and retail quotas mean in one line each, then ask: 'Do the big funds know something retail doesn't? Listing on Dec 16.' A follow-up post can cover listing day.",
+   "cover": "BIG FUNDS BID **13X**. RETAIL DIDN'T EVEN FILL ITS QUOTA",
+   "why": "December is full of IPOs and the audience is curious about the market. The gap between institutional and retail demand is easy to explain and invites comments. It also sets up a natural second post on listing day.",
+   "sources": [
+    {
+     "title": "Inc42: [Update] InCred IPO Closes With 4.41X Oversubscription",
+     "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
+    },
+    {
+     "title": "Inc42: From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+    }
+   ],
+   "check": "Both opened sources are Inc42. I couldn't find final-day coverage from ET, Moneycontrol, Mint or Business Standard, so check the final figures on NSE/BSE. Smaller sites (IPO Guru, The Terminal, Paterson Capital) also report 4.41X, while Chittorgarh's headline says 4.50X. The founder field is empty because the article names none; confirm the founder (widely known as Bhupinder Singh) before naming them. The listing date of December 16 is tentative.",
+   "photo": {
+    "src": "img/news-202612121438-incred-holdings.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612121438-zfunds",
+   "added": "2026-12-12T14:38",
+   "published": "2026-12-11",
+   "headline": "ZFunds raises ₹50 Cr from Elevation and Policybazaar's Yashish Dahiya, and the advisers using it invested too",
+   "company": "ZFunds",
+   "founder": "Manish Kothari",
+   "summary": "ZFunds gives independent wealth managers investment products, research and AI tools. It raised a ₹50 Cr Series A led by Elevation Capital, with PB Fintech's Yashish Dahiya also investing. Some of the wealth managers who use the platform also invested and became shareholders. ZFunds says assets on the platform grew 4X to over ₹3,000 Cr since 2024 and that more than 20,000 wealth managers use it to serve over 2 lakh investors.",
+   "post_idea": "Reel or carousel titled 'The startup whose own users became its investors'. Explain in one line what an independent wealth manager (local MFD/adviser) is, then the numbers (₹3,000 Cr in assets, 20,000 advisers, contribution-margin positive since June 2026). End on Kothari's quote: 'Good wealth management shouldn't depend on how much wealth you already have.'",
+   "cover": "20,000 ADVISERS USE THIS APP. SOME OF THEM JUST BECAME ITS INVESTORS IN A **₹50 CR** ROUND",
+   "why": "The users-turned-investors angle is unusual. Fintech for small-town India and a quotable mission line work well with young people who think about money.",
+   "sources": [
+    {
+     "title": "Inc42: Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+     "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/"
+    },
+    {
+     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
+    }
+   ],
+   "check": "The assets, user counts and contribution-margin claims come from the company and haven't been independently verified. Valuation was not disclosed. Entrackr's standalone story (https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819) showed up in its headline list, but I only opened its weekly report.",
+   "photo": {
+    "src": "img/news-202612121438-zfunds.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612121438-qpiai",
+   "added": "2026-12-12T14:38",
+   "published": "2026-12-11",
+   "headline": "Bengaluru quantum startup QpiAI raises ₹50 Cr; it has a 25-qubit computer and is aiming for 1,000 qubits by 2030",
+   "company": "QpiAI",
+   "founder": "Nagendra Nagaraja",
+   "summary": "QpiAI, a Bengaluru startup building quantum computers and enterprise AI, raised ₹50 Cr through convertible debentures, according to regulatory filings. Pennives Venture led with ₹15 Cr, and several individual investors and the Wallfort funds joined. Founded in 2019 by Nagendra Nagaraja, it has built a 25-qubit quantum computer and plans 1,000 qubits by 2030. FY25 revenue was only about ₹2 Cr, against a loss of ₹16.67 Cr.",
+   "post_idea": "Explainer carousel titled 'India is building its own quantum computer'. Slide 1 explains a qubit in one simple line. Then QpiAI's progress (25 qubits now, 1,000 by 2030), what it could be used for (drug discovery, finance, materials), and the honest picture: ₹2 Cr revenue, a big bet on the future. Fits a 'deeptech founders to know' series.",
+   "cover": "THIS BENGALURU STARTUP BUILT A **25-QUBIT** QUANTUM COMPUTER. NEXT TARGET: **1,000**",
+   "why": "Quantum computing is a 'future tech made in India' topic that students and engineers share widely. An honest version that includes the small revenue builds trust with the audience.",
+   "sources": [
+    {
+     "title": "Entrackr: Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+     "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843"
+    },
+    {
+     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
+    }
+   ],
+   "check": "Both opened sources are Entrackr. Other coverage I found (NewsBytes, Startup77, Malik Times) is from smaller sites, so look for an ET, YourStory or Inc42 story. The round is convertible debentures, not plain equity, and Startup77 says it follows a separate ₹50 Cr debt raise from InnoVen in October 2026. The roughly ₹2,050 Cr valuation is Entrackr's estimate from the July 2025 round, not this one. Entrackr calls QpiAI 'pre-revenue' but also reports ₹2 Cr FY25 revenue.",
+   "photo": {
+    "src": "img/news-202612121438-qpiai.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612120930-navi-navi-limited",
    "added": "2026-12-12T09:30",
