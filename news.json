@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-11T09:30",
+ "updated": "2026-12-12T09:30",
  "items": [
+  {
+   "id": "202612120930-navi-navi-limited",
+   "added": "2026-12-12T09:30",
+   "published": "2026-12-11",
+   "headline": "Sachin Bansal's Navi files for a ₹3,000 Cr IPO after earning its first half-year profit",
+   "company": "Navi (Navi Limited)",
+   "founder": "Sachin Bansal",
+   "summary": "Navi has filed draft papers with SEBI for a ₹3,000 Cr IPO. All of it is new shares, so no existing shareholder is selling. The company made a profit of ₹130.8 Cr in the six months to September 2026, after losing ₹269.4 Cr in the same period a year earlier. Sachin Bansal owns 81.13% of Navi, and this is its second try at an IPO after it dropped the 2022 plan.",
+   "post_idea": "Carousel called 'The Flipkart co-founder's second act'. Slides: he left Flipkart, put his own money into Navi, the IPO plan was shelved in 2022, the company swung from loss to profit, and now he is filing again while still owning 81%. End with the risk factors in the filing, such as the ED notices from his Flipkart and Myntra years, to keep it balanced.",
+   "cover": "SACHIN BANSAL'S NAVI FILES FOR A **₹3,000 CR** IPO, AND HE STILL OWNS **81%**",
+   "why": "Sachin Bansal is one of India's best-known founders. A comeback story with a clear swing from loss to profit and an IPO is the kind of founder story young readers save and share.",
+   "sources": [
+    {
+     "title": "Entrackr: Navi files DRHP for Rs 3,000 Cr IPO; to infuse Rs 1,200 Cr into lending arm",
+     "url": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
+    },
+    {
+     "title": "Business Standard: Sachin Bansal-led Navi files draft papers with Sebi for ₹3,000 cr IPO",
+     "url": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"
+    },
+    {
+     "title": "Inc42: Sachin Bansal's Navi Files DRHP For ₹3,000 Cr IPO",
+     "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%E2%82%B93000-cr-ipo/"
+    }
+   ],
+   "check": "Entrackr was read in full. The Business Standard page returned a 403 error and the Inc42 page was not opened, so those two are confirmed from search results only. Outlets disagree on the marketing budget (₹620 Cr per Entrackr and Business Standard, ₹580 Cr in other reports). FY26, the full year before this half, was still a loss of ₹466 Cr, so don't say Navi is profitable for the year. Not a repeat: the story already covered was Navi's $100M fundraise.",
+   "photo": {
+    "src": "img/news-202612120930-navi-navi-limited.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612120930-travelstack-tech-fabhotels-travelplus",
+   "added": "2026-12-12T09:30",
+   "published": "2026-12-11",
+   "headline": "Anupam Mittal makes 44X on FabHotels, but its parent Travelstack ends its first trading day below the IPO price",
+   "company": "Travelstack Tech (FabHotels, TravelPlus)",
+   "founder": "Vaibhav Aggarwal",
+   "summary": "Travelstack, the company that owns FabHotels, listed at ₹175.05 on BSE, almost exactly its ₹175 IPO price. It fell as low as ₹142 during the day and closed 3.9% lower at ₹168.25. Shark Tank's Anupam Mittal sold his entire stake in the IPO for ₹18.2 Cr, a 44.1X return. The ₹662.7 Cr IPO was only 96% subscribed.",
+   "post_idea": "Two-part story: 'Investor wins, IPO buyers lose (for now)'. Slide 1 shows Anupam Mittal's 44X return on a 2015 angel cheque. Slide 2 shows the flat listing and the drop on day 1. Slide 3 explains why: most of the IPO was early investors selling (₹462.7 Cr of the ₹662.7 Cr), and the issue wasn't fully subscribed. End with this lesson: an early investor's exit and a good IPO buy are not the same thing.",
+   "cover": "ANUPAM MITTAL MADE **44X** ON FABHOTELS. IPO BUYERS ARE DOWN **3.9%**",
+   "why": "Anupam Mittal is very well known to Shark Tank India viewers. The contrast between his 44X and the IPO buyers' loss is a strong hook, and it teaches retail investors something useful.",
+   "sources": [
+    {
+     "title": "Inc42: [Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+     "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%E2%82%B9175-on-bse/"
+    },
+    {
+     "title": "Entrackr: FabHotels parent Travelstack Tech makes muted debut, lists at 0.6% discount",
+     "url": "https://entrackr.com/news/fabhotels-parent-travelstack-tech-makes-muted-debut-lists-at-06-discount-12897810"
+    }
+   ],
+   "check": "The ₹18.2 Cr sale and the 44.1X return come from Inc42 only. Entrackr lists Mittal as a seller but gives no figures. Both outlets spell the co-founders 'Vaibhav Aggarwal and Adarssh Mnpuria', so confirm the spelling before printing. Entrackr's 10:32 AM figure of ₹147 doesn't match Inc42's numbers, so use Inc42's closing prices. Note that FY26 profit of about ₹43 Cr includes a one-time ₹37.5 Cr tax credit.",
+   "photo": {
+    "src": "img/news-202612120930-travelstack-tech-fabhotels-travelplus.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%E2%82%B9175-on-bse/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612120930-tbx-formerly-transbnk",
+   "added": "2026-12-12T09:30",
+   "published": "2026-12-11",
+   "headline": "Shravin Bharti Mittal's Unbound leads $30M Series C in banking-tech startup TBX (formerly TransBnk)",
+   "company": "TBX (formerly TransBnk)",
+   "founder": "Vaibhav Tambe",
+   "summary": "TBX is a Mumbai startup, founded in 2022, that builds software banks and companies use to move money. It raised $30M (about ₹279 Cr) in a Series C led by Unbound, with Bessemer, Arkam, Fundamentum and GMO Venture Partners investing again. The company says it handles over 1 billion transactions a month for 400+ clients and works with banks like SBI, HDFC Bank and ICICI. It will use the money to expand into the Middle East and the US.",
+   "post_idea": "Single-image or carousel with the angle 'The startup you've never heard of that moves money for your bank'. Show how it went from founding in 2022 to a Series C in about 4 years, with about $60M raised in total. Add the 1 Bn+ transactions a month figure and the Bharti family connection through Unbound.",
+   "cover": "THIS 4-YEAR-OLD STARTUP HANDLES **1 BN+** BANK TRANSACTIONS A MONTH AND JUST RAISED **$30M**",
+   "why": "It's a fresh B2B fintech story with one big, easy-to-grasp number (1 Bn transactions a month). The Bharti link through Unbound gives it a well-known name, and it shows young founders that 'boring' infrastructure can scale fast.",
+   "sources": [
+    {
+     "title": "Inc42: Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
+     "url": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/"
+    },
+    {
+     "title": "YourStory: Fintech startup TBX raises $30M in Series C round led by Unbound",
+     "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+    }
+   ],
+   "check": "Inc42 was read in full. YourStory returned a 403 error, so it is confirmed from search results only. The 1 Bn+ transactions a month and 400+ clients are the company's own claims. No valuation was disclosed. A secondary report says FY26 revenue was ₹79.6 Cr, but it was not in the Inc42 article, so leave it out unless you can confirm it. Unbound's $200M fund was covered before, but this deal is new.",
+   "photo": {
+    "src": "img/news-202612120930-tbx-formerly-transbnk.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612120930-atomberg-technologies",
+   "added": "2026-12-12T09:30",
+   "published": "2026-12-11",
+   "headline": "Atomberg's IPO is subscribed 2X on day 1, with retail investors bidding nearly 5X their quota",
+   "company": "Atomberg Technologies",
+   "founder": "Manoj Kumar Meena",
+   "summary": "Atomberg's ₹1,329 Cr IPO was fully booked within hours of opening and ended day 1 subscribed 2X. Retail investors bid 4.92X their portion, ahead of HNIs at 2.74X and institutions at 66%. Before opening, the IIT Bombay-born fan brand raised ₹596.4 Cr from anchor investors such as BlackRock, Fidelity and SBI MF. Its revenue grew 47.8% to ₹963.6 Cr in H1 FY27. The IPO closes on December 15, and listing is set for December 18.",
+   "post_idea": "Reel or carousel called 'From an IIT Bombay project to a ₹6,969 Cr IPO'. Cover Manoj Meena and Sibabrata Das starting in 2012 with energy-saving BLDC fans, then the day-1 demand numbers, with the retail rush as the hook. Mention that the founders aren't selling any shares. Ask: 'Did you apply?'",
+   "cover": "INDIANS BID **4.9X** FOR ATOMBERG'S IPO ON DAY 1",
+   "why": "Almost everyone knows Atomberg fans, and it's an IIT founder story. Strong retail demand is a story readers feel part of, and it builds up to the December 18 listing.",
+   "sources": [
+    {
+     "title": "Inc42: [Update] Atomberg's IPO Oversubscribed 2X On Day 1",
+     "url": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
+    },
+    {
+     "title": "Upstox: Atomberg Technologies IPO fully subscribed on Day 1 as retail investors lead",
+     "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-fully-subscribed-on-day-1-as-retail-investors-lead-check-category-wise-subscription-details/article-204895/"
+    }
+   ],
+   "check": "We have already covered Atomberg's price band and the IPO opening, so run this only as a follow-up on demand. A better option may be to wait for the final subscription figures after December 15. Day-1 numbers vary with the time they were taken: Upstox says fully subscribed at 1:24 PM, Inc42 says 1.51X at 2:57 PM and 2X at the end of the day. Check exchange data before printing 4.92X. The H1 profit of ₹15.9 Cr includes ₹93 Cr of one-time income. Upstox is a broker news site, not on the preferred list.",
+   "photo": {
+    "src": "img/news-202612120930-atomberg-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612110930-frido-pune",
    "added": "2026-12-11T09:30",
