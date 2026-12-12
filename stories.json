@@ -1,6 +1,392 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "stories": [
+  {
+   "id": "2026-12-12-satyanarayan-nuwal",
+   "date": "2026-12-12",
+   "founder": "Satyanarayan Nuwal",
+   "company": "Solar Industries India",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "**₹1,000 A MONTH** FOR A BORROWED LICENCE HE COULDN'T AFFORD → A COMPANY WORTH **OVER ₹80,000 CRORE** AND A **PADMA SHRI**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1967, Bhilwara, Rajasthan**. A boy finishes his matriculation. He never goes to college. His first business venture fails, and the money runs out..."
+    },
+    {
+     "visual": "Photo: an old railway platform in Maharashtra at night, empty benches under dim lights",
+     "text": "Severe financial hardship follows. He moves to **Maharashtra** to find a livelihood. On some nights the only place he has to sleep is the **railway station**..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **Ballarshah**, near Chandrapur, Satyanarayan Nuwal sees an opening in supplying explosives. There's one problem: he has no licence..."
+    },
+    {
+     "visual": "Photo: a small-town 1970s trader's shopfront in Vidarbha, ledger books on a wooden counter",
+     "text": "A local dealer, Abdul Sattar, does have one. Nuwal agrees to pay **₹1,000 a month** to use it. But even that is more than he can pay..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Sattar agrees to collect the rent once every three months instead. That gives him breathing space. By **1979** he is in the explosives trade, and in **1984** ICI makes him its consignment agent..."
+    },
+    {
+     "visual": "Photo: stacked industrial explosives cartons in a warehouse near a coal mine",
+     "text": "Before long he is the largest explosives dealer in the country. Then he takes his biggest risk yet..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1995, Nagpur**: he sets up his own explosives factory as a small-scale industry. Then he runs into a wall. Until **2010**, private companies are not allowed to supply ammunition to India's armed forces..."
+    },
+    {
+     "visual": "Photo: Solar Industries manufacturing plant in Nagpur, wide aerial shot",
+     "text": "When the rules change in **2010**, Solar moves into defence. In **Nagpur** it builds one of the world's largest HMX facilities. Later it makes the Nagastra loitering munition for the Indian Army. How far can a Class 10 pass go?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Solar employs **10,000+ people** and exports to **82+ countries**. It is worth over **₹80,000 crore** (Feb 2025). In **2026** he receives the **Padma Shri**. His motto: “Sankalp se koi baat badi nahin.”"
+    }
+   ],
+   "caption": "He couldn't afford ₹1,000 a month. Today his company is worth over ₹80,000 crore.\n\nHe passes Class 10 in Bhilwara, Rajasthan, and never goes to college.\nHis first business fails and he hits hard times.\nHe moves to Maharashtra, and some nights he sleeps at a railway station.\nHe rents an explosives licence for ₹1,000 a month and pays it every three months.\nHe becomes ICI's agent in 1984, opens his own factory in 1995 and moves into defence in 2010.\n\nSolar Industries now has 10,000+ employees, exports to 82+ countries, is worth over ₹80,000 crore, and in 2026 he receives the Padma Shri.\n\nNothing is bigger than resolve.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #SatyanarayanNuwal #SolarIndustries #RagsToRiches #IndianEntrepreneur #Nagpur",
+   "sources": [
+    {
+     "title": "Padma Shri 2026 citation – Shri Satyanarayan Nandlal Nuwal (padmaawards.gov.in)",
+     "url": "https://padmaawards.gov.in/Document/pdf/CitationsForTickets/2026/English/2026111.pdf"
+    },
+    {
+     "title": "Success and failure are part of life: Nuwal (The Hitavada, 16 Feb 2025)",
+     "url": "https://www.thehitavada.com/Encyc/2025/2/16/Success-and-failure-are-part-of-life-Nuwal.html"
+    },
+    {
+     "title": "Meet man who slept on station, never went to college, built Rs 36000 crore company from Rs 1000, his net worth is... (DNA India)",
+     "url": "https://www.dnaindia.com/business/report-meet-man-slept-on-station-never-went-college-built-rs-36000-crore-company-satyanarayan-nuwal-net-worth-forbes-3061274"
+    },
+    {
+     "title": "Meet man who slept on station, started with Rs 1000, now runs Rs 36000 crore company, know his net worth, business (DNA India)",
+     "url": "https://dnaindia.com/business/report-meet-man-who-slept-on-station-started-business-rs-1000-runs-rs-36000-crore-company-satyanarayan-nuwal-3054207"
+    },
+    {
+     "title": "From sleepless nights at Railway Platforms to Billion-Dollar Heights : The Journey of Satyanarayan Nuwal (Sovrenn)",
+     "url": "https://www.sovrenn.com/knowledge/from-sleepless-nights-at-railway-platforms-to-billion-dollar-heights-the-journey-of-satyanarayan-nuwal"
+    }
+   ],
+   "checks": [
+    "Sleeping at the railway station comes only from DNA India and Sovrenn, which are secondary and sensational sources. The Padma citation and the Hitavada interview speak of 'severe financial hardships' but don't mention the station. Soften slide 2 if you want only top-tier confirmation.",
+    "The ₹1,000-a-month licence deal with Abdul Sattar, paid every three months, is in Hitavada's account of his IIM Nagpur talk and is backed by DNA and Sovrenn.",
+    "Dates conflict: the Padma citation says he entered the explosives trade in 1979, while DNA says he moved to Balharshah in 1977. The story uses 1979 for the trade.",
+    "The 1995 start capital is left out. DNA says an SBI loan of ₹60 lakh; Sovrenn says ₹1 crore.",
+    "The ₹80,000+ crore market cap is from Hitavada, Feb 2025. Other reports range from ₹36,000 crore (2023) to more than ₹1 lakh crore, and the figure moves with the share price. Net worth estimates ($1.9B to $3.3B) are left out.",
+    "The 10,000+ employees, 82+ countries, 'largest explosives dealer in the country', HMX and Nagastra facts come from the Padma citation, which is the government's official citation text. Hitavada (2025) says '60+ countries'.",
+    "The Padma Shri 2026 is inferred from the citation PDF in the 2026 folder on padmaawards.gov.in, which carries the 'Padma Shri' heading.",
+    "There is no English Wikipedia page for him; the Satyanarayan_Nuwal title returns 404."
+   ],
+   "photo": {
+    "src": "img/2026-12-12-satyanarayan-nuwal.jpg",
+    "credit": "thehitavada.com",
+    "license": "",
+    "from": "https://www.thehitavada.com/Encyc/2025/2/16/Success-and-failure-are-part-of-life-Nuwal.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-12-satyanarayan-nuwal/01.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/02.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/03.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/04.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/05.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/06.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/07.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/08.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/09.jpg",
+    "slides/2026-12-12-satyanarayan-nuwal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-12-sagar-daryani",
+   "date": "2026-12-12",
+   "founder": "Sagar Daryani",
+   "company": "Wow! Momo",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "**₹30,000** AND A SUPERMARKET KIOSK SELLING ABOUT **₹2,000 A DAY** → **850+ STORES** IN **90+ CITIES**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2008, Kolkata**. Two B.Com classmates at **St. Xavier's College** are in their final year. After graduation, they don't want jobs. They want to sell momos..."
+    },
+    {
+     "visual": "Photo: steaming momos in a bamboo basket on a Kolkata street",
+     "text": "Their idea is to turn the humble momo into a standardised, branded food. The catch? They barely have any money..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Sagar Daryani and his classmate Binod Homagai start with **₹30,000**, borrowed from family. Their first counter is a tiny kiosk inside a **Spencer's** supermarket..."
+    },
+    {
+     "visual": "Photo: a tiny food kiosk tucked inside a busy supermarket aisle",
+     "text": "**29 August 2008**: the kiosk opens. Sales come in at about **₹2,000 a day**. Is that enough to build a company on?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "For years they take no venture capital and no debt. They grow on what the stores earn. Then they leave **Kolkata**..."
+    },
+    {
+     "visual": "Photo: a busy food court in a Bengaluru mall",
+     "text": "**2011**: **Bengaluru** becomes their first city outside home, and Chennai and Pune follow. By **2015**, they are still unfunded with more than **40 stores**. Then investors come calling..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2015**: the Indian Angel Network invests. It's their **first outside money**. Lighthouse and Tiger Global come in later. Momos alone aren't the plan any more..."
+    },
+    {
+     "visual": "Photo: a row of bright Wow! Momo outlet storefronts",
+     "text": "Wow! China and Wow! Chicken join the family. In FY26 alone they add **200 stores** in **40 new cities**, about one new store every **36 hours**. How big can a momo get?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Wow! Momo runs **850+ stores** in **90+ cities**, and Sagar is co-founder and CEO. It started with ₹30,000 and a counter in a supermarket. Every chain starts as one counter."
+    }
+   ],
+   "caption": "₹30,000 and a counter inside a supermarket. Now 850+ stores.\n\nIn 2008 two B.Com classmates in Kolkata decide to sell momos instead of taking jobs.\nThey borrow ₹30,000 from family.\nTheir first kiosk at Spencer's makes about ₹2,000 a day.\nThey grow with no VC money until 2015.\nBengaluru, Chennai and Pune come next, then the whole country.\n\nWow! Momo now has 850+ stores across 90+ cities.\n\nEvery chain starts as one counter.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #WowMomo #SagarDaryani #YoungFounder #Kolkata #IndianStartups",
+   "sources": [
+    {
+     "title": "At 21, He Started Selling Momos From His Home Kitchen; Now has Rs 180 Cr Turnover (The Better India, 22 Dec 2020)",
+     "url": "https://www.thebetterindia.com/245585/at-21-he-started-selling-momos-from-his-home-kitchen-now-has-rs-180-cr-turnover"
+    },
+    {
+     "title": "How two college buddies built a Rs 100 crore company starting with Rs 30,000 selling momos (The Weekend Leader, 21 Mar 2016)",
+     "url": "https://www.theweekendleader.com/Success/2386/momo-monarchs.html"
+    },
+    {
+     "title": "Wow! Momo Eyes INR 650 Cr Revenue In FY25 (Inc42, 18 Oct 2024)",
+     "url": "https://inc42.com/buzz/wow-momo-eyes-inr-650-cr-revenue-in-fy25"
+    },
+    {
+     "title": "Restaurant India News: Wow! Momo Hits 850 Stores, Adds 200 in FY26 (Restaurant India, 8 Apr 2026)",
+     "url": "https://www.restaurantindia.in/news/restaurant-india-news-wow-momo-hits-850-stores-adds-200-in-fy26.n15756"
+    }
+   ],
+   "checks": [
+    "Sales figures differ slightly. Weekend Leader says about ₹2,200 on day one; Better India says about ₹2,000 a day on average. The story uses 'about ₹2,000 a day'.",
+    "The kiosk's opening date and location (29 Aug 2008, Spencer's in Gachtala, Tollygunge) come from Weekend Leader. Better India confirms a Spencer's kiosk but gives no date.",
+    "'More than 40 stores by 2015 with no VC or debt' is from Better India ('43 stores'). Weekend Leader gives 67 outlets as of March 2016, which is consistent.",
+    "The 2015 investor is Indian Angel Network in Weekend Leader. Better India names it 'Angel Investment Network' (₹10 crore), which is probably the same round.",
+    "850+ stores, 90+ cities, 200 stores in FY26 and 'a store every 36 hours' are company figures reported by Restaurant India in April 2026. In October 2024 Inc42 reported a base of about 650 stores.",
+    "Revenue is left out. FY24 was ₹475 crore (Inc42). FY25 is reported at about ₹630 to ₹640 crore with a net loss, but I didn't open that page. The company is still loss-making at net level, though the CEO cites a positive EBITDA.",
+    "Left out because only one source has them: the breakup and near-depression before finals, turning down bank job offers, the ₹6 crore COVID loss in one month, and saving ₹10 on autos.",
+    "Inc42 also lists Shah Miftaur Rahman as a co-founder.",
+    "Better India puts his age at 21 in 2008. Weekend Leader says he was 30 in 2016, which would make him about 22. Age is not used."
+   ],
+   "photo": {
+    "src": "img/2026-12-12-sagar-daryani.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://www.thebetterindia.com/245585/at-21-he-started-selling-momos-from-his-home-kitchen-now-has-rs-180-cr-turnover",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-12-sagar-daryani/01.jpg",
+    "slides/2026-12-12-sagar-daryani/02.jpg",
+    "slides/2026-12-12-sagar-daryani/03.jpg",
+    "slides/2026-12-12-sagar-daryani/04.jpg",
+    "slides/2026-12-12-sagar-daryani/05.jpg",
+    "slides/2026-12-12-sagar-daryani/06.jpg",
+    "slides/2026-12-12-sagar-daryani/07.jpg",
+    "slides/2026-12-12-sagar-daryani/08.jpg",
+    "slides/2026-12-12-sagar-daryani/09.jpg",
+    "slides/2026-12-12-sagar-daryani/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-12-neha-narkhede",
+   "date": "2026-12-12",
+   "founder": "Neha Narkhede",
+   "company": "Confluent / Oscilar",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "AGE **8**: HER FIRST COMPUTER IN **PUNE** → **2021**: THE COMPANY SHE CO-FOUNDED GOES PUBLIC IN THE US",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Pune**, Maharashtra. A girl is **8 years old** when her parents buy her a computer. The fascination starts there..."
+    },
+    {
+     "visual": "Photo: Pune Institute of Computer Technology campus",
+     "text": "She studies computer engineering at the **Pune Institute of Computer Technology**. Then she packs her bags for the **US**..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2006**: Neha Narkhede moves to the US for a master's at **Georgia Tech**. Her first job is at Oracle. Her next one changes everything..."
+    },
+    {
+     "visual": "Photo: engineers at a whiteboard covered in data-flow diagrams",
+     "text": "At LinkedIn, huge streams of data pour in: every click, every profile update. Together with colleagues Jay Kreps and Jun Rao, she helps build the system that handles it. They call it Apache Kafka..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2011**, LinkedIn makes Kafka open source. As Business Today puts it, that is where her entrepreneurial fire is stoked. Does she stay in the safe job?"
+    },
+    {
+     "visual": "Photo: a small startup office in Palo Alto, laptops on a long table",
+     "text": "**2014**: she quits. With Kreps and Rao, she co-founds **Confluent** in **Palo Alto**, a company built around Kafka. She becomes its CTO, working in a field dominated by men..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her take on that field: “Being a little deaf helps quite a bit — it's a survival strategy.” Netflix, Goldman Sachs and Uber become customers. Then a big moment comes..."
+    },
+    {
+     "visual": "Photo: a stock exchange ticker screen",
+     "text": "**2017**: MIT Technology Review names her one of its Innovators Under 35. In **June 2021**, Confluent goes public. The girl from **Pune** is now on Forbes' list of America's richest self-made women. What's next?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today she is CEO of **Oscilar**, an AI risk and fraud-detection company she co-founded in **2021**. She also co-founded Confluent. It all began with one computer in Pune. Yours might be on your desk right now."
+    }
+   ],
+   "caption": "She got her first computer at 8 in Pune. She went on to co-found a company that went public in the US.\n\nShe studies engineering at PICT in Pune.\nShe does a master's at Georgia Tech, then works at Oracle.\nAt LinkedIn she co-creates Apache Kafka.\nIn 2014 she quits to co-found Confluent and serves as its CTO.\nIn 2021 Confluent goes public.\n\nShe goes from a Pune classroom to Forbes' list of America's richest self-made women.\n\nYour first computer could be your first company.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #NehaNarkhede #Confluent #WomenInTech #WomanFounder #Pune",
+   "sources": [
+    {
+     "title": "Neha Narkhede - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Neha_Narkhede"
+    },
+    {
+     "title": "Far And Wide - BusinessToday (Most Powerful Women, Oct 2019)",
+     "url": "https://www.businesstoday.in/specials/most-powerful-women-2018/story/far-and-wide-228185-2019-09-17"
+    },
+    {
+     "title": "How Neha Narkhede made her way to Forbes' list of America's Richest Self-Made Women (Global Indian, Aug 2021)",
+     "url": "https://www.globalindian.com/story/entrepreneurship/neha-narkhede-americas-richest-self-made-women/"
+    }
+   ],
+   "checks": [
+    "Her birth year is listed as 1984 or 1985 on Wikipedia, so no age is used beyond the computer at 8 (Business Today and Global Indian).",
+    "Dollar figures are left out under the rupee rule and because the valuation conflicts: Wikipedia says $4.5B at the IPO filing, while Global Indian says $9.1B after listing.",
+    "Her Forbes self-made women rank varies by year: #33 in 2020 (Wikipedia), 35th in 2021 (Global Indian) and 57th in 2022 (search snippet). I could not confirm whether she is on the 2026 list, so no rank or year is given.",
+    "The 'little deaf' quote appears only in Global Indian, taken from an earlier interview. Business Today is the source of the 'entrepreneurial fire was stoked' line.",
+    "Her current role as CEO of Oscilar, co-founded in 2021 with her husband Sachin Kulkarni, comes from Wikipedia (edited Nov 2026). A Crunchbase search result agrees, but I couldn't open the Finextra launch article (403).",
+    "Not verified here: whether Confluent's ownership has changed since 2025, including any reported acquisition, and whether she still sits on the board. Check before calling her a board member.",
+    "She is US-based and described as an American entrepreneur, born and raised in Pune. Frame her as Indian-born.",
+    "Wording: sources say she co-created Kafka with Kreps and Rao. Not 'invented' alone."
+   ],
+   "photo": {
+    "src": "img/2026-12-12-neha-narkhede.jpg",
+    "credit": "dotconferences",
+    "license": "CC BY 3.0",
+    "from": "https://en.wikipedia.org/wiki/Neha_Narkhede",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-12-neha-narkhede/01.jpg",
+    "slides/2026-12-12-neha-narkhede/02.jpg",
+    "slides/2026-12-12-neha-narkhede/03.jpg",
+    "slides/2026-12-12-neha-narkhede/04.jpg",
+    "slides/2026-12-12-neha-narkhede/05.jpg",
+    "slides/2026-12-12-neha-narkhede/06.jpg",
+    "slides/2026-12-12-neha-narkhede/07.jpg",
+    "slides/2026-12-12-neha-narkhede/08.jpg",
+    "slides/2026-12-12-neha-narkhede/09.jpg",
+    "slides/2026-12-12-neha-narkhede/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-12-kunal-bahl",
+   "date": "2026-12-12",
+   "founder": "Kunal Bahl",
+   "company": "Snapdeal / AceVector",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "**2007**: VISA REJECTED. **2017**: COMPANY NEARLY SOLD OFF → **2026**: A **₹420 CRORE IPO**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2007, United States**. A young Indian working at Microsoft opens an email. His H-1B visa petition has been **rejected**..."
+    },
+    {
+     "visual": "Photo: a man with a suitcase looking at an airport departures board",
+     "text": "Microsoft offers him a way to stay: work in its India office and reapply in a year. He turns it down and decides to work for himself instead..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Back in **Delhi**, Kunal Bahl calls his school friend Rohit Bansal. They put their personal savings into a coupon-book business, run from a basement in a furniture market. It isn't the big idea yet..."
+    },
+    {
+     "visual": "Photo: printed discount coupon booklets spread on a desk",
+     "text": "**2010**: the coupons go online, and **Snapdeal** launches as a daily-deals site. In **2011** it becomes a marketplace. It grows into one of India's top three e-commerce companies. Then it starts to slip..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2016–17**: Amazon and Flipkart keep growing while Snapdeal begins to sink. Its biggest investor, SoftBank, pushes for a merger with **Flipkart**. The company is close to being sold..."
+    },
+    {
+     "visual": "Photo: rows of empty office desks with chairs pushed in",
+     "text": "**July 2017**: the Flipkart talks fall apart. The founders decide to fight on alone and call it **Snapdeal 2.0**. The cost is steep: much of the workforce has to go..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They sell Freecharge and their logistics arm, Vulcan Express. Private cabins are scrapped. Anything that loses money “had to either go or had to be recast in a profitable mould.” Will it be enough?"
+    },
+    {
+     "visual": "Photo: a lean team in an open-plan office around a single table",
+     "text": "**June 2018**: with an **800+** member team, Snapdeal generates cash for the first time in its history. People had wondered whether Snapdeal would survive at all. But could it ever go public?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**October 2026**: Snapdeal's parent, AceVector, lists after a **₹420 crore IPO**. On day one the shares close **18.5% below** the issue price. It went from near death to a stock listing, and the comeback isn't over yet."
+    }
+   ],
+   "caption": "His visa was rejected, and nine years later his company was nearly sold off. In 2026 it went public.\n\nIn 2007 his H-1B is rejected, and he turns down Microsoft India.\nHe starts a coupon-book business from a Delhi basement with a school friend.\nIn 2010 Snapdeal launches and becomes one of India's top three e-commerce companies.\nIn 2017 the Flipkart deal collapses, staff are cut and businesses are sold.\nIn June 2018 Snapdeal turns cash-flow positive for the first time.\n\nIn October 2026 Snapdeal's parent AceVector lists after a ₹420 crore IPO.\n\nAlmost sold isn't the same as finished.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #KunalBahl #Snapdeal #ComebackStory #IndianStartups #IPO",
+   "sources": [
+    {
+     "title": "Microsoft job, US dream cut short: How an H-1B rejection turned Kunal Bahl into an entrepreneur (Business Today, 17 Nov 2026)",
+     "url": "https://www.businesstoday.in/nri/visa/story/microsoft-job-us-dream-cut-short-how-an-h-1b-rejection-turned-kunal-bahl-into-an-entrepreneur-567859-2026-11-17"
+    },
+    {
+     "title": "Snapdeal 2.0: How the e-commerce company turned its sinking ship around over a year (Scroll.in / Quartz, 13 Oct 2018)",
+     "url": "https://scroll.in/article/897750/snapdeal-2-0-how-the-e-commerce-company-turned-its-sinking-ship-around"
+    },
+    {
+     "title": "Snapdeal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Snapdeal"
+    },
+    {
+     "title": "[Update] Snapdeal Parent AceVector Ends Market Debut 18.5% Below Issue Price (Inc42, 5 Oct 2026)",
+     "url": "https://inc42.com/?p=574697"
+    }
+   ],
+   "checks": [
+    "The H-1B rejection and Microsoft India offer are from Business Today (Nov 2026), which draws on a Business Insider interview. Other results describe him returning to India in 2007 after being deported. The quotes come from Bahl himself.",
+    "Founding dates differ: Business Today says the company was incorporated on 12 Sept 2007 (the coupon business), while Wikipedia and Inc42 say Snapdeal was founded in Feb 2010. The story uses 2010 for the Snapdeal launch.",
+    "The roughly $60,000 of pooled savings is from Business Today. It is left out under the rupee rule.",
+    "No layoff headcount could be confirmed. Scroll/Quartz says only that it shed 'much of its workforce', so no number is used.",
+    "'Cash generation for the first time in its history' (June 2018) means cash-flow positive, not net profit. AceVector reported a net loss of ₹45.5 crore on ₹510.3 crore operating revenue in FY26 (Inc42).",
+    "On the IPO debut, Inc42 says shares closed 18.4% below the ₹32 issue price on BSE and 18.5% below on NSE. The ₹420 crore issue was ₹287 crore fresh shares plus ₹133 crore offer for sale.",
+    "IPO preview coverage says the founders didn't sell shares in the IPO, but I didn't open that page, so the claim is not used.",
+    "The 'top three e-commerce firms' description is from Scroll/Quartz. Snapdeal's peak valuation ($6.5B in Feb 2016, Wikipedia) and the Flipkart deal value (~$950M, Business Standard snippet only) are left out.",
+    "Confirm that the English Wikipedia title 'Kunal Bahl' exists before linking; I didn't open it."
+   ],
+   "photo": {
+    "src": "img/2026-12-12-kunal-bahl.jpg",
+    "credit": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "from": "https://en.wikipedia.org/wiki/Kunal_Bahl",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-12-kunal-bahl/01.jpg",
+    "slides/2026-12-12-kunal-bahl/02.jpg",
+    "slides/2026-12-12-kunal-bahl/03.jpg",
+    "slides/2026-12-12-kunal-bahl/04.jpg",
+    "slides/2026-12-12-kunal-bahl/05.jpg",
+    "slides/2026-12-12-kunal-bahl/06.jpg",
+    "slides/2026-12-12-kunal-bahl/07.jpg",
+    "slides/2026-12-12-kunal-bahl/08.jpg",
+    "slides/2026-12-12-kunal-bahl/09.jpg",
+    "slides/2026-12-12-kunal-bahl/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-11-sunil-bharti-mittal",
    "date": "2026-12-11",
