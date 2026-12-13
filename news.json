@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-13T14:30",
+ "updated": "2026-12-13T19:30",
  "items": [
+  {
+   "id": "202612131930-svatantra-microfin",
+   "added": "2026-12-13T19:30",
+   "published": "2026-12-11",
+   "headline": "Ananya Birla's Svatantra Microfin sets ₹104–110 price band for its ₹2,115 Cr IPO",
+   "company": "Svatantra Microfin",
+   "founder": "Ananya Birla",
+   "summary": "Svatantra Microfin, which Ananya Birla started in 2012, has set a price band of ₹104–110 per share for a ₹2,115 Cr IPO. That is ₹1,365 Cr of new shares plus a ₹750 Cr offer for sale. At the top of the band the company would be worth about ₹10,200 Cr. Bidding runs Dec 16–18 and listing is set for Dec 23.",
+   "post_idea": "Founder-story carousel. Slide 1: she started a microfinance company at about 17 while also building a music career. Slides 2–4: 14 years to an IPO, now India's second-largest NBFC-MFI. Slide 5: IPO dates and lot size (136 shares = ₹14,960). Angle: the Birla heir who built her own company instead of joining the family business.",
+   "cover": "SHE STARTED IT AT 17. NOW IT'S WORTH **₹10,200 CR**",
+   "why": "A young, well-known founder with a music career and a self-built company is very shareable for a Gen Z audience. The IPO opens next week, so it's timely and people can act on it.",
+   "sources": [
+    {
+     "title": "Business Today: Ananya Birla-led Svatantra Microfin IPO to open on Dec 16: Check key issue details",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/ananya-birla-led-svatantra-microfin-ipo-to-open-on-dec-16-check-key-issue-details-572575-2026-12-11"
+    },
+    {
+     "title": "YourStory: Ananya Birla-led Svatantra Microfin's Rs 2,115-cr IPO to open on Dec 16",
+     "url": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16"
+    }
+   ],
+   "check": "Published Dec 11 at 1:03 PM, so this is slightly older than 36 hours. Only Business Today was read in full; YourStory blocked the page (403), so treat it as a second source I could not open. 'Started at 17' is not stated in the source I read. It is based on the 2012 founding date and her widely reported age, so confirm it before using it on the cover. The ~$1.1 Bn figure came from a non-Indian aggregator only.",
+   "photo": {
+    "src": "img/news-202612131930-svatantra-microfin.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/markets/ipo-corner/story/ananya-birla-led-svatantra-microfin-ipo-to-open-on-dec-16-check-key-issue-details-572575-2026-12-11",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612131930-social-worth-technologies-fibe-formerly-earlysalar",
+   "added": "2026-12-13T19:30",
+   "published": "2026-12-11",
+   "headline": "Fibe IPO only 38% subscribed after day 2: big funds bid 1.2X, but retail investors bid just 6% of their quota",
+   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
+   "founder": "Akshay Mehrotra",
+   "summary": "Fibe's ₹1,418 Cr IPO was only 38% subscribed at the end of day 2. Large institutions bid for 1.2X their share, but retail investors bid for just 6% of theirs. This is despite strong profits: ₹257.5 Cr in FY26 (up from ₹113.7 Cr) and ₹224.6 Cr in H1 FY27 (up 78.5%). It raised ₹424.3 Cr from 31 anchor investors at ₹179 per share, including BlackRock and HDFC Life.",
+   "post_idea": "'Profitable but ignored' explainer reel or carousel. Show the profit numbers next to the 6% retail demand, then ask: why are regular investors skipping a profitable fintech? Name the context (many IPOs at once in December, heavy supply). End with a poll: 'Would you apply?'",
+   "cover": "PROFIT UP **126%**. RETAIL DEMAND: **6%**",
+   "why": "The mismatch between strong profits and weak demand starts debates in the comments. The IPO closes Dec 14 (tomorrow), so it's time-sensitive. This angle is new: the earlier Fibe post was about early investors cashing out.",
+   "sources": [
+    {
+     "title": "Inc42: [Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+     "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
+    },
+    {
+     "title": "Inc42: IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+     "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%E2%82%B9424-cr-from-anchor-investors/"
+    },
+    {
+     "title": "BW Disrupt: Fibe IPO Subscribed 38% On Day 2, QIB Demand Leads At 1.2X",
+     "url": "https://www.bwdisrupt.com/article/fibe-ipo-subscribed-38-on-day-2-qib-demand-leads-at-1-2x-637937"
+    }
+   ],
+   "check": "Both sources I read in full are from Inc42. The BW Disrupt page returned no content, so its 38% match comes only from the search snippet. Day 3 numbers were not available. Get the final number when bidding closes on Dec 14 before posting, because it could change the angle. The co-founder is Ashish Goyal.",
+   "photo": {
+    "src": "img/news-202612131930-social-worth-technologies-fibe-formerly-earlysalar.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612131930-indian-startup-ipo-market-inc42-ipo-tracker-2026",
+   "added": "2026-12-13T19:30",
+   "published": "2026-12-13",
+   "headline": "18 new-age startups have listed on the stock market in 2026, and 25+ more have filed IPO papers",
+   "company": "Indian startup IPO market (Inc42 IPO Tracker 2026)",
+   "founder": "",
+   "summary": "Inc42's IPO tracker, updated Dec 13, says 18 new-age tech companies have listed on the stock market in 2026. Another 25–29 have filed draft IPO papers with SEBI, and over 25 more are finalising plans. For comparison, 18 startups listed in 2025 and raised a record ₹41,248 Cr.",
+   "post_idea": "Year-end recap carousel 'India's startup IPO year 2026': one slide per notable listing or IPO from this month (Travelstack flat debut, InCred 4.41X, Atomberg, PRISM/OYO, Fibe, Svatantra next week), ending with 'who's next' (Navi, Razorpay, PhonePe filings). Angle: December is the busiest month for startup IPOs.",
+   "cover": "**18** STARTUPS WENT PUBLIC IN 2026. **25+** MORE ARE IN LINE",
+   "why": "Year-end roundups are easy to save and share, and the audience already follows these names. It also ties together several stories the page has covered, so it builds on earlier posts without repeating them.",
+   "sources": [
+    {
+     "title": "Inc42: Indian Startup IPO Tracker 2026",
+     "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+    },
+    {
+     "title": "Inc42: December's New-Age Tech IPO Rush Tests Investor Appetite",
+     "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"
+    }
+   ],
+   "check": "Both sources are Inc42, and I only opened the tracker. The tracker gives two different DRHP counts (25 in the article text, 29 in its summary box), so say '25+'. The table I read showed 17 companies marked as listed, and the article text says 18. The total money raised by 2026 listings is not stated. Look for a second outlet (for example Moneycontrol or ET) before publishing.",
+   "photo": {
+    "src": "img/news-202612131930-indian-startup-ipo-market-inc42-ipo-tracker-2026.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612131430-prism-oyo",
    "added": "2026-12-13T14:30",
