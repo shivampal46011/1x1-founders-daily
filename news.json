@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-12T14:38",
+ "updated": "2026-12-13T14:30",
  "items": [
+  {
+   "id": "202612131430-prism-oyo",
+   "added": "2026-12-13T14:30",
+   "published": "2026-12-12",
+   "headline": "Marriott puts ₹50 Cr into OYO parent PRISM's IPO",
+   "company": "PRISM (OYO)",
+   "founder": "Ritesh Agarwal",
+   "summary": "Marriott International has bid for about ₹50 Cr of shares in the ₹3,350 Cr IPO of PRISM, OYO's parent company, according to people familiar with the deal. Marriott declined to comment. The IPO was about 40% subscribed on day 1, with bids of over ₹800 Cr, and it closes on December 15. ₹2,512.5 Cr of the money raised will go to repaying debt.",
+   "post_idea": "Carousel titled 'From rival to backer'. Slide 1: a big global hotel chain is now an investor in OYO. Then: why Marriott says it was drawn in (PRISM's tech platform, its 35+ countries, its Sunday-branded upscale hotels), the IPO details (₹12–13 price band, ~₹22,957 Cr valuation, ₹1,507 Cr anchor round), and Ritesh Agarwal's path from dropout to an IPO founder with Marriott as a shareholder. End with: 'Would you subscribe?'",
+   "cover": "MARRIOTT JUST BET **₹50 CR** ON OYO'S IPO",
+   "why": "Ritesh Agarwal is one of the best-known founder stories for young Indians. A global legacy hotel brand backing a startup that started as a budget-room aggregator is a 'respect earned' moment, and with the IPO open until December 15 it's timely.",
+   "sources": [
+    {
+     "title": "Entrackr: Marriott joins OYO parent PRISM's IPO with Rs 50 Cr investment",
+     "url": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527"
+    },
+    {
+     "title": "CNBC-TV18 (via TradingView): Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
+     "url": "https://www.tradingview.com/news/cnbctv:5138b6d92094b:0/"
+    },
+    {
+     "title": "Inc42: Marriott Invests ₹50 Cr In OYO Parent PRISM's IPO",
+     "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
+    }
+   ],
+   "check": "Based on unnamed sources, and Marriott declined to comment. CNBC-TV18 says Marriott 'bid' while Entrackr says it 'invested', so write 'bid for' until final allotment is confirmed. I didn't open the Inc42 article itself; I saw it only as a headline on its news listing. Don't repeat the anchor, price band or listing angles covered earlier.",
+   "photo": {
+    "src": "img/news-202612131430-prism-oyo.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612131430-navi-navi-limited",
+   "added": "2026-12-13T14:30",
+   "published": "2026-12-12",
+   "headline": "Sachin Bansal still owns 81% of Navi before its IPO, and took under ₹1 lakh in pay last year",
+   "company": "Navi (Navi Limited)",
+   "founder": "Sachin Bansal",
+   "summary": "Navi's IPO filing shows Sachin Bansal holds 81.13% of the company on a fully diluted basis. Prosus holds 12.26% and Elevation Capital 2.67%, and the top three shareholders together own about 96%. Bansal was paid under ₹1 lakh in FY26, while co-founder and CFO Ankit Agarwal earned ₹4.7 Cr and CEO Rajiv Naresh ₹2.58 Cr.",
+   "post_idea": "Two-panel 'Founder who refused to dilute' post. Panel 1: a pie chart of Navi's ownership (Bansal 81%, Prosus 12%, Elevation 3%, others). Panel 2: 'Paid himself under ₹1 lakh' next to his team's crore-level salaries. Caption: he used his Flipkart exit money to fund Navi himself, and took his first institutional money only in 2026. Ask: 'Bootstrapping with your own money, genius or risky?'",
+   "cover": "HE OWNS **81%** OF HIS COMPANY AND PAID HIMSELF UNDER **₹1 LAKH**",
+   "why": "Founder ownership and salary details are rare and get people talking. The contrast of a billionaire founder taking almost no salary while owning most of the company is easy to share and leads to debate. It's a new angle on Navi, not a repeat of the IPO filing or fundraise news.",
+   "sources": [
+    {
+     "title": "Inc42: Inside IPO-Bound Navi's Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
+     "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/"
+    },
+    {
+     "title": "YourStory: Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
+     "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo"
+    }
+   ],
+   "check": "The YourStory page blocked my fetch (HTTP 403). Its 81.13% / 12.26% / 2.67% figures come from search results, but they match Inc42. The salary figures are from Inc42 only. Navi was already covered twice (the IPO filing and the $100M raise), so keep this post on ownership and pay.",
+   "photo": {
+    "src": "img/news-202612131430-navi-navi-limited.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612131430-insurancedekho-girnar-insurance-brokers-go-digit-g",
+   "added": "2026-12-13T14:30",
+   "published": "2026-12-12",
+   "headline": "InsuranceDekho's broking arm takes Go Digit to arbitration over ₹204 Cr in unpaid commission",
+   "company": "InsuranceDekho (Girnar Insurance Brokers) / Go Digit General Insurance",
+   "founder": "Ankit Agrawal (InsuranceDekho); Kamesh Goyal (Go Digit)",
+   "summary": "Girnar Insurance Brokers has started arbitration against Go Digit General Insurance, claiming about ₹204.2 Cr in unpaid brokerage across 158 invoices, plus 12% interest. Go Digit says no money is due and that it cannot yet say what the financial impact will be.",
+   "post_idea": "Explainer post: 'When two unicorns fight over ₹204 Cr'. Explain in simple terms how insurance brokers earn commission from insurers, what arbitration means, and what's at stake for each side. Keep it neutral, both sides' positions only, no speculation.",
+   "cover": "STARTUP VS INSURER: A **₹204 CR** COMMISSION FIGHT",
+   "why": "A clash between two well-known insurtech names, explained simply, helps young readers understand how this business makes money. Disputes like this get comments.",
+   "sources": [
+    {
+     "title": "Inc42: New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week (includes the Go Digit arbitration item)",
+     "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/"
+    },
+    {
+     "title": "IndiaIPO (CNBC-TV18 report): Go Digit faces arbitration notice from Girnar Insurance over Rs 204 crore brokerage claim",
+     "url": "https://www.indiaipo.in/news/detail/go-digit-general-insurance-faces-arbitration-notice-from-girnar-insurance-over-rs-204-crore-brokerage-claim"
+    }
+   ],
+   "check": "Weakest item. Inc42's headline names InsuranceDekho, but the CNBC-TV18 reprint names Girnar Insurance Brokers; confirm that Girnar is InsuranceDekho's broking company before posting. IndiaIPO isn't on the approved outlet list; try to find Go Digit's stock exchange filing or the original CNBC-TV18 or ET story. This is a legal dispute, so don't call either side right or wrong.",
+   "photo": {
+    "src": "img/news-202612131430-insurancedekho-girnar-insurance-brokers-go-digit-g.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612121438-raphe-mphibr",
    "added": "2026-12-12T14:38",
