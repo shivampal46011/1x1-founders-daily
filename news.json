@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-14T14:30",
+ "updated": "2026-12-14T19:32",
  "items": [
+  {
+   "id": "202612141932-freefly",
+   "added": "2026-12-14T19:32",
+   "published": "2026-12-14",
+   "headline": "Ex-Swiggy executives raise $2.2 Mn for FreeFly, a pay-per-class fitness studio, with Swiggy's three co-founders investing",
+   "company": "FreeFly",
+   "founder": "Siddharth Pareek, Abhinav Panyala",
+   "summary": "Bengaluru fitness startup FreeFly raised a $2.2 Mn (about ₹20 Cr) pre-seed round. OTP Ventures and Centre Court Capital led it, and WestBridge Capital joined. Angel investors include Swiggy co-founders Sriharsha Majety, Nandan Reddy and Phani Kishan, plus Mokobara's founders. The first studio opens in HSR Layout in January 2027, with 50-minute classes of about 15 people and packs of 5–20 sessions instead of memberships. FreeFly plans about 10 studios in 12–15 months.",
+   "post_idea": "Carousel. Slide 1 shows their former bosses investing. Slide 2 explains the model: no gym membership, buy session packs. Slide 3 makes the economics point that setup costs 30–40% of a normal gym. Slide 4 is the plan, 10 studios in about 15 months. End with a question: 'Would you ditch your gym membership?'",
+   "cover": "SWIGGY'S 3 FOUNDERS JUST BACKED THEIR EX-EMPLOYEES' **$2.2 MN** GYM STARTUP",
+   "why": "Young people relate to gym memberships they don't use. The 'your old boss invests in you' angle is shareable, and Swiggy's founders are names everyone knows.",
+   "sources": [
+    {
+     "title": "Inc42 – Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
+     "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/"
+    },
+    {
+     "title": "Entrackr – FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+     "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
+    }
+   ],
+   "check": "Inc42 says OTP and Centre Court co-led; Entrackr says they led. The 30–40% setup-cost estimate and the ~₹20.3 Cr conversion appear only in Inc42. Neither outlet gives a valuation.",
+   "photo": {
+    "src": "img/news-202612141932-freefly.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141932-social-worth-technologies-fibe-formerly-earlysalar",
+   "added": "2026-12-14T19:32",
+   "published": "2026-12-14",
+   "headline": "Fibe IPO turns around on the final day: from 38% to about 2.7X, but retail still doesn't fill its quota",
+   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
+   "founder": "Akshay Mehrotra",
+   "summary": "Fibe's ₹1,418 Cr IPO was only 38% subscribed after day 2. Big funds rushed in on the last day. Inc42 had it at 1.47X by 2:18 pm, with institutions at 4.11X and retail at 21%. Later broker data showed it closing at about 2.73X, with institutions around 7.3X and retail around 0.6X. Fibe made ₹257.5 Cr profit in FY26 and ₹224.6 Cr in H1 FY27, and is due to list on December 17.",
+   "post_idea": "A simple 'Day 1 → Day 2 → Day 3' chart reel showing the late surge. Explain why big funds and retail investors read the same IPO differently. Follow-up post: the listing-day result on Dec 17.",
+   "cover": "38% ON DAY 2. **2.7X** BY CLOSE. BUT RETAIL STILL SAID NO TO FIBE",
+   "why": "This is a follow-up to a story we already ran, with a twist ending. It also teaches young retail investors how IPO subscription works, which suits this year's IPO wave.",
+   "sources": [
+    {
+     "title": "Inc42 – Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far",
+     "url": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/"
+    },
+    {
+     "title": "Kotak Neo – Social Worth Technologies (Fibe) IPO Subscription Status Day 3: 2.73x on Final Day, QIB at 7.37x",
+     "url": "https://www.kotakneo.com/news/ipos/social-worth-technologies-fibe-ipo-subscription-status/"
+    },
+    {
+     "title": "Zee Business – Social Worth Technologies IPO Last Day: check subscription status",
+     "url": "https://www.zeebiz.com/markets/ipo/news-social-worth-technologies-ipo-last-day-should-you-apply-anil-singhvi-shares-his-view-check-subscription-status-406981"
+    }
+   ],
+   "check": "The final closing number is NOT confirmed by a top-tier outlet. Kotak Neo says 2.73X at 4:15 pm and HDFC Sky says 2.85X; I found both through search but didn't open them. Confirm the final figure on NSE/BSE before posting. The only article I actually opened is Inc42's intraday 1.47X piece. Fibe has already been covered at day 2, so frame this only as the final result.",
+   "photo": {
+    "src": "img/news-202612141932-social-worth-technologies-fibe-formerly-earlysalar.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141932-onecap-melento-formerly-signdesk",
+   "added": "2026-12-14T19:32",
+   "published": "2026-12-14",
+   "headline": "Founded in 2025, sold in 2026: Melento (formerly SignDesk) acquires Antler-backed AI startup OneCap",
+   "company": "OneCap / Melento (formerly SignDesk)",
+   "founder": "Sandeep Nambiar, Gururaj Laxmayya",
+   "summary": "Enterprise software firm Melento, formerly SignDesk, which says it has 3,000+ customers, has acquired OneCap. OneCap uses AI agents to automate financial reconciliation and was founded only in 2025. It raised a $250K pre-seed round from Antler and says it has processed more than 1.8 million transactions worth over ₹21,000 Cr. The deal value wasn't disclosed, and OneCap's founders join Melento's leadership.",
+   "post_idea": "Founder-lesson post, quote-card style, built around Nambiar's line 'GTM (go-to market) is the real moat in the current times.' Angle: why an AI startup sold within about a year instead of raising more money. Cover distribution vs product and acqui-hires as a valid exit.",
+   "cover": "BUILT IN 2025. SOLD IN 2026. **₹21,000 CR** OF TRANSACTIONS PROCESSED",
+   "why": "Fast exits in AI are a hot topic for young builders, and the 'distribution is the moat' lesson is easy to save and share.",
+   "sources": [
+    {
+     "title": "Inc42 – A Faster Route To Scale: Antler-Backed OneCap's Founder On Selling To Melento",
+     "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/"
+    },
+    {
+     "title": "Entrackr – Melento acquires enterprise AI startup OneCap",
+     "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729"
+    }
+   ],
+   "check": "Deal value undisclosed. The ₹21,000 Cr / 1.8 Mn transactions figure appears only in Entrackr (company claim), and the $250K Antler pre-seed only in Inc42. Don't call it a 'big exit'.",
+   "photo": {
+    "src": "img/news-202612141932-onecap-melento-formerly-signdesk.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612141430-nabhdrishti-aerospace",
    "added": "2026-12-14T14:30",
