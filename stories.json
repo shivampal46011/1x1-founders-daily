@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "stories": [
+  {
+   "id": "2026-12-14-mahesh-gupta",
+   "date": "2026-12-14",
+   "founder": "Mahesh Gupta",
+   "company": "Kent RO Systems",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "IIT ENGINEER WITH **₹20,000** IN SAVINGS -> **₹1,110 CRORE** TURNOVER AND A CLAIMED **40%** OF INDIA'S RO PURIFIER MARKET",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "An **IIT Kanpur** mechanical engineer has a steady job at **Indian Oil**. A state-owned company. A secure career. Most families would tell him to stay put..."
+    },
+    {
+     "visual": "Photo: 1980s Indian oil refinery or public-sector office",
+     "text": "He leaves anyway. His capital is about **₹20,000** saved from that job. From home, he starts making instruments for the oil industry. It is small and technical. Nobody outside the industry knows it..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Mahesh Gupta**. He calls the business Kent. For years it has nothing to do with households. Then trouble shows up in his own home..."
+    },
+    {
+     "visual": "Photo: a glass of cloudy tap water on a kitchen counter",
+     "text": "Both his children fall ill, and the cause is traced to their drinking water. He looks for a purifier for his **South Delhi** home. What he wants isn't on the market. So what does an engineer do?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He builds one himself. He spends **six months** experimenting with technologies and settles on one: **reverse osmosis**. Could this work beyond his own family?"
+    },
+    {
+     "visual": "Photo: early water purifier prototype on a workbench",
+     "text": "In **1998** he lays the foundation of **Kent RO Systems**. A fix for his own family's water is now a product. But will Indian homes pay for it?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They do. Kent turns into a household name, and **Hema Malini** becomes the face of its ads. The engineer who left a safe job now owns a consumer brand..."
+    },
+    {
+     "visual": "Photo: water purifier assembly line in a factory",
+     "text": "From its base in **Noida**, Kent grows past water purifiers into air purifiers, vegetable cleaners and kitchen appliances. And all of it traces back to one sick household..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **2023**, Kent reports a turnover of **₹1,110 crore**, and Gupta claims **40%** of India's RO purifier market. He is still founder and chairman. Sometimes the best business plan is a problem in your own home."
+    }
+   ],
+   "caption": "His kids got sick from their drinking water. So he built the fix himself.\n\nAn IIT Kanpur engineer with a steady job at Indian Oil.\nHe leaves with about ₹20,000 in savings.\nThen both his children fall ill from contaminated water.\nHe spends six months building his own reverse osmosis purifier.\nIn 1998, Kent RO Systems is born.\n\nBy 2023: ₹1,110 crore annual turnover and a claimed 40% of India's RO purifier market.\n\nThe best products often begin as a problem at home.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #IndianFounders #KentRO #EntrepreneurStory #MadeInIndia #StartupIndia",
+   "sources": [
+    {
+     "title": "How Kent set a trend in the water purifier business (Business India, 14 Feb 2023)",
+     "url": "https://businessindia.co/magazine/corporate-report/how-kent-set-a-trend-in-the-water-purifier-business"
+    },
+    {
+     "title": "Biggest challenge is educating people about water-borne fatal diseases: Mahesh Gupta, Founder of Kent RO Systems tells BrandSutra (Free Press Journal, 27 Nov 2020)",
+     "url": "https://www.freepressjournal.in/business/biggest-challenge-is-educating-people-about-water-borne-fatal-diseases-mahesh-gupta-founder-of-kent-ro-systems-tells-brandsutra"
+    },
+    {
+     "title": "Kent RO Systems - India's Trusted Water Purifier, Appliances (company site)",
+     "url": "https://www.kent.co.in/pdf/Mr_Mahesh_Gupta.pdf"
+    }
+   ],
+   "checks": [
+    "The illness differs by source. Free Press Journal (Gupta's own account) and a Business Standard search snippet say jaundice. Business India says cholera. The slides only say the children fell ill from drinking water.",
+    "The start year of his first business is unclear. Free Press Journal says 1985. A DNA India search snippet says he worked at Indian Oil until 1988. Business India says he joined Indian Oil in 1978. No year is used on the slides.",
+    "The ₹20,000 is described two ways. Free Press Journal calls it savings from Indian Oil. Business India calls it the initial investment in his oil flow-meter business. Both are consistent with the slides.",
+    "Free Press Journal says the first purifier came out in March 1999. Both sources say Kent RO Systems was founded in 1998.",
+    "₹1,110 crore turnover and the 40% share are from Business India (Feb 2023). The 40% is Gupta's own claim. A YourStory search snippet says about ₹1,000 crore.",
+    "Two strong details are left out because they had only one source: his father not speaking to him for a month after he quit, and the ₹20,000 launch price against ₹3,000 UV purifiers. Both are from Business India.",
+    "The kent.co.in PDF URL now serves the company homepage, which confirms only that he founded Kent and is an IIT Kanpur alumnus. YourStory and Business Standard pages returned 403 and are not listed.",
+    "No English Wikipedia page was confirmed for this Mahesh Gupta, so wiki is left empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-14-mahesh-gupta.jpg",
+    "credit": "businessindia.co",
+    "license": "",
+    "from": "https://businessindia.co/magazine/corporate-report/how-kent-set-a-trend-in-the-water-purifier-business",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-14-mahesh-gupta/01.jpg",
+    "slides/2026-12-14-mahesh-gupta/02.jpg",
+    "slides/2026-12-14-mahesh-gupta/03.jpg",
+    "slides/2026-12-14-mahesh-gupta/04.jpg",
+    "slides/2026-12-14-mahesh-gupta/05.jpg",
+    "slides/2026-12-14-mahesh-gupta/06.jpg",
+    "slides/2026-12-14-mahesh-gupta/07.jpg",
+    "slides/2026-12-14-mahesh-gupta/08.jpg",
+    "slides/2026-12-14-mahesh-gupta/09.jpg",
+    "slides/2026-12-14-mahesh-gupta/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-14-dilip-shanghvi",
+   "date": "2026-12-14",
+   "founder": "Dilip Shanghvi",
+   "company": "Sun Pharmaceutical Industries",
+   "angle": "Bootstrapped",
+   "status": "verified",
+   "cover": "**₹10,000** BORROWED FROM HIS FATHER -> SUN PHARMA, WITH **₹58,220 CRORE** IN REVENUE IN **FY26**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Kolkata**. His father runs a small wholesale business trading generic medicines. The son helps manage it. He knows the medicine trade from the selling side. But selling is not the same as making..."
+    },
+    {
+     "visual": "Photo: old Kolkata medicine wholesale shop with stacked cartons",
+     "text": "In **1983**, he decides to make medicines himself. He borrows **₹10,000** from his father. A friend lends him equipment. That is the whole starting kit..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Dilip Shanghvi**. The company is **Sun Pharmaceutical**. No big factory, no famous brand. Just a trader's son with a small loan. Where does he even begin?"
+    },
+    {
+     "visual": "Photo: close-up of tablet strips on a pharmacy counter",
+     "text": "He doesn't go after the crowded mass market. Sun starts with **psychiatric drugs**, a narrow speciality. Small and focused. Will it be enough?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Production starts at a single manufacturing facility in **Vapi**, Gujarat. One small loan. Borrowed machines. Could this ever compete with the giants?"
+    },
+    {
+     "visual": "Photo: scientists working in a pharmaceutical research lab",
+     "text": "It grows on its own earnings. By **1993**, profits are big enough to fund Sun's own research facilities. The trader's son now has labs..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "From one speciality in one small facility, Sun keeps growing year after year. The founder stays at the centre of it the whole way. How far can ₹10,000 go?"
+    },
+    {
+     "visual": "Photo: Mumbai skyline at dusk",
+     "text": "Far. At **71**, Shanghvi is listed by Forbes as a self-made billionaire, among the **100** richest people in the world. And he started with a loan from his dad..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **FY26**, Sun Pharma reports revenue of **₹58,220 crore** and net profit of **₹11,479 crore**. It began with **₹10,000** and a friend's equipment. Borrowed money. His own vision."
+    }
+   ],
+   "caption": "He started India's most valuable pharma company with a ₹10,000 loan from his dad.\n\nHe grows up helping his father trade generic medicines in Kolkata.\nIn 1983 he borrows ₹10,000 and a friend's equipment.\nSun Pharma starts with one niche: psychiatric drugs.\nProduction begins at a single facility in Vapi, Gujarat.\nBy 1993, its profits are funding its own research.\n\nFY26: ₹58,220 crore in revenue and ₹11,479 crore in net profit.\n\nYou don't need big money to start. You need to start.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #IndianFounders #SunPharma #Bootstrapped #EntrepreneurStory #StartupIndia",
+   "sources": [
+    {
+     "title": "Dilip Shanghvi - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dilip_Shanghvi"
+    },
+    {
+     "title": "History of Sun Pharmaceutical Industries Ltd. – FundingUniverse",
+     "url": "https://www.fundinguniverse.com/company-histories/sun-pharmaceutical-industries-ltd-history/"
+    },
+    {
+     "title": "Dilip Shanghvi (Forbes profile)",
+     "url": "https://www.forbes.com/profile/dilip-shanghvi/"
+    }
+   ],
+   "checks": [
+    "The founding year varies. FundingUniverse gives 1982 as the incorporation year and 1983 for the ₹10,000 loan and the start of manufacturing. Wikipedia and Forbes say 1983. The slides use 1983.",
+    "The ₹10,000 amount is stated by FundingUniverse and in the DNA article that Wikipedia cites. Wikipedia itself only says 'a small loan'. One DNA piece seen in search results says ₹2,000, which looks like an outlier.",
+    "The FY26 figures (revenue ₹58,220 crore, net profit ₹11,479 crore, year ended March 2026) are from Wikipedia and match an Indian Pharma Post headline in search results. One outlet reports revenue from operations of ₹58,462 crore, which is a different definition.",
+    "Forbes shows a real-time net worth of US$27.9B (as of 11 Dec 2026), age 71 and world rank #89. That data came from a summarised fetch of the page. Wikipedia gives US$28.9B (May 2025). No rupee conversion is used.",
+    "Left out because only one source had them: the 2014 Ranbaxy acquisition, the 1994 IPO, the 2016 Padma Shri, and the five early products and first-year sales.",
+    "The YourStory, Quartz and DNA pages failed to load (403 and DNS errors) and are not listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-14-dilip-shanghvi.jpg",
+    "credit": "fundinguniverse.com",
+    "license": "",
+    "from": "https://www.fundinguniverse.com/company-histories/sun-pharmaceutical-industries-ltd-history/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-14-dilip-shanghvi/01.jpg",
+    "slides/2026-12-14-dilip-shanghvi/02.jpg",
+    "slides/2026-12-14-dilip-shanghvi/03.jpg",
+    "slides/2026-12-14-dilip-shanghvi/04.jpg",
+    "slides/2026-12-14-dilip-shanghvi/05.jpg",
+    "slides/2026-12-14-dilip-shanghvi/06.jpg",
+    "slides/2026-12-14-dilip-shanghvi/07.jpg",
+    "slides/2026-12-14-dilip-shanghvi/08.jpg",
+    "slides/2026-12-14-dilip-shanghvi/09.jpg",
+    "slides/2026-12-14-dilip-shanghvi/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-14-vandana-luthra",
+   "date": "2026-12-14",
+   "founder": "Vandana Luthra",
+   "company": "VLCC",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "MOTHER OF TWO, ONE CENTRE IN **SAFDARJUNG** IN **1989** -> VLCC IN **16 COUNTRIES** AND A **PADMA SHRI**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**New Delhi, 1980**. She marries at **21**. Two daughters follow. Life revolves around home and family. But she has trained for something more..."
+    },
+    {
+     "visual": "Photo: vintage European classroom for nutrition and cosmetology",
+     "text": "She has studied nutrition, beauty and skin care, with further training in **Europe**, including Germany. India has nothing like the wellness centres she has seen. Should she build one?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **1989**, at about **30**, **Vandana Luthra** steps out. She opens VLCC, short for Vandana Luthra Curls and Curves, in **Safdarjung**, south Delhi. Money is tight..."
+    },
+    {
+     "visual": "Photo: a small 1980s Delhi beauty and slimming centre",
+     "text": "She funds it with a bank loan. The idea is weight management through diet and exercise, together with beauty, all under one roof. Will Delhi pay for it?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Yes. Within the first month, reports say, its weight-loss packages sell out. A homemaker's first business is a hit straight away. Now she wants more..."
+    },
+    {
+     "visual": "Photo: VLCC centre storefront on a busy Indian street",
+     "text": "One centre becomes many. She adds an academy to train beauty and nutrition professionals. It grows into a huge vocational network. Can a Delhi brand go global?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "By **2014-15**, VLCC is in **16 countries**, from **Sri Lanka** and **Nepal** to the **UAE**. The woman who started at 30 is building an international business. Then comes national recognition..."
+    },
+    {
+     "visual": "Photo: Padma award ceremony at Rashtrapati Bhavan",
+     "text": "In **2013**, she receives the **Padma Shri**, one of India's highest civilian honours, for her contribution to trade and industry. Not bad for a 'late' start..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today VLCC operates across **Asia**, the **Gulf** and **Africa**, and she is still known as its founder. She didn't start early. She started anyway."
+    }
+   ],
+   "caption": "She was a 30-year-old mother of two when she opened her first centre.\n\nShe marries at 21 and raises two daughters.\nShe trains in nutrition and beauty in Europe.\nIn 1989 she opens VLCC in Safdarjung, Delhi, on a bank loan.\nIts weight-loss packages reportedly sell out within the first month.\nIn 2013 she receives the Padma Shri.\n\nBy 2014-15: VLCC is in 16 countries.\n\nIt's never too late to start.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #WomenFounders #VLCC #VandanaLuthra #IndianEntrepreneurs #StartupIndia",
+   "sources": [
+    {
+     "title": "Ship-shape pioneer — Vandana Luthra (Outlook Business, 4 Nov 2015)",
+     "url": "https://www.outlookbusiness.com/specials/women-of-worth-2015/ship-shape-pioneer-2061"
+    },
+    {
+     "title": "Vandana Luthra - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vandana_Luthra"
+    },
+    {
+     "title": "Waving The Wellness Flag (Entrepreneur India, 14 Aug 2016)",
+     "url": "https://india.entrepreneur.com/franchises/waving-the-wellness-flag/280812"
+    },
+    {
+     "title": "VLCC aims to become global beauty brand - BusinessToday (23 Nov 2014)",
+     "url": "https://www.businesstoday.in/magazine/special/story/vlcc-vandana-luthra-best-emerging-indian-companies-2014-140382-2014-11-08"
+    }
+   ],
+   "checks": [
+    "The starting funds conflict. Outlook Business says a ₹3 lakh loan used to buy an old, loss-making parlour. A YourStory snippet says 'a small bank loan'. Business Today and DNA search snippets say ₹20,000. The slides say only 'a bank loan'.",
+    "The location is given as 'Safdarjung, south Delhi' (Outlook), a 'basement at Safdarjung Enclave' (Business Today) and 'Safdarjung Development Area' (search snippets). The slides say Safdarjung.",
+    "Her age in 1989 is 30 per Outlook and 'late 20s' per Business Today. A 12 July 1959 birth date (Wikipedia) makes her 29 or 30, so the slides say 'about 30'.",
+    "Her degree differs by source: psychology at LSR (Outlook), Polytechnic for Women (Wikipedia), Delhi University (Entrepreneur). The slides only mention her training in Europe.",
+    "'Sold out within a month' is from Outlook. A YourStory snippet says she broke even in the first month. The slides hedge with 'reports say'.",
+    "The 16-countries figure is from 2014 (Business Today) and 2015 (Outlook). It is not a current number.",
+    "Left out because only one source had them or they weren't confirmed: repaying the loan in 8 months, her husband joining in 1993, any later stake sale or change of ownership, and current revenue.",
+    "The YourStory page returned 403 and is not listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-14-vandana-luthra.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/specials/women-of-worth-2015/ship-shape-pioneer-2061",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-14-vandana-luthra/01.jpg",
+    "slides/2026-12-14-vandana-luthra/02.jpg",
+    "slides/2026-12-14-vandana-luthra/03.jpg",
+    "slides/2026-12-14-vandana-luthra/04.jpg",
+    "slides/2026-12-14-vandana-luthra/05.jpg",
+    "slides/2026-12-14-vandana-luthra/06.jpg",
+    "slides/2026-12-14-vandana-luthra/07.jpg",
+    "slides/2026-12-14-vandana-luthra/08.jpg",
+    "slides/2026-12-14-vandana-luthra/09.jpg",
+    "slides/2026-12-14-vandana-luthra/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-14-nikhil-kamath",
+   "date": "2026-12-14",
+   "founder": "Nikhil Kamath",
+   "company": "Zerodha",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "CLASS 10 DROPOUT EARNING **₹8,000** AT A CALL CENTRE -> CO-FOUNDS ZERODHA IN **2010**, A **FORBES BILLIONAIRE** AT **40**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Bengaluru**. A teenager leaves school after **Class 10**. He never earns a degree. While others go on to college, he is out of the system. What happens to a boy like that?"
+    },
+    {
+     "visual": "Photo: rows of call centre desks lit at night",
+     "text": "At **17**, he takes his first full-time job at a call centre in Bengaluru. His pay is **₹8,000**. He sells accident health insurance over the phone. But his mind is somewhere else..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Nikhil Kamath**. While working the call centre job, he trades stocks on the side. The stock market becomes his real classroom. Is it working?"
+    },
+    {
+     "visual": "Photo: stock charts on an old desktop monitor",
+     "text": "It is. At around **20**, he quits the call centre and teams up with his elder brother **Nithin**. They start out as sub-brokers. Small commissions, big ambitions..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2010**, the brothers co-found **Zerodha** in **Bengaluru**, a discount brokerage. Two brothers and no famous backers. Would India's investors trust them?"
+    },
+    {
+     "visual": "Photo: young Indian investor checking a trading app on a phone",
+     "text": "They do. Zerodha becomes the place where a whole generation of Indians opens its first trading account. The call centre boy is now building a financial company. What next?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2020**, he co-founds **True Beacon** to manage money for very wealthy investors. The boy without a degree now manages money for the rich. But his biggest move isn't about money..."
+    },
+    {
+     "visual": "Photo: podcast studio with two microphones",
+     "text": "In **2023** he signs the **Giving Pledge**, promising half his wealth. Forbes calls him its youngest Indian signatory. In **2024** he starts the 'WTF is' podcast, later hosting **Elon Musk**..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today, at **40**, he is on Forbes' billionaire list. He left school after Class 10 and started on ₹8,000. A degree is one door. It isn't the only one."
+    }
+   ],
+   "caption": "He left school after Class 10. Today Forbes lists him as a billionaire.\n\nNo degree, and a call centre job at 17.\nHis first salary is ₹8,000, selling insurance on the phone.\nHe trades stocks on the side.\nAt about 20 he quits and teams up with his brother.\nIn 2010 they co-found Zerodha.\n\nToday: a Forbes billionaire at 40 who has pledged half his wealth.\n\nYour marksheet is not your ceiling.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #NikhilKamath #Zerodha #YoungFounder #IndianEntrepreneurs #StartupIndia",
+   "sources": [
+    {
+     "title": "From dropout to fintech disruptor: Zerodha's Nikhil Kamath (Al Jazeera, 13 Sep 2021)",
+     "url": "https://www.aljazeera.com/economy/2021/9/13/from-dropout-to-fintech-disruptor-zerodhas-nikhil-kamath"
+    },
+    {
+     "title": "'I was insecure about my friends going to college': Nikhil Kamath shares the 'flip side' of dropping out (Business Today, 22 Mar 2024)",
+     "url": "https://businesstoday.in/latest/trends/story/i-was-insecure-about-my-friends-going-to-college-nikhil-kamath-on-dropping-out-from-school-422552-2024-03-22"
+    },
+    {
+     "title": "Nikhil Kamath - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nikhil_Kamath"
+    },
+    {
+     "title": "Nikhil Kamath (Forbes profile)",
+     "url": "https://www.forbes.com/profile/nikhil-kamath/"
+    }
+   ],
+   "checks": [
+    "Nithin Kamath is on the exclusion list. This story is about his younger brother Nikhil, a separate co-founder, and mentions Nithin only as a supporting character. Drop it if the page wants to avoid Zerodha entirely.",
+    "His age when he left school conflicts. Many outlets say 14. Al Jazeera says 'after class 10 at the age of 16'. The slides avoid giving an age.",
+    "₹8,000 is in his own words in Business Today (Mar 2024). A Moneycontrol headline cited by Wikipedia says 'a month'. The slides don't say 'per month'.",
+    "Net worth: Forbes real-time shows US$3.2B as of 11 Dec 2026, from a summarised page fetch. Wikipedia gives US$3.3B as of Dec 2025. The slides only say 'billionaire', with no rupee conversion.",
+    "'Youngest Indian signatory' of the Giving Pledge is from the Forbes profile and a Times of India headline cited by Wikipedia.",
+    "'A whole generation of Indians opens its first trading account' is a general framing, not a sourced statistic. Active-client counts (4.5 million in Al Jazeera 2021, 7 million+ on the Forbes summary) were left out because they are old or come from only one source.",
+    "Left out because only one source had them: the fake birth certificate, trading in the mornings after night shifts, the flat ₹20 brokerage, and his quotes about insecurity and his parents.",
+    "The UNDP page returned 403 and is not listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-14-nikhil-kamath.jpg",
+    "credit": "SP2904",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Nikhil_Kamath",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-14-nikhil-kamath/01.jpg",
+    "slides/2026-12-14-nikhil-kamath/02.jpg",
+    "slides/2026-12-14-nikhil-kamath/03.jpg",
+    "slides/2026-12-14-nikhil-kamath/04.jpg",
+    "slides/2026-12-14-nikhil-kamath/05.jpg",
+    "slides/2026-12-14-nikhil-kamath/06.jpg",
+    "slides/2026-12-14-nikhil-kamath/07.jpg",
+    "slides/2026-12-14-nikhil-kamath/08.jpg",
+    "slides/2026-12-14-nikhil-kamath/09.jpg",
+    "slides/2026-12-14-nikhil-kamath/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-12-satyanarayan-nuwal",
    "date": "2026-12-12",
