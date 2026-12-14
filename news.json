@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-14T09:33",
+ "updated": "2026-12-14T14:30",
  "items": [
+  {
+   "id": "202612141430-nabhdrishti-aerospace",
+   "added": "2026-12-14T14:30",
+   "published": "2026-12-14",
+   "headline": "Ex-GE and Rolls-Royce engineers raise ₹77 Cr to build Indian jet engines; Ronnie Screwvala puts in ₹20 Cr",
+   "company": "Nabhdrishti Aerospace",
+   "founder": "Rohit Chouhan (with Arjun Srivatsa and Antanu Sadhu)",
+   "summary": "Bengaluru jet-engine startup Nabhdrishti Aerospace raised ₹77 Cr (about $8.3 Mn), led by 35North Ventures. Ronnie Screwvala invested ₹20 Cr, alongside Navam Capital and existing investors Accel and IIMA Ventures. The 2023 startup says it has finished building its own 400N turbojet engine, and it aims to make about 100 engines a month by July 2027 and 1,000 a month by December 2027 at a new 85,000 sq ft factory near Bengaluru airport.",
+   "post_idea": "Carousel: 'India imports its small jet engines. These 3 engineers want to change that.' Slides: who the founders are (GE, Rolls-Royce and DRDO/GTRE backgrounds, IISc-incubated) → the 400N engine, with all its technology owned in-house → Indian Navy contract for the MiG-29K's engine-control system → ₹3 Cr → ₹25.6 Cr → ₹77 Cr funding path → the target of 1,000 engines a month. End with the CEO quote: 'Our ambition is to build an Indian propulsion company serving domestic and global markets.'",
+   "cover": "3 ENGINEERS WANT TO MAKE **1,000** JET ENGINES A MONTH IN INDIA. RONNIE SCREWVALA JUST BET **₹20 CR**",
+   "why": "Defence-tech and 'Made in India' stories do well with young Indian audiences, and a celebrity investor plus a big manufacturing target is easy to share. It is also a clear underdog story about deep engineering.",
+   "sources": [
+    {
+     "title": "Inc42: Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+     "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing"
+    },
+    {
+     "title": "Entrackr: Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+     "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998"
+    }
+   ],
+   "check": "Inc42 calls this a Pre-Series A round; Entrackr gives no round name. The ₹20 Cr from Screwvala comes from Entrackr only. No valuation was disclosed. The engine targets came from the CEO in an Economic Times interview that Inc42 cites; I could not open ET. Inc42 gives the March 2025 seed round as ₹25.6 Cr, while other reports say $3 Mn.",
+   "photo": {
+    "src": "img/news-202612141430-nabhdrishti-aerospace.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141430-skillmatics",
+   "added": "2026-12-14T14:30",
+   "published": "2026-12-14",
+   "headline": "Premji Invest leads ₹600 Cr round in Mumbai toy and board-game brand Skillmatics",
+   "company": "Skillmatics",
+   "founder": "Dhvanil Sheth (with Devanshi Kejriwal)",
+   "summary": "Skillmatics, a Mumbai-based toys and games brand, raised ₹600 Cr in a round led by Premji Invest, with existing investors Asiana Fund and Sofina. Part of the money buys shares from existing holders and part goes into the company. Skillmatics earned ₹659 Cr in operating revenue in FY26, up 34.5%, with a profit of ₹17.57 Cr. It says it has sold over 30 million products and that several of its games have been No. 1 in Toys & Games on Amazon US.",
+   "post_idea": "Reel or carousel: 'An Indian board-game brand is beating US brands on Amazon US.' Show how the 2016 startup grew from a Sequoia Surge cohort company into a ₹659 Cr, profitable global brand, with the ₹600 Cr round from Azim Premji's fund as the hook. Angle: Indian consumer brands can be built for the world from day one.",
+   "cover": "THIS INDIAN TOY BRAND MAKES **₹659 CR** A YEAR, MOSTLY ABROAD. PREMJI INVEST JUST PUT IN **₹600 CR**",
+   "why": "Most people know the product (kids' games), the brand is profitable, it wins in the US, and Azim Premji's name is attached. All of that makes it easy to relate to and share.",
+   "sources": [
+    {
+     "title": "Entrackr: Premji Invest leads Rs 600 Cr investment in Skillmatics",
+     "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
+    },
+    {
+     "title": "Entrackr: Skillmatics posts Rs 659 Cr revenue in FY26, profit rises marginally",
+     "url": "https://entrackr.com/fintrackr/skillmatics-posts-rs-659-cr-revenue-in-fy26-profit-rises-marginally-12558327"
+    },
+    {
+     "title": "Entrepreneur India (Sept 2026): Skillmatics in talks to raise USD 75 Mn",
+     "url": "https://www.entrepreneurindia.com/blog/en/news/skillmatics-in-talks-to-raise-usd-75-mn.61138"
+    }
+   ],
+   "check": "IMPORTANT: only Entrackr reports the closed ₹600 Cr deal; I could not find a second reputable outlet (ET and Moneycontrol could not be searched). Wait for a second report or a company statement before posting. Entrackr does not say how much of the ₹600 Cr goes to the company versus existing shareholders. The ~$420 Mn valuation is from September reports of talks and is not confirmed for this deal.",
+   "photo": {
+    "src": "img/news-202612141430-skillmatics.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141430-atomberg-technologies-prism-oyo",
+   "added": "2026-12-14T14:30",
+   "published": "2026-12-14",
+   "headline": "Day 2 of two IPOs: retail investors bid 18.65X for Atomberg, but only 1.03X for OYO parent PRISM",
+   "company": "Atomberg Technologies / PRISM (OYO)",
+   "founder": "Manoj Kumar Meena and Sibabrata Das (Atomberg); Ritesh Agarwal (PRISM)",
+   "summary": "By midday on day 2, Atomberg's ₹1,329 Cr IPO was subscribed 8.97X. Individual (non-institutional) investors bid 19.18X their quota and retail investors 18.65X, while big funds had filled only 68%. OYO parent PRISM's ₹3,350 Cr IPO was 61% subscribed overall. Its retail quota was just filled at 1.03X, while big funds were at 63%. Both IPOs close on December 15 and are expected to list on December 18.",
+   "post_idea": "Side-by-side comparison post: 'Same week, two founder IPOs, very different demand.' Left: the Atomberg fan makers (IIT Bombay grads, founded 2012, H1 revenue up 47.8%). Right: Ritesh Agarwal's third attempt to list OYO (FY26 profit ₹994 Cr, SoftBank and others not selling). Add his quote 'It is a very different business from 2021' and ask the audience: 'Which one would you bid for?'",
+   "cover": "RETAIL BID **18.65X** FOR ATOMBERG, BUT JUST **1.03X** FOR OYO",
+   "why": "Two well-known consumer brands listing in the same week creates a natural face-off. Young retail investors follow IPO subscription numbers closely, and the comparison drives comments.",
+   "sources": [
+    {
+     "title": "Inc42: Atomberg IPO: Issue Subscribed 9X On Day 2 So Far",
+     "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/"
+    },
+    {
+     "title": "Inc42: PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed",
+     "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
+    },
+    {
+     "title": "Business Standard: Stock Market LIVE, Dec 14 (OYO IPO 0.61X on day 2, retail 1.03X)",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    },
+    {
+     "title": "Inc42: PRISM's Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
+     "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/"
+    }
+   ],
+   "check": "These are midday snapshots (Atomberg at 12:42 IST, PRISM at 13:12 IST), so update them with the final day-2 numbers or the December 15 close before posting. Business Standard confirms PRISM's numbers, but Atomberg's 8.97X comes from Inc42 only. We have already covered Atomberg's day 1 and PRISM's anchor round and price band, so frame this as a day-2 comparison. Atomberg's H1 profit came mostly from one-time income.",
+   "photo": {
+    "src": "img/news-202612141430-atomberg-technologies-prism-oyo.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141430-eloelo-group-story-tv",
+   "added": "2026-12-14T14:30",
+   "published": "2026-12-14",
+   "headline": "Micro-drama app EloElo's valuation jumps about 4X to ~$490 Mn; founder Saurabh Pandey still owns 16%",
+   "company": "EloElo Group (Story TV)",
+   "founder": "Saurabh Pandey",
+   "summary": "Company filings reviewed by Entrackr show EloElo raised about ₹718 Cr in its $80 Mn Series C, at a valuation of about ₹4,516 Cr (~$490 Mn). That is up from a $121 Mn valuation in its April 2025 Series B. After the round, ex-Flipkart founder Saurabh Pandey still holds 16.07%, just behind Waterbridge Ventures at 16.24%. The app says it has 40 Mn+ monthly users and 5,000+ micro-dramas in six languages; FY25 revenue was ₹69.5 Cr.",
+   "post_idea": "Carousel: 'How much does a founder still own after a Series C?' Use EloElo's cap table (founder 16.07%, Waterbridge 16.24%, Lumikai 7.22%, Hornbill 5.26%, NBCUniversal 4.73%). Explain dilution simply, then tie it to the micro-drama trend: 1-minute vertical shows in Indian languages.",
+   "cover": "AN EX-FLIPKART EMPLOYEE'S APP IS NOW WORTH **$490 MN**, AND HE STILL OWNS **16%**",
+   "why": "Micro-dramas are a fast-growing Reels-era trend, and founder-stake/dilution breakdowns are useful, highly saveable content for aspiring founders.",
+   "sources": [
+    {
+     "title": "Entrackr: Decoding: EloElo founder retains 16.07% stake as valuation jumps 4.4X to $490 Mn in Series C",
+     "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081"
+    },
+    {
+     "title": "YourStory: EloElo Group raises $80M in Series C led by Hornbill Capital and NBCUniversal",
+     "url": "https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal"
+    }
+   ],
+   "check": "The $80 Mn round itself was announced November 4; the new information today is the filings-based shareholding (Entrackr only). Other outlets reported the valuation as ~$500 Mn, not $490 Mn. Entrackr's '4.4X' headline doesn't match its own numbers ($121 Mn to $490 Mn is about 4.05X), so say 'about 4X'. FY26 financials have not been filed yet.",
+   "photo": {
+    "src": "img/news-202612141430-eloelo-group-story-tv.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612141430-constl-space-world-group",
+   "added": "2026-12-14T14:30",
+   "published": "2026-12-14",
+   "headline": "Constl raises $60 Mn from 360 ONE to build India's AI-ready fibre network connecting data centres",
+   "company": "Constl (Space World Group)",
+   "founder": "Ankit Goel (with Radhey R. Sharma)",
+   "summary": "Constl, a Space World Group company, raised about $60 Mn in equity led by 360 ONE Asset. It builds high-capacity, very fast fibre links that carry data between data centres, cloud platforms, telecom operators and Big Tech cloud companies. The money will expand its India-wide 'AI-ready' network as demand for data centres and AI services grows.",
+   "post_idea": "Explainer carousel: 'Everyone talks about AI models. Nobody talks about the cables.' Explain simply how data moves between data centres, why AI needs very fast connections, and who is building that in India (Constl, plus Lightstorm and CloudExtel as context). Treat it as a 'picks and shovels of AI' story.",
+   "cover": "THE HIDDEN AI BUSINESS: AN INDIAN FIBRE STARTUP JUST RAISED **$60 MN**",
+   "why": "It's a fresh take on the AI boom about infrastructure young people rarely hear of, and it works as an educational post that gets saved.",
+   "sources": [
+    {
+     "title": "Entrackr: Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+     "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281"
+    },
+    {
+     "title": "Business Standard: Constl raises $60 million in equity investment from 360 ONE Asset",
+     "url": "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html"
+    },
+    {
+     "title": "YourStory: Constl raises $60M in equity from 360 One Asset",
+     "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+    }
+   ],
+   "check": "No valuation or revenue was disclosed. I read the Entrackr article in full; the Business Standard and YourStory links come from search results and I did not open them. Don't confuse Constl with Constelli, a different defence company that 360 ONE also backs. Constl's 2024 plan to invest $500 Mn across 13 cities is old background, not part of this round.",
+   "photo": {
+    "src": "img/news-202612141430-constl-space-world-group.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612140933-meesho",
    "added": "2026-12-14T09:33",
