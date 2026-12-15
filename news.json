@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-15T09:55",
+ "updated": "2026-12-15T14:30",
  "items": [
+  {
+   "id": "202612151430-ixigo-le-travenues-technology-yatra-online",
+   "added": "2026-12-15T14:30",
+   "published": "2026-12-15",
+   "headline": "ixigo to buy control of Yatra for up to ₹1,408 Cr in cash",
+   "company": "ixigo (Le Travenues Technology) / Yatra Online",
+   "founder": "Aloke Bajpai, Rajnish Kumar (ixigo); Dhruv Shringi (Yatra)",
+   "summary": "ixigo signed a deal to buy Yatra Online's 55.59% stake from THCL Travel Holding Cyprus for about ₹959.6 Cr. It will also make an open offer at ₹110 a share for up to 26% more, so the total could reach about ₹1,408 Cr. Yatra was founded in 2006 and serves 1,300+ corporate clients. Its revenue fell 39.1% to ₹213.6 Cr in Q2 FY27, while ixigo made a ₹63.4 Cr profit in the same quarter. Yatra shares opened 9.7% higher, then gave back most of the gain.",
+   "post_idea": "A 5-slide carousel on how the newcomer is buying the old player. Slide 1: ixigo started as a travel search site and now buys Yatra, a 20-year-old travel brand. Slide 2: the deal in numbers (₹959.6 Cr for 55.59%, open offer at ₹110). Slide 3: ixigo's profit next to Yatra's falling revenue. Slide 4: ixigo's buys so far (ConfirmTkt, AbhiBus, now Yatra). Slide 5: lesson: the profitable company gets to buy the one that grew big but stayed weak.",
+   "cover": "IXIGO IS BUYING YATRA FOR UP TO **₹1,408 CR**",
+   "why": "Most young Indians have used both apps. The 'small startup buys the old giant' story is easy to follow, and the profit-vs-loss contrast is a strong hook.",
+   "sources": [
+    {
+     "title": "Entrackr: ixigo to acquire controlling stake in Yatra Online for up to Rs 1,081 Cr",
+     "url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473"
+    },
+    {
+     "title": "Inc42: ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
+     "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/"
+    },
+    {
+     "title": "Inc42: Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+     "url": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/"
+    }
+   ],
+   "check": "The two outlets give different headline totals. Entrackr's ₹1,081 Cr is first tranche + second tranche (₹959.55 + ₹121.94 Cr). Inc42's ₹1,408 Cr is first tranche + full open offer (₹959.55 + ₹448.78 Cr). Use 'up to ₹1,408 Cr' only with that explanation. The final amount depends on how many shareholders accept the open offer, and first closing is due by 15 Apr 2027. The deal covers the Indian company (Yatra Online Ltd), not Nasdaq-listed Yatra Online Inc.",
+   "photo": {
+    "src": "img/news-202612151430-ixigo-le-travenues-technology-yatra-online.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151430-solara",
+   "added": "2026-12-15T14:30",
+   "published": "2026-12-15",
+   "headline": "Husband-wife founders of SOLARA raise ₹250 Cr after bootstrapping to ₹350 Cr ARR",
+   "company": "SOLARA",
+   "founder": "Gopal Kolli, Swetha Parvathaneni",
+   "summary": "Hyderabad home appliances brand SOLARA raised ₹250 Cr (about $27 Mn) from Faering Capital. It is SOLARA's first institutional round; the company was founded in 2022 and had no outside funding until now. SOLARA says it has crossed ₹350 Cr in annual revenue run rate, serves 2 Mn+ households, and sells through about 1,000 stores in South India. The money will go into new product categories, its own R&D-led manufacturing, and expanding offline. Part of the round lets early angel investors sell shares.",
+   "post_idea": "A founder-story carousel: 'No VC money for 3 years, then ₹250 Cr in one go.' Cover the husband-wife team, sales starting on their own website and app, ₹350 Cr ARR before any institutional money, and what they will do next (factories, a nationwide push). End with: bootstrapping makes you stronger when you finally raise.",
+   "cover": "BOOTSTRAPPED TO **₹350 CR** ARR, THEN RAISED **₹250 CR**",
+   "why": "Bootstrapped husband-wife founders from Hyderabad make a relatable, aspirational story, and the 'didn't need VCs' angle does well with young builders.",
+   "sources": [
+    {
+     "title": "Entrackr: D2C appliances brand Solara raises $27 Mn from Faering Capital",
+     "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157"
+    },
+    {
+     "title": "Inc42: Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+     "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/"
+    }
+   ],
+   "check": "The ₹350 Cr ARR comes from the company and is not audited. The split between new money and shares sold by early investors was not disclosed, so don't say SOLARA itself received the full ₹250 Cr. Valuation was not disclosed.",
+   "photo": {
+    "src": "img/news-202612151430-solara.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151430-creme-castle",
+   "added": "2026-12-15T14:30",
+   "published": "2026-12-15",
+   "headline": "Shark Tank-featured Creme Castle, started by a mother as a home bakery, raises $5 Mn Series A",
+   "company": "Creme Castle",
+   "founder": "Veena Mittal (co-led by son Pranjay Mittal)",
+   "summary": "Noida dessert brand Creme Castle raised about $5 Mn (₹45–46 Cr) in a Series A led by Sharrp Ventures, with AYRA Ventures, Daksham Growth Ventures and V3 Ventures. Veena Mittal started it in 2009 as a home bakery in Greater Noida, and her son Pranjay joined in 2018. The brand says its monthly revenue grew about 10X since its ₹7 Cr seed round in 2024. It now runs 45 dark stores in 6 markets and plans to open in Bengaluru and launch its first offline stores in Delhi-NCR.",
+   "post_idea": "A Reel or carousel: 'A mom's home bakery from 2009 → Shark Tank twice → $5 Mn Series A.' Show the timeline: 2009 home kitchen, 2018 son joins, Shark Tank Seasons 3 and 5, 2024 ₹7 Cr seed, 10X monthly revenue, 2026 Series A. Angle: 15+ years of patience before the big raise.",
+   "cover": "MOM'S HOME BAKERY TO **$5 MN** SERIES A",
+   "why": "A mother-son founder team, a Shark Tank link and a long, slow climb all make for an emotional, shareable story with young Indians.",
+   "sources": [
+    {
+     "title": "Entrackr: Sharrp Ventures leads $5 Mn Series A round in dessert brand Creme Castle",
+     "url": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512"
+    },
+    {
+     "title": "Inc42: Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+     "url": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/"
+    }
+   ],
+   "check": "Rupee figure differs: Entrackr says ~₹45 Cr, Inc42 says ~₹46 Cr. Use '$5 Mn'. The 10X monthly revenue growth comes from the company, and no actual revenue figure was given. Its Shark Tank India appearances (Seasons 3 and 5) are from Entrackr; check what happened on the show (deal or no deal) before mentioning it. Valuation not disclosed.",
+   "photo": {
+    "src": "img/news-202612151430-creme-castle.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151430-prism-oyo-atomberg-technologies",
+   "added": "2026-12-15T14:30",
+   "published": "2026-12-15",
+   "headline": "IPO final day: OYO parent PRISM just crosses 1X while Atomberg is far oversubscribed",
+   "company": "PRISM (OYO) / Atomberg Technologies",
+   "founder": "Ritesh Agarwal (OYO); Arindam Paul, Manoj Meena (Atomberg)",
+   "summary": "On the last day of bidding, OYO parent PRISM's ₹3,350 Cr IPO (price band ₹12–13, about ₹23,000 Cr valuation) crossed full subscription. It stood at 1.07X by 11:48 IST, up from 80% the day before: retail 1.72X, big funds (QIBs) 1.07X, HNIs only 0.61X. On the same day, Atomberg's ₹1,330 Cr IPO was heavily oversubscribed, with reported figures between about 37X and 46X. Both are expected to list on 18 December.",
+   "post_idea": "A split-screen carousel: 'Same day, same market, two very different results.' Left side: OYO, India's famous unicorn, barely filled. Right side: Atomberg, a fan maker founded by IIT Bombay alumni, oversubscribed many times over. End with: investors chose profitable, steady growth over hype. Post the final numbers after the 5 pm close, and a follow-up on listing day (18 Dec).",
+   "cover": "OYO: **1X**. ATOMBERG: **40X+**. SAME DAY.",
+   "why": "OYO and Ritesh Agarwal are household names, so the contrast with Atomberg gives a ready-made debate for comments. It also continues your day-2 post with the final outcome.",
+   "sources": [
+    {
+     "title": "Inc42: OYO Parent PRISM's IPO Crosses Full Subscription On Final Day",
+     "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/"
+    },
+    {
+     "title": "Zee Business: OYO IPO Last Day: Issue fully subscribed on day 3; retail portion booked 2.28 times so far",
+     "url": "https://www.zeebiz.com/markets/ipo/news-oyo-ipo-last-day-issue-fully-subscribed-on-day-3-retail-portion-booked-228-times-so-far-407030"
+    },
+    {
+     "title": "Upstox: Atomberg Technologies IPO subscribed 46.51 times so far on Day 3",
+     "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-subscribed-46-51-times-so-far-on-day-3-check-allotment-date-and-steps/article-205063/"
+    },
+    {
+     "title": "Upstox: OYO IPO fully subscribed on Day 3",
+     "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/"
+    }
+   ],
+   "check": "All figures are intraday. Bidding was still open at 14:30 IST, so take final numbers from NSE/BSE after close before posting. Reported Atomberg figures conflict: 20.37X at 10:12, 37.37X at 1 pm, 46.51X 'so far', and one site says 43.51X at close. Category figures for OYO also differ by time: Zee Business/Upstox say retail 2.28X around 11 am, Inc42 says 1.72X at 11:48. I only opened the Inc42 page. The Zee Business and Upstox links come from search results and were not opened. Check Atomberg's co-founder names before tagging them.",
+   "photo": {
+    "src": "img/news-202612151430-prism-oyo-atomberg-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612150955-indian-startup-ipo-market-inc42-analysis",
    "added": "2026-12-15T09:55",
