@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-15T14:30",
+ "updated": "2026-12-15T19:35",
  "items": [
+  {
+   "id": "202612151935-country-delight",
+   "added": "2026-12-15T19:35",
+   "published": "2026-12-15",
+   "headline": "Country Delight raises $25 Mn from Temasek to grow its high-protein dairy business",
+   "company": "Country Delight",
+   "founder": "Chakradhar Gade (co-founded with Nitin Kaushal)",
+   "summary": "Existing investor Temasek has put $25 Mn (about ₹230 Cr) into milk and grocery delivery startup Country Delight. The money comes as a convertible investment ahead of the company's next priced funding round, and no valuation was shared. Country Delight was founded in 2013. It will use the money to add processing and supply-chain capacity and to grow its range of high-protein dairy products made without added protein powder.",
+   "post_idea": "Carousel titled 'From a milk subscription to a Temasek-backed brand'. Slide 1: the $25 Mn deal. Slide 2: the 2013 founding story of two founders delivering milk to homes. Slide 3: the company today, with 2,500+ employees and 10,000+ distribution partners. Slide 4: the high-protein angle and the company's claim that nearly 3 in 4 Indians don't get enough protein every day. Slide 5: the takeaway that it moved into protein on top of a trusted daily habit.",
+   "cover": "INDIA'S DOORSTEP MILK BRAND JUST GOT **$25 MN** FROM TEMASEK",
+   "why": "Many young Indians in metros use Country Delight every morning. Protein and fitness are trending topics, and a daily-habit brand backed by a big global investor is easy to relate to and share.",
+   "sources": [
+    {
+     "title": "Entrackr: Country Delight raises $25 Mn from Temasek",
+     "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649"
+    },
+    {
+     "title": "Inc42: Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business",
+     "url": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/"
+    }
+   ],
+   "check": "Inc42 spells the founder's name 'Chakradha Gade'. The usual spelling is Chakradhar Gade, so check before publishing. No valuation was disclosed. The ₹230 Cr figure is Inc42's conversion, and Entrackr gives only the dollar amount.",
+   "photo": {
+    "src": "img/news-202612151935-country-delight.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151935-astrm-intelligence-labs",
+   "added": "2026-12-15T19:35",
+   "published": "2026-12-15",
+   "headline": "IIT Bombay PhDs raise $8.3 Mn from Elevation to build an AI 'battlefield operating system' for India's armed forces",
+   "company": "ASTRM Intelligence Labs",
+   "founder": "Uddeshya Upadhyay & Shivam Nitin Kajale",
+   "summary": "ASTRM is a Bengaluru defence-tech startup founded in 2025. It has raised $8.3 Mn (around ₹76 Cr) in a round led by Elevation Capital, with Mukesh Bansal's Meraki Labs also investing. It is building an AI layer that connects sensors, drones and command systems for the Indian armed forces, while humans keep control of critical decisions. Both founders studied at IIT Bombay and have worked at chip company Cerebras. Kajale did doctoral research at the MIT Media Lab, and Upadhyay has a PhD from a Max Planck research school in Germany.",
+   "post_idea": "Founder profile carousel: 'Two IIT Bombay PhDs left Silicon Valley-style AI jobs to build for the Indian Army.' Show their journey through IIT Bombay, MIT Media Lab, Max Planck and Cerebras, then ASTRM's ₹76 Cr round less than a year after founding. Use their quote about soldiers having to 'manually piece together information from different systems'. End with defence-tech context: Raphe mPhibr recently became India's first defence-tech unicorn.",
+   "cover": "2 IIT BOMBAY PhDs JUST RAISED **₹76 CR** TO BUILD AI FOR THE INDIAN ARMY",
+   "why": "Defence-tech plus nationalism plus strong IIT and MIT credentials does very well with young Indian audiences. 'Built in India, for India's armed forces' is a strong emotional hook.",
+   "sources": [
+    {
+     "title": "Entrackr: ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+     "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+    },
+    {
+     "title": "Inc42: Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+     "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/"
+    }
+   ],
+   "check": "The founders' backgrounds and their quote appear only in Inc42. Entrackr credits 'Mukesh Bansal's Meraki Labs' and Inc42 credits 'Mukesh Bansal of Meraki Labs', so pick one wording. The ₹76 Cr figure is Inc42's conversion. No valuation was disclosed.",
+   "photo": {
+    "src": "img/news-202612151935-astrm-intelligence-labs.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151935-probus",
+   "added": "2026-12-15T19:35",
+   "published": "2026-12-15",
+   "headline": "24-year-old profitable insurance broker Probus raises ₹65 Cr; it sold 23 lakh policies last year, mostly in small towns",
+   "company": "Probus",
+   "founder": "Rakesh Goyal",
+   "summary": "Probus is an insurance broker founded in 2002 by Rakesh Goyal, and it is profitable. It has raised ₹65 Cr from Singapore's Pentara Capital (India Insurtech Fund 1), which has the option to invest ₹155 Cr more, for a possible total of ₹220 Cr. It issued 23 lakh policies in FY26, more than 5,000 a day. 83% of its premium came from Tier-2 cities and smaller towns.",
+   "post_idea": "'The slow, boring, profitable startup' story. Hook: 'Founded in 2002. Still profitable. Still growing.' Slide 2: 5,000+ policies a day, 83% from small towns. Slide 3: how its network of local insurance agents (PoSPs) works, plus AI tools like a WhatsApp bot. Slide 4: India's insurance penetration is just 3.7% of GDP against a 7.3% global average. Closing slide: Goyal's quote that technology 'makes every partner more productive and every process leaner'.",
+   "cover": "THIS 24-YEAR-OLD STARTUP SELLS **5,000+** POLICIES A DAY, MOSTLY IN SMALL-TOWN INDIA",
+   "why": "It goes against the usual startup story: a profitable, patient, Bharat-focused founder instead of cash-burning unicorns. The small-town angle connects with Tier-2 followers.",
+   "sources": [
+    {
+     "title": "Entrackr: Insurtech startup Probus raises Rs 65 Cr from Pentara Capital",
+     "url": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875"
+    },
+    {
+     "title": "Indian Startup News: Profitable insurance broker Probus raises Rs 65 crore to expand beyond insurance",
+     "url": "https://indianstartupnews.com/funding/profitable-insurance-broker-probus-raises-rs-65-crore-to-expand-beyond-insurance-12911196"
+    }
+   ],
+   "check": "The 23 lakh policies, 83% small-town share and Goyal's quote come only from Indian Startup News, citing figures shared at an awards event last month. Profit figures were not disclosed, only that it 'operates profitably'. Neither source gives the company's city.",
+   "photo": {
+    "src": "img/news-202612151935-probus.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612151935-delhivery",
+   "added": "2026-12-15T19:35",
+   "published": "2026-12-15",
+   "headline": "Delhivery's first backer Nexus sells another ₹254 Cr of shares; its total payout on the stake is now about ₹2,300+ Cr",
+   "company": "Delhivery",
+   "founder": "Sahil Barua",
+   "summary": "Nexus Venture Partners first invested in Delhivery in 2013. On December 14 it sold 0.71% of the logistics company for about ₹254 Cr at ₹475.05 a share, cutting its stake from 1.68% to about 0.97%. This is Nexus's fourth sale since April, worth about ₹1,178 Cr this financial year. Meanwhile Delhivery's revenue crossed ₹3,000 Cr in a quarter for the first time (₹3,066 Cr in Q2 FY27), and it made a ₹40.6 Cr profit against a ₹50.5 Cr loss a year earlier.",
+   "post_idea": "'What one early bet looks like 13 years later' post. Timeline: Nexus backs a young logistics startup in 2013, Delhivery lists in 2022, and in 2026 Nexus is still selling, with an estimated 12–14X total return. Pair it with Delhivery's turnaround: ₹3,066 Cr revenue in a quarter and a swing from loss to profit. Lesson for founders: early investors get paid when the company eventually makes real profit.",
+   "cover": "NEXUS BACKED DELHIVERY IN 2013. IT JUST SOLD **₹254 CR** MORE, AND IT'S STILL NOT DONE",
+   "why": "'Early bet turns into a fortune' stories get high saves and shares. Delhivery is a name everyone knows from their parcel deliveries, and its loss-to-profit turnaround adds a positive angle.",
+   "sources": [
+    {
+     "title": "Entrackr: Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
+     "url": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175"
+    },
+    {
+     "title": "Indian Startup News: Early investor Nexus Ventures trims Delhivery stake again, sells 0.71% for Rs 254 crore",
+     "url": "https://indianstartupnews.com/news/early-investor-nexus-ventures-trims-delhivery-stake-again-sells-071-for-rs-254-crore-12910392"
+    }
+   ],
+   "check": "The ~₹1,178 Cr FY27 total, the ~₹2,300–2,400 Cr realised and the 12–14X return estimate come only from Indian Startup News and are estimates. Buyers in this bulk deal were not named. The deal date is December 14 (Monday), and the articles were published December 15.",
+   "photo": {
+    "src": "img/news-202612151935-delhivery.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612151430-ixigo-le-travenues-technology-yatra-online",
    "added": "2026-12-15T14:30",
