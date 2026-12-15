@@ -1,6 +1,407 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "stories": [
+  {
+   "id": "2026-12-15-jayaram-banan",
+   "date": "2026-12-15",
+   "founder": "Jayaram Banan",
+   "company": "Sagar Ratna",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "RAN AWAY AT **13**, WASHED PLATES FOR **₹18 A MONTH** -> OWNS **95 RESTAURANTS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Age **13**. A boy from near **Udupi** fails his school exams. At home, failing means a beating from his father. So he does something drastic..."
+    },
+    {
+     "visual": "Photo: an old state bus on a highway at dusk",
+     "text": "He takes money from his father's wallet and gets on a bus to **Mumbai**. No plan. No contacts. Only the fear of going back."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is Jayaram Banan. His first job is washing plates in a canteen. His pay is **₹18 a month**."
+    },
+    {
+     "visual": "Photo: stacks of steel plates in a busy canteen kitchen",
+     "text": "He doesn't quit. Over the years he moves up from dishwasher to waiter to manager. All the while he learns how a kitchen really runs..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Later he moves to **Delhi** and runs a canteen. He sees an opening: good, affordable South Indian food that the city doesn't have enough of."
+    },
+    {
+     "visual": "Photo: a small restaurant front in a Delhi market",
+     "text": "**4 December 1986**. He opens his own place, Sagar, in **Defence Colony** market. It has just **40 seats**. Will Delhi come?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Delhi comes. Sagar grows into **Sagar Ratna**, and new outlets keep opening across North India. Then he makes a call he'll regret..."
+    },
+    {
+     "visual": "Photo: an empty boardroom table with documents",
+     "text": "He sells control to a private equity firm. The deal **turns sour**. For about six years, the brand he built isn't fully his."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**2017**. He buys it back and owns **100%** again, with 95 restaurants that year. The boy who ran away from failing never ran from a fight again."
+    }
+   ],
+   "caption": "He ran away from home at 13 with nothing but fear.\n\nHe washed plates in a canteen for ₹18 a month.\nHe worked his way up to waiter, then manager.\nIn 1986 he opened a 40-seat restaurant in Delhi's Defence Colony.\nIt grew into Sagar Ratna. Then he lost control of it in a private equity deal.\nIn 2017 he bought it all back.\n\nBy 2017 he fully owned a chain of 95 restaurants.\n\nWhere you start doesn't decide where you end.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #SagarRatna #RagsToRiches #IndianEntrepreneurs #FounderStory #StartupIndia",
+   "sources": [
+    {
+     "title": "Runaway child from Udupi, owner of Sagar Ratna (YourStory)",
+     "url": "https://yourstory.com/2016/12/runaway-child-from-udupi-owner-sagar-ratna"
+    },
+    {
+     "title": "From washing dishes for Rs 18 monthly salary, he rose to build a Rs 70 crore turnover restaurant chain",
+     "url": "https://www.theweekendleader.com/Success/2622/runaway-success.html"
+    },
+    {
+     "title": "Sagar Ratna founder Jayaram Banan regains control",
+     "url": "https://www.business-standard.com/article/companies/sagar-ratna-founder-jayaram-banan-regains-control-117052300017_1.html"
+    },
+    {
+     "title": "India Equity Partners-Sagar Ratna deal turns sour",
+     "url": "https://www.business-standard.com/article/companies/india-equity-partners-sagar-ratna-deal-turns-sour-113100901275_1.html"
+    },
+    {
+     "title": "Restaurant India News: How Sagar Ratna Grew from a 40-Seater to 100 Plus Outlets Across India",
+     "url": "https://www.restaurantindia.in/news/restaurant-india-news-how-sagar-ratna-grew-from-a-40-seater-to-100-plus-outlets-across-india.n14664"
+    }
+   ],
+   "checks": [
+    "The search tool showed the YourStory and Business Standard 'deal turns sour' titles only as URL slugs. I rebuilt those titles from the slugs, so check them against the live pages before posting.",
+    "Several sources say he left at 13 after failing exams and that the pay was ₹18 a month. One source gives ₹200 as the amount taken from his father's wallet. I left that figure out.",
+    "Sources disagree on how long he took to rise from dishwasher to manager (six or eight years), so the slide only says 'over the years'.",
+    "Only one source gives 1974 for the move to Delhi, so I left the year out. Only one source says Sagar Ratna came from a Woodlands restaurant he took over in 1991, so I left that out too.",
+    "Two sources give 4 December 1986 and Defence Colony for the first 40-seat outlet.",
+    "The 100% ownership and 95 outlets come from 2017 Business Standard reporting. An undated Outlook Business piece says 67 outlets, and Restaurant India says '100 plus'. I found no 2025–26 outlet count or ownership update.",
+    "I left out the 'company worth ₹300 crore' figure from DNA and Zee News, because those pages are undated and repeat each other. The Weekend Leader's '₹70 crore turnover' is also old."
+   ],
+   "photo": {
+    "src": "img/2026-12-15-jayaram-banan.jpg",
+    "credit": "theweekendleader.com",
+    "license": "",
+    "from": "https://www.theweekendleader.com/Success/2622/runaway-success.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-15-jayaram-banan/01.jpg",
+    "slides/2026-12-15-jayaram-banan/02.jpg",
+    "slides/2026-12-15-jayaram-banan/03.jpg",
+    "slides/2026-12-15-jayaram-banan/04.jpg",
+    "slides/2026-12-15-jayaram-banan/05.jpg",
+    "slides/2026-12-15-jayaram-banan/06.jpg",
+    "slides/2026-12-15-jayaram-banan/07.jpg",
+    "slides/2026-12-15-jayaram-banan/08.jpg",
+    "slides/2026-12-15-jayaram-banan/09.jpg",
+    "slides/2026-12-15-jayaram-banan/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-15-aditi-gupta",
+   "date": "2026-12-15",
+   "founder": "Aditi Gupta",
+   "company": "Menstrupedia",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "TOLD TO HIDE HER PERIOD AT **12** -> A COMIC FOR GIRLS IN **17 LANGUAGES**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Age **12**. A girl gets her first period. She is told to keep it a secret. Even from her father and brother..."
+    },
+    {
+     "visual": "Photo: a young girl sitting alone by a window",
+     "text": "No one explains what is happening to her body. All she gets is rules and silence. She grows up treating it as something to hide."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is Aditi Gupta. Years later, studying design at **NID**, she makes that silence the subject of her thesis, working with fellow student Tuhin Paul."
+    },
+    {
+     "visual": "Photo: design students sketching at a crowded studio table",
+     "text": "**2009**. Her NID project is a tool to create awareness about menstruation in girls. Her research with schoolgirls and parents shows one thing: girls need to learn before their first period, not after."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2012**. Aditi and Tuhin launch **Menstrupedia**. They pick a format nobody expects: a comic, with friendly characters explaining periods the way no one explained them to her."
+    },
+    {
+     "visual": "Photo: a laptop showing a crowdfunding page",
+     "text": "Printing a comic costs money they don't have. So they ask strangers to fund it online. Will anyone pay for a comic about periods?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "People do pay. The crowdfunding works and the **Menstrupedia Comic** gets printed. In **2014**, Forbes India puts Aditi on its **30 Under 30** list."
+    },
+    {
+     "visual": "Photo: schoolgirls reading a comic book together in a classroom",
+     "text": "In **2015**, the BBC names her one of its **100 Women**. Schools start using the comic in class. Would her 12-year-old self believe it?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "As of 2019, the comic is published in **17 languages**. The secret she was told to keep is now a book girls read openly. Silence was the problem. She drew the answer."
+    }
+   ],
+   "caption": "At 12, she was told to hide her first period from her own family.\n\nNobody explained what was happening to her.\nAt NID, she turned that silence into her thesis.\nIn 2012, she and Tuhin Paul launched Menstrupedia.\nStrangers crowdfunded a comic about periods.\nForbes India 30 Under 30 in 2014. BBC 100 Women in 2015.\n\nAs of 2019, the comic was published in 17 languages.\n\nSome taboos are broken with a book.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #Menstrupedia #WomenFounders #MenstrualHealth #SocialEntrepreneur #IndianStartups",
+   "sources": [
+    {
+     "title": "Aditi Gupta putting an end to a period of taboos with Menstrupedia",
+     "url": "https://yourstory.com/2014/11/aditi-gupta-menstrupedia"
+    },
+    {
+     "title": "Menstrupedia: Aditi Gupta and the taboo in India (TIME)",
+     "url": "https://time.com/4590678/menstrupedia-aditi-gupta-taboo-india"
+    },
+    {
+     "title": "Menstrupedia Comic: The Friendly Guide to Periods for Girls (2014), by Aditi Gupta, Tuhin Paul, and Rajat Mittal",
+     "url": "https://embryo.asu.edu/handle/10776/13152"
+    },
+    {
+     "title": "Menstrupedia Comic",
+     "url": "https://en.wikipedia.org/wiki/Menstrupedia_Comic"
+    },
+    {
+     "title": "Let's make a comic on menstrual periods to spread awareness about it",
+     "url": "https://yourstory.com/2013/07/lets-make-a-comic-on-menstrual-periods-to-spread-awareness-about-it"
+    },
+    {
+     "title": "Young Designers 2009 (NID)",
+     "url": "https://youngdesigners.nid.edu/archive/yd09/StudentDetail.php?abr=Tk1E"
+    }
+   ],
+   "checks": [
+    "The search tool showed the TIME title only as a URL slug. I rebuilt it, so check the real headline before posting.",
+    "Several interviews confirm she was 12 and was told to keep her first period secret, even from her father and brother. I didn't confirm any specific restrictions she faced, so none are included.",
+    "The 2009 NID Young Designers entry lists her thesis 'A Tool for Creating Awareness about Menstruation in Girls', with Tuhin Paul on the team.",
+    "Sources date the founding differently. Wikipedia says the comic and Menstrupedia started in 2012, ASU says she wrote it in 2013, and the comic is dated 2014. The slides use 2012 for the launch and 2014 for the comic's release.",
+    "Only one source (CauseArtist) gives the crowdfunding amount, about ₹5 lakh, so I left it out. YourStory (2013) confirms the campaign ran on Wishberry.",
+    "Language counts vary: 10, 11, 15 or 17. The 17 figure is from Wikipedia, as of March 2019. Only one source mentions '70 schools', so the slide says 'schools' without a number.",
+    "Forbes India 30 Under 30 (2014) and BBC 100 Women (2015) both appear in her Wikipedia page and in the search summaries. Tuhin Paul is her husband and co-founder."
+   ],
+   "photo": {
+    "src": "img/2026-12-15-aditi-gupta.jpg",
+    "credit": "time.com",
+    "license": "",
+    "from": "https://time.com/4590678/menstrupedia-aditi-gupta-taboo-india",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-15-aditi-gupta/01.jpg",
+    "slides/2026-12-15-aditi-gupta/02.jpg",
+    "slides/2026-12-15-aditi-gupta/03.jpg",
+    "slides/2026-12-15-aditi-gupta/04.jpg",
+    "slides/2026-12-15-aditi-gupta/05.jpg",
+    "slides/2026-12-15-aditi-gupta/06.jpg",
+    "slides/2026-12-15-aditi-gupta/07.jpg",
+    "slides/2026-12-15-aditi-gupta/08.jpg",
+    "slides/2026-12-15-aditi-gupta/09.jpg",
+    "slides/2026-12-15-aditi-gupta/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-15-tilak-mehta",
+   "date": "2026-12-15",
+   "founder": "Tilak Mehta",
+   "company": "Paper N Parcels",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "CLASS 8 STUDENT, AGE **13** -> **1,200 PARCELS A DAY** ON MUMBAI'S **DABBAWALA** NETWORK",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai, 2018**. A Class 8 student needs something delivered across the city on the same day. The courier options are few, and the ones that exist charge a lot..."
+    },
+    {
+     "visual": "Photo: dabbawalas with tiffin crates on a Mumbai station platform",
+     "text": "Then he looks at the men who already cross the city every day, on time, by local train: Mumbai's **dabbawalas**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is Tilak Mehta, and he is **13**. His idea is to use the dabbawala network to deliver parcels within the city, the same day."
+    },
+    {
+     "visual": "Photo: a father and teenage son looking at a laptop together",
+     "text": "He takes the idea to his father, Vishal Mehta, who works in logistics. His father doesn't brush it off. He helps turn it into a real business..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**July 2018**. **Paper N Parcels** launches. Dabbawalas carry the packages, using phones loaded with the company's app. They get fixed salaries."
+    },
+    {
+     "visual": "Photo: a dabbawala on a local train with parcels",
+     "text": "Reports say it soon handles about **1,200 packages a day**, with around **300 dabbawalas**. But can a schoolboy really run this?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Not alone. His uncle, Ghanshyam Parekh, who has a finance background, comes in as CEO, and the family business backs the startup. Tilak stays the founder."
+    },
+    {
+     "visual": "Photo: a teenager speaking on a TED stage",
+     "text": "He tells his story on a **TED** stage, and newspapers call him one of India's youngest entrepreneurs. His stated target is **₹100 crore** in revenue by 2020..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Reports from 2024 say he still runs the company. The delivery network was on Mumbai's trains all along. It took a 13-year-old to see a courier service in it."
+    }
+   ],
+   "caption": "At 13, he turned Mumbai's dabbawalas into a courier network.\n\nHe needed a same-day delivery across the city, and couriers charged a lot.\nHe saw the dabbawalas already crossing Mumbai every day.\nHis logistics-trained father helped build the business.\nPaper N Parcels launched in July 2018, with dabbawalas carrying parcels on an app.\nHis uncle came in as CEO.\n\nReports put it at around 1,200 parcels a day with about 300 dabbawalas.\n\nSometimes the answer is already on the 8:15 local.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #TilakMehta #YoungEntrepreneur #MumbaiDabbawala #StartupIndia #TeenFounder",
+   "sources": [
+    {
+     "title": "Meet the 13-year-old who harnessed Mumbai's dabbawala network for his courier service",
+     "url": "https://yourstory.com/2018/07/meet-13-year-old-started-worlds-first-uber-couriers-mumbai/"
+    },
+    {
+     "title": "This Teenpreneur Aims to Build a INR 100-cr Enterprise by 2020",
+     "url": "https://india.entrepreneur.com/entrepreneurs/this-13-year-old-teenpreneur-is-aiming-revolutionize/320481"
+    },
+    {
+     "title": "TEENAGER'S FIRM TARGETS ₹100CR REVENUE (Deccan Chronicle)",
+     "url": "https://www.pressreader.com/india/deccan-chronicle/20180719/282106342421171"
+    },
+    {
+     "title": "How I became the youngest entrepreneur",
+     "url": "https://www.ted.com/talks/tilak_mehta_how_i_became_the_youngest_entrepreneur"
+    },
+    {
+     "title": "Tilak Mehta of Mumbai founded Papers and Parcels (Global Indian)",
+     "url": "https://globalindian.com/youth/story/startups/tilak-mehta-of-mumbai-founded-papers-and-parcels"
+    }
+   ],
+   "checks": [
+    "Weakest-sourced of the four. The YourStory and Entrepreneur India pieces are from 2018, and later coverage is mostly DNA contributor or SEO pieces.",
+    "The ₹100 crore figure was a revenue TARGET for 2020 (Entrepreneur India, Deccan Chronicle 2018), not an achieved number. I left out the DNA claims of a '₹100 crore company' and a '₹65 crore net worth', which I couldn't confirm.",
+    "The 1,200 packages a day, 200 direct employees and 300 dabbawalas figures come from 2018 reporting. Another source says about 300 dabbawalas and 180 other staff. I found no current figures.",
+    "Origin story: sources disagree. One says he forgot books at his uncle's house, another credits a dabbawala he saw in his building. I couldn't confirm either anecdote, so the slides only use the agreed problem: same-day delivery within the city was scarce and expensive.",
+    "On the CEO role: Entrepreneur India names his uncle Ghanshyam Parekh (finance background) as CEO. Other outlets call Tilak 'founder and CEO'. The family business Rushabh Sealink backs the startup, which keeps the story believable.",
+    "His status 'today' rests only on 2024 articles describing him at 17 and still running the company. Please confirm with a fresh source before posting. He has no English Wikipedia page that I could find.",
+    "These source links didn't open when checked: Tilak Mehta of Mumbai founded Papers and Parcels (Global Indian). Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2026-12-15-tilak-mehta.jpg",
+    "credit": "india.entrepreneur.com",
+    "license": "",
+    "from": "https://india.entrepreneur.com/entrepreneurs/this-13-year-old-teenpreneur-is-aiming-revolutionize/320481",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-15-tilak-mehta/01.jpg",
+    "slides/2026-12-15-tilak-mehta/02.jpg",
+    "slides/2026-12-15-tilak-mehta/03.jpg",
+    "slides/2026-12-15-tilak-mehta/04.jpg",
+    "slides/2026-12-15-tilak-mehta/05.jpg",
+    "slides/2026-12-15-tilak-mehta/06.jpg",
+    "slides/2026-12-15-tilak-mehta/07.jpg",
+    "slides/2026-12-15-tilak-mehta/08.jpg",
+    "slides/2026-12-15-tilak-mehta/09.jpg",
+    "slides/2026-12-15-tilak-mehta/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-15-harbhajan-kaur",
+   "date": "2026-12-15",
+   "founder": "Harbhajan Kaur",
+   "company": "Harbhajan's",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "NEVER EARNED A RUPEE IN **90 YEARS** -> FIRST PAY OF **₹2,000**, THEN HER OWN BRAND",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Chandigarh, 2016**. A woman of **90** is chatting with her daughter. Asked about her life, she admits to one regret..."
+    },
+    {
+     "visual": "Photo: close-up of an elderly woman's wrinkled hands folded in her lap",
+     "text": "In 90 years, she has never earned any money of her own. Not once."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is Harbhajan Kaur. Her daughter, Raveena Suri, decides to change that. What can she make? **Besan barfi**, from a recipe her father created."
+    },
+    {
+     "visual": "Photo: besan being roasted in ghee in an iron kadhai",
+     "text": "She makes her first batch of barfi and some tomato chutney. Her daughter takes it to a local **organic mandi**. Will anyone buy?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "It sells out in about an hour. She earns **₹2,000**, the first money of her own, at **90**."
+    },
+    {
+     "visual": "Photo: sweet boxes stacked on a home kitchen counter",
+     "text": "The orders keep coming. The barfi becomes a brand with her name on it: **Harbhajan's**. Pickles, chutneys and sherbets join the menu..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then Anand Mahindra tweets about her and calls her his **entrepreneur of the year**. Her story spreads across the country."
+    },
+    {
+     "visual": "Photo: an elderly woman stirring a pot in her kitchen",
+     "text": "At **94**, she is still making barfi herself, kilos of it every day. Isn't it time to rest?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Her answer: 'Better to wear out than rust out.' Her first ₹2,000 turned her father's recipe into a family brand. It's never too late to earn your first rupee."
+    }
+   ],
+   "caption": "At 90, her only regret was that she had never earned her own money.\n\nHer daughter asked what she could make.\nBesan barfi, from her father's recipe.\nThe first batch went to a local organic mandi.\nIt sold out in about an hour.\nAnand Mahindra called her his entrepreneur of the year.\n\nHer first earnings: ₹2,000, at age 90. It grew into a brand, Harbhajan's.\n\nYour first rupee can come at any age.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #HarbhajanKaur #NeverTooLate #WomenEntrepreneurs #Chandigarh #IndianFounders",
+   "sources": [
+    {
+     "title": "Chandigarh grandmother's startup Harbhajan's: besan ki barfi goes viral (The Better India)",
+     "url": "https://thebetterindia.com/209139/chandigarh-grandmother-harbhajans-startup-besan-ki-barfi-viral-india"
+    },
+    {
+     "title": "94-year-old Harbhajan Kaur is fulfilling her dream of earning money by making sweets",
+     "url": "https://yourstory.com/herstory/2020/01/harbhajan-kaur-94-earning-money-dream-anand-mahindra"
+    },
+    {
+     "title": "Meet the Indian grandmother who started a business at 90 (The National)",
+     "url": "https://www.thenationalnews.com/lifestyle/food/2021/12/20/meet-the-indian-grandmother-who-started-a-business-at-90"
+    },
+    {
+     "title": "Better to wear out than rust: Harbhajan Kaur on her first pay cheque at 90 (Her Circle)",
+     "url": "https://hercircle.in/engage/get-inspired/achievers/better-to-wear-out-than-rust-harbhajan-kaur-on-her-first-pay-cheque-at-90-5.html"
+    },
+    {
+     "title": "It is better to wear out than rust out (Outlook Money)",
+     "url": "https://www.outlookmoney.com/amp/story/magazine/archive/it-is-better-to-wear-out-than-rust-out-444"
+    }
+   ],
+   "checks": [
+    "The search tool showed some titles (The Better India, The National, Outlook Money) only as URL slugs or captions. I rebuilt those titles, so check them before posting.",
+    "The timeline differs by source. The Better India says the wish came up in summer 2016, when she was about 90. A Silver Talkies quote says her first sale at a farmer's market was in 2019. The slides follow the 2016 / age-90 version, which most outlets use.",
+    "The regret about never earning her own money, the ₹2,000 first earnings, the batch selling out in about an hour, the organic mandi, the barfi made from her father's recipe, and her daughter Raveena Suri's role are all in multiple sources. They are paraphrased, not quoted.",
+    "'Better to wear out than rust out' is used as a headline quote by both Her Circle and Outlook Money. Confirm the exact wording in the article body before using it in quote marks.",
+    "Daily output varies: one source says 4–5 kg made a day, another says orders of 8–10 kg a day. The slide just says 'kilos'.",
+    "The Anand Mahindra 'entrepreneur of the year' tweet is reported by YourStory and others. I didn't open the tweet itself.",
+    "I found no news after about 2021 about her or the brand's current status, and no report of her death. She would be about 100 now, so please check her current status before posting. That's why the last slide makes no 'today' claim. No Wikipedia page found.",
+    "These source links didn't open when checked: Better to wear out than rust: Harbhajan Kaur on her first pay cheque at 90 (Her Circle). Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2026-12-15-harbhajan-kaur.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://thebetterindia.com/209139/chandigarh-grandmother-harbhajans-startup-besan-ki-barfi-viral-india",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-15-harbhajan-kaur/01.jpg",
+    "slides/2026-12-15-harbhajan-kaur/02.jpg",
+    "slides/2026-12-15-harbhajan-kaur/03.jpg",
+    "slides/2026-12-15-harbhajan-kaur/04.jpg",
+    "slides/2026-12-15-harbhajan-kaur/05.jpg",
+    "slides/2026-12-15-harbhajan-kaur/06.jpg",
+    "slides/2026-12-15-harbhajan-kaur/07.jpg",
+    "slides/2026-12-15-harbhajan-kaur/08.jpg",
+    "slides/2026-12-15-harbhajan-kaur/09.jpg",
+    "slides/2026-12-15-harbhajan-kaur/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-14-mahesh-gupta",
    "date": "2026-12-14",
