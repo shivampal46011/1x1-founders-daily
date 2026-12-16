@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-16T14:30",
+ "updated": "2026-12-16T19:30",
  "items": [
+  {
+   "id": "202612161930-coindcx",
+   "added": "2026-12-16T19:30",
+   "published": "2026-12-16",
+   "headline": "CoinDCX co-founder Sumit Gupta hands over the CEO job to COO Mridul Gupta",
+   "company": "CoinDCX",
+   "founder": "Sumit Gupta",
+   "summary": "Crypto exchange CoinDCX has made COO Mridul Gupta its new CEO. He joined in 2021 and became a Founding Partner in July 2024. Co-founders Sumit Gupta and Neeraj Khandelwal step back from daily operations but stay on the board and remain shareholders, focusing on group strategy, long-term investments, governance and security. The company says the handover was planned over about six months and that customer funds and support are not affected.",
+   "post_idea": "Carousel titled 'When founders hand over the keys'. Slide 1 shows the news. Slide 2 traces Mridul's path from COO (2021) to Founding Partner (2024) to CEO. Slide 3 explains why founders move from running the company to setting its strategy. Slide 4 lists other Indian founders who brought in professional CEOs. End by asking: 'Would you ever hand over your startup to someone else?'",
+   "cover": "FROM COO IN **2021** TO CEO IN **2026**: COINDCX FOUNDER STEPS ASIDE",
+   "why": "Founder-to-professional-CEO handovers make people talk. Young readers like the 'outsider rises to the top' career story, and crypto still pulls a lot of interest from Gen Z.",
+   "sources": [
+    {
+     "title": "Inc42: CoinDCX Elevates COO Mridul Gupta As CEO, Cofounder Sumit Gupta Steps Down",
+     "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/"
+    },
+    {
+     "title": "Entrackr: CoinDCX appoints Mridul Gupta as CEO, co-founder Sumit Gupta moves away from daily operations",
+     "url": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856"
+    },
+    {
+     "title": "YourStory: CoinDCX elevates Mridul Gupta as CEO, co-founder Sumit Gupta steps aside",
+     "url": "https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside"
+    }
+   ],
+   "check": "One secondary report mentions that the co-founders were arrested by Maharashtra Police earlier this year after a cheating complaint. Do not link that to the CEO change; the company calls the handover planned. Avoid the 'steps down' framing because Sumit stays on the board. Headlines and summaries were confirmed through search results; I did not open the full article bodies.",
+   "photo": {
+    "src": "img/news-202612161930-coindcx.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161930-vyomic",
+   "added": "2026-12-16T19:30",
+   "published": "2026-12-16",
+   "headline": "Zerodha's Rainmatter leads $11.5 Mn round in VyomIC, which is building an Indian alternative to GPS",
+   "company": "VyomIC",
+   "founder": "",
+   "summary": "Bengaluru spacetech startup VyomIC raised $11.5 Mn (about ₹106 Cr) in a round led by Rainmatter, Zerodha's investment arm, with Speciale Invest, BYT Capital, DeVC and GVFL also investing. It is building a low-earth-orbit satellite navigation network that is designed to resist GPS jamming and spoofing. Its first satellite is targeted for 2027, and it plans 250 satellites by 2033.",
+   "post_idea": "Reel or carousel asking: 'What if India didn't need GPS?' Explain GPS jamming in one simple slide, then VyomIC's plan from its first satellite in 2027 to 250 satellites by 2033, then why Nithin Kamath's Rainmatter is backing deeptech. Close with the national-tech angle.",
+   "cover": "ZERODHA BACKS A **$11.5 MN** BET TO BUILD INDIA'S OWN GPS WITH **250** SATELLITES",
+   "why": "It combines defence and space interest, national pride, and the Zerodha name. It also follows on from the defence-tech stories the page has already covered (Raphe mPhibr, Unmannd, ASTRM).",
+   "sources": [
+    {
+     "title": "Business Standard: VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
+     "url": "https://www.business-standard.com/amp/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html"
+    },
+    {
+     "title": "Inc42: VyomIC Bags $11.5 Mn To Manufacture Satellites",
+     "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
+    },
+    {
+     "title": "Deccan Herald: Bengaluru-based VyomIC raises $11.5 million in Rainmatter-led round",
+     "url": "https://www.deccanherald.com/business/companies/bengaluru-based-vyomic-raises-115-million-in-rainmatter-led-round-4256704"
+    }
+   ],
+   "check": "The founders' names were not in the coverage I saw, so confirm them before posting. The ₹ figure and total funding of about $14.5 Mn come from secondary reports. Inc42's headline says 'manufacture satellites', while other outlets say R&D and navigation tech.",
+   "photo": {
+    "src": "img/news-202612161930-vyomic.jpg",
+    "credit": "business-standard.com",
+    "license": "",
+    "from": "https://www.business-standard.com/amp/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161930-svatantra-microfin",
+   "added": "2026-12-16T19:30",
+   "published": "2026-12-16",
+   "headline": "Ananya Birla's Svatantra Microfin opens its ₹2,115 Cr IPO, and day 1 starts slow",
+   "company": "Svatantra Microfin",
+   "founder": "Ananya Birla",
+   "summary": "Svatantra Microfin's ₹2,115 Cr IPO (price band ₹104–110) opened for bidding on December 16 and closes on December 18. Reports show the issue at about 0.39X subscribed by 5 PM on day 1, with big institutions (QIBs) at about 1.13X and retail investors at about 0.12X. Listing is expected on December 23.",
+   "post_idea": "Carousel titled 'Ananya Birla, the founder most people don't know about'. She started Svatantra at 17 to lend to rural women, and it is now going public with a ₹2,115 Cr IPO. Add a day-1 subscription tracker slide, then follow up with the final-day number on December 18.",
+   "cover": "SHE STARTED IT AT **17**. NOW ANANYA BIRLA'S SVATANTRA IS RAISING **₹2,115 CR** IN AN IPO",
+   "why": "A young woman founder from a well-known business family, a social-impact business, and a live IPO the audience can track over three days.",
+   "sources": [
+    {
+     "title": "Upstox: Svatantra Microfin IPO subscribed 4% so far on Day 1",
+     "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-subscribed-4-so-far-on-day-1-check-key-dates/article-205132/"
+    },
+    {
+     "title": "Kotak Neo: Svatantra Microfin IPO Subscription Status Day 1",
+     "url": "https://www.kotakneo.com/news/ipos/svatantra-microfin-ipo-subscription-status/"
+    }
+   ],
+   "check": "Neither source is on the preferred outlet list, so get Moneycontrol, ET or BSE/NSE data before posting. Day-1 numbers conflict depending on the time they were taken (0.03X to 0.39X), so use the exchange's end-of-day figure. The 'started at 17' line is from my memory and was not checked in this search. The ₹631 Cr anchor figure is unverified.",
+   "photo": {
+    "src": "img/news-202612161930-svatantra-microfin.jpg",
+    "credit": "upstox.com",
+    "license": "",
+    "from": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-subscribed-4-so-far-on-day-1-check-key-dates/article-205132/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161930-phonepe",
+   "added": "2026-12-16T19:30",
+   "published": "2026-12-16",
+   "headline": "How PhonePe went from a ₹1,250 Cr loss to its first ₹201 Cr profit ahead of its IPO",
+   "company": "PhonePe",
+   "founder": "Sameer Nigam",
+   "summary": "PhonePe posted a consolidated net profit of ₹201 Cr in H1 FY27, against a ₹1,249.7 Cr loss a year earlier, while revenue grew 25% to ₹4,889 Cr. A new analysis published on December 16 credits AI automation and in-house servers: operating costs fell to 78% of revenue from 121% a year earlier.",
+   "post_idea": "Explainer carousel titled 'How PhonePe finally made money'. Show the swing from a ₹1,250 Cr loss to a ₹201 Cr profit, then costs falling from 121% to 78% of revenue, then the two drivers (AI and owning its servers), and finish with what it means for the IPO.",
+   "cover": "FROM **₹1,250 CR** LOSS TO **₹201 CR** PROFIT: HOW PHONEPE TURNED IT AROUND",
+   "why": "Almost every young Indian uses PhonePe. A loss-to-profit turnaround with a simple 'how' is easy to understand and very shareable.",
+   "sources": [
+    {
+     "title": "Indian Startup News: How AI automation and in-house servers are driving PhonePe's profitability ahead of IPO",
+     "url": "https://indianstartupnews.com/news/how-ai-automation-and-in-house-servers-are-driving-phonepes-profitability-ahead-of-ipo-12915282"
+    },
+    {
+     "title": "Entrackr: PhonePe posts Rs 201 Cr net profit in H1 FY27; revenue grows 25%",
+     "url": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
+    },
+    {
+     "title": "Inc42: PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
+     "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%E2%82%B9201-cr-in-h1-fy27/"
+    }
+   ],
+   "check": "Freshness: the profit itself was first reported around December 9, which is outside the 36-hour window. Only the cost and AI analysis piece is from December 16, so use this as a lower-priority or backup post. Avoid saying 'first-ever profit': PhonePe reported an adjusted profit of ₹197 Cr in FY24, so call this its first unadjusted consolidated profit. The 78% and 121% cost figures come from the Indian Startup News piece alone.",
+   "photo": {
+    "src": "img/news-202612161930-phonepe.jpg",
+    "credit": "indianstartupnews.com",
+    "license": "",
+    "from": "https://indianstartupnews.com/news/how-ai-automation-and-in-house-servers-are-driving-phonepes-profitability-ahead-of-ipo-12915282",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612161430-incred-holdings",
    "added": "2026-12-16T14:30",
