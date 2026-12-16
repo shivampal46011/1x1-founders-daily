@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-16T09:30",
+ "updated": "2026-12-16T14:30",
  "items": [
+  {
+   "id": "202612161430-incred-holdings",
+   "added": "2026-12-16T14:30",
+   "published": "2026-12-16",
+   "headline": "InCred lists flat: shares open about 0.77% below the ₹130 IPO price despite 4.41X subscription",
+   "company": "InCred Holdings",
+   "founder": "Bhupinder Singh",
+   "summary": "InCred Holdings listed on 16 December at ₹129 on BSE (0.77% below its ₹130 issue price) and ₹129.80 on NSE. That happened even though its ₹1,494 Cr IPO was subscribed 4.41X, with QIBs at 13.05X and retail at only 0.88X. Founder Bhupinder Singh keeps 20.87% and sold nothing, and H1 FY27 profit rose about 65% to roughly ₹320 Cr.",
+   "post_idea": "Single-image explainer or 3-slide carousel titled 'Oversubscribed ≠ listing pop'. Slide 1: 4.41X demand, flat listing. Slide 2: big funds bid 13X but retail didn't fill its quota. Slide 3: the founder who didn't sell a single share, plus profit up 65%. Frame it as a lesson in reading an IPO.",
+   "cover": "**4.41X** SUBSCRIBED. LISTED AT **₹129**. HERE'S WHY.",
+   "why": "Young retail investors chase listing gains. A big oversubscribed IPO that opens flat goes against that instinct, which makes the post very shareable and saveable. It also follows naturally from the InCred subscription post you already ran.",
+   "sources": [
+    {
+     "title": "Entrackr: InCred shares debut at near-issue price after 4.41X IPO subscription",
+     "url": "https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435"
+    },
+    {
+     "title": "Inc42: InCred Holdings Shares List At 0.77% Discount On BSE",
+     "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"
+    }
+   ],
+   "check": "These are opening prices only. Check the closing price on 16 Dec before posting. H1 profit is ₹320.4 Cr in Entrackr and ₹320.50 Cr in Inc42, so say 'about ₹320 Cr'. Entrackr also says KKR's real return is about 3X; leave that out unless confirmed elsewhere.",
+   "photo": {
+    "src": "img/news-202612161430-incred-holdings.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161430-kara",
+   "added": "2026-12-16T14:30",
+   "published": "2026-12-15",
+   "headline": "Fifth-generation diamond family heir's startup Kara raises $8.2 Mn to cool AI chips with lab-grown diamonds",
+   "company": "Kara",
+   "founder": "Aarin Jhaveri",
+   "summary": "Kara is a Y Combinator Summer 2026 startup co-founded by Aarin Jhaveri and Anuveer Chadha. It raised an $8.2 Mn seed round led by Initialized Capital, with angels including Paul Graham. It grows thin lab-grown diamonds that replace copper to pull heat off AI chips, and says it has pilot agreements and purchase orders.",
+   "post_idea": "Founder-story carousel: 'His family sold diamonds for 5 generations, because they look good. He's selling them because they cool AI chips.' Slide 1: the hook. Slide 2: the founders meeting at a Berkeley birthday party. Slide 3: the AI heat problem. Slide 4: the $8.2 Mn round and Paul Graham's backing. Close with Jhaveri's quote that future generations will use diamonds for what they can do.",
+   "cover": "5 GENERATIONS OF DIAMOND SELLERS. NOW HE'S USING THEM TO COOL AI CHIPS. **$8.2 MN** RAISED",
+   "why": "It has a strong family-legacy twist plus AI and deeptech, and diamonds are an instantly visual subject. It works well as a reel or carousel and is very shareable.",
+   "sources": [
+    {
+     "title": "TechCrunch: Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
+     "title": "Entrackr: Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital",
+     "url": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554"
+    },
+    {
+     "title": "Indian Startup News: YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond",
+     "url": "https://indianstartupnews.com/funding/yc-backed-kara-raises-82-million-to-cool-ai-chips-with-lab-grown-diamond-12914082"
+    }
+   ],
+   "check": "Kara is based in San Francisco, and none of the sources confirms the founders are Indian or where Jhaveri's family business is. Verify (e.g. the founders' LinkedIn) before calling them Indian founders. TechCrunch first published on 14 Dec PST, and Indian outlets ran it on 15 Dec. It has no published performance data, and '15X silicon' is the company's own claim.",
+   "photo": {
+    "src": "img/news-202612161430-kara.jpg",
+    "credit": "techcrunch.com",
+    "license": "",
+    "from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161430-dynolt-technologies",
+   "added": "2026-12-16T14:30",
+   "published": "2026-12-16",
+   "headline": "Bengaluru's Dynolt raises $5 Mn after deploying 1 lakh+ EV chargers in 18 months",
+   "company": "Dynolt Technologies",
+   "founder": "Rajesh Sura",
+   "summary": "Bengaluru power-electronics startup Dynolt raised a $5 Mn (about ₹46 Cr) pre-Series A round of equity and debt, led by its existing investor Transition VC. It says it has deployed over 1 lakh EV chargers within 18 months of starting commercial sales, for clients including Yulu, Bounce and River, and it employs about 300 people, including 100+ R&D engineers. This follows a $1.7 Mn seed round in February 2025.",
+   "post_idea": "'Made in India' growth carousel: $1.7 Mn seed, then 1 lakh chargers in 18 months, then a $5 Mn round, then a new Bengaluru plant planned for 1 Mn+ units a year. Angle: the hidden hardware behind India's EV boom, plus the brands you've seen on the road that use its chargers.",
+   "cover": "**1 LAKH+** EV CHARGERS IN 18 MONTHS. NOW RAISES **$5 MN**",
+   "why": "EVs, manufacturing in India and fast traction are themes young audiences care about. Brands they recognise like Yulu and River make the story relatable.",
+   "sources": [
+    {
+     "title": "Entrackr: Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+     "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+    },
+    {
+     "title": "Inc42: Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+     "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
+    }
+   ],
+   "check": "The 1 lakh chargers figure is the company's claim. Factory capacity differs: Entrackr says the current factory makes 4 lakh+ units a year, while Inc42 says the planned plant will make 1 Mn+. Inc42 gives 2022 as the founding year, and Entrackr gives no year. The equity/debt split is not disclosed.",
+   "photo": {
+    "src": "img/news-202612161430-dynolt-technologies.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161430-aktoria-robotics",
+   "added": "2026-12-16T14:30",
+   "published": "2026-12-16",
+   "headline": "Accel leads $6 Mn seed round in Aktoria Robotics, which trains robots from a facility in Noida",
+   "company": "Aktoria Robotics",
+   "founder": "Shreenabh Agrawal, Jaskaran Singh Walia",
+   "summary": "Aktoria Robotics was founded this year by Shreenabh Agrawal (a Carnegie Mellon alumnus) and Jaskaran Singh Walia. It raised a $6 Mn (about ₹55 Cr) seed round led by Accel, with Y Combinator, Pioneer Fund and Duke Capital Partners. It provides teleoperation and real-world training data for companies building robot AI models, from a robot facility in Noida. It plans to grow from about 50 people to about 300 within a year.",
+   "post_idea": "Explainer reel: 'Robots need teachers. This startup has humans in Noida teaching them.' Show how teleoperation data trains robot brains, then the round: founded this year, $6 Mn from Accel and YC. Angle: AI jobs being created in India.",
+   "cover": "FOUNDED THIS YEAR. **$6 MN** FROM ACCEL TO TEACH ROBOTS FROM NOIDA",
+   "why": "Robotics and AI are trending, and a 'humans train robots' idea is easy to grasp. Going from about 50 to about 300 jobs in India gives it a hopeful careers angle.",
+   "sources": [
+    {
+     "title": "Entrackr: Aktoria Robotics raises $6 Mn seed round led by Accel",
+     "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+    },
+    {
+     "title": "Inc42: Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+     "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
+    }
+   ],
+   "check": "Inc42 calls it San Francisco-based with operations in Noida, so don't call it a Noida startup. Valuation is not disclosed, and the headcount plan is from Inc42 only.",
+   "photo": {
+    "src": "img/news-202612161430-aktoria-robotics.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612161430-kello",
+   "added": "2026-12-16T14:30",
+   "published": "2026-12-16",
+   "headline": "AmbitionBox and Upraised co-founders' AI recruiter Kello comes out of stealth with $3.7 Mn from Peak XV and Kunal Shah",
+   "company": "Kello",
+   "founder": "Mona Gandhi",
+   "summary": "Bengaluru-based Kello was founded in 2025 by Mona Gandhi (co-founder of Upraised) and Subramanya Jingade (co-founder of AmbitionBox). It raised a $3.7 Mn (about ₹33 Cr) seed round led by Peak XV, with CRED founder Kunal Shah and Day Zero Ventures. Its AI people-search engine covers 850 Mn+ professionals, and it says it has filled 4,700+ roles in 30+ countries for clients like Sarvam AI.",
+   "post_idea": "Carousel: 'Your resume may soon be irrelevant.' Slide 1: the founders' past startups (AmbitionBox, Upraised). Slide 2: what Kello does. Slide 3: 4,700+ roles filled. Slide 4: Peak XV and Kunal Shah backing it. Use Gandhi's line about understanding people 'more deeply than a resume or job title ever could'. End with a CTA asking followers if they'd trust an AI recruiter.",
+   "cover": "AI THAT HIRES BEYOND YOUR RESUME: **4,700+** ROLES FILLED, **$3.7 MN** FROM PEAK XV",
+   "why": "Jobs and hiring are a top worry for young Indians. Repeat founders and the Kunal Shah name add credibility, and the question at the end should drive comments.",
+   "sources": [
+    {
+     "title": "Entrackr: Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
+     "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+    },
+    {
+     "title": "Inc42: Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
+     "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/"
+    }
+   ],
+   "check": "The 4,700+ roles and 850 Mn+ profiles are company claims. Inc42 describes Kunal Shah as 'WhatsApp global CEO'; that looks unusual, so check it before using it, or just say 'CRED founder'. Valuation is not disclosed.",
+   "photo": {
+    "src": "img/news-202612161430-kello.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612160930-82-e-dpka-universal-consumer-ventures-nykaa-fsn-e-",
    "added": "2026-12-16T09:30",
