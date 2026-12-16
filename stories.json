@@ -1,6 +1,385 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "stories": [
+  {
+   "id": "2026-12-16-kamal-kumbhar",
+   "date": "2026-12-16",
+   "founder": "Kamal Kumbhar",
+   "company": "Kamal Poultry & Ekta Sakhi Producer Company",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "MARRIED AT 17 WITH **₹10** FROM A SELF-HELP GROUP → **6 BUSINESSES** AND **5,000 WOMEN** TRAINED TO START THEIR OWN",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Hinglajwadi village, Maharashtra.** A girl grows up in relentless poverty. She drops out after Class 10. At **17**, she is married off..."
+    },
+    {
+     "visual": "Photo: dusty village lane in rural Osmanabad, Maharashtra",
+     "text": "The first years of marriage are a struggle just to live a decent life. Then, in **2001**, an NGO holds an event in her village..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Kamal Kumbhar**. The Pune NGO Swayam Shikshan Prayog helps her build skills. In **2002** she starts her first business with almost nothing. How little?"
+    },
+    {
+     "visual": "Photo: stacks of colourful glass bangles",
+     "text": "**₹10.** That's what she gets from a local self-help group. She makes bangles and sells them door to door. Can ₹10 really become a business?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "She keeps adding products: sarees, stationery, light bulbs, a mess. Everything sold on foot, house to house. 'Until 2012, this was my routine.' Then she takes a bigger risk..."
+    },
+    {
+     "visual": "Photo: rural poultry farm with hens and a hatchery",
+     "text": "In **2015** she moves into poultry. She launches Kamal Poultry, and later Ekta Sakhi Producer Company, a poultry-cum-hatchery business. But growing her own business isn't enough for her..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "She starts training other women at ₹100 a month for 10 months. **70 women** in her own village. Then **5,000** across Maharashtra. Who notices?"
+    },
+    {
+     "visual": "Photo: women entrepreneurs at a training session in a village hall",
+     "text": "In **2017** she wins the Women Transforming India Award from the UN and NITI Aayog. On **Women's Day 2022**, President Ram Nath Kovind presents her the **Nari Shakti Puraskar**..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today she runs **6 enterprises** around Osmanabad: organic farming, compost, a school mess, light bulbs and two poultry ventures. 'All they need is an initial push.' Hers was ₹10."
+    }
+   ],
+   "caption": "She started her first business with ₹10.\n\nBorn into poverty in Hinglajwadi, Maharashtra.\nLeft school after Class 10, married at 17.\nIn 2002 she started selling bangles door to door.\nIn 2015 she moved into poultry and a hatchery.\nThen she began training other women to start their own businesses.\n\n6 enterprises of her own and 5,000 women trained across Maharashtra, plus the Nari Shakti Puraskar.\n\nShe didn't just build a business; she built thousands.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#KamalKumbhar #WomenEntrepreneurs #RuralIndia #NariShakti #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "'I Started With Rs 10 & Built 6 Ventures': Woman Helps 5000 Others Start Micro Biz",
+     "url": "https://www.thebetterindia.com/304836/kamal-kumbhar-from-maharashtra-helps-village-women-become-entrepreneurs-start-micro-biz/"
+    },
+    {
+     "title": "'I Started With Rs 10': One Woman's Mission Has Empowered 5000 Others to Start Micro Businesses",
+     "url": "https://thebetterindia.com/web-stories/kamal-kumbhar-osmanabad-nari-shakti-puraskar-empower-rural-women-micro-business-maharashtra"
+    },
+    {
+     "title": "Kamal Kumbhar: Empowering Women Through Entrepreneurship",
+     "url": "https://www.realshepower.in/kamal-kumbhar-empowering-women/amp/"
+    },
+    {
+     "title": "Kamal Kumbhar - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kamal_Kumbhar"
+    }
+   ],
+   "checks": [
+    "Starting amount differs: The Better India and RealShePower say ₹10. Wikipedia says ₹500, but it cites the same Better India article. The story uses ₹10.",
+    "Poultry dates differ: The Better India says she took up poultry in 2015. Wikipedia says Kamal Poultry and Ekta Producer Company started in 1998 with ₹2,000. That clashes with her first business being dated 2002, so the story uses 2015.",
+    "Company name: 'Ekta Sakhi Producer Company' (The Better India, RealShePower) vs 'Ekta Producer Company' (Wikipedia).",
+    "Wikipedia says her marriage failed. The other sources don't say this, so it is left out.",
+    "'Today' (6 enterprises, 5,000 women) comes from the Dec 2022 Better India article. No newer update was found.",
+    "Only The Better India names Kovind as presenter of the Nari Shakti Puraskar. Wikipedia lists the award as the 2021 edition, presented on 8 March 2022.",
+    "The 2017 Women Transforming India Award is confirmed by The Better India and Wikipedia.",
+    "Both quotes on the slides are verbatim from The Better India.",
+    "The PIB release (PRID=1803842) and YourStory's 2017 profile returned 403 errors, so they could not be opened and are not listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-16-kamal-kumbhar.jpg",
+    "credit": "This image, which was originally posted in the source indicated above, has not yet been reviewed by an administrator or ",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Kamal_Kumbhar",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-16-kamal-kumbhar/01.jpg",
+    "slides/2026-12-16-kamal-kumbhar/02.jpg",
+    "slides/2026-12-16-kamal-kumbhar/03.jpg",
+    "slides/2026-12-16-kamal-kumbhar/04.jpg",
+    "slides/2026-12-16-kamal-kumbhar/05.jpg",
+    "slides/2026-12-16-kamal-kumbhar/06.jpg",
+    "slides/2026-12-16-kamal-kumbhar/07.jpg",
+    "slides/2026-12-16-kamal-kumbhar/08.jpg",
+    "slides/2026-12-16-kamal-kumbhar/09.jpg",
+    "slides/2026-12-16-kamal-kumbhar/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-16-sunil-vashisht",
+   "date": "2026-12-16",
+   "founder": "Sunil Vashisht",
+   "company": "Flying Cakes",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "**₹200 A MONTH** DELIVERING MILK, FIRED FROM DOMINO'S → **15 OUTLETS** OF HIS OWN CAKE BRAND",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Delhi, 1992.** A boy clears Class 10. His father is a mechanical labourer and can't pay for more school. If he wants to study, he has to earn it..."
+    },
+    {
+     "visual": "Photo: milk crates on a bicycle on an early-morning Delhi street",
+     "text": "He leaves home at **5 am** to deliver milk. Pay: **₹200 a month**. It covers two years of school. College turns out to be harder..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Sunil Vashisht** enrols in a BA and juggles odd jobs: waiter, sari-store salesman, courier delivery. The jobs eat into his studies. In the second year, he drops out..."
+    },
+    {
+     "visual": "Photo: pizza delivery scooter on a city road",
+     "text": "In **1998** he joins Domino's as a delivery boy. Within two years he is assistant manager. Then his wife goes into labour..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He asks his senior for leave. Denied. He goes anyway. The next day, he no longer has a job. 'I promised myself that I would never be someone's employee again.'"
+    },
+    {
+     "visual": "Photo: roadside egg roll cart at night",
+     "text": "He starts an egg roll cart outside **JNU**. It works for two months. Then the MCD shuts it down. Back to zero..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "A new mall is opening in **Sector 61, Noida**. He borrows from friends and sells his wife's jewellery to rent a small space. In **2007**, Flying Cakes opens. Will anyone come?"
+    },
+    {
+     "visual": "Photo: hand giving out a pamphlet outside a mall",
+     "text": "In **2008** he hands a pamphlet to a woman outside the mall. She orders a cake. She turns out to be **HCL's HR manager**, and she signs a contract for all future events..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Flying Cakes has **15 outlets** and is called a multi-crore brand. 'When things get toughest, that's exactly when you shouldn't give up.' He never worked for anyone again."
+    }
+   ],
+   "caption": "He was fired for going to his wife during her labour.\n\nDelivered milk at 5 am for ₹200 a month to pay for school.\nDropped out of college in the second year.\nRose from Domino's delivery boy to assistant manager.\nLost that job, then lost his egg roll cart to the MCD.\nSold his wife's jewellery to open a cake shop in Noida in 2007.\n\nOne cake for an HCL manager changed everything; Flying Cakes now has 15 outlets.\n\nThe day he lost his job is the day he stopped working for anyone else.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#FlyingCakes #RagsToRiches #DelhiStartup #SmallBusinessIndia #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Delivery Guy to Owning a Multi-Crore Cake Brand: My Journey of 'Flying' Above the Odds",
+     "url": "https://www.thebetterindia.com/307949/sunil-vashisht-founder-of-flying-cakes-brand-delhi-noida-inspirational-journey/"
+    },
+    {
+     "title": "This Domino's delivery boy went on to launch a multi-crore cake brand by selling wife's jewellery - now has 15 outlets across India",
+     "url": "https://startuppedia.in/this-dominos-delivery-boy-went-on-to-launch-a-multi-crore-cake-brand-by-selling-wifes-jewellery-now-has-15-outlets-across-india"
+    },
+    {
+     "title": "Rags to Riches Story: Sunil Vashisht's inspiring journey from a Rs 200 monthly job to entrepreneurial success",
+     "url": "https://www.mynation.com/india-untold/rags-to-riches-story-sunil-vashisht-inspiring-journey-from-a-rs-200-monthly-job-to-entrepreneurial-success-iwh-siuxoi"
+    }
+   ],
+   "checks": [
+    "None of the sources I opened gives a turnover figure. A MarketingMind URL slug mentions 'Rs 8 crores turnover', but the page returned a 403 error, so the story only says 'multi-crore'.",
+    "The year he left Domino's is not given anywhere. The story only says he became assistant manager within two years of joining in 1998.",
+    "No source gives the amount borrowed. A search snippet mentioned a ₹58,000 loan, but I could not confirm it, so it is left out.",
+    "How he met the HCL contact differs: The Better India and StartupPedia say a pamphlet outside the mall in 2008. MyNation says visiting cards outside call centres. The Better India is the only source that gives the 2008 year.",
+    "Orders per outlet differ (The Better India: 100+ a month; StartupPedia: about 100 a day), so they are left out.",
+    "'15 outlets' appears in all three sources, but it dates from Jan 2023 to Aug 2024 coverage.",
+    "The quotes are verbatim from The Better India (Jan 2023).",
+    "Spelling of his surname varies: 'Vashisht' (The Better India article) vs 'Vashist' (The Better India web story)."
+   ],
+   "photo": {
+    "src": "img/2026-12-16-sunil-vashisht.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://www.thebetterindia.com/307949/sunil-vashisht-founder-of-flying-cakes-brand-delhi-noida-inspirational-journey/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-16-sunil-vashisht/01.jpg",
+    "slides/2026-12-16-sunil-vashisht/02.jpg",
+    "slides/2026-12-16-sunil-vashisht/03.jpg",
+    "slides/2026-12-16-sunil-vashisht/04.jpg",
+    "slides/2026-12-16-sunil-vashisht/05.jpg",
+    "slides/2026-12-16-sunil-vashisht/06.jpg",
+    "slides/2026-12-16-sunil-vashisht/07.jpg",
+    "slides/2026-12-16-sunil-vashisht/08.jpg",
+    "slides/2026-12-16-sunil-vashisht/09.jpg",
+    "slides/2026-12-16-sunil-vashisht/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-16-arjun-deshpande",
+   "date": "2026-12-16",
+   "founder": "Arjun Deshpande",
+   "company": "Generic Aadhaar",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "A QUESTION AT **AGE 14** → A PHARMA STARTUP AT **16** SELLING MEDICINES UP TO **80% CHEAPER**, BACKED BY RATAN TATA",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Thane, age 14.** A boy tags along with his mother, who works in pharma, visiting companies and trade fairs. He notices something that doesn't add up..."
+    },
+    {
+     "visual": "Photo: close-up of generic medicine strips",
+     "text": "Other countries buy generic medicines from India and sell them cheaply. At home, the same drugs carry brand names and cost more. 'Why is this not the case in India when we are the manufacturing hub for pharmaceuticals?'"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Arjun Deshpande** can't let the question go. He sees a second problem too: small neighbourhood chemists are being squeezed. 'When a chemist shuts, an entire family suffers.' So he decides to build something..."
+    },
+    {
+     "visual": "Photo: small neighbourhood chemist shop in Maharashtra",
+     "text": "At **16**, he starts **Generic Aadhaar**. The plan: buy generics straight from approved manufacturers and cut out the middlemen. But who will sell them?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Licensed local chemists join as partners under one brand and share the profits. Customers pay up to **80% less**. Then one of India's most respected businessmen takes notice..."
+    },
+    {
+     "visual": "Photo: portrait of Ratan Tata",
+     "text": "In **May 2020**, **Ratan Tata** personally invests in the teenager's startup. The amount is undisclosed, and it's a minor stake, not the 50% some reports claimed. Now Arjun has to deliver..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He is **18**. His investor is a legend. His competitors are big pharma companies and e-commerce giants. Can a teenager's model scale?"
+    },
+    {
+     "visual": "Photo: young founder speaking on a TEDx stage",
+     "text": "He takes the idea on stage, including **TEDx** talks, pitching cheaper generics and stronger small chemists. The partner network keeps growing, store by store..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Arjun is CEO of Generic Aadhaar, still selling generics through partner chemists at up to 80% below usual prices. It started with one question at 14."
+    }
+   ],
+   "caption": "At 14, he asked why medicines cost so much in India.\n\nHe saw India's generics sold cheaply abroad but rebranded at home.\nAt 16, he started Generic Aadhaar in Thane.\nHe cut out middlemen and partnered with small chemists.\nCustomers pay up to 80% less.\nIn 2020, Ratan Tata personally invested in his startup.\n\nA teenager's pharma startup, backed by Ratan Tata and selling medicines up to 80% cheaper.\n\nSometimes one stubborn question is enough to start a company.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#ArjunDeshpande #GenericAadhaar #YoungFounder #RatanTata #AffordableHealthcare #1x1Founders",
+   "sources": [
+    {
+     "title": "Thane Teenager's Pharma Startup Brings Down Medicine Cost by 80%, Gets Investment from Ratan Tata",
+     "url": "https://thebetterindia.com/226587/maharashtra-startup-ratan-tata-investment-thane-young-entrepreneur-affordable-medicines-inspiring-india-gop94"
+    },
+    {
+     "title": "Generic Aadhaar - India's Fastest Growing Pharmaceutical Company",
+     "url": "https://startuptalky.com/generic-aadhaar-success-story/"
+    },
+    {
+     "title": "Meet Arjun Deshpande, Ratan Tata-backed founder of Rs 500 crore firm who helped Odisha crash victims",
+     "url": "https://dnaindia.com/business/report-meet-arjun-deshpande-ratan-tata-backed-founder-of-rs-500-crore-firm-who-helped-odisha-crash-victims-3046276/amp"
+    }
+   ],
+   "checks": [
+    "The founding year differs: The Better India says April 2019; DNA and StartupTalky say 2018. The slides avoid giving a founding year.",
+    "His age at founding: DNA and StartupTalky say 16. The Better India says he was 18 in May 2020, which suggests about 17 at an April 2019 launch.",
+    "Tata's stake: The Better India says it was a minor, undisclosed investment and adds an editor's note rejecting the reported 50%. A Business Standard headline claimed 50% (that page returned a 403 error). The 'personal' investment detail comes from a Business Standard search snippet, not an opened page.",
+    "Left out because only one source gave them: the ₹15 lakh from his parents (The Better India), 30 outlets in 2020 (The Better India), 2,000+ stores and a ₹500 crore valuation in 2023 (DNA), and Odisha crash relief (DNA).",
+    "StartupTalky's page says its content was 'approved by Generic Aadhaar', so it is partly company-sourced.",
+    "The 'Why is this not the case in India…' quote is verbatim from StartupTalky. The 'When a chemist shuts…' quote is verbatim from The Better India.",
+    "'Today' rests on DNA (June 2023) calling him CEO. I found no 2026 update.",
+    "Ratan Tata died in October 2024. The slides only refer to the 2020 investment."
+   ],
+   "photo": {
+    "src": "img/2026-12-16-arjun-deshpande.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://thebetterindia.com/226587/maharashtra-startup-ratan-tata-investment-thane-young-entrepreneur-affordable-medicines-inspiring-india-gop94",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-16-arjun-deshpande/01.jpg",
+    "slides/2026-12-16-arjun-deshpande/02.jpg",
+    "slides/2026-12-16-arjun-deshpande/03.jpg",
+    "slides/2026-12-16-arjun-deshpande/04.jpg",
+    "slides/2026-12-16-arjun-deshpande/05.jpg",
+    "slides/2026-12-16-arjun-deshpande/06.jpg",
+    "slides/2026-12-16-arjun-deshpande/07.jpg",
+    "slides/2026-12-16-arjun-deshpande/08.jpg",
+    "slides/2026-12-16-arjun-deshpande/09.jpg",
+    "slides/2026-12-16-arjun-deshpande/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-16-bhavin-turakhia",
+   "date": "2026-12-16",
+   "founder": "Bhavin Turakhia",
+   "company": "Directi / Zeta",
+   "angle": "Bootstrapped",
+   "status": "verified",
+   "cover": "A **₹25,000 LOAN** FROM DAD IN **1998** → A **$2 BILLION** BANKING-TECH COMPANY, WITH NO VC MONEY AT THE START",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai, 1998.** Two brothers, the younger just **16**, want to start an internet business. They have no investors, only one person they can ask..."
+    },
+    {
+     "visual": "Photo: late-1990s desktop computer with a CRT monitor",
+     "text": "Their father, a chartered accountant, lends them **₹25,000**. That's the entire starting capital. What if it's gone in a month?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Bhavin Turakhia** and his brother Divyank launch **Directi**, a web hosting and domain registration company. Bhavin drops out of college to go all in. 'I decided that I will drop out to pursue business.'"
+    },
+    {
+     "visual": "Photo: rows of server racks in a data centre",
+     "text": "India's internet market is tiny, so they sign up customers abroad. They're profitable from the start and repay Dad's loan within months. Do they ever need outside money?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "'We were profitable from the beginning,' Divyank says. For years they grow on their own cash. Bhavin's rule: focus on **value, not valuation**. How big can it get?"
+    },
+    {
+     "visual": "Photo: young tech team working in a Mumbai office",
+     "text": "They build BigRock, ResellerClub, LogicBoxes and Webhosting.info. In **2014** they sell those four businesses to Endurance for **$160 million**. And that's not the biggest deal..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Divyank's ad-tech firm Media.net sells to a Chinese consortium for **$900 million**, with the deal closing in **2016**. The brothers become billionaires. Bhavin starts over..."
+    },
+    {
+     "visual": "Photo: Bhavin Turakhia speaking on stage",
+     "text": "In **2015** he co-founds **Zeta**, banking software for banks and fintechs. In **2021** SoftBank Vision Fund 2 leads a **$250 million** round, and Zeta becomes a unicorn. Next?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **February 2025**, Zeta is valued at **$2 billion**. Bhavin also runs Titan, Flock, Radix and Neo. It all began with ₹25,000 borrowed from Dad."
+    }
+   ],
+   "caption": "Their entire starting capital was ₹25,000, borrowed from their father.\n\n1998: two Mumbai brothers start Directi, the younger only 16.\nThey were profitable from the start and repaid the loan within months.\nThey grew for years on their own cash.\nIn 2014 they sold four businesses for $160 million.\nIn 2015 Bhavin co-founded Zeta, banking software for banks.\n\nIn 2025, Zeta was valued at $2 billion.\n\nValue first. Valuation later.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#BhavinTurakhia #Bootstrapped #Zeta #Directi #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Bhavin Turakhia - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bhavin_Turakhia"
+    },
+    {
+     "title": "Business as unusual (The Week)",
+     "url": "https://www.theweek.in/theweek/business/turakhia-brothers.html"
+    },
+    {
+     "title": "Soft start, sharp growth - BusinessToday",
+     "url": "https://www.businesstoday.in/magazine/new-business/story/soft-start-sharp-growth-127192-2008-08-21"
+    },
+    {
+     "title": "Zeta valued at $2B in new funding",
+     "url": "https://techcrunch.com/2025/02/10/zeta-valued-at-2b-in-new-funding/"
+    }
+   ],
+   "checks": [
+    "These figures stay in US dollars as reported ($160M, $900M, $250M, $2B). No sourced rupee conversion was found, so none was invented. The style rule asks for rupees, so please convert at the deal-year rate before posting if you want it.",
+    "Bhavin's age in 1998 differs: Wikipedia says 18; The Week and Business Today say 19 (born 21 Dec 1979). The slides only give Divyank's age, 16, which all sources agree on.",
+    "Who lent the money: The Week says their father, Mahendra Turakhia, a chartered accountant. Business Today says 'parents'.",
+    "Loan repayment: Business Today says within one month; The Week quotes 'first quarter'. The slides say 'within months'.",
+    "The $900M Media.net sale was Divyank's company (The Week; an Economic Times headline cited on Wikipedia). It was announced in 2015 and closed in 2016.",
+    "Bootstrapping: the brothers' first outside investment was Ashmore's 2008 investment in the Directi unit Skenzo (Business Today), so 'no VC money at the start' is accurate but 'never' would not be.",
+    "Zeta's $2B valuation (Feb 2025, $50M from Optum) is the latest round I found. I saw no 2026 round.",
+    "Zeta's 2021 $250M round and $1.15B pre-money valuation are confirmed by TechCrunch 2025 and Wikipedia ($1.45B post-money).",
+    "The 'I decided that I will drop out…' quote is Bhavin's, and the 'We were profitable from the beginning' quote is Divyank's. Both are verbatim from The Week (2017).",
+    "The Quartz, YourStory and Zee News pages returned 403/404 errors, so they could not be opened and are not listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-16-bhavin-turakhia.jpg",
+    "credit": "Vidhinayar",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Bhavin_Turakhia",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-16-bhavin-turakhia/01.jpg",
+    "slides/2026-12-16-bhavin-turakhia/02.jpg",
+    "slides/2026-12-16-bhavin-turakhia/03.jpg",
+    "slides/2026-12-16-bhavin-turakhia/04.jpg",
+    "slides/2026-12-16-bhavin-turakhia/05.jpg",
+    "slides/2026-12-16-bhavin-turakhia/06.jpg",
+    "slides/2026-12-16-bhavin-turakhia/07.jpg",
+    "slides/2026-12-16-bhavin-turakhia/08.jpg",
+    "slides/2026-12-16-bhavin-turakhia/09.jpg",
+    "slides/2026-12-16-bhavin-turakhia/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-15-jayaram-banan",
    "date": "2026-12-15",
