@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-17T14:30",
+ "updated": "2026-12-17T19:30",
  "items": [
+  {
+   "id": "202612171930-social-worth-technologies-fibe-formerly-earlysalar",
+   "added": "2026-12-17T19:30",
+   "published": "2026-12-17",
+   "headline": "Fibe lists 2% below its IPO price, then closes about 8% higher on day one",
+   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
+   "founder": "Akshay Mehrotra",
+   "summary": "Fibe's shares opened at ₹175.10 on BSE, 2.18% below the ₹179 IPO price, and at ₹177.95 on NSE. They recovered during the day and closed at ₹193.24 on NSE, about 8% above the issue price, giving a market cap of about ₹7,333 Cr. Fibe made a ₹257 Cr profit in FY26 on about ₹1,585 Cr revenue, and co-founders Akshay Mehrotra and Ashish Goyal sold no shares in the IPO.",
+   "post_idea": "Carousel: 'From red to green in one day.' Slide 1: listed 2% down. Slide 2: closed 8% up. Slide 3: how a salary-advance app started in 2015 reached ₹257 Cr profit. Slide 4: early backer Chiratae made about 9.8X, and the founders didn't sell a single share. End with: 'Would you have held or sold at open?'",
+   "cover": "LISTED IN THE RED. CLOSED **8%** UP. FIBE IS NOW A **₹7,300 CR** COMPANY",
+   "why": "Young Indians use apps like Fibe for salary advances. The 'weak start, strong finish' story is easy to follow, and 'the founders didn't sell' is a confidence angle the audience shares.",
+   "sources": [
+    {
+     "title": "Entrackr: Fibe shares list at discount to IPO price on NSE and BSE",
+     "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299"
+    },
+    {
+     "title": "Inc42: [Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
+     "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/"
+    },
+    {
+     "title": "Business Standard: FIBE shares make weak market debut, list at 2% discount to IPO price",
+     "url": "https://www.business-standard.com/markets/news/fibe-shares-make-weak-market-debut-list-at-2-discount-to-ipo-price-126121700207_1.html"
+    }
+   ],
+   "check": "The closing price and market cap (₹193.24 NSE close, ₹7,332.7 Cr) come from Inc42's 17:35 IST update; check them against the final NSE/BSE close. Inc42 says the stock closed 7.96% above the issue price; 'about 8%' is rounded. Chiratae's ~9.84X return comes from Entrackr only. We already covered Fibe's IPO subscription; this post is only about the listing.",
+   "photo": {
+    "src": "img/news-202612171930-social-worth-technologies-fibe-formerly-earlysalar.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612171930-genworks-health",
+   "added": "2026-12-17T19:30",
+   "published": "2026-12-16",
+   "headline": "GenWorks Health raises ₹65 Cr to take medical imaging to small-town India",
+   "company": "GenWorks Health",
+   "founder": "Ganeshprasad S",
+   "summary": "Bengaluru's GenWorks Health raised ₹65 Cr in a round led by its existing investors, Somerset Indus Capital Partners and Evolvence Equity Partners, with Wipro GE Healthcare also investing. Listed pharma distributor Entero Healthcare joined as a strategic minority investor. GenWorks sells medical equipment such as ultrasound machines in 700+ districts, and will use the money for working capital and product availability.",
+   "post_idea": "Single image or 3-slide carousel: 'The startup taking hospital-grade scanners to Tier-2 and Tier-3 India.' Angle: healthcare access beyond the metros. A Wipro GE-backed company reaching 700+ districts.",
+   "cover": "**₹65 CR** TO PUT ULTRASOUND MACHINES IN **700+** DISTRICTS",
+   "why": "A Bharat-focused, mission-driven story. It is also a reminder that boring B2B distribution businesses raise serious money, which suits aspiring founders.",
+   "sources": [
+    {
+     "title": "Entrackr: GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
+     "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
+    },
+    {
+     "title": "Inc42: GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+     "url": "https://inc42.com/buzz/genworks-health-nets-%E2%82%B965-cr-to-scale-healthcare-solutions-platform/"
+    }
+   ],
+   "check": "No valuation has been disclosed. The FY26 figures (revenue ₹37.5 Cr, up 89%; loss ₹43.8 Cr) and Entero's ₹20 Cr share of the round come from other outlets (Indian Startup News, Entrepreneur India). Confirm them in a filing before using them. I did not open the Inc42 article myself.",
+   "photo": {
+    "src": "img/news-202612171930-genworks-health.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612171930-spacerelays",
+   "added": "2026-12-17T19:30",
+   "published": "2026-12-16",
+   "headline": "Skyroot's co-founders back SpaceRelays, a startup building tiny laser links for satellites",
+   "company": "SpaceRelays",
+   "founder": "Manasvi Bhatt, Soumya Pratap Tripathy",
+   "summary": "SpaceRelays, founded in January 2025, raised ₹8.58 Cr (about $1 Mn) in a pre-seed round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also invested. The startup is building chip-scale laser communication terminals for low-earth-orbit satellites, which it says could be up to 90% smaller and lighter than current ones.",
+   "post_idea": "Reel or carousel: 'Satellites talking to each other with lasers, built by a startup that's under 2 years old.' Hook: India's space founders (Skyroot) are now investing in the next generation. Explain the tech simply: radio is slow and bulky, a laser on a chip is small and fast.",
+   "cover": "SKYROOT'S FOUNDERS JUST BACKED A **1-YEAR-OLD** SPACE STARTUP: **₹8.58 CR** FOR LASER-LINKED SATELLITES",
+   "why": "Spacetech and deeptech excite students and engineers. 'Founders backing founders' (Skyroot to SpaceRelays) is a strong ecosystem story for young builders.",
+   "sources": [
+    {
+     "title": "Entrackr: SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+     "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+    },
+    {
+     "title": "Dealroom news: SpaceRelays raises $1M in pre-seed round led by Campus Fund for satellite laser links",
+     "url": "https://app.dealroom.co/news/feed/spacerelays-raises-1m-in-pre-seed-round-led-by-campus-fund-for-satellite-laser-links"
+    }
+   ],
+   "check": "Entrackr is the only source here from the approved list; the second is an aggregator. Find a YourStory, Inc42 or company press release before publishing. The '90% smaller' figure is the company's own claim and hasn't been tested in hardware yet. No valuation has been disclosed.",
+   "photo": {
+    "src": "img/news-202612171930-spacerelays.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612171930-peercheque",
+   "added": "2026-12-17T19:30",
+   "published": "2026-12-17",
+   "headline": "Aakrit Vaish and Miten Sampat's Peercheque pauses new investments after 34 startup bets",
+   "company": "Peercheque",
+   "founder": "Aakrit Vaish, Miten Sampat",
+   "summary": "Peercheque is the early-stage investment syndicate run by Haptik co-founder Aakrit Vaish and Miten Sampat. It has paused new investments after putting ₹41.5 Cr into 34 startups since 2022. Inc42 reports that it told investors it 'cannot give new investments the time they deserve'. The portfolio's reported gross IRR is 45.53%, MOIC is 2.23X and DPI is 0.24X.",
+   "post_idea": "Lesson carousel: 'Why a top angel syndicate just hit pause.' Slides: what Peercheque is → ₹41.5 Cr across 34 startups → the honest reason (no time) → a simple explainer of IRR vs DPI (paper gains vs cash returned, 0.24X) → the lesson: focus beats spreading yourself thin.",
+   "cover": "**34** STARTUP BETS. **₹41.5 CR** DEPLOYED. THEN THEY HIT PAUSE.",
+   "why": "An unusually honest 'we don't have time' admission from well-known operators. It also teaches the audience VC basics (IRR vs DPI) without being a shutdown story.",
+   "sources": [
+    {
+     "title": "Inc42: Aakrit Vaish, Miten Sampat's Peercheque Hits Pause On New Investments After 34 Startup Bets",
+     "url": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/"
+    },
+    {
+     "title": "Chip Dispatch: Peercheque Pauses Investments After 34 Startup Bets",
+     "url": "https://chipdispatch.com/articles/peercheque-pauses-new-investments-after-34-startup-bets"
+    }
+   ],
+   "check": "This is an Inc42 exclusive based on an email to investors. Chip Dispatch is not on the approved outlet list, and there is no official Peercheque statement yet. Wait for a second reputable outlet or a statement from the founders. The reasons reported elsewhere (Vaish's Activate AI fund, Sampat's bigger role at CRED) are not confirmed by Peercheque itself.",
+   "photo": {
+    "src": "img/news-202612171930-peercheque.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612171430-incore-semiconductors",
    "added": "2026-12-17T14:30",
