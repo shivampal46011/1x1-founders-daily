@@ -1,6 +1,410 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "stories": [
+  {
+   "id": "2026-12-17-dhirubhai-ambani",
+   "date": "2026-12-17",
+   "founder": "Dhirubhai Ambani",
+   "company": "Reliance Industries",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "**₹300 A MONTH** AT A GAS STATION IN ADEN -> FOUNDER OF A **₹19 LAKH CRORE** COMPANY. IT STARTED WITH **ONE TABLE AND THREE CHAIRS**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1932. Chorwad, Gujarat.** A boy is born to a village schoolteacher. He leaves high school early. Soon, he will cross the sea to find work..."
+    },
+    {
+     "visual": "Photo: Old harbour of Aden, 1950s, ships and dockside warehouses",
+     "text": "At **17**, he gets on a boat to **Aden**, where his brother already works. His first job is at a gas station. His pay is **₹300 a month**..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Dhirubhai Ambani**. Later he works as a clerk at A. Besse & Co., one of the biggest trading firms in Aden. He is watching how big trade really works. But he doesn't want to work for someone else forever..."
+    },
+    {
+     "visual": "Photo: Black-and-white Bombay street market, late 1950s",
+     "text": "**1958.** He comes back to India to try his own business in the textile market. No factory. No famous name. Who would trust a former gas station worker?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He teams up with his second cousin, Champaklal Damani. They trade **polyester yarn and spices** between India and Yemen. The business is called Reliance Commercial Corporation. The office is tiny..."
+    },
+    {
+     "visual": "Photo: Narrow old lane in Masjid Bunder, Mumbai",
+     "text": "A **350 sq ft room** on Narsinatha Street, **Masjid Bunder**. One telephone. One table. Three chairs. This is the first office of what will become Reliance. Then the partnership ends..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1965.** The cousins part ways and Dhirubhai goes solo. In **1966**, he starts his own textile mill at **Naroda**, Ahmedabad. A trader is now a manufacturer. But he still needs money to grow..."
+    },
+    {
+     "visual": "Photo: Crowded 1970s Indian stock exchange trading floor",
+     "text": "**1977.** He takes Reliance public and invites everyday Indians to own shares in his company. Many Indians had never bought a share before. Would they believe in him?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Dhirubhai dies on 6 July 2002, aged 69. In December 2025, Reliance is worth over **₹19 lakh crore**. It all began with ₹300 a month and three chairs."
+    }
+   ],
+   "caption": "He earned ₹300 a month at a gas station. He built India's biggest company.\n\nBorn in 1932 in Chorwad, Gujarat, son of a village schoolteacher.\nMoved to Aden at 17 and worked at a gas station, then as a clerk.\nCame home in 1958 to start his own business.\nFirst office: a 350 sq ft room in Masjid Bunder with one table and three chairs.\nStarted his own textile mill at Naroda in 1966 and took Reliance public in 1977.\nIn December 2025, Reliance was worth over ₹19 lakh crore.\n\nYou don't need a big office to start. Three chairs were enough.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#DhirubhaiAmbani #Reliance #RagsToRiches #IndianFounders #1x1Founders #EntrepreneurIndia",
+   "sources": [
+    {
+     "title": "Dhirubhai Ambani - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani"
+    },
+    {
+     "title": "Ambani: From a gas station attendant to Reliance owner (Arab News)",
+     "url": "https://www.arabnews.com/opinion/ambani-from-a-gas-station-attendant-to-reliance-owner-429493"
+    },
+    {
+     "title": "Dhirubhai Ambani 89th Birth Anniversary: Here are a few lesser-known facts about India's tycoon (Free Press Journal)",
+     "url": "https://www.freepressjournal.in/india/dhirubhai-ambani-89th-birth-anniversary-here-are-a-few-lesser-known-facts-about-indias-tycoon"
+    },
+    {
+     "title": "How Mukesh Ambani, Anil Ambani's father Dhirubhai Ambani started Reliance in small room with…, it had one table… (India.com)",
+     "url": "https://www.india.com/business/how-mukesh-ambani-anil-ambanis-father-dhirubhai-ambani-started-reliance-in-small-room-with-cousin-champaklal-damani-at-in-mumbais-masjid-bunder-area-it-had-one-table-3-chairs-telephone-8224891/"
+    },
+    {
+     "title": "Dhirubhai Ambani: Mukesh Ambani's father's first salary was Rs 300; lesser-known facts about Reliance founder (DNA India)",
+     "url": "https://www.dnaindia.com/business/report-dhirubhai-ambani-mukesh-ambani-s-father-s-first-salary-was-rs-300-lesser-known-facts-about-reliance-founder-3036139"
+    }
+   ],
+   "checks": [
+    "Sources disagree on which job paid ₹300 a month. India.com says it was the gas-station job, FPJ says it was his clerk job at A. Besse & Co., and DNA says it was his first salary at a petrol station. Slide 2 ties ₹300 to the gas-station period. Consider rewording it to 'He earns about ₹300 a month in Aden' to be safe.",
+    "Age 17 at Aden comes from FPJ, plus DNA's article body as summarised by the fetch tool. I couldn't read DNA word for word. Wikipedia only says 'It is also said that he worked at a gas station', so the gas-station job is widely reported but not firmly documented.",
+    "Starting capital is left out on purpose. India.com says ₹15,000, Business Standard (in search snippets, couldn't open) says he came back with ₹50,000, and another source says the amount varies.",
+    "Founding year: Wikipedia says 1958, India.com says 1960, and FPJ says Reliance Industries in 1977. The story only says he came back in 1958 and doesn't give a founding year.",
+    "Wikipedia and Arab News both describe the cousin trade as yarn imported and spices exported to Yemen. India.com reverses the direction. The slide just says 'between India and Yemen'.",
+    "Arab News puts the 1966 mill at Naroda, Ahmedabad. India.com says 1966 but places it 'in Maharashtra'. I used Naroda (Arab News; widely known).",
+    "The ₹19 lakh crore figure comes from one source only: India.com, Dec 2025, 'over Rs 19.19 lakh crore' market cap. Update it to the latest market cap before posting.",
+    "The 1977 IPO being 'oversubscribed seven times' comes from India.com only, so I left it out. 'Many Indians had never bought a share before' is a softened version of India.com's 'ushering the equity cult'. Remove it if you want strict wording.",
+    "Business Standard (403) and Britannica (blocked) could not be opened, so they aren't listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-17-dhirubhai-ambani.jpg",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "from": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-17-dhirubhai-ambani/01.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/02.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/03.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/04.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/05.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/06.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/07.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/08.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/09.jpg",
+    "slides/2026-12-17-dhirubhai-ambani/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-17-sabeer-bhatia",
+   "date": "2026-12-17",
+   "founder": "Sabeer Bhatia",
+   "company": "Hotmail",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "A STUDENT ON A **SCHOLARSHIP** WITH A FREE EMAIL IDEA -> **8.5 MILLION USERS** IN 18 MONTHS AND A **$400 MILLION** SALE TO MICROSOFT",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1985. Pilani, Rajasthan.** A boy born in **Chandigarh** joins BITS Pilani. Two years in, he wins a very competitive transfer scholarship to **Caltech** in America..."
+    },
+    {
+     "visual": "Photo: California university campus, palm trees, late 1980s",
+     "text": "He lands in the US at **19**, on scholarship. Next is a master's in electrical engineering at **Stanford**. Then a job as a hardware engineer at **Apple**. A safe career. But he wants more..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Sabeer Bhatia**. With his colleague **Jack Smith**, he plans a company. The idea: email you can open from any computer, for free. Now they need money..."
+    },
+    {
+     "visual": "Photo: 1990s Silicon Valley office, beige computers on desks",
+     "text": "Venture capital firm Draper backs them with about **$300,000**. Small money for Silicon Valley. Can two engineers turn it into something big?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**4 July 1996.** American Independence Day. **Hotmail** goes live. Free email, open to anyone with an internet connection. Then people start signing up..."
+    },
+    {
+     "visual": "Photo: Old Hotmail login screen on a CRT monitor",
+     "text": "By **December 1997**, Hotmail has more than **8.5 million users**. All in about 18 months. Then the biggest software company in the world calls..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Microsoft** wants to buy Hotmail. Its first offer is far below what he wants. He keeps negotiating for months. Does he hold out, or take the money?"
+    },
+    {
+     "visual": "Photo: Microsoft campus in Redmond, 1990s",
+     "text": "He holds out. Microsoft buys Hotmail for about **$400 million**, paid in Microsoft stock. That's around **₹3,320 crore** at today's exchange rate. He is still in his twenties."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Later he starts Arzoo and JaxtrSMS, and in 2021 he co-founds ShowReel. None become another Hotmail. But Hotmail lives on as Outlook.com. One idea was enough."
+    }
+   ],
+   "caption": "He arrived in the US as a scholarship student. He sold his startup to Microsoft for $400 million.\n\nStudied at BITS Pilani, then won a transfer scholarship to Caltech.\nStanford master's, then a job as a hardware engineer at Apple.\nStarted Hotmail with Jack Smith on about $300,000.\nLaunched on 4 July 1996 and had over 8.5 million users by December 1997.\nKept negotiating when Microsoft's first offer came in.\nMicrosoft bought Hotmail for about $400 million (around ₹3,320 crore at today's rates).\n\nKnow what your idea is worth before someone else tells you.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#SabeerBhatia #Hotmail #YoungFounder #IndianFounders #1x1Founders #StartupIndia",
+   "sources": [
+    {
+     "title": "Sabeer Bhatia - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sabeer_Bhatia"
+    },
+    {
+     "title": "Outlook.com - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Outlook.com"
+    },
+    {
+     "title": "Mr Hotmail listens to the future - NZ Herald",
+     "url": "https://nzherald.co.nz/technology/mr-hotmail-listens-to-the-future/XBB65QK7ZEUP7GT5FHAEXEBDAM"
+    },
+    {
+     "title": "Meet man, who sold his 18-month-old company to Microsoft, is currently worth Rs 1660 crores, he is... (DNA India)",
+     "url": "https://dnaindia.com/business/report-meet-man-who-sold-his-18-month-old-company-to-microsoft-is-currently-worth-rs-1660-crores-he-is-3105650/amp"
+    }
+   ],
+   "checks": [
+    "Microsoft's first offer is disputed: NZ Herald (2002) says US$200 million, DNA says $140 million. The slides only say 'far below'.",
+    "Sale year: Outlook.com Wikipedia, NZ Herald and DNA say December 1997. The Sabeer Bhatia Wikipedia page says 1998, without a citation. The slides give no sale year.",
+    "His age at the sale isn't stated in any source I opened. Born 30 Dec 1968, he'd be 28 or 29 depending on the exact date. 'Still in his twenties' is safe. Don't write '29' unless you confirm it.",
+    "Seed money: Outlook.com Wikipedia says 'about $310,000' from Draper Associates. A 1998 Wired article title (listed on his Wikipedia page) says $300,000. DNA names Draper Fisher Jurvetson but gives no amount. The slide uses 'about $300,000'.",
+    "₹3,320 crore is a modern-rate conversion that comes from a DNA India headline, not a 1997 rupee value. US$ figures are kept because the deal was done in dollars.",
+    "'Lands in the US at 19, on scholarship' comes from NZ Herald only. The Caltech transfer scholarship is from Wikipedia. The 'arrived with US$250' detail is single-source (NZ Herald), so I left it out.",
+    "'Email you can open from any computer, for free' is a generic description of Hotmail. The sources don't give the founders' exact pitch.",
+    "The ILCTR Hall of Fame page returned 404 and isn't listed."
+   ],
+   "photo": {
+    "src": "img/2026-12-17-sabeer-bhatia.jpg",
+    "credit": "en.wikipedia.org",
+    "license": "",
+    "from": "https://en.wikipedia.org/wiki/Outlook.com",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-17-sabeer-bhatia/01.jpg",
+    "slides/2026-12-17-sabeer-bhatia/02.jpg",
+    "slides/2026-12-17-sabeer-bhatia/03.jpg",
+    "slides/2026-12-17-sabeer-bhatia/04.jpg",
+    "slides/2026-12-17-sabeer-bhatia/05.jpg",
+    "slides/2026-12-17-sabeer-bhatia/06.jpg",
+    "slides/2026-12-17-sabeer-bhatia/07.jpg",
+    "slides/2026-12-17-sabeer-bhatia/08.jpg",
+    "slides/2026-12-17-sabeer-bhatia/09.jpg",
+    "slides/2026-12-17-sabeer-bhatia/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-17-mira-kulkarni",
+   "date": "2026-12-17",
+   "founder": "Mira Kulkarni",
+   "company": "Forest Essentials",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "MARRIED AT **20**, BACK HOME WITH **2 LITTLE KIDS** AND A SOAP HOBBY -> **NEARLY 200 STORES** AND **ESTÉE LAUDER** BUYING THE WHOLE BRAND",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Delhi.** A young woman marries at **20** and moves to **Chennai**. Years later, she says she was 'completely unaware and unexposed' at that age. Life doesn't go to plan..."
+    },
+    {
+     "visual": "Photo: Quiet Delhi home courtyard, a mother with two small children",
+     "text": "She comes back with **two little children** to look after. No business degree. No business plan. Just a curiosity about old ways of making things..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Mira Kulkarni**. As a hobby, she starts learning how to extract oils and make soaps by hand. Small batches. Could a hobby feed a family?"
+    },
+    {
+     "visual": "Photo: Handmade Ayurvedic soaps and candles on a wooden table",
+     "text": "**2000. New Delhi.** She starts **Forest Essentials**, selling handmade **soaps and candles**. Even her own son wonders where this is going. Then a big order arrives..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "A Delhi hotel, the **Hyatt Regency**, orders her soaps for its rooms. Her team takes the order before they even have the capacity to make that much. Can they deliver?"
+    },
+    {
+     "visual": "Photo: A small luxury store front in a Delhi market",
+     "text": "They deliver, and the business grows. She opens company-owned stores in prime locations, just **one or two a year** for about seven or eight years. No ads. Only word of mouth. Then a global giant notices..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2008.** The **Estée Lauder Companies** invests in Forest Essentials. A brand that began with handmade soap now has one of the world's biggest beauty groups behind it. Will she lose control?"
+    },
+    {
+     "visual": "Photo: Modern Forest Essentials store interior with brass and wood",
+     "text": "She doesn't. In **2020**, Estée Lauder raises its stake to **49%**. Mira stays in charge. The brand reaches London's **Covent Garden** in 2022..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **March 2026**, Estée Lauder agrees to buy the remaining shares. Mira stays on as founder and MD. Nearly **200 stores**. It started with a small batch of soap."
+    }
+   ],
+   "caption": "She came back home with two little kids and a soap-making hobby.\n\nMarried at 20 and moved from Delhi to Chennai.\nCame back with two small children and started making soap in small batches.\nStarted Forest Essentials in 2000 with handmade soaps and candles.\nThe Hyatt Regency in Delhi ordered her soaps for its rooms.\nGrew by word of mouth, opening one or two stores a year.\nEstée Lauder invested in 2008, went to 49% in 2020 and agreed in 2026 to buy the rest. The brand has nearly 200 stores.\n\nA small batch is still a start.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#MiraKulkarni #ForestEssentials #WomenFounders #IndianFounders #1x1Founders #Ayurveda",
+   "sources": [
+    {
+     "title": "Mira Kulkarni on life, its lessons, and all things beauty - Harpers bazaar",
+     "url": "https://www.harpersbazaar.in/beauty/story/mira-kulkarni-on-life-its-lessons-and-all-things-beauty-565119-2023-02-23"
+    },
+    {
+     "title": "Forest Essentials - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Forest_Essentials"
+    },
+    {
+     "title": "The Forest Essentials Story: Pioneering Luxury Ayurveda in India - DSG Consumer Partners",
+     "url": "https://dsgcp.com/insights/the-forest-essentials-story-pioneering-luxury-ayurveda-in-india"
+    },
+    {
+     "title": "BW MIW: Mira Kulkarni - A Savvy Entrepreneur - BW Businessworld",
+     "url": "https://www.businessworld.in/article/bw-miw-mira-kulkarni-a-savvy-entrepreneur-513245"
+    },
+    {
+     "title": "The Estée Lauder Companies and Forest Essentials to Enter a New Chapter in Their Long-Term Partnership",
+     "url": "https://elcompanies.com/en/news-and-media/newsroom/press-releases/2026/03-05-2026-054514302"
+    },
+    {
+     "title": "Estée Lauder Companies acquires Forest Essentials as part of 'long-term commitment to India' (Cosmetics Business)",
+     "url": "https://www.cosmeticsbusiness.com/estee-lauder-companies-acquires-forest-essentials-india-market-commitment"
+    }
+   ],
+   "checks": [
+    "Her personal story (married at 20, moved to Chennai, came back with two little children, started small batches of soap) comes from one source only: Harper's Bazaar India, Feb 2023, based on her autobiography 'Essentially Mira'. A YourStory piece titled 'single mother...' exists but returned 403, so the slides do NOT say 'single mother' or 'divorce'. Check the book before adding either.",
+    "The 'completely unaware and unexposed' quote is her own words in Harper's Bazaar (2023). It's single-source but quoted verbatim.",
+    "Founding year: Wikipedia and all the Estée Lauder sources say 2000. Her son Samrath Bedi said '2001' in the DSG podcast.",
+    "Starting capital is left out because the sources conflict: Wikipedia says ₹2 lakh, Samrath Bedi (DSG) says ₹50,000.",
+    "The hotel order is in two sources. Wikipedia names the Hyatt Regency, Delhi. Samrath Bedi (DSG) says they 'took a hotel order without having any capacity' but doesn't name the hotel. Linking the two is a reasonable inference.",
+    "'Even her own son wonders where this is going' paraphrases Samrath Bedi on the DSG podcast ('candles, soaps... where is this going to go?'). It's single-source, so cut it if you want strict two-source wording.",
+    "'One or two stores a year for seven to eight years' and 'no marketing, word of mouth' come from BW Businessworld (2024). DSG separately says the first store was in Khan Market in 2004, which is single-source and not used.",
+    "2008 stake size: only Wikipedia says 20%, so it's left out. 49% in 2020 is confirmed by Estée Lauder, Entrackr and Cosmetics Business.",
+    "The 2026 full acquisition was announced 5 March 2026 and was expected to close in H2 2026, subject to approvals. I couldn't confirm it has closed, so the slide says 'agrees to buy'.",
+    "Roles: the Estée Lauder 2026 release says Mira is Founder & MD and Samrath Bedi is Executive Director. Wikipedia calls Samrath MD. I used the 2026 release.",
+    "'Nearly 200 stores' is from Estée Lauder and Cosmetics Business (2026). Wikipedia's '130 stores' is from 2017. FY25 revenue of ₹578 crore (Entrackr) is internally inconsistent in that article, so it's left out.",
+    "Her age at the start isn't stated. Harper's says she was 67 in Feb 2023, which suggests she was in her mid-40s in 2000, but that's my own calculation. The slides don't use it.",
+    "Couldn't open: YourStory (403), the Fortune India interview on the brand blog (403), Financial Express via Magzter (403)."
+   ],
+   "photo": {
+    "src": "img/2026-12-17-mira-kulkarni.jpg",
+    "credit": "harpersbazaar.in",
+    "license": "",
+    "from": "https://www.harpersbazaar.in/beauty/story/mira-kulkarni-on-life-its-lessons-and-all-things-beauty-565119-2023-02-23",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-17-mira-kulkarni/01.jpg",
+    "slides/2026-12-17-mira-kulkarni/02.jpg",
+    "slides/2026-12-17-mira-kulkarni/03.jpg",
+    "slides/2026-12-17-mira-kulkarni/04.jpg",
+    "slides/2026-12-17-mira-kulkarni/05.jpg",
+    "slides/2026-12-17-mira-kulkarni/06.jpg",
+    "slides/2026-12-17-mira-kulkarni/07.jpg",
+    "slides/2026-12-17-mira-kulkarni/08.jpg",
+    "slides/2026-12-17-mira-kulkarni/09.jpg",
+    "slides/2026-12-17-mira-kulkarni/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-17-murugavel-janakiraman",
+   "date": "2026-12-17",
+   "founder": "Murugavel Janakiraman",
+   "company": "BharatMatrimony (Matrimony.com)",
+   "angle": "Side project",
+   "status": "verified",
+   "cover": "A HOBBY WEBSITE BUILT IN **A FEW DAYS** IN **1997** -> **45 MILLION+ MEMBERS** AND A STOCK MARKET LISTING IN **2017**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Royapuram, Chennai.** A boy grows up in a humble family. He studies Statistics, then an MCA at **Madras University**. Nothing about him says 'tech founder' yet..."
+    },
+    {
+     "visual": "Photo: 1990s Chennai street with old buses and shop signs",
+     "text": "He starts his career in Chennai. A short stint in **Singapore**. Then a consulting job in **New Jersey, USA**. A steady salary. Then he discovers the internet..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1997.** **Murugavel Janakiraman** builds a website for Tamils abroad, in just **a few days**, as a hobby. He calls it **Sysindia**. A Tamil calendar, festival reminders, greeting cards... and one more section."
+    },
+    {
+     "visual": "Photo: Old CRT monitor showing a simple 1990s web page",
+     "text": "A matrimonial section. Soon, it gets more traffic than anything else on the site. He tries it himself and puts up his own profile. Who replies?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His future father-in-law. They match. He finds his wife, Deepa, through his own website. Now he knows the idea works. But he still has a day job..."
+    },
+    {
+     "visual": "Photo: Man working late at a desk with a desktop computer, night",
+     "text": "For **two and a half years**, he runs the site alone on the side, while working his full-time job. Then the dotcom bubble bursts..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2000.** He loses his consulting job in the US. Instead of looking for another one, he goes back to **Chennai** and launches **BharatMatrimony**. No investors. Will it survive?"
+    },
+    {
+     "visual": "Photo: Indian wedding mandap with marigold decorations",
+     "text": "He **bootstraps** it. In **2006**, it makes the Limca Book of Records for the most documented online marriages in India. Yahoo! and venture capital firms invest later. Then a bigger milestone..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**September 2017.** Matrimony.com lists on the stock market. The IPO is subscribed **4.4 times**. **45 million+** members (2020). It started as a few days of hobby coding."
+    }
+   ],
+   "caption": "He built a hobby website in a few days. It became India's biggest matchmaking company.\n\nGrew up in Royapuram, Chennai, in a humble family.\nWorked as a consultant in New Jersey and built a Tamil community site in 1997 as a hobby.\nThe matrimony section got the most traffic. He even found his own wife through it.\nRan it on the side for two and a half years while keeping his job.\nLost his job in the 2000 dotcom crash and went home to launch BharatMatrimony.\nBootstrapped it, listed it on the stock market in 2017, and had 45 million+ members by 2020.\n\nYour side project might be your real job.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#MurugavelJanakiraman #BharatMatrimony #SideProject #IndianFounders #1x1Founders #Chennai",
+   "sources": [
+    {
+     "title": "The rise of Bharat Matrimony: How the founder's own match launched his success story (The News Minute)",
+     "url": "https://www.thenewsminute.com/article/rise-bharat-matrimony-how-founder-s-own-match-launched-his-success-story-109346"
+    },
+    {
+     "title": "17 years of match making (The Week)",
+     "url": "https://www.theweek.in/webworld/features/society/17-years-of-match-making.html"
+    },
+    {
+     "title": "India's Largest Matrimony Marketplace Shows How Company Building is a Marathon (Mayfield)",
+     "url": "https://www.mayfield.com/founder-stories/indias-largest-matrimony-marketplace-shows-how-company-building-is-a-marathon/"
+    },
+    {
+     "title": "BharatMatrimony - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/BharatMatrimony"
+    }
+   ],
+   "checks": [
+    "Year he went back to Chennai: The News Minute and The Week say 2000, when he lost his US job. Wikipedia says 'He returned to India in 2004' and says he started BharatMatrimony while still at Lucent in New Jersey. The slide follows the two news sources.",
+    "Royapuram comes from The News Minute only (a book excerpt in his own words). 'Humble background', Statistics + MCA from Madras University, and Singapore are from The Week. These details are single-source, though they don't conflict with anything.",
+    "'Two and a half years on the side' is from The News Minute only. Mayfield confirms it was a hobby project while he was a consultant.",
+    "His wife's name (Deepa) is from The Week. Meeting her through the site is in all four sources. No source I opened gives the year. A claim that it was 1999 appeared only in search snippets, so it's left out.",
+    "Funding: The News Minute says $8.65M from Yahoo! and Canaan in Aug 2006 and an $11.75M round led by Mayfield in 2008. Mayfield confirms leading a 2008 round. The slide says only that Yahoo! and venture capital firms invested later.",
+    "The record is the Limca Book of Records (2006), per Wikipedia. It is NOT Guinness.",
+    "'45 million+ members' is from Mayfield, Oct 2020, so it's dated. The IPO (Sept 2017, subscribed 4.4x) is from Mayfield and The Week.",
+    "FY25 revenue (about ₹455.8 crore per the company's earnings call) showed up only in search snippets, which I didn't open, so it's left out.",
+    "'India's biggest matchmaking company' in the caption rests on Mayfield's 'India's #1 ... matrimony service', which is the company's own positioning.",
+    "The YourStory profiles (2010 and smbstory) returned 403 and aren't listed. I didn't confirm whether he has his own Wikipedia page, so the wiki field is empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-17-murugavel-janakiraman.jpg",
+    "credit": "thenewsminute.com",
+    "license": "",
+    "from": "https://www.thenewsminute.com/article/rise-bharat-matrimony-how-founder-s-own-match-launched-his-success-story-109346",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-17-murugavel-janakiraman/01.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/02.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/03.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/04.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/05.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/06.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/07.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/08.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/09.jpg",
+    "slides/2026-12-17-murugavel-janakiraman/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-16-kamal-kumbhar",
    "date": "2026-12-16",
