@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T09:32",
+ "updated": "2026-12-17T14:30",
  "items": [
+  {
+   "id": "202612171430-incore-semiconductors",
+   "added": "2026-12-17T14:30",
+   "published": "2026-12-17",
+   "headline": "IIT Madras chip startup InCore raises Series A from ENRISSION and Peak XV to build Indian RISC-V and AI chip designs",
+   "company": "InCore Semiconductors",
+   "founder": "G.S. Madhusudan",
+   "summary": "Chennai-based InCore Semiconductors has raised a Series A round. ENRISSION INDIA CAPITAL came in as a new investor, and existing backer Peak XV Partners also invested. The company started in 2018 as a spin-out of IIT Madras's SHAKTI processor project and raised about $3 Mn in seed funding in 2023. It says its SoC Generator can cut chip design time to as little as 4 weeks, compared with 6–8 months the usual way. The size of the round was not disclosed.",
+   "post_idea": "A 5-slide carousel called 'India's chip dream, from an IIT lab'. Slide 1: IIT Madras project → startup. Slide 2: what RISC-V is, explained in one line. Slide 3: '4 weeks vs 6–8 months' design-time comparison. Slide 4: who invested (Peak XV again, plus a new Japan-linked investor). Slide 5: why India needs home-grown chip designers. Close with a question to the audience: 'Would you work at a chip startup or Big Tech?'",
+   "cover": "IIT MADRAS LAB → CHIP STARTUP THAT DESIGNS CHIPS IN **4 WEEKS**, NOT **8 MONTHS**",
+   "why": "Semiconductors and 'Made in India' tech are aspirational topics for young engineers. The IIT origin story and the big speed claim make it easy to share, and Peak XV backing it a second time adds credibility.",
+   "sources": [
+    {
+     "title": "Entrackr: InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+     "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
+    },
+    {
+     "title": "ENRISSION INDIA CAPITAL press release (Japanese, PR Times): investment in InCore",
+     "url": "https://prtimes.jp/main/html/rd/p/000000019.000160421.html"
+    }
+   ],
+   "check": "The round size and valuation were not disclosed, so don't put a number on the cover. The '4 weeks' figure is the company's own claim. Entrackr says it compares with 6–8 months, while the ENRISSION release reportedly says 1–1.5 years; pick one and attribute it to the company. I opened the Entrackr page in full but only saw the PR Times release in search results, so open it before publishing. Only one reputable Indian outlet (Entrackr) was confirmed; add a second, such as Inc42 or ET, if one appears.",
+   "photo": {
+    "src": "img/news-202612171430-incore-semiconductors.jpg",
+    "credit": "prtimes.jp",
+    "license": "",
+    "from": "https://prtimes.jp/main/html/rd/p/000000019.000160421.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612171430-hylan-power-one",
+   "added": "2026-12-17T14:30",
+   "published": "2026-12-17",
+   "headline": "Bengaluru deeptech startup Hylan Power One raises ₹10 Cr to make clean power and green hydrogen with CSIR-licensed tech",
+   "company": "Hylan Power One",
+   "founder": "Bharath Srivathsa",
+   "summary": "Hylan Power One, founded in 2023, has raised ₹10 Cr in a round led by YourNest Venture Capital, with Theia Ventures also investing. The startup builds reversible solid oxide cells, using technology licensed from the government lab CSIR-NAL, to generate electricity, syngas and green hydrogen. The money will go towards finishing and testing a 5 kW prototype, hiring engineers and upgrading its factory. It is the second investment from YourNest's new ₹1,500 Cr Fund IV.",
+   "post_idea": "A single-image post plus caption: 'A government lab invention → a 2-year-old startup → ₹10 Cr'. Explain in simple terms what a reversible fuel cell does: one device that can both make power and make hydrogen. End with the founders' names, framed as 'Four founders taking lab tech to market'.",
+   "cover": "4 FOUNDERS TURN GOVT LAB TECH INTO A GREEN HYDROGEN STARTUP: **₹10 CR** RAISED IN YEAR **2**",
+   "why": "Climate tech and green hydrogen are big national themes. The 'lab-to-market' angle shows young people a different route into startups beyond D2C and SaaS.",
+   "sources": [
+    {
+     "title": "Entrackr: YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
+     "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053"
+    },
+    {
+     "title": "YourStory: Startup news and updates, daily roundup (December 17, 2026)",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026"
+    }
+   ],
+   "check": "I opened the Entrackr page in full. The YourStory page blocked automated access (403), so I confirmed it only through search snippets; open it manually. The four co-founders, per Entrackr, are Bharath Srivathsa, Jayanth Srivatsa, Achintya Venkat and Sharath Bindiganavile Jayakumar; confirm who is CEO before tagging one 'main founder'. No valuation was disclosed. This is a smaller story, so use it as a filler or Story post rather than a main feed post.",
+   "photo": {
+    "src": "img/news-202612171430-hylan-power-one.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612171430-jewelbox",
+   "added": "2026-12-17T14:30",
+   "published": "2026-12-17",
+   "headline": "Sibling-founded lab-grown diamond brand Jewelbox raises a Physis Capital-led Series A",
+   "company": "Jewelbox",
+   "founder": "Vidita Kochar Jain",
+   "summary": "Kolkata-based Jewelbox, a lab-grown diamond jewellery brand, has raised its Series A led by Physis Capital, according to YourStory's 17 December roundup, which reports the amount as $3.9 Mn. Siblings Vidita Kochar Jain and Nipun Kochar started the brand in 2022. It had earlier raised $3.2 Mn from V3 Ventures in April 2025. Inc42 had earlier reported the company was in talks to raise ₹50 Cr at around a ₹300 Cr valuation.",
+   "post_idea": "A carousel called 'Brother-sister duo vs the mined-diamond industry'. Cover the founding in 2022 → $3.2 Mn pre-Series A → Series A now. Add one slide explaining why lab-grown diamonds cost far less, and end with 'Would you buy a lab-grown diamond?' to drive comments.",
+   "cover": "BROTHER-SISTER DUO'S LAB-GROWN DIAMOND BRAND RAISES **$3.9 MN** SERIES A",
+   "why": "Lab-grown diamonds are a hot consumer trend with Gen Z, sibling-founder stories do well, and the 'cheaper diamonds' angle naturally gets debate in the comments.",
+   "sources": [
+    {
+     "title": "YourStory: Startup news and updates, daily roundup (December 17, 2026)",
+     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026"
+    },
+    {
+     "title": "Inc42: Exclusive: Lab-Grown Diamond Brand Jewelbox In Talks To Raise ₹50 Cr",
+     "url": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr"
+    }
+   ],
+   "check": "The $3.9 Mn amount is UNCONFIRMED. It comes only from a YourStory roundup snippet I saw in search; YourStory returned 403, so I could not open the page. Inc42's earlier report said the company was in talks for ₹50 Cr (about $5.2 Mn), which doesn't match. I didn't open the Inc42 article; it came up only in search results. Hold this one until a second outlet or the company confirms the final amount. Also confirm who leads the company and which sibling to name as main founder.",
+   "photo": {
+    "src": "img/news-202612171430-jewelbox.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612170932-go-zero-skky-desserts-kwality-wall-s-india-ltd",
    "added": "2026-12-17T09:32",
