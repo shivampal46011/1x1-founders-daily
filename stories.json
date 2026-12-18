@@ -1,6 +1,407 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "stories": [
+  {
+   "id": "2026-12-18-mansukhbhai-prajapati",
+   "date": "2026-12-18",
+   "founder": "Mansukhbhai Prajapati",
+   "company": "Mitticool",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "CLASS 10 DROPOUT WITH A **₹30,000 LOAN** -> **₹3 CRORE** CLAY FRIDGE BRAND, AFTER AN **EARTHQUAKE** TOOK EVERYTHING",
+   "slides": [
+    {
+     "visual": "Photo: Cracked, sun-dried clay pots stacked outside a village potter's home in Gujarat",
+     "text": "**1979**, Gujarat. The **Machhu dam** breaks and uproots a family of potters. The father gives his son one piece of advice: don't follow our hereditary trade..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The boy fails **Class 10** and drops out. He runs a tea stall. Then he works long shifts in a factory. But he keeps coming back to clay..."
+    },
+    {
+     "visual": "Photo: Hands working a manual hand press with wet clay",
+     "text": "This is **Mansukhbhai Prajapati**. He takes a **₹30,000** loan, adapts a roof-tile hand press and starts making clay pans. Clay, but made in bulk. Will anyone buy them?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1995**. A buyer from **Nairobi, Kenya** places a big order for his clay water filters. The potter's son is now an exporter. Then, in 2001, the ground shakes..."
+    },
+    {
+     "visual": "Photo: Earthquake rubble and broken pottery in Kutch, 2001",
+     "text": "The **2001 Gujarat earthquake** wipes out his work. \"Banks would not give me a loan because I was worth nothing,\" he later says. He starts again from zero."
+    },
+    {
+     "visual": "White text slide",
+     "text": "A newspaper covers his broken clay. The story reaches the **National Innovation Foundation**. They back his next idea: a fridge made of mud. No electricity. Is that even possible?"
+    },
+    {
+     "visual": "Photo: The Mitticool clay refrigerator, front view, in a village kitchen",
+     "text": "It takes years of experimenting. Water seeps through clay walls and cools the inside as it evaporates. He calls it **Mitticool**. But will a village potter's invention be taken seriously?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2010**, Forbes names him one of India's top **7** rural entrepreneurs. Dr APJ Abdul Kalam calls him \"a true scientist.\""
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Mitticool sells **150+** clay products, from fridges to non-stick tavas, and was a **₹3 crore** turnover company in 2021. The earthquake broke his clay. He rebuilt everything from mud."
+    }
+   ],
+   "caption": "An earthquake took everything he had. He rebuilt it with mud.\n\nHe failed Class 10 and ran a tea stall in Gujarat.\nA ₹30,000 loan started his clay-making unit.\nThe 2001 earthquake wiped out his work, and banks turned him away.\nThe National Innovation Foundation backed his wild idea: a fridge with no electricity.\nMitticool was born.\n\nForbes named him one of India's top 7 rural entrepreneurs in 2010, and his company reported ₹3 crore turnover in 2021.\n\nSometimes the thing that breaks you shows you what to build.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Mitticool #MansukhbhaiPrajapati #RuralInnovation #MadeInIndia #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "When An Earthquake Hit Gujarat, He Invented \"Mitticool\", A Clay Fridge That Runs Without Electricity",
+     "url": "https://www.thebetterindia.com/14711/mitticool-rural-innovation-nif-mansukhbhai/"
+    },
+    {
+     "title": "From selling clay pots on bicycle to a serial clayware innovator and a Rs 3 crore turnover brand owner",
+     "url": "https://www.theweekendleader.com/Video/3015/the-cool-potter.html"
+    },
+    {
+     "title": "'Mad scientist' models industry that improves lives",
+     "url": "https://thenationalnews.com/world/asia/mad-scientist-models-industry-that-improves-lives-1.393474"
+    },
+    {
+     "title": "Mansukhbhai Prajapati",
+     "url": "https://mitticool.com/mansukhbhai-prajapati"
+    },
+    {
+     "title": "Rural Innovator's Clay Refrigerator Runs Without Electricity to Fight Indian Summers",
+     "url": "https://www.thebetterindia.com/288858/gujarat-rural-innovator-designs-clay-refrigerator-that-runs-without-electricity-summers/"
+    },
+    {
+     "title": "Mansukhbhai Prajapati - Jamnalal Bajaj Award 2022 Recipients - Application Of Science & Technology For Rural Development",
+     "url": "https://jamnalalbajajawards.org/awards/archives/2022/science-and-technology/mansukhbhai-prajapati"
+    }
+   ],
+   "checks": [
+    "Loan amount conflicts: ₹30,000 per The Better India (2014), Weekend Leader (2021) and the Mitticool site. The Better India (2022) says ₹50,000. We used ₹30,000. The Better India 2014 dates the loan to 1988.",
+    "₹3 crore turnover comes from one source only (Weekend Leader, Nov 2021). Organiser (2020) only says 'several crores'. No recent figure was found, so the slide says 'in 2021'.",
+    "Birth year conflicts: 1970 on the Mitticool site, 1965 on Wikipedia, and 'aged 47' in Dec 2012 per The National. We left his age out.",
+    "After the 1979 Machhu dam break, Weekend Leader says the family moved to Wankaner and the Mitticool site says Morbi. We left the destination out.",
+    "Only The Better India (2014) names the newspaper (Sandesh) and the caption 'Garibi Ka Fridge Tut Gaya'. The slide only says 'a newspaper covers his broken clay'. The National separately says NIF's Anil Gupta came after reading newspaper reports.",
+    "The fridge's completion year is unclear: The National says 2004, and The Better India 2022 says it took about five years. We avoided a specific year. Fridge prices vary by source (₹2,000, ₹3,500, under ₹10,000), so we left price out.",
+    "Product count: 150+ per Weekend Leader (2021), 250+ per The Better India (2022). We used 150+.",
+    "The Kalam 'true scientist' quote appears in both Weekend Leader and The National. No Padma award could be confirmed, so none is mentioned.",
+    "The National reports ₹19 lakh of private debt after the quake, but only one source has it, so it was left out."
+   ],
+   "photo": {
+    "src": "img/2026-12-18-mansukhbhai-prajapati.jpg",
+    "credit": "thebetterindia.com",
+    "license": "",
+    "from": "https://www.thebetterindia.com/14711/mitticool-rural-innovation-nif-mansukhbhai/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-18-mansukhbhai-prajapati/01.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/02.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/03.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/04.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/05.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/06.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/07.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/08.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/09.jpg",
+    "slides/2026-12-18-mansukhbhai-prajapati/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-18-shahnaz-husain",
+   "date": "2026-12-18",
+   "founder": "Shahnaz Husain",
+   "company": "Shahnaz Husain Group",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "MARRIED AT **15**, A **₹35,000** LOAN FROM HER FATHER -> HERBAL BEAUTY BRAND IN **100+ COUNTRIES**, WITHOUT ADVERTISING",
+   "slides": [
+    {
+     "visual": "Photo: Vintage black-and-white portrait of a young Indian bride, 1960s",
+     "text": "Age **15**. She is married. By **16**, she is a mother. College is not an option for her..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her husband is posted to **Tehran**. She doesn't wait at home. She works her way into leading beauty academies in the West, including in **London**..."
+    },
+    {
+     "visual": "Photo: Shahnaz Husain, early career portrait",
+     "text": "This is **Shahnaz Husain**. During her training, she keeps seeing skin damage caused by chemical treatments. She wants a safe, natural alternative. But does one exist?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1971**, New Delhi. She borrows **₹35,000** from her father and opens a herbal salon on the **verandah of her home**. Who would trust herbs over chemicals?"
+    },
+    {
+     "visual": "Photo: Jars of herbs, rose petals and natural ingredients on a wooden table",
+     "text": "She rejects the standard salon treatments and devises her own: herbal \"care and cure.\" Clients keep coming back. Then she gets a chance to go abroad..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1980**, the Festival of India in **London**. She gets a counter in the perfumery section at Selfridges. Her entire stock sells out in **3 days**."
+    },
+    {
+     "visual": "Photo: Exterior of Selfridges department store, London",
+     "text": "Selfridges gives her a permanent counter. Harrods, Galeries Lafayette in Paris and Seibu in Japan follow. And her advertising budget?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "There isn't one. She builds an international brand without advertising, and **Harvard Business School** turns her story into a case study."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today her company says it operates in **100+ countries** through franchises, exports and distributors. A teenage mother, a verandah and a ₹35,000 loan."
+    }
+   ],
+   "caption": "Married at 15. A mother at 16. A global brand anyway.\n\nShe couldn't go to college.\nShe trained abroad while her husband was posted in Tehran.\nIn 1971 she borrowed ₹35,000 from her father and opened a salon on her verandah.\nIn 1980 her products sold out at Selfridges London in 3 days.\nShe never relied on advertising.\n\nToday her company says it operates in 100+ countries, and Harvard studies how she did it.\n\nShe didn't wait for permission.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#ShahnazHusain #WomenInBusiness #HerbalBeauty #WomanFounder #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Herbal sultana",
+     "url": "https://www.outlookbusiness.com/magazine/story/herbal-sultana-2058"
+    },
+    {
+     "title": "How This Legendary Queen of Beauty Industry Rejected Existing Salon Treatments and Devised Her Own",
+     "url": "https://india.entrepreneur.com/entrepreneurs/this-legendary-queen-of-beauty-industry-has-touched-many/306491"
+    },
+    {
+     "title": "From despair to ground breaking",
+     "url": "https://www.asianage.com/life/more-features/070619/from-despair-to-ground-breaking.html"
+    },
+    {
+     "title": "Shahnaz Husain",
+     "url": "https://en.wikipedia.org/wiki/Shahnaz_Husain"
+    }
+   ],
+   "checks": [
+    "'Married at 15, mother by 16' appears in Outlook Business (2015) and Asian Age (2019). Wikipedia gives no age, and one of its lines contradicts this (it mentions a 1967 marriage, which would make her about 22). We kept the founder's own account.",
+    "The 1971 salon start is confirmed by Entrepreneur, Outlook, Asian Age and Wikipedia. The ICMR case study reportedly says 1977, but that page returned 404 and could not be checked.",
+    "The 'verandah of her home' detail comes from Entrepreneur. Asian Age and Wikipedia say she started at her house or home.",
+    "'100+ countries' is her own claim (Entrepreneur, 2017). Wikipedia says 138+ countries and 400+ franchise ventures. Outlook (2015) says 7,000 franchises. These conflict, so only the 100+ claim is used, attributed to the company.",
+    "The ₹650 crore estimated turnover comes from Outlook Business (2015), has no year and only one source, so it was left out.",
+    "Only Wikipedia gives a Padma Shri (2006), so it was left out. Only Outlook says she paid for her courses by writing for the Tehran Tribune, so that was left out too.",
+    "Sources spell the Spanish store 'El Certe Inglis' or 'El Corte Inglés', so we left it out. Selfridges, Harrods, Galeries Lafayette and Seibu are each confirmed by at least two sources."
+   ],
+   "photo": {
+    "src": "img/2026-12-18-shahnaz-husain.jpg",
+    "credit": "Digital.shahnaz",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Shahnaz_Husain",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-18-shahnaz-husain/01.jpg",
+    "slides/2026-12-18-shahnaz-husain/02.jpg",
+    "slides/2026-12-18-shahnaz-husain/03.jpg",
+    "slides/2026-12-18-shahnaz-husain/04.jpg",
+    "slides/2026-12-18-shahnaz-husain/05.jpg",
+    "slides/2026-12-18-shahnaz-husain/06.jpg",
+    "slides/2026-12-18-shahnaz-husain/07.jpg",
+    "slides/2026-12-18-shahnaz-husain/08.jpg",
+    "slides/2026-12-18-shahnaz-husain/09.jpg",
+    "slides/2026-12-18-shahnaz-husain/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-18-deep-kalra",
+   "date": "2026-12-18",
+   "founder": "Deep Kalra",
+   "company": "MakeMyTrip",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "BOUGHT BACK HIS OWN STARTUP FOR **UNDER ₹50 LAKH** -> **NASDAQ** LISTING AFTER **20X** GROWTH",
+   "slides": [
+    {
+     "visual": "Photo: A 1990s-era desktop computer with a dial-up modem in an Indian office",
+     "text": "**2000**, India. A VP at GE has a safe corporate career. But a small experiment has changed how he sees the internet..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "On a whim, he had listed his wife's Maruti Zen online. Serious buyers called almost immediately. His takeaway: the internet cuts out the middleman. So which industry next?"
+    },
+    {
+     "visual": "Photo: Deep Kalra, early-2000s portrait",
+     "text": "This is **Deep Kalra**. He quits GE in **2000** to build an online travel company. He puts in all his savings, and his wife puts in hers. **MakeMyTrip** is born..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Investor eVentures backs him for about two-thirds of the company. He is one of the last founders funded before the **dot-com bust**. Then the markets crash..."
+    },
+    {
+     "visual": "Photo: Empty office desks and switched-off monitors at night",
+     "text": "Less than a year later, the investors want their money back. The dot-com bust, 9/11, SARS. Kalra calls it \"a triple whammy.\" Return the money, or buy the company back?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He buys it back. With his savings and money from angels, friends and family, he pays **under ₹50 lakh** for his own startup. Now how does he pay salaries?"
+    },
+    {
+     "visual": "Photo: A cramped mezzanine office in Okhla, Delhi",
+     "text": "Senior staff take pay cuts in exchange for stock. Some become co-founders. The office shrinks to a **mezzanine in Okhla**. 2001 to 2003 are the darkest years..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2005**. Low-cost airlines take off in India, and MakeMyTrip launches its India business. Over the next five years it grows more than **20x**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "MakeMyTrip lists on **Nasdaq**, and most of its staff hold stock. Today Kalra is group chairman of India's biggest travel brand. He once had to buy his own company back."
+    }
+   ],
+   "caption": "His investors wanted their money back. So he bought his own startup back.\n\nHe quit a VP job at GE in 2000 to start an online travel company.\nHe and his wife put in their savings.\nThen came the dot-com bust, 9/11 and SARS.\nThe investor pulled out, and he bought the company back for under ₹50 lakh.\nStaff swapped pay for stock while they worked from a mezzanine office.\n\nFrom 2005, MakeMyTrip grew more than 20x and listed on Nasdaq.\n\nWhen everyone wants out, sometimes the bravest move is to buy in.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#MakeMyTrip #DeepKalra #StartupIndia #DotComBust #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "It is only when you are calm in a crisis can you find a solution",
+     "url": "https://www.outlookbusiness.com/specials/secret-diary-of-an-entrepreneur_2018/it-is-only-when-you-are-calm-in-a-crisis-can-you-find-a-solution-4415"
+    },
+    {
+     "title": "I don't believe in luck but I believe that if you work hard, things fall in place",
+     "url": "https://www.outlookbusiness.com/magazine/story/i-dont-believe-in-luck-but-i-believe-that-if-you-work-hard-things-fall-in-place-4418"
+    },
+    {
+     "title": "'Most of us slept in the office': MakeMyTrip founder Deep Kalra recollects early days' hustle",
+     "url": "https://www.businesstoday.in/latest/corporate/story/most-of-us-slept-in-the-office-makemytrip-founder-deep-kalra-recollects-early-days-hustle-405037-2023-11-08"
+    },
+    {
+     "title": "Deep Kalra",
+     "url": "https://en.wikipedia.org/wiki/Deep_Kalra"
+    }
+   ],
+   "checks": [
+    "Buyback price conflicts: ₹40 lakh per Outlook Business (2018, his own diary) and ₹46 lakh per Business Today (2023, podcast). We wrote 'under ₹50 lakh', which fits both.",
+    "The car anecdote is confirmed by Outlook Part 1 and Wikipedia (which cites Forbes Asia 2013). The figures (₹1.1 lakh offline, ₹20,000 more online) appear only in Outlook, so they were left off the slides.",
+    "Growth figures: Outlook says GMV grew from about $30M (2005) to $600M by listing (20x). Business Today says 25x from 2005 to 2010. We used 'more than 20x'.",
+    "eVentures invested $2 million (Outlook and Business Today). We left out the dollar figure to avoid an unsourced rupee conversion.",
+    "The Nasdaq listing is confirmed by Outlook. None of the pages we opened gives the listing date or amount raised, so neither is stated. The well-known 2010 date was not verified in this session.",
+    "'Group chairman' comes from Wikipedia, which says he was elevated in 2022. 'India's biggest travel brand' is a framing line, not a sourced ranking. Soften it to 'one of India's biggest' if needed.",
+    "Wikipedia gives his education (St. Stephen's 1990, IIM Ahmedabad 1992). 'I was 30' when he quit appears only in Outlook, so his age was left out.",
+    "His saying he went without pay appears only in Outlook, so it was left out. Business Today confirms the mezzanine office in Okhla and the senior pay cuts."
+   ],
+   "photo": {
+    "src": "img/2026-12-18-deep-kalra.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/specials/secret-diary-of-an-entrepreneur_2018/it-is-only-when-you-are-calm-in-a-crisis-can-you-find-a-solution-4415",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-18-deep-kalra/01.jpg",
+    "slides/2026-12-18-deep-kalra/02.jpg",
+    "slides/2026-12-18-deep-kalra/03.jpg",
+    "slides/2026-12-18-deep-kalra/04.jpg",
+    "slides/2026-12-18-deep-kalra/05.jpg",
+    "slides/2026-12-18-deep-kalra/06.jpg",
+    "slides/2026-12-18-deep-kalra/07.jpg",
+    "slides/2026-12-18-deep-kalra/08.jpg",
+    "slides/2026-12-18-deep-kalra/09.jpg",
+    "slides/2026-12-18-deep-kalra/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-18-bhavish-aggarwal",
+   "date": "2026-12-18",
+   "founder": "Bhavish Aggarwal",
+   "company": "Ola",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "AGE **24**, LEFT STRANDED BY A CAB DRIVER -> CABS IN **100+ CITIES** AND **3 UNICORNS**",
+   "slides": [
+    {
+     "visual": "Photo: Busy street in Ludhiana, Punjab, with bicycles",
+     "text": "**Ludhiana**, Punjab. A boy from India's bicycle town gets into **IIT Bombay**, then joins Microsoft as a researcher. Two patents, three papers. A safe path ahead..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**2010**. After two years at Microsoft, he wants to build something of his own. Then a weekend trip goes wrong..."
+    },
+    {
+     "visual": "Photo: A highway through forest on the way to Bandipur, Karnataka",
+     "text": "This is **Bhavish Aggarwal**. He hires a taxi from **Bangalore to Bandipur**. Midway, the driver demands more than the agreed fare."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He refuses to pay extra. The driver leaves him on the road, mid-journey. Millions of Indians have had rides like this. What if there was a better way?"
+    },
+    {
+     "visual": "Photo: Two young founders at a laptop in a tiny early-stage office",
+     "text": "With fellow IIT Bombay graduate **Ankit Bhati**, he starts **Ola** in **2010**. He is **24**. Can two engineers fix India's taxis?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "The fight is hard: regulators, foreign rivals and a business they bootstrap early on. By **2014**, Ola runs in more than **100 cities**."
+    },
+    {
+     "visual": "Photo: Rows of Ola cabs on a city street",
+     "text": "In **2018**, TIME names him one of the world's 100 most influential people. He is still in his early 30s. And he isn't done..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He spins out **Ola Electric**, takes it public in 2024 and builds **Krutrim**, India's first AI unicorn. Then the scooters run into trouble..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "**2026**: he admits service problems have hurt brand trust. Ola Electric's market share falls to about 6.5%. He pledges 4.32% of the company to back a **₹1,000 crore** rights issue. Is another comeback coming?"
+    }
+   ],
+   "caption": "A cab driver left him on the road. So he built Ola.\n\nHe grew up in Ludhiana and went from IIT Bombay to Microsoft.\nOn a taxi trip from Bangalore to Bandipur, the driver demanded more money and left him stranded.\nAt 24, he started Ola with Ankit Bhati.\nBy 2014 Ola ran in more than 100 cities.\nThen came Ola Electric and Krutrim.\n\nThree unicorns before 40, and in 2026 a ₹1,000 crore fight to win back trust.\n\nThe story isn't over. It never is.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Ola #BhavishAggarwal #OlaElectric #YoungFounder #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Bhavish Aggarwal",
+     "url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal"
+    },
+    {
+     "title": "Birth Of Ola: How Argument With A Cabbie Led Bhavish Aggarwal To Form $7.3 Billion Company",
+     "url": "https://www.india.com/business/ola-cabs-how-argument-with-a-cabbie-gave-birth-to-bhavish-aggarwals-7-3-billion-company-6153251/"
+    },
+    {
+     "title": "Time-Travel with Ola: From a startup in bengaluru to one of the world's largest ride-hailing Firms, how Bhavish Agarwal and Ankit Bhati-founded cab company has changed over years",
+     "url": "https://www.businesstoday.in/visualstories/corporates/title-time-travel-with-ola-from-a-startup-in-bangalore-to-one-of-the-worlds-largest-ride-hailing-companies-how-bhavish-agarwal-and-ankit-bhati-founded-cab-company-has-changed-over-years-55264-12-08-2023"
+    },
+    {
+     "title": "Bhavish Aggarwal",
+     "url": "https://time.com/collection-post/5238150/bhavish-aggarwal"
+    },
+    {
+     "title": "After 3 Unicorns, Bhavish Aggarwal Says 'The Game Has Just Begun'",
+     "url": "https://www.outlookbusiness.com/magazine/magazine-after-3-unicorns-ola-founder-bhavish-aggarwal-says-the-game-has-just-begun-ola-electric-krutrim"
+    },
+    {
+     "title": "Bhavish Aggarwal Pledges 4.32% Ola Electric Stake To Fund Rights Issue Subscription",
+     "url": "https://inc42.com/buzz/bhavish-aggarwal-pledges-4-32-ola-electric-stake-to-fund-rights-issue-subscription/"
+    }
+   ],
+   "checks": [
+    "The taxi story (Bangalore to Bandipur, driver demanded more than the agreed fare, then left him midway) is confirmed by India.com (2023) and a Business Today visual story (2023). Both are secondary retellings. No direct founder quote was found. India.com also says he was 'still a college student', which conflicts with his Microsoft timeline, so we didn't place the trip in time beyond 2010.",
+    "Founding year and city conflict. Business Today, his Outlook interview ('When we started off in 2010') and part of Wikipedia say 2010. Elsewhere Wikipedia says January 2011 in Bengaluru, and India.com says Mumbai 2011 and also December 2010. We used 2010 and no city.",
+    "'Age 24' is his own words in Outlook Business (2024). Wikipedia gives his birth date as 28 Aug 1985.",
+    "Microsoft: intern in May 2007, then assistant researcher July 2008 to July 2010, with two patents and three papers (India.com and Wikipedia).",
+    "'100+ cities by 2014' comes from Business Today. TIME (2018) also says more than 100 Indian cities. Ludhiana and 'bootstrapping' come from TIME, and Ludhiana is also on Wikipedia.",
+    "'3 unicorns' comes from the Outlook Business 2024 headline. Wikipedia calls Krutrim India's first AI unicorn (2024). The 2024 Ola Electric listing appears in Outlook 2024 and a Hindustan Times headline cited on Wikipedia.",
+    "2026 status: Business Today (13 Feb 2026) quotes him saying service challenges impacted brand trust. Inc42 (5 Oct 2026) reports the 4.32% pledge for a rights issue of up to ₹1,000 crore and about 6.5% market share in Sept 2026 (Vahan). The pledge also appeared in an Autocar Pro search result that we did not open. Nothing newer than October 2026 was found.",
+    "Business Today says his parents were unhappy about him becoming a 'travel agent' until angel funding came in. Only one source has it, so it was left out. The 'olatrip' tour-operator start was not confirmed, so it was left out.",
+    "The Ola Electric news is still developing (an FIR in Oct 2025, layoffs in 2026). Check for updates right before posting."
+   ],
+   "photo": {
+    "src": "img/2026-12-18-bhavish-aggarwal.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/visualstories/corporates/title-time-travel-with-ola-from-a-startup-in-bangalore-to-one-of-the-worlds-largest-ride-hailing-companies-how-bhavish-agarwal-and-ankit-bhati-founded-cab-company-has-changed-over-years-55264-12-08-2023",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-18-bhavish-aggarwal/01.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/02.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/03.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/04.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/05.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/06.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/07.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/08.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/09.jpg",
+    "slides/2026-12-18-bhavish-aggarwal/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-17-dhirubhai-ambani",
    "date": "2026-12-17",
