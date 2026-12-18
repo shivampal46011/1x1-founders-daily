@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-18T09:30",
+ "updated": "2026-12-18T14:30",
  "items": [
+  {
+   "id": "202612181430-cred",
+   "added": "2026-12-18T14:30",
+   "published": "2026-12-18",
+   "headline": "CRED cuts its operating loss 46% to ₹159 Cr in FY26, while revenue grows just 4% to ₹2,846 Cr",
+   "company": "CRED",
+   "founder": "Kunal Shah",
+   "summary": "CRED's FY26 operating revenue rose 4% to ₹2,846 Cr from ₹2,735 Cr. Its operating loss fell 46% to ₹159 Cr, down from ₹298 Cr in FY25 and ₹609 Cr in FY24. It now has 1.4 Cr+ monthly transacting users, and interim CEO Miten Sampat says the target is operating profitability in FY27.",
+   "post_idea": "Carousel: 'CRED's loss chart: ₹609 Cr → ₹298 Cr → ₹159 Cr'. Slides: the 3-year loss trend, growth slowing from 16% to 4%, 1.4 Cr monthly users and ₹23,000 Cr+ lending book, Kunal Shah leaving the operating role in June 2026 to lead WhatsApp globally, and the FY27 profit target. Angle: cutting losses vs chasing growth.",
+   "cover": "CRED CUT ITS LOSSES BY **46%**, BUT REVENUE GREW ONLY **4%**",
+   "why": "CRED is a brand young Indians know and argue about. A 'losses shrinking but growth stalling' story gets a lot of comments, and the Kunal Shah–WhatsApp link adds interest.",
+   "sources": [
+    {
+     "title": "Entrackr: CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
+     "url": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209"
+    },
+    {
+     "title": "Inc42: CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%",
+     "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/"
+    },
+    {
+     "title": "Business Standard: CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr",
+     "url": "https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html"
+    }
+   ],
+   "check": "The figures come from CRED's own press release, and CRED did not disclose its net loss or total expenses, so say 'operating loss', not 'loss'. The two outlets give slightly different valuations from the Meta round ($4.54B vs about $4.5B). The Business Standard link came up in search but was not opened.",
+   "photo": {
+    "src": "img/news-202612181430-cred.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181430-prozo",
+   "added": "2026-12-18T14:30",
+   "published": "2026-12-18",
+   "headline": "L Catterton leads a ₹330 Cr Series C in Ashvini Jakhar's supply-chain startup Prozo",
+   "company": "Prozo",
+   "founder": "Ashvini Jakhar",
+   "summary": "Prozo, founded in 2014, raised ₹330 Cr (about $35.8 Mn) in a Series C led by global consumer-focused PE firm L Catterton, with Oister Global also investing. It runs 70+ fulfilment centres in 20+ cities, with 3.5 Mn+ sq ft of warehousing and freight reaching 25,900+ pin codes. That is a big step up from its ₹45 Cr pre-Series B in 2023.",
+   "post_idea": "Single image plus caption, or a 4-slide carousel: 'The startup behind the warehouses of your favourite D2C brands'. Show the jump from a ₹76 Cr Series A to a ₹45 Cr pre-Series B to ₹330 Cr. Angle: 12 years of building unglamorous infrastructure before the big cheque.",
+   "cover": "12 YEARS OF WAREHOUSES → A **₹330 CR** CHEQUE FROM L CATTERTON",
+   "why": "It's a big round, and the 'boring business, big money' story works well with aspiring founders. The pin-code reach number is easy to grasp.",
+   "sources": [
+    {
+     "title": "Entrackr: L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
+     "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
+    },
+    {
+     "title": "Inc42: Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+     "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%E2%82%B9330-cr-in-l-catterton-led-round"
+    }
+   ],
+   "check": "No valuation, revenue or profit figures were disclosed. Don't claim which brands Prozo serves unless you check its website.",
+   "photo": {
+    "src": "img/news-202612181430-prozo.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181430-cashfree-payments",
+   "added": "2026-12-18T14:30",
+   "published": "2026-12-18",
+   "headline": "'Cashfree is not for sale': Cofounder Akash Sinha rejects reports of Paytm acquisition talks",
+   "company": "Cashfree Payments",
+   "founder": "Akash Sinha",
+   "summary": "Media reports said Paytm was in talks to buy a controlling stake in Cashfree at about $250–300 Mn, well below its last valuation of about $700 Mn. CEO Akash Sinha denied it publicly, saying 'Cashfree is not for sale'. He said cofounders Sinha and Reeju Datta aren't leaving, FY26 revenue was ₹967 Cr, and the company is targeting ₹1,500 Cr revenue in FY27 with full-year EBITDA profitability.",
+   "post_idea": "Quote card with Sinha's line 'Cashfree is not for sale, and I want to say this as clearly as I can,' followed by a carousel: the rumour, the denial, the numbers (₹967 Cr FY26 revenue, 50% growth, ₹1,500 Cr target). Angle: a founder defending his company in public.",
+   "cover": "'NOT FOR SALE': CASHFREE'S FOUNDER SAYS NO TO PAYTM RUMOURS AND TARGETS **₹1,500 CR**",
+   "why": "Founder-vs-rumour stories with a sharp quote get shared a lot. Paytm is a household name, and there's suspense over whether the deal is happening.",
+   "sources": [
+    {
+     "title": "Inc42: 'Not For Sale': Cashfree Rejects Reports Of Paytm Acquisition Talks",
+     "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/"
+    },
+    {
+     "title": "BW Disrupt: 'Cashfree Is Not For Sale': Co-founder Akash Sinha Rejects Paytm Acquisition Reports",
+     "url": "https://www.bwdisrupt.com/article/cashfree-is-not-for-sale-co-founder-akash-sinha-rejects-paytm-acquisition-reports-638870"
+    }
+   ],
+   "check": "The $250–300 Mn deal figures are from ET/Mint and unnamed sources. Paytm hasn't confirmed anything, so present them as reports, not fact. Don't repeat Cashfree's claim that the rumours were 'planted' as fact, since it gave no evidence. The growth figures are the company's own. The BW Disrupt link came up in search but was not opened.",
+   "photo": {
+    "src": "img/news-202612181430-cashfree-payments.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181430-honasa-consumer-mamaearth",
+   "added": "2026-12-18T14:30",
+   "published": "2026-12-17",
+   "headline": "Peak XV and Sequoia sell ₹1,636 Cr of Mamaearth parent Honasa shares as the stock hits a record high",
+   "company": "Honasa Consumer (Mamaearth)",
+   "founder": "Varun Alagh",
+   "summary": "Peak XV Partners and a Sequoia growth fund sold about 3.19 Cr shares of Honasa Consumer, Mamaearth's parent, at ₹512.06 each in a block deal worth about ₹1,636 Cr. Mutual funds including SBI MF, Franklin Templeton, Mirae Asset and Motilal Oswal were among the buyers. Honasa shares still went on to a record high.",
+   "post_idea": "Carousel: 'Mamaearth's earliest backer just cashed out ₹1,636 Cr'. Cover the 2024 sale, this sale, the record-high share price, and who bought. Angle: how VCs make their money back after a startup lists, and why the stock rose anyway.",
+   "cover": "MAMAEARTH'S FIRST BIG BACKER JUST SOLD **₹1,636 CR** OF SHARES",
+   "why": "Mamaearth and its founders are well known from Shark Tank India. 'How much the VC made' is a reliably popular format, and the record-high twist makes it more interesting.",
+   "sources": [
+    {
+     "title": "Inc42: Peak XV Partners Offloads Honasa Consumers Shares Worth ₹1,636 Cr",
+     "url": "https://inc42.com/buzz/peak-xv-partners-offloads-honasa-consumers-shares-worth-%e2%82%b91636-cr/"
+    },
+    {
+     "title": "Business Standard: Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
+     "url": "https://business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html"
+    }
+   ],
+   "check": "Inc42's per-fund share split doesn't add up to its own total, and other reports say Peak XV's fund sold 2.59 Cr shares, so use only the combined ~3.19 Cr / ₹1,636 Cr. The stake sold (about 9.8%) and the record-high price (₹571.5 vs ₹578, BSE vs NSE) differ between sources. The Business Standard link came up in search but was not opened. Don't mention the founders as sellers: they didn't sell.",
+   "photo": {
+    "src": "img/news-202612181430-honasa-consumer-mamaearth.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/peak-xv-partners-offloads-honasa-consumers-shares-worth-%e2%82%b91636-cr/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181430-sugar-fit",
+   "added": "2026-12-18T14:30",
+   "published": "2026-12-18",
+   "headline": "Diabetes care startup Sugar.fit raises $17 Mn Series B led by Bertelsmann India",
+   "company": "Sugar.fit",
+   "founder": "Madan Somasundaram, Shivtosh Kumar",
+   "summary": "Sugar.fit, founded in 2021, raised $17 Mn (about ₹157 Cr) in a Series B led by Bertelsmann India Investments, with Tanglin Venture Partners and B Capital also investing. It has 1.7 lakh+ customers and has collected 1.6 Bn+ glucose readings, and it plans to grow its diabetes and obesity care. In FY25 revenue grew 77% to ₹66.5 Cr and losses fell to ₹42 Cr.",
+   "post_idea": "Carousel: 'India is the world's diabetes capital, and this startup is raising money on it'. Cover the problem, the AI plus continuous-glucose-monitor approach, 1.7 lakh customers, 77% revenue growth, and $33 Mn raised in total. Angle: health tech that works on a real Indian problem.",
+   "cover": "1.6 BILLION GLUCOSE READINGS LATER, SUGAR.FIT RAISES **$17 MN**",
+   "why": "Diabetes and obesity affect most young Indians' families, and GLP-1 and weight-loss topics are trending. Health tech with clear numbers does well.",
+   "sources": [
+    {
+     "title": "Entrackr: Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+     "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433"
+    },
+    {
+     "title": "Inc42: Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+     "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+    }
+   ],
+   "check": "The revenue and loss figures are for FY25 (from Entrackr's Fintrackr); FY26 figures are not available. 'World's diabetes capital' is a common framing, not from these articles, so cite a source if you use it. The two outlets differ on whether the March 2024 round was a Series A extension.",
+   "photo": {
+    "src": "img/news-202612181430-sugar-fit.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612180930-indian-deeptech-sector-tracxn-report",
    "added": "2026-12-18T09:30",
