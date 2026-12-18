@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T19:30",
+ "updated": "2026-12-18T09:30",
  "items": [
+  {
+   "id": "202612180930-indian-deeptech-sector-tracxn-report",
+   "added": "2026-12-18T09:30",
+   "published": "2026-12-17",
+   "headline": "Indian deeptech startups raise a record $3.1 Bn in 2026 and produce 7 new unicorns",
+   "company": "Indian deeptech sector (Tracxn report)",
+   "founder": "",
+   "summary": "Tracxn data released on 17 December shows Indian deeptech startups raised about $3.1 Bn in 2026 up to 16 December. That is about 38% more than the $2.3 Bn raised in 2025. The sector produced 7 new unicorns this year after none in 2025. Bengaluru took about $1.6 Bn (51%), while the number of funding rounds fell about 42% to 348.",
+   "post_idea": "Carousel titled 'Deeptech's best year ever'. Slide 1: $3.1 Bn and 7 unicorns. Slide 2: 2025 vs 2026 bar comparison. Slide 3: Bengaluru takes half the money. Slide 4: the twist, with fewer deals and bigger cheques, so investors are betting big on a few winners. End by naming deeptech startups we already covered (Raphe mPhibr, VyomIC, QpiAI, InCore) as examples.",
+   "cover": "INDIAN DEEPTECH RAISED **$3.1 BN** IN 2026 AND MADE **7** NEW UNICORNS",
+   "why": "It gives a clear 'record year' number that ties together several deeptech stories the audience has already seen from us. The 'fewer deals, bigger cheques' angle works well for young people thinking about building in deeptech.",
+   "sources": [
+    {
+     "title": "India's deep-tech funding hits record $3.1 billion in 2026 as deals shrink (Business Standard)",
+     "url": "https://www.business-standard.com/amp/companies/start-ups/india-s-deep-tech-funding-hits-record-3-1-billion-in-2026-as-deals-shrink-126121700741_1.html"
+    },
+    {
+     "title": "Deeptech startups: India firms raise $3.1 bn in 2026, creating 7 unicorns (Deccan Herald)",
+     "url": "https://www.deccanherald.com/business/startups/indias-deeptech-startups-raise-31-bn-in-2026-4258285"
+    }
+   ],
+   "check": "Both article pages blocked automated fetching (HTTP 403), so these figures come from search-engine extracts of these articles, not full reads. Open them and confirm 38%, $2.3 Bn, 348 rounds and the Bengaluru 51% share. The data runs only to 16 December, so the final full-year number may differ. YourStory counts 10 unicorns across all sectors in 2026, and Tracxn's 9M report counted 6, so don't mix the deeptech-only '7' with all-sector unicorn counts.",
+   "photo": {
+    "src": "img/news-202612180930-indian-deeptech-sector-tracxn-report.jpg",
+    "credit": "business-standard.com",
+    "license": "",
+    "from": "https://www.business-standard.com/amp/companies/start-ups/india-s-deep-tech-funding-hits-record-3-1-billion-in-2026-as-deals-shrink-126121700741_1.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612180930-atomberg-technologies-prism-oyo",
+   "added": "2026-12-18T09:30",
+   "published": "2026-12-18",
+   "headline": "Listing day: Atomberg and OYO parent PRISM debut on the stock market today",
+   "company": "Atomberg Technologies / PRISM (OYO)",
+   "founder": "Sibabrata Das (Atomberg); Ritesh Agarwal (OYO)",
+   "summary": "Atomberg shares list on NSE and BSE today, 18 December, after an IPO priced at ₹120–127 per share. We've already reported it was 132.55X subscribed. OYO parent PRISM also lists today after its ₹3,350 Cr IPO only just crossed full subscription. Its last reported grey-market premium was just ₹0.10 on the ₹13 upper price, which points to a flat debut.",
+   "post_idea": "Hold the post until both stocks have opened after 10:00 AM IST, then run a side-by-side 'Same day, two very different debuts' carousel. Slides: Atomberg's 132X demand vs PRISM's 1X, listing price vs IPO price for each, and the lesson that hype in the IPO shows up on listing day.",
+   "cover": "SAME DAY, TWO IPOs: ATOMBERG **132X** OVERSUBSCRIBED VS OYO JUST **1X**",
+   "why": "Both are household names for young Indians, a fan brand and OYO, and the contrast makes a strong story. Listing-day posts get high engagement.",
+   "sources": [
+    {
+     "title": "Atomberg Technologies IPO Listing Live Updates: Shares to debut on NSE, BSE today (Upstox)",
+     "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-live-updates-share-price-nse-bse-december-18-2026/liveblog-205244/"
+    },
+    {
+     "title": "OYO IPO Day 3: Rs. 3,350 Crore Issue Fully Subscribed, But GMP Slips To Rs. 0.10 (GoodReturns)",
+     "url": "https://www.goodreturns.in/news/oyo-ipo-day-3-rs-3-350-crore-issue-fully-subscribed-but-gmp-slips-to-rs-0-10-muted-listing-ahea-1553955.html"
+    }
+   ],
+   "check": "The listing has NOT happened yet (it is 09:30 IST). Get the actual opening and closing prices from ET, Moneycontrol or Inc42 before posting and rewrite the cover from those. Both sources here are second-tier, not on the approved list, so swap in ET, Moneycontrol or Inc42 listing reports. The ₹0.10 GMP is unofficial grey-market data from 15 December. The Upstox snippet says 'Friday, December 18'; check which weekday 18 December 2026 actually is. The 132.55X figure comes from our earlier Atomberg story.",
+   "photo": {
+    "src": "img/news-202612180930-atomberg-technologies-prism-oyo.jpg",
+    "credit": "upstox.com",
+    "license": "",
+    "from": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-live-updates-share-price-nse-bse-december-18-2026/liveblog-205244/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612180930-cbcatalyst-xometry",
+   "added": "2026-12-18T09:30",
+   "published": "2026-12-17",
+   "headline": "Founded by an ex-Zetwerk executive in 2023, Bengaluru AI startup CBCatalyst is bought by US-listed Xometry",
+   "company": "CBCatalyst / Xometry",
+   "founder": "Nikhil Jaipuria",
+   "summary": "Nasdaq-listed manufacturing marketplace Xometry has acquired Bengaluru-based CBCatalyst. The startup's AI matches buyers with factories based on the custom parts those factories have made before. It was founded in 2023 by former Zetwerk VP of product Nikhil Jaipuria and Gaurav Sahni, who will join Xometry's tech leadership as it builds up product and engineering in India. The deal value was not disclosed.",
+   "post_idea": "Single-image 'Built in 2023, sold in 2026' founder story post. Caption: ex-Zetwerk executive spots a sourcing problem, builds an AI fix, and a US company buys it within about 3 years. Add a short line explaining 'upload a part photo → find who can make it'.",
+   "cover": "BUILT IN **2023**, BOUGHT BY A NASDAQ-LISTED COMPANY IN **2026**",
+   "why": "A quick exit by a global buyer is aspirational for young builders. The Zetwerk link and the simple 'photo → factory' product are easy to explain.",
+   "sources": [
+    {
+     "title": "Ex-Zetwerk Executive's Startup CBCatalyst Acquired By Xometry (Inc42)",
+     "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/"
+    },
+    {
+     "title": "Xometry acquires India's CBCatalyst to expand supplier network (Dealroom)",
+     "url": "https://dealroom.co/news/180008-xometry-acquires-india-s-cbcatalyst-to-expand-supplier-network/"
+    }
+   ],
+   "check": "I could not confirm the exact publish date. Search results only say 'December 2026', so check it falls in the last 36 hours before using it. Dealroom is not on the approved source list; find a second approved outlet (ET, Mint, Entrackr or a Xometry press release). No deal value was disclosed. I couldn't open the pages directly; details come from search extracts.",
+   "photo": {
+    "src": "img/news-202612180930-cbcatalyst-xometry.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612171930-social-worth-technologies-fibe-formerly-earlysalar",
    "added": "2026-12-17T19:30",
@@ -4039,434 +4129,6 @@
     "credit": "startuptalky.com",
     "license": "",
     "from": "https://startuptalky.com/news/away-ai-raises-1-1-million-seed-indiaquotient/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031930-razorpay",
-   "added": "2026-12-03T19:30",
-   "published": "2026-12-03",
-   "headline": "Razorpay says cyber incidents cost it about ₹77 Cr in two months, weeks before its IPO",
-   "company": "Razorpay",
-   "founder": "Harshil Mathur, Shashank Kumar",
-   "summary": "Razorpay's updated IPO papers (UDRHP) disclose two cyber incidents in October–November 2026. In Malaysia, about ₹50.9 Cr (MYR 21.67 Mn) was fraudulently diverted through one merchant account at its subsidiary Razorpay Curlec. In India, a test environment that could be reached from outside and was connected to live systems led to a loss of about ₹26 Cr. Razorpay says recovery and insurance cover are 'not assured', and it has reported the India incident to the RBI.",
-   "post_idea": "Carousel: 'The ₹77 Cr hidden in Razorpay's IPO papers'. Slide 1: the two incidents, Malaysia and India. Slide 2: what a 'test environment connected to production' means, in simple words. Slide 3: other disclosures (RBI put its net worth at ₹190 Cr vs Razorpay's ₹736.53 Cr; founders each selling up to 60 lakh shares). Final slide lesson: security debt shows up at the worst moment.",
-   "cover": "RAZORPAY LOST **₹77 CR** TO CYBER INCIDENTS — RIGHT BEFORE ITS IPO",
-   "why": "Most young Indians have paid through Razorpay. A breach at India's best-known fintech just before its IPO is surprising and a little scary. It also teaches something real, and it moves on from the IPO-filing story you already covered.",
-   "sources": [
-    {
-     "title": "Inc42: Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO",
-     "url": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/"
-    },
-    {
-     "title": "MediaNama: Razorpay files updated IPO papers, flags Rs 76 cr cyber fraud losses in Oct-Nov 2026",
-     "url": "https://www.medianama.com/2026/12/223-razorpay-files-updated-drhp-sebi/"
-    }
-   ],
-   "check": "Different from the Razorpay IPO-filing story already covered, but it comes from the same filing, so lead with the breach angle. The ~₹77 Cr total is ₹50.92 Cr + ~₹26 Cr added together. Some coverage warns not to call it a confirmed loss from Razorpay's own systems, so say 'diverted/lost' as the filing does. Don't name any victims or customers.",
-   "photo": {
-    "src": "img/news-202612031930-razorpay.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031930-emversity-beyond-odds-technologies",
-   "added": "2026-12-03T19:30",
-   "published": "2026-12-03",
-   "headline": "Emversity buys 17-year-old aviation academy DFLY in a reported ₹25–30 Cr deal",
-   "company": "Emversity (Beyond Odds Technologies)",
-   "founder": "Vivek Sinha",
-   "summary": "Premji Invest-backed Emversity has acquired DFLY International, an aviation and hospitality training institute Ashish Gautam founded in 2009. DFLY has trained over 10,000 people across 9 centres, with placements at IndiGo, Air India, Taj and Oberoi. Emversity plans 60 centres with capacity for 25,000 students a year by FY31. This is its second acquisition after Lanstitut. It has raised about ₹400 Cr so far, including a ₹270 Cr Series A in January 2026.",
-   "post_idea": "Two-founder story post: 'A 2023 startup just bought a 2009 institute.' Contrast Vivek Sinha's 3-year-old startup with Ashish Gautam's 17-year-old bootstrapped academy, which he will keep running. Angle: skilling for jobs, not degrees, is where the money is going.",
-   "cover": "A **3-YEAR-OLD** STARTUP JUST BOUGHT A **17-YEAR-OLD** AVIATION ACADEMY",
-   "why": "Cabin crew and hospitality jobs appeal to a lot of young people outside the metros. A 'new buys old' acquisition and the jobs-over-degrees debate both get people sharing.",
-   "sources": [
-    {
-     "title": "Inc42: Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
-     "url": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/"
-    },
-    {
-     "title": "Entrackr: Emversity acquires DFLY International",
-     "url": "https://entrackr.com/snippets/emversity-acquires-dfly-international-12862494"
-    }
-   ],
-   "check": "Deal value is unconfirmed. ₹25–30 Cr (cash plus stock) comes from a TOI report citing sources, and Entrackr says it was not disclosed. Write 'reportedly'. Emversity did not respond to Inc42.",
-   "photo": {
-    "src": "img/news-202612031930-emversity-beyond-odds-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031930-isomorph",
-   "added": "2026-12-03T19:30",
-   "published": "2026-12-03",
-   "headline": "3-month-old AI startup Isomorph raises $3.5M seed led by RTP Global, with Anupam Mittal investing",
-   "company": "Isomorph",
-   "founder": "Saketh BSV, Pranay Reddy",
-   "summary": "Isomorph, co-founded just three months ago by Saketh BSV and Pranay Reddy, has raised a $3.5M (about ₹32 Cr) seed round led by RTP Global. TechU Ventures and angels including Shaadi.com founder Anupam Mittal also invested. Its platform lets a company's employees build and run AI apps and agents inside the company's own cloud. It is already live with 10 enterprises, including Shadowfax and Practo, and will use the money to go after the US market.",
-   "post_idea": "Reel or carousel: '3 months old. ₹32 Cr raised. 10 enterprise clients.' Explain the product in one line (an AI-app builder for big companies that keeps data in-house), then the Anupam Mittal angle, then the 'speed is the moat in AI' lesson for student founders.",
-   "cover": "**3 MONTHS** OLD. **$3.5M** RAISED. ANUPAM MITTAL IS IN.",
-   "why": "A very fast timeline and a Shark Tank name are a strong hook for young people who want to start up. It also fits the 'AI startups are where the money is' trend.",
-   "sources": [
-    {
-     "title": "Entrackr: RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
-     "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056"
-    },
-    {
-     "title": "Inc42: AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
-     "url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/"
-    }
-   ],
-   "check": "I read the full Entrackr article. For Inc42 I only saw the headline on its Dec 3 news listing, so open it before posting. '₹32 Cr' is Entrackr's conversion. Anupam Mittal also appears in the already-covered FabHotels story, so don't frame it as a follow-up.",
-   "photo": {
-    "src": "img/news-202612031930-isomorph.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031930-rice",
-   "added": "2026-12-03T19:30",
-   "published": "2026-12-01",
-   "headline": "Actor Huma Qureshi co-founds premium lipstick brand Riceē",
-   "company": "Riceē",
-   "founder": "Huma Qureshi (with Priya Singh, Aryaman Mishra)",
-   "summary": "Huma Qureshi has co-founded Riceē, an Indian premium colour cosmetics brand, as chief creative officer and head of innovation. Priya Singh is chief product officer and Aryaman Mishra is CEO. Its first product is Rougé Lick-Me-Up, a 3g vegan matte lipstick in four shades priced at ₹1,850 MRP, with a limited 'Discovery Price' of ₹1,199. It is sold only on the brand's own website. No funding has been disclosed.",
-   "post_idea": "Carousel: 'Bollywood's beauty brand rush', with Huma Qureshi's Riceē as the latest, alongside Samantha's Secret Alchemist (already covered) and Triptii Dimri's Peep Beauty. Angle: does a celebrity face actually build a brand? Pose the ₹1,850-for-3g price as the debate question.",
-   "cover": "HUMA QURESHI IS NOW A FOUNDER — HER FIRST LIPSTICK COSTS **₹1,850**",
-   "why": "Celebrity founders reliably get engagement. The premium price will start debate in the comments, and it fits a pattern your audience already follows with Samantha's brand.",
-   "sources": [
-    {
-     "title": "afaqs!: Huma Qureshi launches beauty brand Riceē",
-     "url": "https://www.afaqs.com/news/mktg/huma-qureshi-launches-beauty-brand-rice%C4%93-12855802"
-    },
-    {
-     "title": "Entrepreneur India: Huma Qureshi Co-Founds Premium Cosmetics Brand Riceē",
-     "url": "https://india.entrepreneur.com/business-news/huma-qureshi-co-founds-premium-cosmetics-brand-ricee"
-    },
-    {
-     "title": "Inc42: Actor Huma Qureshi Launches Premium Cosmetics Brand Riceē",
-     "url": "https://inc42.com/buzz/actor-huma-qureshi-launches-premium-cosmetics-brand-ricee/"
-    }
-   ],
-   "check": "Timing: the launch was first reported Dec 1, 12:52 IST, slightly outside the 36-hour window. Inc42 covered it Dec 3. Funding, revenue and Huma's stake are not disclosed, so don't imply any. I opened all three source pages.",
-   "photo": {
-    "src": "img/news-202612031930-rice.jpg",
-    "credit": "afaqs.com",
-    "license": "",
-    "from": "https://www.afaqs.com/news/mktg/huma-qureshi-launches-beauty-brand-rice%C4%93-12855802",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-anubal-fusion",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-03",
-   "headline": "Zerodha's Rainmatter co-leads ₹25 Cr round in Indian nuclear fusion startup Anubal Fusion",
-   "company": "Anubal Fusion",
-   "founder": "Pravin Kini, Mukul Jain",
-   "summary": "Anubal Fusion, a two-year-old deeptech startup, has raised ₹25 Cr (about $2.6 Mn) in a round co-led by Rainmatter and Speciale Invest. It is building laser-driven nuclear fusion (inertial confinement) and will use the money for its R&D work with TIFR Hyderabad, an investment in UK-based DiPOLE Systems, and to start making lasers and diode chips in India.",
-   "post_idea": "Carousel: 'India is trying to build an artificial sun'. Slide 1 hook, then what fusion is in one line, the ₹25 Cr round with Nithin Kamath's Rainmatter as backer, the 5-10 year commercial timeline, and how lasers can earn money before fusion works (defence, semiconductors, 3D printing).",
-   "cover": "ZERODHA'S FUND JUST BET **₹25 CR** ON INDIA BUILDING ITS OWN SUN",
-   "why": "Moonshot deeptech plus the Zerodha/Rainmatter name works well with young Indian audiences, and 'artificial sun' is an easy, curiosity-driven hook.",
-   "sources": [
-    {
-     "title": "Entrackr – Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest",
-     "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899"
-    },
-    {
-     "title": "Inc42 – Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D",
-     "url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/"
-    }
-   ],
-   "check": "The 5-10 year commercialisation timeline and the claim that it needs ₹1,000 Cr+ more come from a 2024 Inc42 interview with Kini, not from today's news. Say so if you use them. Neither article explicitly links Rainmatter to Nithin Kamath, though it is widely known as Zerodha's fund.",
-   "photo": {
-    "src": "img/news-202612031430-anubal-fusion.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-eternal-zomato-blinkit",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-02",
-   "headline": "Deepinder Goyal opens Ether, the AI platform 'rogue' Zomato engineers secretly built, to all enterprises",
-   "company": "Eternal (Zomato, Blinkit)",
-   "founder": "Deepinder Goyal",
-   "summary": "Deepinder Goyal announced Ether on X: a no-code platform that lets employees build apps, workflows and AI agents in plain language. Inside Eternal, 3,363 employees across 92 teams have used it (per Inc42) to build 5,000+ apps and agents (per PTI). One finance app replaced month-end close software and saves about $200K a year. It is now open to companies with 1,000+ employees.",
-   "post_idea": "Reel/carousel on the story behind it: 'A few rogue engineers got tired of automation requests, so they built a product.' Show the internal numbers (5,000+ apps, $200K saved), then the angle that a food delivery company now sells AI tools.",
-   "cover": "ZOMATO ENGINEERS SECRETLY BUILT AN AI TOOL. IT MADE **5,000+** APPS",
-   "why": "Deepinder is the most-followed founder for this audience. The 'secret side project becomes a product' story plus the AI-replacing-work angle invites shares and debate.",
-   "sources": [
-    {
-     "title": "Inc42 – Eternal Launches Enterprise AI Platform Ether",
-     "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/"
-    },
-    {
-     "title": "People Matters (PTI) – Deepinder Goyal announces launch of enterprise AI platform Ether",
-     "url": "https://www.peoplematters.in/news/business/deepinder-goyal-announces-launch-of-enterprise-ai-platform-ether-53705"
-    },
-    {
-     "title": "Digit – Deepinder Goyal rolls out Ether AI, a secret project developed by Zomato engineers",
-     "url": "https://www.digit.in/news/general/deepinder-goyal-rolls-out-ether-ai-a-secret-project-developed-by-zomato-engineers-here-is-what-it-does.html"
-    }
-   ],
-   "check": "Sources disagree on how long it was used internally: Digit says 9 months, Goyal's post says 'a few months', and Inc42 says since March. Avoid putting a duration on the cover. Goyal stepped down as Eternal CEO in January (he is Vice Chairman per PTI), so don't call him CEO.",
-   "photo": {
-    "src": "img/news-202612031430-eternal-zomato-blinkit.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-meesho-lenskart-seller-softbank-vision-fund",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-02",
-   "headline": "SoftBank cashes out ₹3,731 Cr in one day by selling Meesho and Lenskart shares",
-   "company": "Meesho / Lenskart (seller: SoftBank Vision Fund)",
-   "founder": "Vidit Aatrey (Meesho), Peyush Bansal (Lenskart)",
-   "summary": "SoftBank affiliates sold about ₹1,881.6 Cr of Meesho shares (7.35 Cr shares at ₹256) and about ₹1,849.9 Cr of Lenskart shares (2.62 Cr shares at ₹706.65) in block and bulk deals, ₹3,731.5 Cr in total. Its Meesho stake fell to 5.26% from 6.84%. Buyers included Motilal Oswal MF (₹400 Cr) and the Government of Singapore (₹336 Cr). It is SoftBank's third sale of each stock this year.",
-   "post_idea": "Carousel: 'How SoftBank is cashing out of India's newest listed startups'. Show the 2026 sales timeline for both stocks, what it originally invested ($285M in Meesho, $225M in Lenskart, per Inc42), and why VCs sell after an IPO (it isn't always a bad sign).",
-   "cover": "SOFTBANK JUST SOLD **₹3,731 CR** OF MEESHO & LENSKART IN ONE DAY",
-   "why": "Two very well-known consumer brands plus big rupee numbers. Explaining how VCs exit after an IPO teaches something useful, which suits this audience.",
-   "sources": [
-    {
-     "title": "Inc42 – SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
-     "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/"
-    },
-    {
-     "title": "Business Upturn – Meesho block deal: SoftBank sells 1.59% stake for ₹1,881.6 crore",
-     "url": "https://businessupturn.com/business/meesho-block-deal-softbank-sells-1-59-stake-for-rs1-881-6-crore-at-rs256-per-share-motilal-oswal-mf-singapore-government-buy/"
-    },
-    {
-     "title": "Business Line via TradingView – SoftBank cashes out ₹1,882 cr of Meesho, sells 1.58% stake",
-     "url": "https://www.tradingview.com/news/moodys:ca0acb18cadaf:0-softbank-cashes-out-1-882-cr-of-meesho-sells-1-58-stake/"
-    }
-   ],
-   "check": "Of the pages I opened, only Inc42 has the Lenskart ₹1,849.9 Cr leg. Business Upturn and Business Line cover only Meesho, so get a second source for the Lenskart number. Reports differ on the Meesho stake sold (1.58% vs 1.59%), so don't print a percentage. Business Line's date of 'Wednesday' doesn't match Business Upturn's Dec 2 trade date; confirm the trade date on NSE block-deal data.",
-   "photo": {
-    "src": "img/news-202612031430-meesho-lenskart-seller-softbank-vision-fund.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-simplismart",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-03",
-   "headline": "Simplismart to raise $42 Mn led by Peak XV; valuation jumps 2.6X to $243 Mn",
-   "company": "Simplismart",
-   "founder": "Amritanshu Jain, Devansh Ghatak",
-   "summary": "Simplismart, an AI inference infrastructure startup founded in 2022 by two ex-Oracle and Google engineers, is raising a ₹396 Cr ($42 Mn) Series C led by Peak XV (₹287 Cr), with Accel and other existing investors joining. Entrackr estimates the post-money valuation at about $243 Mn, up from $95 Mn at Series B. FY26 revenue was ₹3.5 Cr and the loss was ₹23 Cr.",
-   "post_idea": "Carousel: 'Two ex-Google engineers built India's answer to the AI cost problem'. Explain inference costs simply, then the valuation jump and its customers (Tata 1mg, InVideo, Dashtoon). End with a debate slide: ₹3.5 Cr revenue at a ~₹2,281 Cr valuation. Is this the AI premium?",
-   "cover": "₹3.5 CR REVENUE. **$243 MN** VALUATION. WELCOME TO THE AI BOOM",
-   "why": "The AI infrastructure valuation story and its revenue-vs-valuation gap spark comments. It's also a story of young engineer-founders leaving big tech.",
-   "sources": [
-    {
-     "title": "Entrackr (Exclusive) – Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
-     "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115"
-    }
-   ],
-   "check": "ONLY ONE SOURCE: an Entrackr exclusive based on regulatory filings. The round is 'set to' close, not announced by the company, and the valuation is Entrackr's estimate. An earlier StartupFeed report mentioned talks at $300-400 Mn. Wait for the company's announcement or a second outlet before posting, or say 'reportedly'.",
-   "photo": {
-    "src": "img/news-202612031430-simplismart.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-spinny",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-02",
-   "headline": "IPO-bound Spinny lays off 50 tech staff, saying AI changed how it builds software",
-   "company": "Spinny",
-   "founder": "Niraj Singh",
-   "summary": "Used-car platform Spinny laid off 50 product and tech employees, shrinking those teams from 225 to about 175, per Inc42's sources. Sources say AI agents now write most of the code. A spokesperson confirmed the reorganisation: 'AI has changed how we build software and the team we need for the work ahead is smaller.' Affected staff get severance, extended health cover and faster ESOP vesting. Spinny is preparing a ₹2,500-3,000 Cr IPO.",
-   "post_idea": "Text-heavy carousel on a timely theme: 'AI layoffs have reached Indian startups'. Spinny (50), Swiggy Instamart (~340, already covered, so mention only for context). Use the spokesperson quote as the hero slide, and end with a 'what skills survive' slide for students.",
-   "cover": "AI NOW WRITES MOST OF SPINNY'S CODE. **50** ENGINEERS LET GO",
-   "why": "AI and jobs is the biggest worry for young Indian techies and students. Expect high saves, shares and comment debate.",
-   "sources": [
-    {
-     "title": "Inc42 – Spinny Lays Off 50 Employees Amid Automation Push",
-     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
-    },
-    {
-     "title": "NewsBytes – IPO-bound Spinny cuts 50-60 engineers, AI writes nearly 90% code (link failed with 403, NOT opened)",
-     "url": "https://www.newsbytesapp.com/news/business/ipo-bound-spinny-cuts-50-60-engineers-ai-writes-nearly-90-code/tldr"
-    }
-   ],
-   "check": "ONLY ONE SOURCE OPENED (Inc42). The NewsBytes page, reportedly citing ET, failed to load. Its '50-60' and '90% of code' figures are unverified, so don't use them. The AI-as-reason claim comes from unnamed sources. The company's official wording is 'reorganised'. Confirm with ET before posting.",
-   "photo": {
-    "src": "img/news-202612031430-spinny.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031430-indian-startup-ecosystem-inc42-analysis-browsersta",
-   "added": "2026-12-03T14:30",
-   "published": "2026-12-03",
-   "headline": "1,825+ Indian startup employees cashed out $212 Mn through ESOP buybacks in 2026, up 40% on 2025",
-   "company": "Indian startup ecosystem (Inc42 analysis: BrowserStack, Innovaccer, CoinDCX, AstroTalk, Unacademy and others)",
-   "founder": "",
-   "summary": "An Inc42 analysis counts 15 startups that ran ESOP buybacks or liquidity programmes in 2026, covering at least 1,825 employees and about ₹1,975 Cr ($212 Mn). That is roughly 40% more than 2025's ₹1,409 Cr. BrowserStack's $125 Mn buyback was the largest, and at Unacademy 8+ employees received over ₹1 Cr each.",
-   "post_idea": "Carousel: 'Startup ESOPs aren't just paper anymore'. Top buybacks ranked (BrowserStack $125M, Innovaccer ₹600 Cr, CoinDCX ₹111 Cr, Unacademy ₹50 Cr), then 'Unacademy employees who became crorepatis', and finish with how ESOPs work.",
-   "cover": "STARTUP EMPLOYEES JUST CASHED OUT **$212 MN** IN ESOPS THIS YEAR",
-   "why": "It's useful for young professionals deciding between a startup and an MNC, and 'employees became crorepatis' gets a strong emotional reaction.",
-   "sources": [
-    {
-     "title": "Inc42 – Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
-     "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/"
-    }
-   ],
-   "check": "ONLY ONE SOURCE: this is Inc42's own count, not a single news event, and the total includes BrowserStack's investor-liquidity portion. Credit Inc42 as 'per Inc42 data'. The individual buybacks were reported separately earlier in the year and can be checked one by one.",
-   "photo": {
-    "src": "img/news-202612031430-indian-startup-ecosystem-inc42-analysis-browsersta.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031306-razorpay",
-   "added": "2026-12-03T13:06",
-   "published": "2026-12-03",
-   "headline": "Razorpay files updated IPO papers with a ₹2,700 Cr fresh issue and ₹2,408 Cr revenue in H1 FY27",
-   "company": "Razorpay",
-   "founder": "Harshil Mathur",
-   "summary": "Razorpay filed its updated draft IPO papers (UDRHP) with SEBI on December 3. The IPO has a ₹2,700 Cr fresh issue and an offer for sale of up to 30.64 Cr shares. Co-founders Harshil Mathur and Shashank Kumar will each sell up to 60 lakh shares. Revenue was ₹2,408 Cr in H1 FY27, and the FY26 net loss fell 68% to ₹391.9 Cr on ₹4,400.7 Cr of operating revenue.",
-   "post_idea": "Carousel titled 'From an IIT Roorkee hostel idea to IPO'. Slide 1: the filing. Slides 2–4: Razorpay's growth from 2014, with ₹16 lakh Cr TPV in FY26 and 22.7 lakh businesses onboarded. Slide 5: the loss falling 68%. Slide 6: who sells in the IPO (Tiger, Ribbit, Matrix and the founders). End with the question: 'Would you apply?'",
-   "cover": "RAZORPAY FILES FOR IPO WITH A **₹2,700 CR** FRESH ISSUE",
-   "why": "Razorpay is one of the best-known Indian startup names among young people, and payments touch everyone's daily life. Its IPO is one of the most awaited listings, and the story of two founders building it from scratch works well as a carousel.",
-   "sources": [
-    {
-     "title": "Entrackr: Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
-     "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
-    },
-    {
-     "title": "Inc42: Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
-     "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
-    },
-    {
-     "title": "Business Today: Razorpay IPO files updated DRHP with SEBI to launch IPO; check key details",
-     "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03"
-    }
-   ],
-   "check": "No source gives the founders' percentage stakes or an IPO valuation. Founding year differs: Inc42 says 2014, while Business Today gives the incorporation date as 2013. There may be a pre-IPO placement of up to ₹540 Cr, which would reduce the fresh issue. No price band or dates have been set yet.",
-   "photo": {
-    "src": "img/news-202612031306-razorpay.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031306-flipkart",
-   "added": "2026-12-03T13:06",
-   "published": "2026-12-03",
-   "headline": "Flipkart names Rohit Bhagat executive chair and CEO; Kalyan Krishnamurthy exits after a decade",
-   "company": "Flipkart",
-   "founder": "",
-   "summary": "Flipkart has appointed former BlackRock Asia-Pacific chairman and PhonePe board chair Rohit Bhagat as executive chair and CEO, effective late February 2027. Kalyan Krishnamurthy, CEO since January 2017, leaves on December 4. CPTO Balaji Thiagarajan will lead in the interim. Flipkart Group posted ₹1.45 lakh Cr operating revenue in FY26, up 18.2%, with a ₹8,468 Cr net loss.",
-   "post_idea": "Single image plus caption: 'India's biggest e-commerce company gets a new boss'. Slide 2 compares the two leaders: Kalyan's 10 years against Bhagat's résumé (BlackRock, Barclays, BCG). Slide 3: what's next, with the IPO reportedly pushed to 2028 or later and a push for profitability. Angle: why a governance-heavy CEO, not an operator?",
-   "cover": "FLIPKART GETS A NEW CEO AFTER **10 YEARS**",
-   "why": "Flipkart is a household name, so a leadership change at the top is big news. The drama, the IPO timeline and the ESOP angle all appeal to young professionals.",
-   "sources": [
-    {
-     "title": "Entrackr: Flipkart appoints Rohit Bhagat as executive chair and CEO",
-     "url": "https://entrackr.com/news/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo-12861720"
-    },
-    {
-     "title": "Inc42: Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy",
-     "url": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/"
-    }
-   ],
-   "check": "This is linked to an already-covered story (Bhagat quitting Meesho's board), but it is a separate event. Inc42 cites unnamed sources saying Walmart asked Krishnamurthy to step down; Walmart denies any link to its kickback probe. Leave that claim out or attribute it clearly, because it is not confirmed. The 'IPO deferred to 2028' detail is from Inc42's earlier reporting.",
-   "photo": {
-    "src": "img/news-202612031306-flipkart.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo-12861720",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031306-farmart",
-   "added": "2026-12-03T13:06",
-   "published": "2026-12-03",
-   "headline": "Agritech FarMart raises $35M Series C; already EBITDA-profitable with a $500M GOV run rate",
-   "company": "FarMart",
-   "founder": "Alekh Sanghera",
-   "summary": "Gurugram-based FarMart raised $35M (about ₹326 Cr) in a Series C. The round was co-led by Impact Fund Denmark, Orios Capital and Belgium's BIO, with General Catalyst, Omidyar Network and Z47 also taking part. Founded in 2016 by Alekh Sanghera and Mehtab Singh Hans, it works with 4.2 million farms, moves about 12 lakh tonnes of food a year, and says it is EBITDA-profitable at a $500M gross order value run rate.",
-   "post_idea": "Reel or carousel titled 'The startup feeding India that you've never heard of'. Cover the scale (4.2M farms, 21 states, 12 lakh tonnes a year), the profitability flex, and Alekh's line 'Food security is one of the defining challenges of our generation.' Angle: unglamorous sectors make real money.",
-   "cover": "FARMART RAISES **$35M** AND IS ALREADY PROFITABLE",
-   "why": "Profitable startups in Bharat-focused, 'boring' sectors are getting attention. It is also a fresh funding story with a strong founder quote and big, easy-to-grasp numbers.",
-   "sources": [
-    {
-     "title": "Entrackr: Agrifood services platform FarMart raises $35 Mn in Series C round",
-     "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927"
-    },
-    {
-     "title": "Inc42: FarMart Nets $35 Mn To Scale AI Stack",
-     "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/"
-    }
-   ],
-   "check": "Neither source gives a valuation or company-wide revenue. The $500M GOV and EBITDA profitability are company claims. The ₹ conversion differs slightly between sources (₹326 Cr vs ₹325.3 Cr). Inc42 spells the founder's name both 'Sangera' and 'Sanghera'.",
-   "photo": {
-    "src": "img/news-202612031306-farmart.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612031306-incred-holdings-incred-finance",
-   "added": "2026-12-03T13:06",
-   "published": "2026-12-03",
-   "headline": "Bhupinder Singh's InCred sets IPO for Dec 9 after cutting its fresh issue 40% to ₹750 Cr",
-   "company": "InCred Holdings (InCred Finance)",
-   "founder": "Bhupinder Singh",
-   "summary": "Lending unicorn InCred filed its RHP. The IPO opens December 9, closes December 11, and is expected to list on December 16. The fresh issue is down from ₹1,250 Cr to ₹750 Cr, and the OFS from 9.9 Cr to 5.72 Cr shares, with KKR selling 4 Cr shares. H1 FY27 revenue rose 33% to ₹1,607.4 Cr and profit after tax rose 65% to ₹320.4 Cr. Founder Bhupinder Singh is the largest shareholder with 15.77%.",
-   "post_idea": "Carousel titled 'Ex-Deutsche Bank banker to lending unicorn IPO in 9 years'. Cover Bhupinder Singh's 2017 founding, the profit growth, and the cap table (KKR, Zerodha and the Kamath brothers each hold about 1.44%). Then: why the IPO size was cut. End with an IPO-week calendar slide.",
-   "cover": "INCRED'S IPO OPENS DEC 9 WITH PROFIT UP **65%**",
-   "why": "A profitable unicorn going public is a timely IPO-week story. Zerodha and the Kamaths on the cap table add a hook young investors will relate to.",
-   "sources": [
-    {
-     "title": "Entrackr: InCred cuts fresh issue size to Rs 750 Cr in RHP; investors trim OFS",
-     "url": "https://entrackr.com/news/incred-cuts-fresh-issue-size-to-rs-750-cr-in-rhp-investors-trim-ofs-12861973"
-    },
-    {
-     "title": "Inc42: InCred Holdings' IPO To Open On December 9, KKR To Offload 4 Cr Shares",
-     "url": "https://inc42.com/buzz/incred-holdings-ipo-to-open-on-december-9-kkr-to-offload-4-cr-shares/"
-    }
-   ],
-   "check": "No price band or valuation has been announced; wait for it before posting. Neither source confirms Bhupinder Singh's Deutsche Bank background, so verify it before using it on the cover or slides. The financials and shareholding come from Entrackr only. Inc42's story says it will be updated.",
-   "photo": {
-    "src": "img/news-202612031306-incred-holdings-incred-finance.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/incred-cuts-fresh-issue-size-to-rs-750-cr-in-rhp-investors-trim-ofs-12861973",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
