@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-18T14:30",
+ "updated": "2026-12-18T19:30",
  "items": [
+  {
+   "id": "202612181930-atomberg-technologies",
+   "added": "2026-12-18T19:30",
+   "published": "2026-12-18",
+   "headline": "Atomberg's stock opens 31% above its IPO price, then trades more than 40% higher on day one",
+   "company": "Atomberg Technologies",
+   "founder": "Manoj Meena",
+   "summary": "Atomberg opened on the NSE at ₹166, 30.71% above its IPO price of ₹127, and Inc42 reports the shares later traded more than 40% above the IPO price. The ₹1,329.6 Cr IPO was subscribed 132.55X. Manoj Meena and Sibabrata Das started the company in 2012.",
+   "post_idea": "Carousel titled 'From IIT hostel idea to 40% listing pop'. Slide 1: day-one result. Slides 2-4: how Atomberg went after a dull product (ceiling fans) with BLDC motors. Slide 5: compare it with OYO parent PRISM, which listed only 3.85% up on the same day. Last slide: 'Boring product, exciting company.' Lead with the result, because the 'debut today' post already ran.",
+   "cover": "A CEILING FAN COMPANY JUST JUMPED **40%** ON DAY ONE AT THE STOCK MARKET",
+   "why": "It is a same-day result for a stock young retail investors bid 82X their quota for. It also has a simple lesson about building a big company around an everyday product.",
+   "sources": [
+    {
+     "title": "Inc42: [Update] Atomberg Shares Skyrocket Over 40% Above IPO Price On Listing Day",
+     "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
+    },
+    {
+     "title": "Inc42: OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+     "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+    }
+   ],
+   "check": "Only one outlet (Inc42) so far, and I saw it in search results only. WebFetch wasn't available, so I didn't open the page. Get the closing price and closing % from NSE/BSE or ET/Moneycontrol before posting, because '40%+' may be an intraday high, not the close. This follows up the 'Listing day' story you already ran, so use it only as the day-one result.",
+   "photo": {
+    "src": "img/news-202612181930-atomberg-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181930-indian-startup-ecosystem-yourstory-research",
+   "added": "2026-12-18T19:30",
+   "published": "2026-12-18",
+   "headline": "India makes 10 new unicorns in 2026, the most since 2022",
+   "company": "Indian startup ecosystem (YourStory Research)",
+   "founder": "",
+   "summary": "YourStory Research counts 10 new Indian unicorns between 1 January and 14 December 2026, together worth more than $13.5 Bn and the most since 2022. Fintech and AI made three each. Space, defence, real estate and astrology made one each, including Raphe mPhibr, India's first defence-tech unicorn.",
+   "post_idea": "Year-end carousel 'The 10 Indian startups that hit $1 Bn in 2026', one slide per unicorn with the founder's face, sector and one-line origin story. Open with 'Even an astrology app made the list.'",
+   "cover": "INDIA MADE **10** NEW UNICORNS IN 2026, AND ONE OF THEM IS AN ASTROLOGY APP",
+   "why": "Year-end list posts get saved and shared, the astrology unicorn makes people stop scrolling, and founder faces suit the 1x1 format.",
+   "sources": [
+    {
+     "title": "YourStory: India's unicorn creation hits a four-year high in 2026",
+     "url": "https://yourstory.com/2026/12/india-new-unicorns-2026-list"
+    },
+    {
+     "title": "People Matters: India creates six new unicorns in 2026 as tech funding rises 7% to $10.3 billion",
+     "url": "https://www.peoplematters.in/news/funding-and-investment/india-creates-six-new-unicorns-in-2026-as-tech-funding-rises-7percent-to-dollar103-billion-52319"
+    }
+   ],
+   "check": "The publish date is not confirmed. It must be after 14 Dec, and 18 Dec is my estimate, so it may be outside the 36-hour window. The counts don't match: YourStory says 10, People Matters (Tracxn data) says 6, and an Inc42-linked tally says 13 in 2026. Name the source of the number on the post. Get the full list of 10 from the YourStory article, since I didn't open it. Raphe mPhibr has already been covered, so don't make it the lead.",
+   "photo": {
+    "src": "img/news-202612181930-indian-startup-ecosystem-yourstory-research.jpg",
+    "credit": "peoplematters.in",
+    "license": "",
+    "from": "https://www.peoplematters.in/news/funding-and-investment/india-creates-six-new-unicorns-in-2026-as-tech-funding-rises-7percent-to-dollar103-billion-52319",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181930-plutas-ai",
+   "added": "2026-12-18T19:30",
+   "published": "2026-12-17",
+   "headline": "Hyderabad's Plutas.ai raises ₹12.5 Cr to build insurance that pays out automatically after climate events",
+   "company": "Plutas.ai",
+   "founder": "",
+   "summary": "Hyderabad climate-risk and insurtech startup Plutas.ai raised ₹12.5 Cr in a seed round led by Next Bharat Ventures. It will use the money to build parametric insurance products, which pay out automatically when a trigger is hit (for example a set level of rainfall or heat). It also plans to grow partnerships with insurers, lenders and state governments.",
+   "post_idea": "Explainer reel or carousel: 'What if insurance paid you before you even filed a claim?' Show a farmer hit by a heatwave, explain parametric insurance in 3 slides, then the funding news. The angle is climate change creating new startups.",
+   "cover": "THIS STARTUP RAISED **₹12.5 CR** TO PAY FARMERS THE MOMENT A HEATWAVE HITS",
+   "why": "Climate and 'Bharat' fintech are popular themes, and an explainer that teaches a new idea gets saved.",
+   "sources": [
+    {
+     "title": "Entrackr: Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+     "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
+    }
+   ],
+   "check": "SINGLE SOURCE. A separate search found no second outlet, so this doesn't yet meet the 2-source rule. Hold it until Inc42, YourStory or a company release confirms it. The founder names and the farmer/heatwave example are not from the report; they are an illustration to check against the company's real products.",
+   "photo": {
+    "src": "img/news-202612181930-plutas-ai.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612181930-social-worth-technologies-fibe-formerly-earlysalar",
+   "added": "2026-12-18T19:30",
+   "published": "2026-12-16",
+   "headline": "Fibe IPO: TPG takes home ₹210 Cr, and early backer Chiratae makes 10.1X its money",
+   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
+   "founder": "Akshay Mehrotra",
+   "summary": "Inc42 reports that TPG's The Rise Fund III SF sold Fibe shares worth ₹209.7 Cr in the IPO, and its remaining 3.8 Cr shares are worth about ₹688.8 Cr. Early backer Chiratae Ventures made about 10.1X on its investment.",
+   "post_idea": "'Who got rich from the Fibe IPO?' carousel: one slide each for TPG and Chiratae, then the founders. The angle is how early VC bets pay off, and why even a weak listing day can be a big win for early backers.",
+   "cover": "FIBE'S IPO TURNED CHIRATAE'S BET INTO **10.1X** RETURNS",
+   "why": "'Who made money' posts do well, and this is a new angle on a story the audience has already followed.",
+   "sources": [
+    {
+     "title": "Inc42: Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns",
+     "url": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%E2%82%B9210-cr-chiratae-fetches-10-1x-returns/"
+    }
+   ],
+   "check": "SINGLE SOURCE, and the publish date (16 Dec) is my estimate, so it may be older than 36 hours. Fibe has been covered 4 times already, so use this only if you want an investor-returns angle. Confirm the 10.1X and ₹209.7 Cr figures against the RHP or ET/Moneycontrol. Akshay Mehrotra as founder and CEO comes from my own background knowledge, not these sources.",
+   "photo": {
+    "src": "img/news-202612181930-social-worth-technologies-fibe-formerly-earlysalar.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%E2%82%B9210-cr-chiratae-fetches-10-1x-returns/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612181430-cred",
    "added": "2026-12-18T14:30",
