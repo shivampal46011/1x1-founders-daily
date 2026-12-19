@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-19T14:30",
+ "updated": "2026-12-19T19:30",
  "items": [
+  {
+   "id": "202612191930-flash-flashmonk-technologies",
+   "added": "2026-12-19T19:30",
+   "published": "2026-12-18",
+   "headline": "Ex-Flipkart SVP Ranjith Boyanapalli shuts down his AI shopping startup Flash",
+   "company": "Flash (Flashmonk Technologies)",
+   "founder": "Ranjith Boyanapalli",
+   "summary": "Former Flipkart SVP Ranjith Boyanapalli has shut down Flash, his AI shopping app, the Economic Times reported. Entrackr's weekly report says the company closed after less than five years. According to the founder's own note, Flash couldn't turn its users into a business that paid for the next stage, and it couldn't raise money to cover the gap.",
+   "post_idea": "Carousel 'Why Flash shut down'. Slide 1: a big Flipkart executive leaves to build his own startup. Slide 2: what Flash did (an AI shopping helper that tracked orders and compared products). Slide 3: lots of users, but not enough money coming in. Slide 4: the money to keep going never came. Slide 5: the lesson, 'Users are not a business model.' End by asking: 'Would you have changed course or shut down?'",
+   "cover": "**13 MILLION** USERS. STILL SHUT DOWN.",
+   "why": "Young founders are drawn to failure stories with a clear lesson, and this one has a famous ex-Flipkart founder and an AI shopping app many of them used. 'Lots of users, no business' is an easy lesson to remember, and people tend to save and share posts like that.",
+   "sources": [
+    {
+     "title": "Former Flipkart SVP Ranjith Boyanapalli's AI startup Flash shuts down operations (The Economic Times, via FLUF)",
+     "url": "https://fluf.io/seller-news/story/former-flipkart-svp-ranjith-boyanapallis-ai-startup-flash-shuts-down-operations-127975"
+    },
+    {
+     "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19] (Entrackr)",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+    }
+   ],
+   "check": "The '13 million users', '100 million orders tracked', 'closing after four years' and 'app stopped working on 5 Dec' details come from a search snippet of Flash's founder note (flash.co/founders-note). That page blocked me (403), so confirm the numbers before using 13M on the cover. The FLUF page is only a link card to the ET article (m.economictimes.com/.../articleshow/136857634.cms), which I did not open. Read the ET article directly to get how much funding Flash raised, who invested, and any founder quotes. Also, the founder's note says 'four years' but Entrackr says 'less than five years', so pick one wording.",
+   "photo": {
+    "src": "img/news-202612191930-flash-flashmonk-technologies.jpg",
+    "credit": "fluf.io",
+    "license": "",
+    "from": "https://fluf.io/seller-news/story/former-flipkart-svp-ranjith-boyanapallis-ai-startup-flash-shuts-down-operations-127975",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191930-savitar-enterprises",
+   "added": "2026-12-19T19:30",
+   "published": "2026-12-18",
+   "headline": "AI utilities firm Savitar raises $45 Mn and plans to grow its India team to 1,000",
+   "company": "Savitar Enterprises",
+   "founder": "Ashish Kataria",
+   "summary": "Savitar Enterprises has raised $45 million from RMB Capitalworks, a joint venture between South Africa's Rand Merchant Bank and Capitalworks. Savitar builds an 'AI operating system' for energy and utility companies. It will use the money to expand in the US and the Middle East and to build its India product engineering and data teams, which it plans to grow to as many as 1,000 people.",
+   "post_idea": "Single image plus caption: 'An AI company for power grids is hiring 1,000 people in India.' In the caption, explain what an AI operating system for utilities does in simple words. Quote founder Ashish Kataria: 'Our vision is to build an AI operating system for the physical world, starting with energy and utilities.' Frame it as jobs and opportunity for Indian engineers.",
+   "cover": "**$45 MN** RAISED. **1,000** INDIA JOBS COMING.",
+   "why": "Hiring news connects directly with students and early-career readers. 'AI for the physical world' is a fresh, non-chatbot AI story, and the number 1,000 is easy to share.",
+   "sources": [
+    {
+     "title": "Savitar raises $45 million from RMB Capitalworks, plans to grow India team to 1,000 (IndianStartupNews)",
+     "url": "https://indianstartupnews.com/funding/savitar-raises-45-million-from-rmb-capitalworks-plans-to-grow-india-team-to-1000-12928275"
+    },
+    {
+     "title": "Savitar raises $45 million, eyes India workforce expansion to up to 1,000 (Business Standard)",
+     "url": "https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html"
+    }
+   ],
+   "check": "The Business Standard page blocked me (403), so I confirmed its headline and date only from search results. IndianStartupNews is not on your list of trusted outlets, so open the Business Standard article or a Moneycontrol version before posting. Search results describe Savitar as based in California. Don't call it an 'Indian startup' or say anything about Ashish Kataria's background until you've checked it. The 'up to 1,000 over three years, hiring from early 2027' timeline and the '45% yearly growth' figure came from search summaries, not a page I opened. One minor site said the round closed in March, which conflicts with the December announcement.",
+   "photo": {
+    "src": "img/news-202612191930-savitar-enterprises.jpg",
+    "credit": "indianstartupnews.com",
+    "license": "",
+    "from": "https://indianstartupnews.com/funding/savitar-raises-45-million-from-rmb-capitalworks-plans-to-grow-india-team-to-1000-12928275",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191930-winzo-one97-communications-paytm",
+   "added": "2026-12-19T19:30",
+   "published": "2026-12-19",
+   "headline": "NCLT dismisses Paytm's insolvency plea against WinZO over ₹3.6 Cr in unpaid ad bills",
+   "company": "WinZO / One97 Communications (Paytm)",
+   "founder": "",
+   "summary": "On 18 December, the NCLT's New Delhi bench dismissed a plea from Paytm's parent One97 Communications to start insolvency proceedings against gaming startup WinZO over nearly ₹3.6 Cr of unpaid advertising dues. Paytm says WinZO stopped paying after the August 2025 ban on real-money gaming, while WinZO pointed to an existing dispute over the invoices. Three days earlier, the same bench also dismissed a separate ₹1.34 Cr plea against WinZO by Intexm Media.",
+   "post_idea": "Explainer carousel: 'What happens to a startup when its industry gets banned overnight?' Show the timeline: the real-money gaming ban in Aug 2025, then ad bills going unpaid, then suppliers taking WinZO to court, then the NCLT dismissing the pleas. The lesson is about regulatory risk: if your whole business depends on one rule, one law change can bring it down. Keep the tone factual and don't speculate about who is right.",
+   "cover": "PAYTM TOOK WINZO TO COURT OVER **₹3.6 CR**. IT LOST.",
+   "why": "Paytm and WinZO are household names for young Indians, and 'a startup's industry banned overnight' is a strong regulatory-risk lesson. A David-vs-Goliath court result also makes people comment.",
+   "sources": [
+    {
+     "title": "NCLT Dismisses Paytm's Insolvency Plea Against WinZO (Inc42)",
+     "url": "https://inc42.com/buzz/nclt-dismisses-paytms-insolvency-plea-against-winzo/"
+    },
+    {
+     "title": "NCLT rejects insolvency plea by Paytm against WinZO (Bar & Bench)",
+     "url": "https://www.barandbench.com/news/litigation/nclt-rejects-insolvency-plea-by-paytm-against-winzo"
+    }
+   ],
+   "check": "The detailed NCLT order in the Paytm case hasn't been published yet. The tribunal also said it was not deciding whether the money is actually owed, so don't write 'WinZO doesn't have to pay'. Inc42 says 'nearly ₹3.6 Cr' for Paytm's plea, and Bar & Bench says 'nearly ₹5 crore' across both pleas. Be careful: Inc42 also mentions an ED case and the arrest of WinZO's co-founders, plus about 130 employees waiting for salaries since January. Leave the criminal angle out of the post to stay within the no-crime rule, and consider skipping this story if the brand wants to stay clear of it entirely.",
+   "photo": {
+    "src": "img/news-202612191930-winzo-one97-communications-paytm.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/nclt-dismisses-paytms-insolvency-plea-against-winzo/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191930-indian-startup-ecosystem-weekly-funding-dec-14-19",
+   "added": "2026-12-19T19:30",
+   "published": "2026-12-19",
+   "headline": "Indian startups raised $253–340 Mn this week, down from about $390–410 Mn the week before",
+   "company": "Indian startup ecosystem (weekly funding, Dec 14–19)",
+   "founder": "",
+   "summary": "Entrackr counts $340 million raised by 28 Indian startups between 14 and 19 December, 13% less than the week before. Inc42's count for 14–18 December is $253.1 Mn across 25 deals, 'over 38%' less than the previous week, with no mega rounds. Ecommerce led Inc42's count with $134.9 Mn, and Bengaluru had the most deals in Entrackr's count (15).",
+   "post_idea": "Weekly 'Funding Rewind' carousel. Slide 1 is the headline number. After that, the biggest rounds of the week: Skillmatics ₹600 Cr, Prozo ₹330 Cr, SOLARA ₹250 Cr, Country Delight $25 Mn. Then a city split slide, a 'deeptech had the most deals' slide, and a closing slide that asks 'Which startup would you back?' This is a summary of the week, so it doesn't repeat any single story you've already posted.",
+   "cover": "INDIAN STARTUPS RAISED **$340 MN** THIS WEEK",
+   "why": "Weekly roundups get saved and give regular followers a reason to keep coming back. The audience already knows these brands from your earlier posts, so the roundup ties the week together.",
+   "sources": [
+    {
+     "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19] (Entrackr)",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+    },
+    {
+     "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week (Inc42)",
+     "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+    }
+   ],
+   "check": "The two outlets cover different dates and pick different deals ($340M/28 deals vs $253.1M/25 deals). Either name the source on the cover ('per Entrackr') or use a range. Every single deal in this roundup has already been posted on its own, so use this only as a weekly recap post, not as new story items.",
+   "photo": {
+    "src": "img/news-202612191930-indian-startup-ecosystem-weekly-funding-dec-14-19.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612191430-battery-smart",
    "added": "2026-12-19T14:30",
