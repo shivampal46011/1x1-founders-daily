@@ -1,6 +1,437 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "stories": [
+  {
+   "id": "2026-12-19-alakh-pandey",
+   "date": "2026-12-19",
+   "founder": "Alakh Pandey",
+   "company": "PhysicsWallah (PW)",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "HIS FAMILY LOST THEIR HOUSE. HIS FIRST TEACHING JOB PAID **₹5,000** A MONTH -> HE BUILT A COMPANY WORTH **₹44,382 CRORE** ON **LISTING DAY**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Allahabad. A boy is in **Class 6** when his father is forced to sell the family house.\n\nThe family moves into a rented home in a slum.\n\nSchool continues. But money is always the question..."
+    },
+    {
+     "visual": "Photo: a narrow residential lane in old Allahabad (Prayagraj)",
+     "text": "By **Class 8**, he is teaching younger children to support the family.\n\nHe saves enough to buy a cycle, then rides it from house to house giving tuitions.\n\nHe is still a student himself."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Alakh Pandey**.\n\nHe gets into an engineering college in Kanpur. Then he drops out and goes back to Allahabad.\n\nNo degree. No backup plan. Just one thing he knows he can do..."
+    },
+    {
+     "visual": "Photo: a chalkboard covered in physics equations",
+     "text": "He teaches physics at a coaching institute.\n\nThe pay: **₹5,000 a month**.\n\nOn the side, he starts putting lessons on YouTube. He calls the channel Physics Wallah.\n\nAlmost nobody is watching."
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **2017**, the channel has about **4,000 subscribers**.\n\nHe keeps uploading, and leaves coaching to teach online full time.\n\nBy **2019**, it has crossed **20 lakh**.\n\nThen 2020 arrives, and classrooms shut."
+    },
+    {
+     "visual": "Photo: a student watching an online class on a phone",
+     "text": "In **2020**, he launches an app with low-priced courses. Prateek Maheshwari joins as co-founder.\n\nSo many students rush in that **the app crashes**.\n\nThe big launch is now a big problem."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The app gets fixed. The students stay.\n\nThen a bigger edtech rival reportedly comes with an offer of **₹75 crore**.\n\nFor someone who once earned ₹5,000 a month, what would you say?\n\n**He says no.**"
+    },
+    {
+     "visual": "Photo: Alakh Pandey at the PhysicsWallah stock market listing",
+     "text": "June **2022**: PW raises **$100 million** in its first funding round and becomes a unicorn.\n\n18 November **2025**: it lists on the stock market.\n\nFirst-day close: a market value of about **₹44,382 crore**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today PW runs **353 offline centres**. Its revenue in FY26 was about **₹3,900 crore**.\n\nThe boy who cycled to his students now has students coming to him from across India."
+    }
+   ],
+   "caption": "His family lost their home. He answered by teaching.\n\nHouse sold when he was in Class 6.\nTeaching younger kids by Class 8.\nDropped out of engineering college.\nFirst coaching job: ₹5,000 a month.\nReportedly turned down a ₹75 crore offer.\nListed PhysicsWallah in November 2025 at a first-day value of about ₹44,382 crore.\n\nStart with what you know. Teach one person. Then the next.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#AlakhPandey #PhysicsWallah #IndianFounders #RagsToRiches #StartupIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Alakh Pandey: Lost His Home, Dropped Out of Engineering & Built a Billion-Dollar Startup",
+     "url": "https://thebetterindia.com/288030/physicswallah-alakh-pandey-engineering-dropout-startup-million-unicorn"
+    },
+    {
+     "title": "Alakh Pandey: This PhysicsWallah Believes Struggle Shapes an Entrepreneur, Not Big Name",
+     "url": "https://www.outlookbusiness.com/start-up/slumdog-superstar-rising-against-gravity-6593"
+    },
+    {
+     "title": "The Unicorn Youtuber: Alakh Pandey",
+     "url": "https://india.entrepreneur.com/en-in/entrepreneurs/the-unicorn-youtuber-alakh-pandey/431140"
+    },
+    {
+     "title": "[Update] PhysicsWallah Shares End First Trading Session 44% Above Issue Price",
+     "url": "https://inc42.com/?p=538894"
+    },
+    {
+     "title": "Physics Wallah IPO: Post Listing Rise in Alakh Pandey's Net Worth",
+     "url": "https://www.outlookbusiness.com/markets/physics-wallah-ipo-post-listing-rise-in-alakh-pandeys-net-worth"
+    },
+    {
+     "title": "PhysicsWallah's FY26 loss shrinks 90% as revenue jumps 35% to Rs 3,900 crore",
+     "url": "https://indianstartupnews.com/news/physicswallahs-fy26-loss-shrinks-90-as-revenue-jumps-35-to-rs-3900-crore-11880674"
+    }
+   ],
+   "checks": [
+    "₹75 crore offer: reports disagree. Entrepreneur India says it was for a 10% stake; Outlook Business (April 2025) says it was a reported annual job offer; DNA also mentions a separate ₹40 crore salary offer. Keep the word 'reportedly'.",
+    "The order of the offer and the app launch is not clearly dated in the sources. Slide 7 places the offer after the app fix, so soften 'Then' if you want to be strict.",
+    "YouTube start year: 2014 in The Better India and Outlook Business (2022), 2016 in Entrepreneur India, Inc42 and Wikipedia. No year is given on the slide.",
+    "He began teaching in Class 6 per Entrepreneur India, Class 8 per The Better India and Outlook Business. The slide says 'by Class 8'.",
+    "House sale in Class 6 is from The Better India. Outlook Business (2022) confirms the sale and the move to a slum, without the class year.",
+    "The cycle detail comes only from Entrepreneur India among the pages opened.",
+    "₹5,000 pay: The Better India says monthly; a DNA photo caption says his first salary was ₹5,000.",
+    "4,000 subscribers in 2017 is from The Better India and DNA; Entrepreneur India says 10,000 after a year of posting.",
+    "₹44,382 crore is the market value at close on 18 November 2025, not today's value. Check the current figure before implying it is current.",
+    "FY26 revenue and 353 centres are from May 2026 reports. The centres include some in the UAE. PW still made a net loss of about ₹24 crore in FY26.",
+    "The wiki field points to the company page, as no separate founder page was confirmed."
+   ],
+   "photo": {
+    "src": "img/2026-12-19-alakh-pandey.jpg",
+    "credit": "Physics Wallah",
+    "license": "Public domain",
+    "from": "https://en.wikipedia.org/wiki/Physics_Wallah",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-19-alakh-pandey/01.jpg",
+    "slides/2026-12-19-alakh-pandey/02.jpg",
+    "slides/2026-12-19-alakh-pandey/03.jpg",
+    "slides/2026-12-19-alakh-pandey/04.jpg",
+    "slides/2026-12-19-alakh-pandey/05.jpg",
+    "slides/2026-12-19-alakh-pandey/06.jpg",
+    "slides/2026-12-19-alakh-pandey/07.jpg",
+    "slides/2026-12-19-alakh-pandey/08.jpg",
+    "slides/2026-12-19-alakh-pandey/09.jpg",
+    "slides/2026-12-19-alakh-pandey/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-19-vijay-sankeshwar",
+   "date": "2026-12-19",
+   "founder": "Vijay Sankeshwar",
+   "company": "VRL Logistics",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "**1 TRUCK**, BOUGHT WITH **BORROWED MONEY**, AGAINST HIS FAMILY'S WISHES -> A FLEET OF NEARLY **6,000 VEHICLES**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Gadag, Karnataka. **1966**.\n\nA 16-year-old gets an unusual gift from his father: a printing press.\n\n**One machine. Two employees.**\n\nHis future looks settled. He has other ideas..."
+    },
+    {
+     "visual": "Photo: an old letterpress printing machine",
+     "text": "Printing is the family trade. They publish books and a well-known Kannada dictionary.\n\nAt **19**, he adds modern machinery worth **₹1 lakh**. He works 12 to 14 hours a day.\n\nIt is safe. It is respectable. And he wants out."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Vijay Sankeshwar**.\n\nIn **1976**, he borrows money and buys **one truck**.\n\nHis family is against it. Friends and advisers say it will not work.\n\nFor a while, they look right."
+    },
+    {
+     "visual": "Photo: a 1970s Indian goods truck on a highway",
+     "text": "Trucks meet with accidents. Losses pile up.\n\nThere are no mobile phones, so once a driver leaves, there is no way to reach him.\n\nHis parents and his wife want him back in the family business.\n\nDoes he go back?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**He goes further in.**\n\nHe moves to **Hubballi** with his wife and children and rents a house for **₹600**.\n\nHis father gives the landlord a postcard: write to me if my son misses two months' rent."
+    },
+    {
+     "visual": "Photo: an old Indian postcard on a wooden table",
+     "text": "The postcard is never needed. He never misses the rent.\n\nBut growth is painfully slow. He later says he struggled a lot for the **first ten years**.\n\nBy **1983**, he has just **eight trucks** of his own..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then it starts to compound.\n\n**1990**: 117 vehicles and about **₹4 crore** in turnover.\n\n**1996**: he starts a passenger service with **four buses** between Bengaluru and Hubballi.\n\nNext stop: the stock market."
+    },
+    {
+     "visual": "Photo: VRL trucks lined up at a transport hub",
+     "text": "April **2015**. VRL Logistics opens its IPO.\n\nInvestors bid for about **74 times** the shares on offer.\n\nThe business his own family doubted now has the public queuing up to own a piece."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "VRL's fleet is now close to **6,000 vehicles**. Its FY26 revenue was about **₹3,221 crore**.\n\nIn 2020, he received the **Padma Shri**.\n\nEveryone saw one truck. He saw the road."
+    }
+   ],
+   "caption": "His father gave him a printing press. He bet on a truck instead.\n\n1976: one truck, bought with borrowed money.\nAccidents, losses and a family asking him to come back.\nA rented house in Hubballi for ₹600.\n1983: eight trucks.\n1990: 117 vehicles.\nFY26: about ₹3,221 crore in revenue and a fleet of nearly 6,000 vehicles.\n\nThe first ten years can look like failure. Keep driving.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#VijaySankeshwar #VRLLogistics #IndianFounders #Karnataka #BusinessStory #1x1Founders",
+   "sources": [
+    {
+     "title": "From a single truck he built a Rs 1,800 crore turnover listed company with a fleet of 4,300 vehicles",
+     "url": "https://www.theweekendleader.com/Success/2489/mover-and-shaker.html"
+    },
+    {
+     "title": "From a Humble Beginning to India's Largest Logistics Firm: How This Entrepreneur has Scripted his Success Story",
+     "url": "https://india.entrepreneur.com/growth-strategies/how-karnataka-media-mogul-vijay-sankeshwar-is-winning/302565"
+    },
+    {
+     "title": "Smooth operator",
+     "url": "https://www.outlookbusiness.com/markets/feature/smooth-operator-769"
+    },
+    {
+     "title": "Vijay Sankeshwar",
+     "url": "https://en.wikipedia.org/wiki/Vijay_Sankeshwar"
+    },
+    {
+     "title": "VRL Logistics Full-Year Net Profit Jumps 29% to ₹236.83 Cr; Q4 Revenue Up 5% YoY",
+     "url": "https://tradebrains.in/vrl-logistics-full-year-net-profit-jumps-29-to-236-83-cr-q4-revenue-up-5-yoy/"
+    },
+    {
+     "title": "VRL Logistics Ltd share price | About VRL Logistics | Key Insights - Screener",
+     "url": "https://www.screener.in/company/VRLLOG"
+    }
+   ],
+   "checks": [
+    "First truck cost: The Weekend Leader says ₹1.20 lakh with borrowed money; Wikipedia and DNA say a ₹2 lakh loan. The slides only say 'borrowed money'.",
+    "First truck year: 1976 in most sources, but Outlook Business (2015) says 1967.",
+    "Age: some articles say he was 19 when he bought the truck. A 2 August 1950 birth date (Wikipedia) makes him 25 or 26 in 1976, so no age is used for the truck.",
+    "The printing press at 16, the ₹1 lakh machinery, the ₹600 rent and the postcard come only from his interview with The Weekend Leader (2016). The postcard wording is a paraphrase, not a quote.",
+    "The rent is given as ₹600, with no period stated. It is presumably monthly, but the slide does not say so.",
+    "The eight trucks in 1983 are from The Weekend Leader only. The 117 vehicles and about ₹4 crore in 1990, and the four buses in 1996, are also on Wikipedia, where they are marked as needing a citation.",
+    "'No mobile phones' is our plain-language context. The source says he had no way to contact drivers on the road.",
+    "The 74 times IPO subscription comes from Outlook Business (2015) only.",
+    "Fleet: Screener lists 5,932 vehicles operated as of March 2026. A Sahi report (August 2026) says nearly 6,000 owned. The company filings could not be opened to confirm.",
+    "FY26 revenue of ₹3,221 crore matches in Trade Brains, Free Press Journal and Screener.",
+    "The Padma Shri in 2020 is from Wikipedia only among the pages opened.",
+    "His current title was not confirmed from a 2026 company source, so it is not mentioned."
+   ],
+   "photo": {
+    "src": "img/2026-12-19-vijay-sankeshwar.jpg",
+    "credit": "Kiran Studio",
+    "license": "CC BY 3.0",
+    "from": "https://en.wikipedia.org/wiki/Vijay_Sankeshwar",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-19-vijay-sankeshwar/01.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/02.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/03.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/04.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/05.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/06.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/07.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/08.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/09.jpg",
+    "slides/2026-12-19-vijay-sankeshwar/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-19-lachhman-das-mittal",
+   "date": "2026-12-19",
+   "founder": "Lachhman Das Mittal",
+   "company": "Sonalika Tractors",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "HE RETIRED FROM LIC IN **1990** AND STARTED MAKING TRACTORS IN **HIS 60s** -> **1,80,504 TRACTORS** SOLD IN ONE YEAR",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1955**. A young man from Hoshiarpur, Punjab, joins LIC as an insurance agent.\n\nHe has a postgraduate degree in English and Urdu.\n\nNothing about his life says tractors. Not yet..."
+    },
+    {
+     "visual": "Photo: wheat fields in Punjab at harvest time",
+     "text": "He saves part of his salary and starts a side business in **farm equipment**.\n\nHe keeps the LIC job. Working with local blacksmiths in **Hoshiarpur**, he makes wheat threshers.\n\nThen it goes badly wrong."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The venture fails. **He goes broke.**\n\nHis name is **Lachhman Das Mittal**.\n\nHe also applies for a Maruti dealership.\n\n**Rejected.**\n\nMost people would stop here and wait for their pension."
+    },
+    {
+     "visual": "Photo: a wheat thresher at work in an Indian village",
+     "text": "He does not stop. The farm equipment business carries on.\n\nIn **1990**, he retires from LIC as a deputy zonal manager, after about **35 years**.\n\nTime to rest? His customers have another plan."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Farmers and dealers keep telling him his range is incomplete. They want a tractor.\n\nHe does not want to make one.\n\nTo satisfy them, he builds **just two** and sends them out for six months of field trials, expecting little."
+    },
+    {
+     "visual": "Photo: a farmer's hands holding a turban",
+     "text": "The reports come back: **zero defects**.\n\nHe is still unsure. Then farmers come to see him in Delhi.\n\nOne opens his turban, takes out **₹5,000** and puts it on the table to book the first tractor."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**That settles it.**\n\nThe first workshop comes up in Hoshiarpur with **₹22 crore** raised from his own dealers.\n\nBy the mid-1990s, Sonalika is making tractors.\n\nHe is in his **60s**. How far can it go?"
+    },
+    {
+     "visual": "Photo: blue Sonalika tractors lined up outside a factory",
+     "text": "In FY96, Sonalika sells **356 tractors**.\n\nIt grows into India's **third-largest** tractor maker.\n\nIn **2023**, the former LIC agent is named India's oldest billionaire.\n\nAnd the dealership he was refused? Now he gives them out."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In FY26, Sonalika reported record sales of **1,80,504 tractors**. The company lists him as founder and chairman. His sons lead the business.\n\nRetirement was not his finish line. It was his starting point."
+    }
+   ],
+   "caption": "He retired from LIC. Then he built a tractor giant.\n\nJoined LIC as an agent in 1955.\nHis side business failed and left him broke.\nApplied for a Maruti dealership. Rejected.\nRetired in 1990.\nA farmer put ₹5,000 on his table to book a tractor that was not yet on sale.\nFY26: Sonalika reports record sales of 1,80,504 tractors.\n\nYou are not late. You may just be early in your second innings.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#LachhmanDasMittal #Sonalika #LateStarter #IndianFounders #Punjab #1x1Founders",
+   "sources": [
+    {
+     "title": "Going for the till",
+     "url": "https://www.outlookbusiness.com/strategy/trend/going-for-the-till-376"
+    },
+    {
+     "title": "From LIC Agent to India's Oldest Billionaire: Know Lachhman Das Mittal's Net Worth, Business, Journey",
+     "url": "https://www.outlookbusiness.com/news/from-lic-agent-to-indias-oldest-billionaire-know-lachhman-das-mittals-net-worth-business-journey"
+    },
+    {
+     "title": "From retired LIC agent to India's oldest billionaire, read Lachhman Das Mittal's success story",
+     "url": "https://www.freepressjournal.in/business/who-is-lachhman-das-mittal-retired-lic-agent-who-became-indias-oldest-billionaire-after-keshub-mahindra"
+    },
+    {
+     "title": "Lakshman Das Mittal",
+     "url": "https://en.wikipedia.org/wiki/Lakshman_Das_Mittal"
+    },
+    {
+     "title": "About Sonalika Tractors | Leading Tractor Manufacturer in India",
+     "url": "https://www.sonalika.com/about-us.html"
+    },
+    {
+     "title": "Sonalika Tractors Posts Record FY'26 sales of 1,80,504 Tractors in Its Landmark 30th year",
+     "url": "https://www.tribuneindia.com/news/business/sonalika-tractors-posts-record-fy26-sales-of-180504-tractors-in-its-landmark-30th-year/"
+    }
+   ],
+   "checks": [
+    "He would be 95 now (born August 1931, per Wikipedia). No report of his death was found, and the undated company page still lists him as chairman. Please check the latest news just before posting.",
+    "Tractor start year: 1995 in Outlook Business (2013) and Free Press Journal, 1996 on the company site, 1994 in The NewsMen. The slide says 'mid-1990s'.",
+    "Many articles say he started at 60 or 65. With an August 1931 birth date he was about 64, so the story says 'in his 60s'.",
+    "LIC exit: Outlook Business and Free Press Journal say 1990. Wikipedia says he took early retirement before 1970. The 1990 version is used.",
+    "Bankruptcy is in Outlook Business (2024), Free Press Journal and Wikipedia, but the dates are unclear and contradictory. No year or amount is used.",
+    "The Maruti rejection is in Free Press Journal and Wikipedia, with no year. Its exact place in the timeline is unknown.",
+    "The two trial tractors, the farmer's ₹5,000, the ₹22 crore from dealers and the 356 tractors in FY96 all come from one source: Outlook Business (August 2013).",
+    "The wheat threshers made with local blacksmiths are from Wikipedia and HelloBanker, which share wording and may not be independent. Organiser also says the company began with threshers.",
+    "The 1,80,504 figure is the company's own, via a press release. Autocar Pro printed different totals (1,86,504 and 1,86,402).",
+    "'Oldest billionaire' is from April 2023 reports. The NewsMen called him second-oldest that same month, and his current status was not checked.",
+    "Net worth is left out because reports conflict ($2.9 billion and $5.69 billion, both credited to Forbes for 2024)."
+   ],
+   "photo": {
+    "src": "img/2026-12-19-lachhman-das-mittal.jpg",
+    "credit": "Ashray007",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Lakshman_Das_Mittal",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-19-lachhman-das-mittal/01.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/02.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/03.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/04.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/05.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/06.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/07.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/08.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/09.jpg",
+    "slides/2026-12-19-lachhman-das-mittal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-19-pabiben-rabari",
+   "date": "2026-12-19",
+   "founder": "Pabiben Rabari",
+   "company": "Pabiben.com",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "SHE WAS PAID **₹1** TO FETCH WATER -> HER EMBROIDERED BAGS NOW SUPPORT OVER **300 WOMEN ARTISANS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Kutch, Gujarat. A girl is **five** when her father dies.\n\nShe has a younger sister. Her mother is pregnant with a third daughter.\n\nThere is no safety net. Only work..."
+    },
+    {
+     "visual": "Photo: a woman carrying water pots in rural Kutch",
+     "text": "She studies only till **Class 4**.\n\nThen she works alongside her mother, filling water at other people's homes.\n\nThe pay: **₹1**.\n\nBut there is one thing she is learning that nobody can take away."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Pabiben Rabari**.\n\nThe skill is embroidery. In her community, women stitch their own wedding pieces, and the work can take months.\n\nThen, in the **1990s**, the elders make a decision that changes everything."
+    },
+    {
+     "visual": "Photo: close-up of traditional Rabari embroidery with mirror work",
+     "text": "**They ban it.**\n\nThe embroidery takes so long that weddings are being delayed. So women can no longer make it for personal use.\n\nA craft passed down through generations is suddenly at risk.\n\nWhat do you do with a banned skill?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**You find another way.**\n\nRibbons and ready-made trims, stitched onto cloth by machine. Faster, but still full of colour.\n\nThe new style is called **Hari Jari**, and Pabiben becomes the name most linked with it."
+    },
+    {
+     "visual": "Photo: a colourful Pabi Bag",
+     "text": "In **1998**, she joins a women's artisan group.\n\nLater, at a design programme, she uses the style on a bag.\n\nIt becomes known as the **Pabi Bag**. It even appears in Bollywood and Hollywood films.\n\nBut she is still working for others."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Around **2015**, she decides to build something of her own, with help from Nilesh Priyadarshi of Kaarigar Clinic.\n\nThe brand carries her own name: **Pabiben.com**.\n\nNow she needs one thing. A customer."
+    },
+    {
+     "visual": "Photo: women artisans stitching together in a Kutch village",
+     "text": "The first order comes from **Ahmedabad**.\n\nIt is worth **₹70,000**.\n\nIn **2016**, she wins the Jankidevi Bajaj Puraskar for rural entrepreneurs.\n\nAnd more women from the villages start stitching with her..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today her enterprise supports more than **300 women artisans**.\n\nShe once earned ₹1 for carrying water to other people's homes.\n\nNow her name is on the bag."
+    }
+   ],
+   "caption": "She was paid ₹1 to fetch water. Now her name is a brand.\n\nLost her father at five.\nStudied only till Class 4.\nSaw her community ban its own wedding embroidery.\nHelped turn a new style, Hari Jari, into the Pabi Bag.\nFirst order: ₹70,000 from Ahmedabad.\nToday: more than 300 women artisans supported.\n\nWhen one door closes, stitch a new one.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#PabibenRabari #WomenFounders #Kutch #IndianHandicrafts #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "She Turned a Ban on Wedding Embroidery Into Colourful Bags Supporting 300 Women Artisans",
+     "url": "https://thebetterindia.com/startup/pabiben-rabari-hari-jari-craft-embroidery-brand-kutch-gujarat-12260232"
+    },
+    {
+     "title": "Gujarat's Pabiben Rabari: from a daily wager to a millionaire entrepreneur",
+     "url": "https://30stades.com/2021/01/06/gujarat-pabiben-rabari-daily-wager-now-millionaire-entrepreneur-pabi-bag-women-empowerment"
+    },
+    {
+     "title": "Diary: My Journey From Embroidering For Others To Employing 300 Women",
+     "url": "https://www.outlookindia.com/national/gujarat-diary-magazine-282223"
+    },
+    {
+     "title": "From ordinary artisan to owner of a global brand, the inspirational story of Pabiben Rabari",
+     "url": "https://www.sbs.com.au/language/gujarati/en/podcast-episode/from-ordinary-artisan-to-owner-of-a-global-brand-the-inspirational-story-of-pabiben-rabari/pmx1m23nm"
+    },
+    {
+     "title": "TBI Blogs: From a Village in Kutch, Pabiben Rabari Created a Global Brand to Empower Local Female Artisans",
+     "url": "https://www.thebetterindia.com/85108/meet-lady-take-vibrant-art-craft-kutch-world/"
+    },
+    {
+     "title": "Pabiben: A Stitch In Time",
+     "url": "https://livehistoryindia.com/story/living-culture/pabiben"
+    }
+   ],
+   "checks": [
+    "Hari Jari: several sources say she invented it. The Better India (August 2026) credits the community's women collectively. The slides avoid calling her the sole inventor.",
+    "The reason for the ban differs. The Better India (2026) says embroidery delayed marriages; The Better India blog (2017) and SBS (2018) say it was to ease the burden on girls. Live History India only says elders discouraged the craft.",
+    "Ban date: 'the 1990s' in The Better India and 30 Stades, 'late 1990s' in SBS.",
+    "₹1 for water appears in 30 Stades, Outlook India, SBS and The Better India blog. None clearly says whether it was per trip or per day.",
+    "Schooling: Class 4 in 30 Stades, SBS and Wikipedia. The Better India blog (2017) says she was unable to go to school.",
+    "Company start: The Better India says 2015, and 30 Stades says she approached Nilesh Priyadarshi that year. She told Outlook India she worked for others until 2016. The slide says 'around 2015'.",
+    "Number of women has grown by year: about 30 (2016), over 60 (2017-18), 160 (January 2021), 300 (2023), more than 300 (2026).",
+    "The films named in the sources are Luck by Chance and The Other End of the Line.",
+    "The ₹70,000 first order is confirmed by 30 Stades and Outlook India.",
+    "The Better India 2017 piece is bylined to the award body that honoured her, so it is not independent coverage.",
+    "Left out: turnover of over ₹30 lakh, which appears only in 30 Stades (January 2021, apparently for 2020), and her KBC prize money, where the second source could not be opened.",
+    "Her age is left out because sources conflict (37 in January 2021, 35 in July 2021).",
+    "These source links didn't open when checked: Pabiben: A Stitch In Time. Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2026-12-19-pabiben-rabari.jpg",
+    "credit": "Great-ys",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Pabiben_Rabari",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-19-pabiben-rabari/01.jpg",
+    "slides/2026-12-19-pabiben-rabari/02.jpg",
+    "slides/2026-12-19-pabiben-rabari/03.jpg",
+    "slides/2026-12-19-pabiben-rabari/04.jpg",
+    "slides/2026-12-19-pabiben-rabari/05.jpg",
+    "slides/2026-12-19-pabiben-rabari/06.jpg",
+    "slides/2026-12-19-pabiben-rabari/07.jpg",
+    "slides/2026-12-19-pabiben-rabari/08.jpg",
+    "slides/2026-12-19-pabiben-rabari/09.jpg",
+    "slides/2026-12-19-pabiben-rabari/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-18-mansukhbhai-prajapati",
    "date": "2026-12-18",
