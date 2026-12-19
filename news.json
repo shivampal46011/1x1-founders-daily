@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-19T09:30",
+ "updated": "2026-12-19T14:30",
  "items": [
+  {
+   "id": "202612191430-battery-smart",
+   "added": "2026-12-19T14:30",
+   "published": "2026-12-19",
+   "headline": "Battery Smart files for a ₹1,650 Cr IPO",
+   "company": "Battery Smart",
+   "founder": "Pulkit Khurana, Siddharth Sikka",
+   "summary": "Tiger Global-backed Battery Smart, which swaps batteries for electric two- and three-wheelers, has filed its draft IPO papers (DRHP) to raise ₹1,650 Cr. That is ₹1,500 Cr of new shares plus ₹150 Cr of existing shares sold by holders; each co-founder sells ₹30 Cr. FY26 revenue was about ₹315 Cr, up 33%, with a net loss of ₹280 Cr. It has 1,310 swap stations in 80+ cities and over 1 lakh monthly active drivers.",
+   "post_idea": "Carousel, 'From Delhi e-rickshaws to the IPO line': IIT Kanpur alumni start in 2019 (first operations in Delhi in June 2020) → 761 stations becomes 1,310 → over 3 lakh batteries in use → IPO filing. Last slide: how the founders' 13.46% each compares with Tiger Global's 16.38%.",
+   "cover": "TWO IIT KANPUR FRIENDS JUST FILED FOR A **₹1,650 CR** IPO",
+   "why": "EV plus IPO is a top topic for young Indians. Most people have seen e-rickshaw drivers swapping batteries, so the business is easy to picture. Stage-by-stage growth makes a good carousel.",
+   "sources": [
+    {
+     "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO (Entrackr)",
+     "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546"
+    },
+    {
+     "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO (Inc42)",
+     "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
+    }
+   ],
+   "check": "FY26 revenue: Entrackr says ₹315 Cr and Inc42 says ₹314.7 Cr (up 32.7%). An earlier report put FY26 operating revenue at ₹358 Cr, so use the DRHP figure. The net loss (₹280.1 Cr) is from Inc42 only. A possible pre-IPO placement of ₹300 Cr could shrink the fresh issue.",
+   "photo": {
+    "src": "img/news-202612191430-battery-smart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191430-nazara-technologies",
+   "added": "2026-12-19T14:30",
+   "published": "2026-12-19",
+   "headline": "Nazara founder Nitish Mittersain leaves the board after 27 years",
+   "company": "Nazara Technologies",
+   "founder": "Nitish Mittersain",
+   "summary": "Nitish Mittersain founded gaming company Nazara in 1999. He has resigned as a non-executive director, and his father Vikash Mittersain has resigned as chairman, both effective December 18, 2026. Nitish had already given up the CEO job (taken over by Bluetile Games founder Raymond Stauffer) and stepped down as MD in October. Under the new team, Nazara's Q2 FY27 operating revenue rose about 53% to ₹803 Cr.",
+   "post_idea": "Founder timeline reel or carousel, 'He built India's first listed gaming company… then let go': 1999 start → listing → Kiddopia, Sportskeeda and Animal Jam deals → $303 Mn Bluetile/BestPlay deal → handing over to a new CEO → leaving the board. The angle is knowing when a founder should step back.",
+   "cover": "HE FOUNDED IT IN 1999. **27 YEARS** LATER, HE LEFT THE BOARD",
+   "why": "A founder walking away from a company they built over 27 years is an emotional story. Gaming is a strong topic with young Indians, and the 'letting go of your baby' lesson gets saves and shares.",
+   "sources": [
+    {
+     "title": "Nazara Technologies Founder Nitish Mittersain Exits Board After 27 Years (Inc42)",
+     "url": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/"
+    },
+    {
+     "title": "Nazara founder Nitish Mittersain exits company board after 27 years (Storyboard18, citing Moneycontrol)",
+     "url": "https://www.storyboard18.com/brand-makers/nazara-founder-nitish-mittersain-exits-company-board-after-27-years-117090.htm"
+    }
+   ],
+   "check": "The second source is Storyboard18 (Network18), not on the preferred list; it cites Moneycontrol, which I couldn't open. The new CEO's start date differs: Inc42 says Sept 1, Storyboard18 says Sept 15. Storyboard18 puts the family stake at about 2.8% as of October 2026. Quote from his resignation letter, per Inc42: 'It has been an extraordinary privilege to have founded Nazara and contributed to its journey…'",
+   "photo": {
+    "src": "img/news-202612191430-nazara-technologies.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191430-purplle",
+   "added": "2026-12-19T14:30",
+   "published": "2026-12-18",
+   "headline": "Purplle nears ₹2,000 Cr revenue in FY26, but its loss widens 41%",
+   "company": "Purplle",
+   "founder": "",
+   "summary": "Beauty e-commerce platform Purplle grew revenue from operations 42% to ₹1,945 Cr in FY26, up from ₹1,367 Cr. Its net loss widened about 41% to ₹97 Cr. It spent ₹1.07 for every rupee of operating revenue.",
+   "post_idea": "Single-image 'numbers' post or 3-slide carousel, 'Growth vs profit': revenue up 42%, loss up 41%. Show the cost split (₹1,147 Cr on materials, ₹222 Cr on ads) and compare with Nykaa-style profitable beauty peers for a 'growing fast isn't the same as making money' lesson.",
+   "cover": "PURPLLE HITS **₹1,945 CR** REVENUE. LOSS GROWS **41%**",
+   "why": "Beauty brands are familiar to young Indians (Faces Canada, Good Vibes). Growth-vs-profit stories spark debate in the comments.",
+   "sources": [
+    {
+     "title": "Purplle nears Rs 2,000 Cr revenue threshold in FY26; losses widen 41% (Entrackr)",
+     "url": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139"
+    }
+   ],
+   "check": "ONLY ONE SOURCE (Entrackr, based on RoC filings), so it fails the 2-source rule. Hold until Inc42, ET or Moneycontrol confirm. The article doesn't name founders; Manish Taneja and Rahul Dash are from memory, so verify before using. The EBITDA loss of ₹56 Cr includes a one-time ₹24 Cr goodwill write-off.",
+   "photo": {
+    "src": "img/news-202612191430-purplle.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612191430-wealthq",
+   "added": "2026-12-19T14:30",
+   "published": "2026-12-18",
+   "headline": "Founded in 2026, AI finance startup WealthQ raises ₹22 Cr seed led by Chiratae",
+   "company": "WealthQ",
+   "founder": "Shivam Chandak, Anmol Sinha",
+   "summary": "Bengaluru-based WealthQ, founded in 2026 to build an AI personal finance platform, raised ₹22 Cr (about $2.4 Mn) in its first round. Chiratae Ventures put in ₹16 Cr and Zeropearl VC ₹5.81 Cr. Entrackr estimates its post-money valuation at about ₹96 Cr, with the founders still holding 67.1%.",
+   "post_idea": "Quick founder-spotlight carousel, 'Same-year startup, ₹96 Cr valuation': who the founders are → what an AI money manager does → why VCs are betting on AI finance apps (link to the AI personal-finance trend) → founders keep two-thirds of the company.",
+   "cover": "FOUNDED THIS YEAR. ALREADY RAISED **₹22 CR**",
+   "why": "Young founders raising in their first year is aspirational. AI plus personal finance is directly relevant to a young investing audience.",
+   "sources": [
+    {
+     "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures (Entrackr)",
+     "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
+    }
+   ],
+   "check": "ONLY ONE SOURCE (Entrackr exclusive, based on RoC filings), so it fails the 2-source rule. No company announcement found. The ₹96 Cr valuation is Entrackr's estimate, not confirmed. The exact amount per the filing is ₹21.81 Cr. Founders' ages and backgrounds are not confirmed.",
+   "photo": {
+    "src": "img/news-202612191430-wealthq.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612190930-taskgenie-hirobin-truecaller",
    "added": "2026-12-19T09:30",
