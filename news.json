@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-18T19:30",
+ "updated": "2026-12-19T09:30",
  "items": [
+  {
+   "id": "202612190930-taskgenie-hirobin-truecaller",
+   "added": "2026-12-19T09:30",
+   "published": "2026-12-18",
+   "headline": "Truecaller to buy Bengaluru AI startup TaskGenie, founded in 2024, whose app makes and answers calls for you",
+   "company": "TaskGenie (hiRobin) / Truecaller",
+   "founder": "Manu Thiyyas",
+   "summary": "Truecaller has agreed to buy 100% of TaskGenie, the Bengaluru startup behind the AI phone assistant hiRobin, using its existing cash. hiRobin has crossed 1 million downloads and handles calls such as deliveries, bookings, vendor negotiation and support queues. Manu Thiyyas and Preey Shah founded the company in 2024, and the deal is expected to close in early 2027.",
+   "post_idea": "5-slide carousel: 1) the acquisition, 2) what hiRobin does on a call, 3) the pivot: they first built Robin, a general AI concierge, then narrowed to calls after seeing how much they frustrated users, 4) why Truecaller, with 500 million+ active users, wants it, 5) lesson: solve one painful problem instead of everything.",
+   "cover": "THEIR AI ANSWERS YOUR CALLS. FOUNDED IN **2024**, NOW **TRUECALLER** IS BUYING IT",
+   "why": "Almost everyone in India knows Truecaller and hates unwanted calls. A quick founding-to-exit story with a clear pivot lesson is easy to share.",
+   "sources": [
+    {
+     "title": "Entrackr: Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+     "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223"
+    },
+    {
+     "title": "Inc42: Truecaller To Acquire AI Calling Startup TaskGenie",
+     "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
+    },
+    {
+     "title": "Storyboard18: Truecaller to acquire Indian AI startup TaskGenie, expanding into AI-powered phone calls",
+     "url": "https://www.storyboard18.com/brand-marketing/truecaller-to-acquire-indian-ai-startup-taskgenie-expanding-into-ai-powered-phone-calls-117070.htm"
+    }
+   ],
+   "check": "The price is undisclosed, so do not imply a figure. The deal is agreed but not closed: write 'to acquire', not 'acquired'. The founding year and pivot story come from Inc42 only.",
+   "photo": {
+    "src": "img/news-202612190930-taskgenie-hirobin-truecaller.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612190930-copperhead",
+   "added": "2026-12-19T09:30",
+   "published": "2026-12-18",
+   "headline": "Pitched 38 VC firms, no term sheet: Bengaluru founder starts moving his deeptech startup to the US",
+   "company": "Copperhead",
+   "founder": "Animesh Chouhan",
+   "summary": "Animesh Chouhan, a former JPMorgan Chase associate vice president, is building AI tools for circuit board design at five-month-old Copperhead. He told TechCrunch he spoke to at least 38 VC firms, around 30 of them Indian or India-focused, and none of those 30 invested. He has begun incorporating in the US and plans to move the IP and some engineers there.",
+   "post_idea": "Debate carousel: his story, then his quote 'Series A is too far. We want money right now', then the paradox that Indian deeptech funding hit a record $3.1 Bn in 2026 while first-time funded startups fell 53% to 84. Add the investor view for balance and close with: 'Are Indian VCs too scared of deeptech?'",
+   "cover": "HE PITCHED **38 VC FIRMS**. NOW HE'S MOVING HIS STARTUP TO THE **US**",
+   "why": "Rejection, brain drain and 'India vs US' are highly debatable topics that should drive comments and shares among young builders.",
+   "sources": [
+    {
+     "title": "TechCrunch: India's deep tech ambitions collide with its VCs' risk appetite",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
+    },
+    {
+     "title": "Emergent News: Copperhead Founder Says India VCs Shy From Deep Tech",
+     "url": "https://emergent.sh/news/copperhead-founder-says-india-vcs-shy-deep-tech"
+    }
+   ],
+   "check": "Effectively single-source: the Emergent piece is a rewrite of TechCrunch's interview, so this does not fully meet the two-source rule. The pitch count is the founder's own account. Not all 30 firms explicitly declined, so do not write '38 rejections'. He has angel offers and some US VC interest. His surname is also spelled 'Chauhan' in some coverage. The $3.1 Bn Tracxn figure was in your earlier deeptech post.",
+   "photo": {
+    "src": "img/news-202612190930-copperhead.jpg",
+    "credit": "techcrunch.com",
+    "license": "",
+    "from": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612190930-blume-ventures",
+   "added": "2026-12-19T09:30",
+   "published": "2026-12-18",
+   "headline": "Blume Ventures raises ₹2,400 Cr for its fifth fund to back 30-35 Indian startups",
+   "company": "Blume Ventures",
+   "founder": "Karthik Reddy",
+   "summary": "Blume Ventures' fifth fund has reached ₹2,400 Cr (about $260 Mn), taking its total assets under management to around $900 Mn. It plans to back 30-35 startups with first cheques of $2-6 Mn across AI, deeptech, consumer, fintech and healthcare. Its first fund was just $20 Mn.",
+   "post_idea": "Useful, saveable carousel for founders: 'A ₹2,400 Cr fund is looking for startups'. Cover the cheque size, the sectors, the number of startups it will back and recent bets such as Mave Health, Lumio and PowerUp Money. Add a growth slide: $20 Mn, $60 Mn, $102 Mn, $290 Mn, $260 Mn.",
+   "cover": "**₹2,400 CR** IS READY FOR INDIAN STARTUPS. **30-35** WILL GET IT",
+   "why": "Aspiring founders save and share practical information about who is investing, how much and in what.",
+   "sources": [
+    {
+     "title": "Entrackr: Blume Ventures closes fifth fund at $260 Mn",
+     "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601"
+    },
+    {
+     "title": "Inc42: Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+     "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%E2%82%B92400-cr-to-back-deeptech-ai-startups/"
+    },
+    {
+     "title": "HedgeCo.Net: Blume Ventures Completes Final Close of Fifth Flagship Fund at Rs 2,400 Crore",
+     "url": "https://hedgeco.net/news/12/2026/blume-ventures-completes-final-close-of-fifth-flagship-fund-at-rs-2400-crore-260-million-with-backing-from-indias-rdi-fund.html"
+    }
+   ],
+   "check": "Entrackr says the fund has closed, while Inc42 says it is 'set to close' with some documentation still underway. The fund has been investing for nearly 18 months, so some of the 30-35 slots are already taken. It is smaller than Fund IV ($290 Mn), so do not call it Blume's biggest. The 30-35 startups and $900 Mn figures come from Entrackr.",
+   "photo": {
+    "src": "img/news-202612190930-blume-ventures.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612190930-drip-club",
+   "added": "2026-12-19T09:30",
+   "published": "2026-12-17",
+   "headline": "Brothers' invite-only men's fashion app Drip Club reportedly raised $9 Mn at a $30 Mn valuation",
+   "company": "Drip Club",
+   "founder": "Akshay Pruthi",
+   "summary": "Drip Club, an invite-only shopping app that suggests clothes to men based on skin tone and body type, has reportedly raised a $9 Mn (about ₹83 Cr) seed round at a $30 Mn valuation. Reported backers include Peak XV, Activate, Kunal Shah and Tanmay Bhat. It was founded by brothers Akshay Pruthi, who earlier founded Alora, and Abhay Pruthi, a founding team member at CRED.",
+   "post_idea": "Reel or 4-slide carousel: 'Why are Peak XV, Kunal Shah and Tanmay Bhat reportedly backing an app that tells men what to wear?' Show the problem, how the app works, the brothers' background, and a poll: 'Would you let an app pick your outfit?'",
+   "cover": "2 BROTHERS. 1 INVITE-ONLY FASHION APP FOR MEN. **$9 MN** REPORTEDLY RAISED",
+   "why": "Fashion, Tanmay Bhat, Kunal Shah and a sibling-founder story all fit a young Instagram audience.",
+   "sources": [
+    {
+     "title": "Inc42: Men's Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+     "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/"
+    },
+    {
+     "title": "Apparel Resources: Drip Club Secures US $9 Million to Expand Its Invite-Only Fashion App",
+     "url": "https://in.apparelresources.com/business-news/retail/drip-club-secures-us-9-million-expand-invite-fashion-app/"
+    },
+    {
+     "title": "Indian Retailer: Drip Club Enters India's Men's Fashion Market with $9 Mn Seed Funding",
+     "url": "https://www.indianretailer.com/news/funding-alert-drip-club-enters-indias-mens-fashion-market-9-mn-seed-funding"
+    }
+   ],
+   "check": "Unconfirmed: Inc42 cites unnamed sources, and the cofounders, Peak XV and Activate did not respond. The other two reports closely follow Inc42, so keep 'reportedly' in the post or wait for confirmation. The round reportedly closed earlier this year; only the news is new. Inc42 published on 17 Dec with no time shown, so it may fall just outside the 36-hour window. Outlets differ on whether CRED itself invested.",
+   "photo": {
+    "src": "img/news-202612190930-drip-club.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612181930-atomberg-technologies",
    "added": "2026-12-18T19:30",
@@ -4173,228 +4305,6 @@
     "credit": "inc42.com",
     "license": "",
     "from": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041936-prism-oyo",
-   "added": "2026-12-04T19:36",
-   "published": "2026-12-04",
-   "headline": "OYO parent PRISM fast-tracks its IPO, could launch as early as next week",
-   "company": "PRISM (OYO)",
-   "founder": "Ritesh Agarwal",
-   "summary": "OYO's parent PRISM may file its red herring prospectus (RHP) and launch its IPO as early as next week, months ahead of its earlier Jan–Mar 2027 plan. The fresh issue is now up to ₹3,350 Cr, nearly 50% smaller than the ₹6,650 Cr in its June draft papers. In FY26 PRISM made ₹994 Cr profit on ₹9,358 Cr revenue, but ₹678 Cr of that profit is a deferred tax credit.",
-   "post_idea": "Carousel: 'From near-collapse to IPO'. Slides: OYO's two shelved IPO attempts (2021 and 2023–24), the swing to profit, why the issue was cut in half, and what happens next week. End with a question: would you subscribe?",
-   "cover": "OYO'S IPO IS FINALLY HERE: **₹3,350 CR** ISSUE AFTER **2** FAILED ATTEMPTS",
-   "why": "Ritesh Agarwal is the best-known young Indian founder for this audience. A comeback story with a third IPO attempt, a big profit and a deadline next week makes people talk and share.",
-   "sources": [
-    {
-     "title": "Entrackr: OYO parent PRISM fast-tracks IPO, to file RHP next week",
-     "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028"
-    },
-    {
-     "title": "Inc42: OYO Parent PRISM To Launch IPO Next Week",
-     "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/"
-    }
-   ],
-   "check": "Both outlets rely on unnamed sources. PRISM has not announced IPO dates, price band or the final issue size, so check for the RHP filing before posting. The $7–8 Bn valuation is Inc42's figure from earlier talk, not confirmed. Mention that ₹678 Cr of the FY26 profit is a one-time tax credit.",
-   "photo": {
-    "src": "img/news-202612041936-prism-oyo.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041936-magic-inc",
-   "added": "2026-12-04T19:36",
-   "published": "2026-12-04",
-   "headline": "Unacademy's Gaurav Munjal raises $11M for new consumer AI startup Magic at a $55M valuation",
-   "company": "Magic Inc",
-   "founder": "Gaurav Munjal",
-   "summary": "A few months after upGrad bought Unacademy for a fraction of its $3.5 Bn peak, co-founder Gaurav Munjal has raised $11M for a new consumer AI company, Magic Inc, at a $55M post-money valuation, according to Inc42. Peak XV led the round with Blume, Activate and 3one4 Capital. Angels reportedly include Kunal Shah, Lalit Keshre, Harsh Jain, the Razorpay founders, Varun Alagh and Samay Raina. Magic is expected to buy the language app Airlearn from upGrad, and co-founder Roman Saini is set to become the majority shareholder.",
-   "post_idea": "Reel or carousel: 'He sold Unacademy at a 90%+ discount. Now he's back.' Quote his line on X: 'We raised at a peak, but sold at a fraction of that. I'm not going to dress these facts up.' Then the new round, the angel list (Samay Raina, Kunal Shah and others) and the Airlearn plan.",
-   "cover": "SOLD UNACADEMY AT A LOSS. NOW RAISED **$11M** FOR HIS NEXT BET",
-   "why": "A founder comeback after a public fall, with famous angels like Samay Raina and Kunal Shah. Every young aspirant knows Unacademy, so the redemption angle will travel.",
-   "sources": [
-    {
-     "title": "Inc42: Gaurav Munjal's New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
-     "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
-    },
-    {
-     "title": "Indian Startup News (citing Moneycontrol): Gaurav Munjal plans to buy Airlearn from upGrad, eyes $10 million",
-     "url": "https://indianstartupnews.com/news/months-after-unacademys-sale-gaurav-munjal-plans-to-buy-airlearn-from-upgrad-eyes-10-million-12865565"
-    }
-   ],
-   "check": "The amount differs: Inc42 says $11M at $55M post-money, while Moneycontrol (via Indian Startup News) says about $10M and lists most angels as 'may join'. Magic is still being incorporated and the Airlearn deal isn't done. No official announcement yet, so say 'reportedly'. Indian Startup News isn't on the preferred outlet list; the Moneycontrol original wasn't opened.",
-   "photo": {
-    "src": "img/news-202612041936-magic-inc.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041936-vahdam-india",
-   "added": "2026-12-04T19:36",
-   "published": "2026-12-04",
-   "headline": "ITC in talks to buy Bala Sarda's tea brand Vahdam at a ₹1,200 Cr valuation",
-   "company": "Vahdam India",
-   "founder": "Bala Sarda",
-   "summary": "FMCG giant ITC has reportedly signed an exclusivity pact to buy D2C tea and wellness brand Vahdam at a valuation of about ₹1,200 Cr, with a final deal expected within a month. Bala Sarda founded Vahdam in 2015, when he was in his early twenties. Inc42 reports about ₹350 Cr in FY26 revenue and a ₹31.8 Cr net profit, with around 90% of sales from North America, the UK and Europe. Sachin Tendulkar and Abhishek Bachchan are shareholders.",
-   "post_idea": "Carousel: 'The Indian tea brand that conquered America before India'. Cover Sarda's story, 180+ countries, Walmart and Costco shelves, profitability, and the ₹1,200 Cr ITC exit. Lesson slide: build where the customers pay.",
-   "cover": "HE SOLD INDIAN TEA TO THE WORLD. NOW ITC MAY BUY IT FOR **₹1,200 CR**",
-   "why": "A young founder, a desi product gone global, a profitable D2C brand, a big-company acquirer and celebrity investors. It's an aspirational 'chai to crores' story.",
-   "sources": [
-    {
-     "title": "Inc42: ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
-     "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/"
-    },
-    {
-     "title": "Free Press Journal: ITC In Talks To Acquire Premium Tea Brand Vahdam India At ₹1,200 Crore Valuation",
-     "url": "https://www.freepressjournal.in/business/itc-in-talks-to-acquire-premium-tea-brand-vahdam-india-at-1200-crore-valuation"
-    }
-   ],
-   "check": "All reports trace back to an Economic Times story citing unnamed people. ITC said it doesn't comment on market speculation, so this isn't a confirmed deal: frame it as 'in talks' or 'reportedly'. Free Press Journal isn't on the preferred list, and the ET original couldn't be opened. Sarda's age wasn't in the sources; don't print a number without checking. The FY26 revenue and profit figures come from Inc42.",
-   "photo": {
-    "src": "img/news-202612041936-vahdam-india.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041936-travelstack-tech-fabhotels-travelplus",
-   "added": "2026-12-04T19:36",
-   "published": "2026-12-04",
-   "headline": "FabHotels parent Travelstack's IPO gets a slow start, 15% subscribed on Day 1 after ₹298 Cr anchor round",
-   "company": "Travelstack Tech (FabHotels, TravelPlus)",
-   "founder": "Vaibhav Aggarwal",
-   "summary": "Travelstack's ₹662.65 Cr IPO was only about 15% subscribed by late afternoon on Day 1 (BSE data cited by Inc42), with QIBs at about 24% and retail at about 9%. The day before, it raised ₹298.2 Cr from anchor investors at the top of the ₹166–175 band, with HDFC Mutual Fund taking about a quarter. The issue closes Dec 8.",
-   "post_idea": "Short update or story slide, a follow-up to the earlier Travelstack posts. Angle: 'Big funds are in, retail is waiting'. Show the anchor round next to Day 1 numbers, add FY26 profit (₹43.2 Cr vs a loss a year earlier), and ask the audience to vote apply or skip.",
-   "cover": "FABHOTELS IPO: **₹298 CR** FROM BIG FUNDS, ONLY **15%** SUBSCRIBED ON DAY 1",
-   "why": "Retail IPO-watchers follow live subscription numbers closely. The gap between big-fund money and slow retail interest makes a good hook for discussion.",
-   "sources": [
-    {
-     "title": "Inc42: Travelstack IPO Subscribed 15% On Day 1 Till Now",
-     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/"
-    },
-    {
-     "title": "Inc42: Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
-     "url": "https://inc42.com/buzz/travelstack-raises-%E2%82%B9298-cr-from-anchor-investors-ahead-of-ipo/"
-    },
-    {
-     "title": "HDFC Sky: Travelstack Tech IPO Subscription Status Day 1: 0.15x",
-     "url": "https://hdfcsky.com/news/travelstack-tech-ipo-subscription-status-day-1"
-    }
-   ],
-   "check": "This follows up already-covered Travelstack stories (price band, Anupam Mittal's 44X), so use it only as a short update. The figures are intraday: Inc42's own summary box said 9% at 15:31 and its body said 15% at 16:09, so use the final Day 1 number from BSE or NSE. Only the first Inc42 link was opened in full. The anchor article and HDFC Sky were seen in search results only, and HDFC Sky isn't a preferred outlet.",
-   "photo": {
-    "src": "img/news-202612041936-travelstack-tech-fabhotels-travelplus.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041430-flipkart-owned-by-walmart",
-   "added": "2026-12-04T14:30",
-   "published": "2026-12-04",
-   "headline": "Walmart opens a fresh Flipkart ESOP buyback and plans to make it a yearly event",
-   "company": "Flipkart (owned by Walmart)",
-   "founder": "Sachin Bansal & Binny Bansal (founders, no longer at the company)",
-   "summary": "An internal note sent to employees says Walmart will buy back Flipkart shares from current employees. Employees were told they could sell up to about 14% of their vested shares, though ESOP experts quoted by Moneycontrol expect actual participation to be around 5–8%. Walmart is also moving pay for director-level staff and above towards more fixed salary and cash and less ESOP from April, to stop senior employees leaving, and says it wants to make liquidity 'an annual event'.",
-   "post_idea": "Carousel titled 'What are ESOPs actually worth?' Slide 1: the 14% buyback. Slide 2: the line from the note, 'It is our intention and aspiration to make liquidity an annual event.' Slide 3: Flipkart buybacks have now produced more than $1.5 Bn for employees. Slide 4: why senior staff are now getting more cash and less equity. Last slide asks: 'Would you take ESOPs or a higher salary at your first startup job?'",
-   "cover": "FLIPKART EMPLOYEES CAN NOW SELL UP TO **14%** OF THEIR SHARES — AND WALMART WANTS TO DO IT **EVERY YEAR**",
-   "why": "Young professionals argue about ESOPs versus cash all the time. Flipkart is a name everyone knows, and the story has a strong tension: employees who waited years for an IPO that keeps getting delayed. It also connects to the CEO change people are already following.",
-   "sources": [
-    {
-     "title": "Entrackr – Walmart to buy back Flipkart employees' shares under ESOP liquidity programme",
-     "url": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752"
-    },
-    {
-     "title": "CNBC-TV18 (via TradingView) – Walmart announces Flipkart ESOP buyback, rejigs employee salaries",
-     "url": "https://www.tradingview.com/news/cnbctv:832251166094b:0/"
-    },
-    {
-     "title": "People Matters – Flipkart plans fresh ESOP buyback and salary hikes to retain senior employees",
-     "url": "https://www.peoplematters.in/news/performance-management/flipkart-plans-fresh-esop-buyback-and-salary-hikes-to-retain-senior-employees-53748"
-    }
-   ],
-   "check": "The total buyback size and the buyback price were not disclosed. Write 'up to ~14%' (one report gives 14.3%) and mention that experts expect only 5–8% to be bought back. The $1.5 Bn+ cumulative figure comes from the CNBC-TV18 piece, whose full text is behind a paywall. Do not repeat the Rohit Bhagat CEO angle, which you have already covered.",
-   "photo": {
-    "src": "img/news-202612041430-flipkart-owned-by-walmart.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041430-neuralgarage-visualdub-drama",
-   "added": "2026-12-04T14:30",
-   "published": "2026-12-01",
-   "headline": "NeuralGarage, the AI startup that edits actors' expressions after the shoot, raises $3M Series A",
-   "company": "NeuralGarage (VisualDub, DRAMA)",
-   "founder": "",
-   "summary": "Bengaluru-based NeuralGarage raised a $3M Series A led by Navam Capital and co-led by existing investor Exfinity Ventures, with family offices and angel investors also joining. The company makes VisualDub, which lip-syncs dubbed video, and has launched DRAMA, a tool that lets filmmakers change actors' facial expressions after shooting. It plans to expand across India and launch in the US.",
-   "post_idea": "Reel. Hook: 'This Bengaluru startup can change an actor's expression AFTER the shoot.' Show a before/after lip-sync clip, explain how dubbed films will look in any language, then reveal the $3M round.",
-   "cover": "THIS BENGALURU STARTUP CAN CHANGE AN ACTOR'S EXPRESSION **AFTER** THE SHOOT — JUST RAISED **$3M**",
-   "why": "AI combined with Bollywood and OTT gets people sharing. It's easy to show on screen and plays to the 'Indian startup builds world-class AI' pride.",
-   "sources": [
-    {
-     "title": "Inc42 – NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
-     "url": "https://inc42.com/?p=582822"
-    },
-    {
-     "title": "exchange4media – NeuralGarage raises $3 million in Series A led by Navam Capital and Exfinity Ventures",
-     "url": "https://www.exchange4media.com/industry-briefing-news/neuralgarage-raises-3-million-in-series-a-led-by-navam-capital-and-exfinity-ventures-160845.html"
-    }
-   ],
-   "check": "TWO PROBLEMS: (1) The round is dated around Dec 1, which is outside the 36-hour window. (2) The article pages timed out, so the details above come from search snippets and a weekly roundup, not from articles I read in full. Open both URLs before using this. Founder names and client counts (reported as 82+ or ~100) still need confirming.",
-   "photo": {
-    "src": "img/news-202612041430-neuralgarage-visualdub-drama.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/?p=582822",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612041430-away-ai",
-   "added": "2026-12-04T14:30",
-   "published": "2026-12-01",
-   "headline": "Ex-Cleartrip founder's Away AI raises $1.1M for AI agents that negotiate your flight fares",
-   "company": "Away AI",
-   "founder": "Sukesh Shetty (co-founder & CEO), with Anuraag Prabhakar and Pratik Daigavane",
-   "summary": "Bengaluru-based Away AI raised a $1.1M seed round led by IndiaQuotient. The app uses AI agents to negotiate flight fares through a network of 500+ online and offline travel partners. The money will go towards that partner network, its AI engine and marketing.",
-   "post_idea": "Single-image post or Reel: 'Your next flight ticket might be negotiated by an AI agent.' Explain how offline travel agents hold cheaper fares and how Away AI taps into them, then reveal the funding.",
-   "cover": "AN AI AGENT THAT **BARGAINS** FOR YOUR FLIGHT TICKET — BENGALURU STARTUP RAISES **$1.1M**",
-   "why": "Everyone wants cheaper flights, and AI agents are a hot topic. It's a small round, but the idea is easy to relate to.",
-   "sources": [
-    {
-     "title": "StartupTalky – Away AI raises $1.1 million in seed funding led by IndiaQuotient",
-     "url": "https://startuptalky.com/news/away-ai-raises-1-1-million-seed-indiaquotient/"
-    },
-    {
-     "title": "PhocusWire – Flight booking startup Away AI seed funding",
-     "url": "https://www.phocuswire.com/news/finance/flight-booking-startup-away-ai-seed-funding"
-    },
-    {
-     "title": "Entrepreneur India – Startup Roundup: NeuralGarage Raises USD 3 Mn Series A; Away AI Raises USD 1.1 Mn Seed",
-     "url": "https://india.entrepreneur.com/?p=102105"
-    }
-   ],
-   "check": "TWO PROBLEMS: (1) Dated around Dec 1, outside the 36-hour window. (2) None of the three pages would load, so these facts come from search snippets only, and none of these outlets is on your preferred list. Shetty's Cleartrip background comes from a YourStory Hindi interview that refused automated access (HTTP 403). Verify before use; this is the weakest of the three.",
-   "photo": {
-    "src": "img/news-202612041430-away-ai.jpg",
-    "credit": "startuptalky.com",
-    "license": "",
-    "from": "https://startuptalky.com/news/away-ai-raises-1-1-million-seed-indiaquotient/",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
