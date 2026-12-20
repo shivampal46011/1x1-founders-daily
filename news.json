@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-20T10:07",
+ "updated": "2026-12-20T14:30",
  "items": [
+  {
+   "id": "202612201430-ownly-rapido",
+   "added": "2026-12-20T14:30",
+   "published": "2026-12-20",
+   "headline": "Rapido's Ownly says restaurants will never pay commission, and charges customers a distance-based delivery fee instead",
+   "company": "Ownly (Rapido)",
+   "founder": "Aravind Sanka",
+   "summary": "Rapido co-founder Aravind Sanka told PTI that food delivery app Ownly will keep restaurant commission at zero as it scales across eight metros. It has started charging Bengaluru customers a delivery fee that depends on distance. Ownly has signed up more than 1 lakh restaurants and completed over 1 crore orders in Bengaluru since launch.",
+   "post_idea": "5-slide carousel: (1) the 0% claim, (2) how commission-based food apps earn, (3) how Ownly plans to earn, (4) the numbers: 8 cities, 1 lakh restaurants, 1 crore Bengaluru orders, (5) question: would you pay for delivery if menu prices were lower? Use Sanka's quote: \"That is a model that will not change.\"",
+   "cover": "**0% COMMISSION**. **1 LAKH** RESTAURANTS. RAPIDO IS COMING FOR SWIGGY AND ZOMATO",
+   "why": "Everyone in the audience orders food online, and a challenger taking on two giants will get people arguing in the comments.",
+   "sources": [
+    {
+     "title": "Rapido's Ownly to retain zero-commission model as it expands, says co-founder - BusinessLine (PTI)",
+     "url": "https://www.thehindubusinessline.com/companies/rapidos-ownly-to-retain-zero-commission-model-as-it-expands-says-co-founder/article71837545.ece"
+    },
+    {
+     "title": "Rapido's Ownly to retain zero-commission model as food delivery business expands - Business Upturn",
+     "url": "https://businessupturn.com/business/rapidos-ownly-to-retain-zero-commission-model-as-food-delivery-business-expands/"
+    }
+   ],
+   "check": "Restaurant and order counts are company claims. The 8-city expansion was first reported on Dec 16; the new part is the Dec 20 statement. The delivery fee is reported as started in Bengaluru, so confirm other cities before naming them. Business Upturn is a smaller outlet, and its report appears to draw on the same Sanka comments.",
+   "photo": {
+    "src": "img/news-202612201430-ownly-rapido.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/companies/rapidos-ownly-to-retain-zero-commission-model-as-it-expands-says-co-founder/article71837545.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612201430-ather-energy",
+   "added": "2026-12-20T14:30",
+   "published": "2026-12-19",
+   "headline": "Ather ends the week above ₹2,200 for the first time, months after its first quarterly profit",
+   "company": "Ather Energy",
+   "founder": "Tarun Mehta",
+   "summary": "Ather Energy's stock hit fresh all-time highs on Thursday and Friday and closed the week at about ₹2,200, up from a 52-week low of ₹588.65 in January. The EV scooter maker posted a net profit of ₹1.3 Cr in the September quarter, against a ₹154 Cr loss a year earlier. Revenue in that quarter rose 63% to ₹1,464 Cr.",
+   "post_idea": "Comeback carousel: the January low, the ₹154 Cr loss, the first small profit, then the record high. Contrast slide: Ola Electric fell about 10% to ₹30.01 in the same week. Close on the lesson that a ₹1.3 Cr profit can matter more than its size.",
+   "cover": "FROM A **₹154 CR** LOSS TO A RECORD HIGH: ATHER'S STOCK CROSSES **₹2,200**",
+   "why": "Ather is a brand young Indians know and ride, and the loss-to-profit story with an Ola contrast is easy to share.",
+   "sources": [
+    {
+     "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs - Inc42",
+     "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/"
+    },
+    {
+     "title": "Ather Energy turns profitable in Q2 FY27; revenue surges 63% - Entrackr",
+     "url": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153"
+    },
+    {
+     "title": "Ather Energy Share Price Surges 265% in 11 Months to Record High - Kotak Neo",
+     "url": "https://www.kotakneo.com/news/stocks/ather-energy-share-price-surges-265-in-11-months-to-record-high-of-2175-whats-driving-the-rally/"
+    }
+   ],
+   "check": "The profit is from October's results, not new this week. ₹62 Cr of other income helped produce it. Inc42 gives the Friday price as both ₹2,201 and ₹2,200.1, so use 'about ₹2,200'. Avoid EBITDA margin: sources show 4.9% or about 0.8%, depending on whether other income is counted. Add a 'not investment advice' line.",
+   "photo": {
+    "src": "img/news-202612201430-ather-energy.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612201430-infinia-solar",
+   "added": "2026-12-20T14:30",
+   "published": "2026-12-20",
+   "headline": "Delhi founder recalls 108 rejections and nearly ₹2 Cr of debt before building his solar business",
+   "company": "Infinia Solar",
+   "founder": "Gaurav Kawatra",
+   "summary": "Gaurav Kawatra says he faced 108 rejections and had no income after losing a ₹5 lakh-a-month job in 2018. He says he borrowed ₹44.25 lakh against his wife's wedding jewellery to start up, taking his debt to nearly ₹2 Cr. He founded Infinia Solar in 2019 and credits his daughter's belief in him for keeping him going.",
+   "post_idea": "Emotional reel or 6-slide story told as a timeline: fired with 3 days' notice, 108 rejections, the jewellery loan, Infinia Solar in 2019, and his line \"Thank you to my daughter, for always making me your hero.\" Word the claims as 'he says'.",
+   "cover": "**108 REJECTIONS**. **₹2 CRORE** DEBT. HIS DAUGHTER STILL CALLED HIM HER HERO",
+   "why": "Job loss, family pressure and a comeback are relatable, and this kind of story gets saved and shared.",
+   "sources": [
+    {
+     "title": "108 job rejections, ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support - Mint",
+     "url": "https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html"
+    },
+    {
+     "title": "'Was a complete slave to a corporate logo': Delhi entrepreneur says layoff proved blessing in disguise - Business Today (May 2026)",
+     "url": "https://www.businesstoday.in/latest/trends/story/was-a-complete-slave-to-a-corporate-logo-delhi-entrepreneur-says-layoff-proved-blessing-in-disguise-heres-why-532910-2026-05-23"
+    },
+    {
+     "title": "'My greatest blessing': Delhi entrepreneur shares how losing Rs 5 lakh-a-month job led to career turnaround - Storyboard18 (May 2026)",
+     "url": "https://www.storyboard18.com/trending/my-greatest-blessing-delhi-entrepreneur-shares-how-losing-rs-5-lakh-a-month-job-led-to-career-turnaround-98709.htm"
+    }
+   ],
+   "check": "Weakest fit with your 'no social-media-only' rule: established outlets covered it, but every figure comes from his own Instagram and LinkedIn posts, with no independent verification found. His May post said '108 cold calls, 108 rejections', so '108 rejections' is safer than '108 job rejections'. The May reports also describe a home loan of about ₹2 Cr, so the startup loan was only part of the debt.",
+   "photo": {
+    "src": "img/news-202612201430-infinia-solar.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612201007-physicswallah-college-vidya-blackboard-e-learning",
    "added": "2026-12-20T10:07",
