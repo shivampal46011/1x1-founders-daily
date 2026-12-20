@@ -1,6 +1,423 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "stories": [
+  {
+   "id": "2026-12-20-govindappa-venkataswamy",
+   "date": "2026-12-20",
+   "founder": "Govindappa Venkataswamy",
+   "company": "Aravind Eye Hospital",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "ARTHRITIS CRIPPLED HIS FINGERS. HE RETIRED AT **58** AND OPENED AN **11-BED** EYE HOSPITAL. IT HAS NOW DONE **1.16 CRORE SURGERIES**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1948.** A young Indian Army doctor is sent home with severe arthritis. He is bedridden for **more than a year**. His fingers are badly crippled. He can barely hold a pen..."
+    },
+    {
+     "visual": "Photo: a quiet Tamil Nadu village in the 1920s, riverbank and sand",
+     "text": "He comes from a village near **Madurai** with no doctor. As a boy he learned to write on river sand. He wanted to become an obstetrician. With these hands, that dream is **over**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Govindappa Venkataswamy**. People will call him Dr. V. He switches to eye care and trains his damaged fingers to hold a scalpel. Can a surgeon really work like this?"
+    },
+    {
+     "visual": "Photo: Dr. Govindappa Venkataswamy examining a patient's eye",
+     "text": "He can. Over his career he performs **more than 1 lakh eye surgeries**. He runs government eye camps and takes care to people who cannot reach a hospital. Then the calendar catches up..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1976.** He is **58** and has to retire from government service. Most people would rest. He looks at how many Indians are needlessly blind and decides to start again. But with what money?"
+    },
+    {
+     "visual": "Photo: the original Aravind Eye Hospital building in Madurai",
+     "text": "Homes are **mortgaged**. His family joins him. In a house in **Madurai**, they open a hospital with just **11 beds**. And he wants to treat the poor for free. How does that survive?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His answer is **scale**. He admires how McDonald's delivers the same thing everywhere, and runs eye surgery with that discipline. Patients who can pay help cover those who cannot. But one cost still hurts..."
+    },
+    {
+     "visual": "Photo: technicians making intraocular lenses at Aurolab",
+     "text": "Imported eye lenses are too expensive for the poor. So in **1992** Aravind sets up Aurolab to make its own. The price falls to about **one-tenth** of international prices."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Dr. V died in **2006**, aged 87. Today Aravind reports **more than 1.16 crore surgeries**, about half of its patients treated free or at a steep subsidy. He began at the age most people stop."
+    }
+   ],
+   "caption": "He could barely hold a pen. He went on to perform over 1 lakh eye surgeries.\n\nSevere arthritis left him bedridden for more than a year.\nHe gave up his dream of becoming an obstetrician.\nHe trained his crippled fingers to hold a scalpel.\nAt 58, he retired from government service.\nHomes were mortgaged to open an 11-bed hospital in Madurai.\n\nAravind Eye Hospital now reports more than 1.16 crore surgeries.\n\nRetirement was his starting line.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#DrVenkataswamy #AravindEyeHospital #IndianFounders #LateStarter #Madurai #1x1Founders",
+   "sources": [
+    {
+     "title": "Our Story",
+     "url": "https://www.aravind.org/our-story/"
+    },
+    {
+     "title": "Dr. Govindappa Venkataswamy",
+     "url": "https://aravind.org/?p=208"
+    },
+    {
+     "title": "Govindappa Venkataswamy, MD: 1918 to 2006",
+     "url": "https://crstoday.com/crst-issues/2006-sep/crst0906_05-html/40951/"
+    },
+    {
+     "title": "Dr. Govindappa Venkataswamy: Veni Vidi Vici",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332992"
+    },
+    {
+     "title": "Two Decades On, India Eye Clinic Maintains Innovative Mission",
+     "url": "https://www.pbs.org/newshour/health/health-july-dec09-eye_09-02"
+    },
+    {
+     "title": "Govindappa Venkataswamy",
+     "url": "https://en.wikipedia.org/wiki/Govindappa_Venkataswamy"
+    }
+   ],
+   "checks": [
+    "Retirement age: Aravind, CRSToday, Wikipedia and the journal article support 58. PBS says 55.",
+    "Arthritis type differs: rheumatoid (Aravind, Wikipedia) or psoriatic (CRSToday, journal article). The slides only say severe arthritis.",
+    "Timing of the illness differs: CRSToday places a one-year hospital stay in medical school; the other sources place the illness around his army exit in 1948. Wikipedia says he was bedridden for two years, others say over a year.",
+    "Mortgage: PBS says there was a lien on his own home; the journal article says the doctors mortgaged their homes. The slide wording covers both.",
+    "1.16 crore surgeries is Aravind's own figure (11.6 million) from its website, which gives no as-of date. Older sources show lower totals.",
+    "Lens price: 'one-tenth of international prices' is in Wikipedia and the journal article. Other sources give different dollar prices, so none are used.",
+    "The journal article cites Wikipedia, Aravind and CRSToday, so it is not fully independent.",
+    "Slide 5's line about needless blindness describes his mission, not a documented moment."
+   ],
+   "photo": {
+    "src": "img/2026-12-20-govindappa-venkataswamy.jpg",
+    "credit": "Aravind Eye Care System",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Govindappa_Venkataswamy",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-20-govindappa-venkataswamy/01.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/02.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/03.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/04.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/05.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/06.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/07.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/08.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/09.jpg",
+    "slides/2026-12-20-govindappa-venkataswamy/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-20-nand-kishore-chaudhary",
+   "date": "2026-12-20",
+   "founder": "Nand Kishore Chaudhary",
+   "company": "Jaipur Rugs",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "HE STARTED WITH **₹5,000** AND **2 LOOMS**. AT 46 HE HAD TO **START OVER**. HIS RUG GROUP REACHED **₹970 CRORE**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Churu, Rajasthan. 1978.** A young graduate is offered a job at a national bank. His family also has a shoe business waiting for him. He says **no to both**. What does he want instead?"
+    },
+    {
+     "visual": "Photo: a traditional wooden carpet loom in a Rajasthan home",
+     "text": "Carpets. He borrows **₹5,000** from his father and sets up **two looms** with nine weavers. He spends his days beside them, learning the craft. Then the neighbours start talking..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Nand Kishore Chaudhary**. His weavers come from a community treated as **untouchable**. His own family objects. People refuse to shake his hand. Does he give up the weavers?"
+    },
+    {
+     "visual": "Photo: Nand Kishore Chaudhary sitting with weavers at a loom",
+     "text": "He keeps working with them. Around **1989** he moves to **Gujarat** to teach weaving in tribal villages. He spends years there and trains thousands of people. The export business with his brother is growing. Then it breaks."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1999.** He and his brother **part ways**. He is 46, with a family, and has to build a carpet business all over again. It does not go well..."
+    },
+    {
+     "visual": "Photo: an empty loom in a dim workshop",
+     "text": "In the first three years he **loses all his money**. He does not blame the market. He later says the problem was in himself, and that he had to learn to lead differently."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He rebuilds. Then in **2008** the phone rings. It is management thinker **C. K. Prahalad**, who wants to write a case study on him. Why would a world-famous professor study a rug maker?"
+    },
+    {
+     "visual": "Photo: rural women weaving a colourful hand-knotted rug",
+     "text": "Because his supply chain links some of India's poorest villages to rich buyers abroad. The study appears in Prahalad's book **The Fortune at the Bottom of the Pyramid**. The weavers he was told to avoid are the story."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today Jaipur Rugs works with about **40,000 artisans** in some **600 villages**. Group turnover was **₹970 crore** in FY23. People once refused to shake his hand. He built his company with the hands they rejected."
+    }
+   ],
+   "caption": "People refused to shake his hand because of who he worked with.\n\nHe turned down a bank job in 1978.\nHe borrowed ₹5,000 from his father for two looms.\nFamily and neighbours objected to his \"untouchable\" weavers.\nIn 1999 he split from his brother and started over.\nHe lost all his money in the first three years.\n\nJaipur Rugs group turnover reached ₹970 crore in FY23, with about 40,000 artisans.\n\nHe never walked away from the weavers.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#NandKishoreChaudhary #JaipurRugs #IndianFounders #ComebackStory #MadeInIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Jaipur Rugs' Nand Kishore Chaudhary: A rugs to riches story",
+     "url": "https://www.forbesindia.com/article/social-impact-special-2017/jaipur-rugs-nand-kishore-chaudhary-a-rugs-to-riches-story/49135/1"
+    },
+    {
+     "title": "With Just Rs 5000, This Man Helped Lakhs of Women With a Unique Carpet Business",
+     "url": "https://thebetterindia.com/274248/jaipur-rugs-carpets-nand-kishore-chaudhary-rural-artisans/amp"
+    },
+    {
+     "title": "The story of Jaipur Rugs, a business \"built by love\", in the words of Nand Kishore Chaudhary",
+     "url": "https://www.peoplematters.in/article/entrepreneurship-start-ups/the-story-of-jaipur-rugs-a-business-build-on-love-in-the-words-of-nand-kishore-chaudhary-34966"
+    },
+    {
+     "title": "Jaipur Rugs sets a precedent",
+     "url": "https://businessindia.co/magazine/jaipur-rugs-sets-a-precedent"
+    },
+    {
+     "title": "Weaving a Legacy",
+     "url": "https://india.entrepreneur.com/leadership/weaving-a-legacy/457006"
+    },
+    {
+     "title": "Jaipur Rugs: Global Story Written In Rural India",
+     "url": "https://www.freepressjournal.in/amp/lifestyle/jaipur-rugs-global-story-written-in-rural-india"
+    }
+   ],
+   "checks": [
+    "₹970 crore is group turnover for FY2022-23 (Entrepreneur India). Business India gives around ₹1,000 crore for FY22 and ₹776 crore for FY21. No newer figure was confirmed.",
+    "Forbes India reports ₹133.49 crore for FY2017, which may not be on the same group basis.",
+    "The post-1999 losses come from The Better India (an article sponsored by Jaipur Rugs) and People Matters, both based on his own account. Forbes India instead reports about ₹5 crore export revenue in the first year and mentions no losses.",
+    "Gujarat years vary: about 8, 9 or 13 years. The number of weavers trained there ranges from 2,500 to 15,000. The slides use 'years' and 'thousands'.",
+    "Age 46 in 1999 is calculated from the birth date on Wikipedia (13 June 1953). Outlook Business gives his age in 1978 as 24.",
+    "Forbes India says he does not wish to discuss the fallout with his brother. Keep that wording neutral.",
+    "The word 'untouchable' is quoted from his own accounts. Keep the context clear, because this is a sensitive caste topic."
+   ],
+   "photo": {
+    "src": "img/2026-12-20-nand-kishore-chaudhary.jpg",
+    "credit": "forbesindia.com",
+    "license": "",
+    "from": "https://www.forbesindia.com/article/social-impact-special-2017/jaipur-rugs-nand-kishore-chaudhary-a-rugs-to-riches-story/49135/1",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-20-nand-kishore-chaudhary/01.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/02.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/03.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/04.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/05.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/06.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/07.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/08.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/09.jpg",
+    "slides/2026-12-20-nand-kishore-chaudhary/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-20-nina-lekhi",
+   "date": "2026-12-20",
+   "founder": "Nina Lekhi",
+   "company": "Baggit",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "SHE **FAILED** HER FIRST YEAR OF COLLEGE AND BORROWED **₹7,000** FROM HER MOTHER. HER BAG BRAND REACHED **₹111 CRORE**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai, early 1980s.** A teenager at Sophia Polytechnic is enjoying college life a little too much. Then the results come out. She has **failed her first year**."
+    },
+    {
+     "visual": "Photo: a Mumbai college corridor in the 1980s",
+     "text": "At school she was once a topper. Now she calls herself stupid. Her parents stay supportive, but she feels she has something to prove. What do you do with a lost year?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Nina Lekhi**. She fills the year with part-time courses, including **screen printing**, and takes work as a **salesgirl**. In the middle of all this, an idea arrives..."
+    },
+    {
+     "visual": "Photo: 1980s canvas bags with bold printed graphics",
+     "text": "T-shirts carry fun slogans and graphics. Why not bags? In **1985** she borrows **₹7,000** from her mother and starts making them. There is no factory. So who will stitch?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "She works from **home**. The building's **liftman** and a guard help cut the material in their spare time. The name is a play on Michael Jackson's \"Beat It\". She calls it **Baggit**."
+    },
+    {
+     "visual": "Photo: Nina Lekhi with Baggit handbags",
+     "text": "She sells at exhibitions and to a few Mumbai stores. College, work and the business all run together. First-year turnover is just **₹50,000**. Can this ever be more than a hobby?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "It grows slowly. A counter at the Oberoi. Then her own shop at **Kemps Corner**. Big chains like Shoppers Stop start stocking her bags. By 2007-08, turnover is **₹9 crore**."
+    },
+    {
+     "visual": "Photo: a Baggit store display with colourful handbags",
+     "text": "She raises a daughter alongside the business, even taking her baby to work. She also builds the brand around **non-leather** bags. She keeps going, one store at a time..."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "By **2021**, Baggit is a **₹111 crore** brand, reported to sell through about **450 stores** across India. The girl who failed first year built a name the whole country carries."
+    }
+   ],
+   "caption": "She failed her first year of college. Then she borrowed ₹7,000 from her mother.\n\nShe used the lost year to learn screen printing.\nShe worked as a salesgirl on the side.\nShe started making bags at home in 1985.\nHer building's liftman helped cut the material.\nFirst-year turnover was just ₹50,000.\n\nBy 2021, Baggit was a ₹111 crore brand.\n\nOne failed year is not a failed life.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#NinaLekhi #Baggit #WomenFounders #IndianFounders #MumbaiBusiness #1x1Founders",
+   "sources": [
+    {
+     "title": "A bagful of determination",
+     "url": "https://www.businesstoday.in/magazine/new-business/story/a-bagful-of-determination-127473-2008-04-17"
+    },
+    {
+     "title": "Earthy optimist",
+     "url": "https://www.outlookbusiness.com/specials/women-of-worth-2015/earthy-optimist-2052"
+    },
+    {
+     "title": "How Nina Lekhi Built Baggit: A Rs 111 CR Brand Started With Rs 7000 Loan From Her Mom",
+     "url": "https://thebetterindia.com/246994/baggit-brand-nina-lekhi-company-vegan-handbags-investment-entrepreneur-mumbai-business-women-vid01"
+    },
+    {
+     "title": "How Nina Lekhi built Baggit from a 7k business to a 111 crore venture?",
+     "url": "https://unstop.com/blog/how-nina-lekhi-built-baggit-from-a-7k-business-to-a-111-crore-venture"
+    },
+    {
+     "title": "Baggit Founder Nina Lekhi",
+     "url": "https://www.bindugopalrao.com/baggit-founder-nina-lekhi/"
+    },
+    {
+     "title": "Being An Entrepreneur in 90s: This Is How Baggit Captured Hearts And Market",
+     "url": "https://india.entrepreneur.com/entrepreneurs/being-an-entrepreneur-in-90s-this-is-how-baggit-captured/277626"
+    }
+   ],
+   "checks": [
+    "₹111 crore is The Better India's revenue figure from January 2021. No newer turnover figure was confirmed, so the last slide says 'By 2021'.",
+    "The 450-store count is only in The Better India (2021). Other sources count outlets differently.",
+    "Her age at launch differs across sources (17, 18 or 19), so no exact age is used. Her published ages in 2015 and 2021 also do not match each other.",
+    "Most sources date Baggit to 1985. Entrepreneur India says 1990.",
+    "The date of the Kemps Corner shop is disputed: 1992 (Business Today) or around 1989 (The Better India). Unstop and Entrepreneur India call the Atria mall store her first. The slides give no date and do not say 'first'.",
+    "The ₹50,000 (1985) and ₹9 crore (2007-08) turnover figures and the 1989 Oberoi counter date come from Business Today (2008). Outlook Business also mentions the Oberoi.",
+    "Taking her baby to work is only in Outlook Business. Remove it if you want two sources for every detail.",
+    "The Better India says some early bags used leather. The non-leather positioning describes the later brand.",
+    "YourStory headlines mention a cash crisis, but those pages could not be opened, so it was left out."
+   ],
+   "photo": {
+    "src": "img/2026-12-20-nina-lekhi.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/magazine/new-business/story/a-bagful-of-determination-127473-2008-04-17",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-20-nina-lekhi/01.jpg",
+    "slides/2026-12-20-nina-lekhi/02.jpg",
+    "slides/2026-12-20-nina-lekhi/03.jpg",
+    "slides/2026-12-20-nina-lekhi/04.jpg",
+    "slides/2026-12-20-nina-lekhi/05.jpg",
+    "slides/2026-12-20-nina-lekhi/06.jpg",
+    "slides/2026-12-20-nina-lekhi/07.jpg",
+    "slides/2026-12-20-nina-lekhi/08.jpg",
+    "slides/2026-12-20-nina-lekhi/09.jpg",
+    "slides/2026-12-20-nina-lekhi/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-20-lalit-keshre",
+   "date": "2026-12-20",
+   "founder": "Lalit Keshre",
+   "company": "Groww",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "A FARMER'S SON SHUT HIS FIRST STARTUP AFTER **ABOUT 2.5 YEARS**. HIS SECOND CROSSED **₹1 LAKH CRORE** ON THE STOCK MARKET.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Lepa, Madhya Pradesh.** A small village in Khargone district. A farmer's son needs a better school, so he goes to live with his **grandparents**. It is the first big move of his life."
+    },
+    {
+     "visual": "Photo: farmland and a village road in Khargone, Madhya Pradesh",
+     "text": "In Khargone he studies at an **English-medium school**. Around Class 12 he learns about an exam called the **JEE**. He takes it. Where can one exam take a village boy?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Lalit Keshre**, and it takes him to **IIT Bombay**. He graduates in 2004 and joins a technology company, Ittiam Systems. A safe career is in his hands. Then he lets go of it..."
+    },
+    {
+     "visual": "Photo: a laptop playing an online class on a slow connection",
+     "text": "He starts **Eduflix**, where teachers can stream video lessons. But India's internet is still too slow for smooth video, and the startup cannot scale fast enough. In **2013**, after about two and a half years, it **shuts down**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "He goes back to a job. At **Flipkart** he works on the marketplace and leads Flipkart Quick. He sees what happens when technology makes a hard thing simple. Could the same work for money?"
+    },
+    {
+     "visual": "Photo: Groww co-founders Lalit Keshre, Harsh Jain, Neeraj Singh and Ishan Bansal",
+     "text": "**2016.** He quits with three Flipkart colleagues, Harsh Jain, Neeraj Singh and Ishan Bansal. They want to make investing easy for ordinary Indians. But their first version, with robo-advice, is **not what people need**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "So they strip it down. In **2017** they focus on one simple thing: buying **direct mutual funds**. They call it **Groww**. Stocks follow in 2020. Then the users pour in..."
+    },
+    {
+     "visual": "Photo: the Groww app open on a phone",
+     "text": "By 2021, Groww claims **1.5 crore registered users** across 900 cities. On **12 November 2025** it lists on the stock market. The issue price is ₹100. What happens in the next few days?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Within days the company is worth over **₹1 lakh crore**. His stake of about 9% is valued at **₹9,448 crore**. He still leads Groww as CEO. His first startup closed. He didn't."
+    }
+   ],
+   "caption": "His first startup shut down. His second crossed ₹1 lakh crore in market value.\n\nBorn to a farming family in Lepa, Madhya Pradesh.\nHe moved in with his grandparents to go to a better school.\nHe made it to IIT Bombay.\nHe built Eduflix and had to close it in 2013.\nHe joined Flipkart, then quit in 2016 to start again.\n\nGroww listed in November 2025 and crossed ₹1 lakh crore in market value within days.\n\nThe first attempt is allowed to fail.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#LalitKeshre #Groww #IndianFounders #StartupIndia #IITBombay #1x1Founders",
+   "sources": [
+    {
+     "title": "How four ex-Flipsters built Groww into a unicorn",
+     "url": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-four-exflipsters-built-groww-into-a-unicorn/70003/1"
+    },
+    {
+     "title": "Grow Forever",
+     "url": "https://businesstoday.in/magazine/coolest-start-ups-2018/grow-forever/story/285117.html"
+    },
+    {
+     "title": "Groww CEO Lalit Keshre Joins India's Billionaire Club after Blockbuster IPO Debut",
+     "url": "https://www.outlookbusiness.com/news/groww-ceo-lalit-keshre-joins-indias-billionaire-club-after-blockbuster-ipo-debut"
+    },
+    {
+     "title": "Who Is Lalit Keshre? The Farmer's Son Behind Groww's Blockbuster IPO & India's Newest Billionaire",
+     "url": "https://www.republicworld.com/business/who-is-lalit-keshre-the-farmers-son-behind-growws-blockbuster-ipo-indias-newest-billionaire"
+    },
+    {
+     "title": "Lalit Keshre: The humble origins of CEO of Groww, now India's largest stockbroker",
+     "url": "https://www.businesstoday.in/visualstories/corporates/lalit-keshre-the-humble-origins-of-ceo-of-groww-now-indias-largest-stockbroker-69676-13-10-2023"
+    },
+    {
+     "title": "Report: Groww's Business Breakdown & Founding Story",
+     "url": "https://research.contrary.com/company/groww"
+    }
+   ],
+   "checks": [
+    "Market value above ₹1 lakh crore and the ₹9,448 crore stake (about 9.06%) are from 17 November 2025. Check the current share price before posting, as both will have changed.",
+    "Groww co-founder Harsh Jain is not the Dream11 founder Harsh Jain on your used list. They share a name.",
+    "Birthplace: Outlook Business, Republic World and India.com say Lepa village. StartupTalky says Jabalpur.",
+    "The grandparents detail is in India.com and Republic World. Republic World credits it to a post on X, so it is not from a direct interview.",
+    "Eduflix start year differs: 2010 (Business Today) or 2011 (IIT Bombay, Contrary). Forbes India gives the mid-2013 closure and 'close to two-and-a-half years'.",
+    "The reason for the Eduflix closure differs: slow video bandwidth (Business Today) or not scaling fast enough (Forbes India, Contrary). The slide uses both.",
+    "The early robo-advice version and the switch to simple mutual funds come from Contrary Research and Entrepreneur India (https://india.entrepreneur.com/entrepreneurs/making-investing-easy-for-the-young/381746). They differ on the exact order.",
+    "1.5 crore registered users is a 2021 company claim, not a count of active investors.",
+    "No English Wikipedia page for him was confirmed, so 'wiki' is empty."
+   ],
+   "photo": {
+    "src": "img/2026-12-20-lalit-keshre.jpg",
+    "credit": "forbesindia.com",
+    "license": "",
+    "from": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-four-exflipsters-built-groww-into-a-unicorn/70003/1",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-20-lalit-keshre/01.jpg",
+    "slides/2026-12-20-lalit-keshre/02.jpg",
+    "slides/2026-12-20-lalit-keshre/03.jpg",
+    "slides/2026-12-20-lalit-keshre/04.jpg",
+    "slides/2026-12-20-lalit-keshre/05.jpg",
+    "slides/2026-12-20-lalit-keshre/06.jpg",
+    "slides/2026-12-20-lalit-keshre/07.jpg",
+    "slides/2026-12-20-lalit-keshre/08.jpg",
+    "slides/2026-12-20-lalit-keshre/09.jpg",
+    "slides/2026-12-20-lalit-keshre/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-19-alakh-pandey",
    "date": "2026-12-19",
