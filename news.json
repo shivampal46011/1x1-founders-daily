@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-21T14:30",
+ "updated": "2026-12-21T19:30",
  "items": [
+  {
+   "id": "202612211930-bharatpe-resilient-innovations-pvt-ltd",
+   "added": "2026-12-21T19:30",
+   "published": "2026-12-21",
+   "headline": "BharatPe gets the RBI's final licence to run payments both in shops and online",
+   "company": "BharatPe (Resilient Innovations Pvt Ltd)",
+   "founder": "",
+   "summary": "BharatPe's parent company, Resilient Innovations, has received the RBI's final approval to work as a payment aggregator for in-store payments through QR codes and card machines. Its online payment licence comes from merging in a fully owned subsidiary that already held RBI approval. BharatPe says it handles more than 45 crore UPI transactions a month worth about ₹12,000 Cr, and its FY25 loss fell 82% to ₹88.2 Cr.",
+   "post_idea": "Carousel: 'From QR code to full licence'. Slide 1 is the approval. Slide 2 is the scale (45 Cr+ UPI transactions a month). Slide 3 is the turnaround (loss down 82% in FY25). Slide 4 is what's next, since Inc42 says the company has hinted at an IPO by FY27 if it reaches EBITDA profit. Keep the angle on the company's comeback after years of founder drama, without retelling the drama.",
+   "cover": "BHARATPE GETS RBI'S FINAL NOD AS IT PROCESSES **45 CRORE+** UPI TRANSACTIONS A MONTH",
+   "why": "Almost every young Indian has scanned a BharatPe QR code. A regulator approval plus a turnaround story is easy to understand and good to share.",
+   "sources": [
+    {
+     "title": "Inc42: BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
+     "url": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/"
+    },
+    {
+     "title": "Entrackr: BharatPe secures RBI final authorisation for offline and online PA businesses",
+     "url": "https://entrackr.com/snippets/bharatpe-secures-rbi-final-authorisation-for-offline-and-online-pa-businesses-12933002"
+    },
+    {
+     "title": "BW Disrupt: BharatPe Gets RBI Nod For Online, Offline Payment Aggregator Businesses",
+     "url": "https://www.bwdisrupt.com/article/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregator-businesses-639239"
+    }
+   ],
+   "check": "Entrackr's merchant count doesn't match within its own article: it says both '2 crore+' and '1.7 crore', so leave merchant numbers out. The online licence was first approved in April 2025, and the new part is the offline licence, so don't call it a first-ever licence. The founder field is left empty on purpose: the quotes come from CEO Nalin Negi, and the founder history is messy.",
+   "photo": {
+    "src": "img/news-202612211930-bharatpe-resilient-innovations-pvt-ltd.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612211930-akshayakalpa-organic",
+   "added": "2026-12-21T19:30",
+   "published": "2026-12-21",
+   "headline": "Organic dairy startup Akshayakalpa makes its first profit as FY26 revenue grows 43% to ₹552 Cr",
+   "company": "Akshayakalpa Organic",
+   "founder": "GNS Reddy, Shashi Kumar",
+   "summary": "Akshayakalpa's revenue from operations grew 42.6% to ₹552 Cr in FY26, up from ₹387 Cr. It made a profit of ₹2 Cr, against a ₹27.4 Cr loss in FY25. Revenue has grown nearly 5X since FY22 (₹115 Cr), and a senior executive says the company made ₹472 Cr in April–October of FY27 and stayed profitable.",
+   "post_idea": "Reel or carousel: 'The farmer-first dairy that refused to die'. Use Inc42's 'shutdown scare to ₹500 Cr' story as the arc: near collapse, then ₹115 Cr to ₹552 Cr, then its first profit. End with a lesson on patient, slow-burn D2C growth.",
+   "cover": "FROM A SHUTDOWN SCARE TO **₹552 CR** REVENUE AND ITS FIRST-EVER PROFIT",
+   "why": "A comeback story with clean numbers, a rural and farmer angle, and a 'profit, not just funding' message that plays well right now.",
+   "sources": [
+    {
+     "title": "Entrackr: Akshayakalpa Organic revenue grows 43% to Rs 552 Cr in FY26, posts maiden profit",
+     "url": "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763"
+    },
+    {
+     "title": "Inc42: From Shutdown Scare to INR 500 Cr Scale: How Akshayakalpa Rekindled Its Dairy Dream",
+     "url": "https://inc42.com/features/from-shutdown-scare-to-inr-500-cr-scale-how-akshayakalpa-rekindled-its-dairy-dream/"
+    }
+   ],
+   "check": "Only Entrackr has the FY26 figures. The Inc42 piece is background I found in search but didn't open, and it gives an FY25 net loss of ₹6.5 Cr, while Entrackr says ₹27.4 Cr. Use Entrackr's filing-based numbers and don't quote the FY25 loss on the cover. The ₹2 Cr profit is small, so call it 'first profit', not 'big profit'.",
+   "photo": {
+    "src": "img/news-202612211930-akshayakalpa-organic.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612211930-epicure-robotics",
+   "added": "2026-12-21T19:30",
+   "published": "2026-12-21",
+   "headline": "Bengaluru startup Epicure Robotics raises $1 Mn for robot kiosks that make smoothies in 99 seconds",
+   "company": "Epicure Robotics",
+   "founder": "Aditya Mehta",
+   "summary": "Epicure Robotics has raised a $1 Mn pre-seed round led by Anicut Capital's Grand Anicut Seed Fund, co-led by Capital-A, with angel investors also joining. Its robot kiosks include The Smoothie Bar, which makes a smoothie in 99 seconds, and it plans 1,500+ kiosks in 10 cities by April 2029. It lists Google, WeWork, Wells Fargo and Flipkart as clients.",
+   "post_idea": "A 'Robot barista' Reel showing a kiosk making a smoothie. The hook is 'Your next café worker is a robot'. Then cover the founder's idea of turning empty office corners into micro-cafés that run day and night, and the 1,500-kiosk target.",
+   "cover": "THIS BENGALURU ROBOT MAKES YOUR SMOOTHIE IN **99 SECONDS** AND JUST RAISED **$1 MN**",
+   "why": "A product that's easy to picture and fun to watch, with robots, food and a Bengaluru office crowd that young viewers know.",
+   "sources": [
+    {
+     "title": "BW Disrupt: Epicure Robotics Raises $1 Mn In Pre-Seed Round, Targets 1,500 Kiosks By 2029",
+     "url": "https://www.bwdisrupt.com/article/epicure-robotics-raises-1-mn-in-pre-seed-round-targets-1-500-kiosks-by-2029-639277"
+    },
+    {
+     "title": "Entrepreneur India: Startup Funding Roundup: humanizetech.ai Raises INR 25 Cr, Epicure Robotics Raises USD 1 Mn",
+     "url": "https://india.entrepreneur.com/business-news/startup-funding-roundup-humanizetech-ai-raises-inr-25-cr-epicure-robotics-raises-usd-1-mn"
+    }
+   ],
+   "check": "I saw the Entrepreneur India roundup only in search results and didn't open it. Its listing confirms the $1 Mn round led by Anicut with Capital-A co-leading. Neither source is on your preferred list, so try to find a third source such as Entrackr, Inc42 or YourStory. Tracxn and Inc42 company pages list earlier small rounds (100X.VC in 2023), so don't call this its first funding. Co-founder Gokulraj KS is also named.",
+   "photo": {
+    "src": "img/news-202612211930-epicure-robotics.jpg",
+    "credit": "bwdisrupt.com",
+    "license": "",
+    "from": "https://www.bwdisrupt.com/article/epicure-robotics-raises-1-mn-in-pre-seed-round-targets-1-500-kiosks-by-2029-639277",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612211430-lahori-zeera-archian-foods",
    "added": "2026-12-21T14:30",
