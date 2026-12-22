@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-21T19:30",
+ "updated": "2026-12-22T10:16",
  "items": [
+  {
+   "id": "202612221016-acko",
+   "added": "2026-12-22T10:16",
+   "published": "2026-12-22",
+   "headline": "Acko files for IPO with a ₹1,250 Cr fresh issue as its yearly loss falls about 30%",
+   "company": "Acko",
+   "founder": "Varun Dua",
+   "summary": "Digital insurer Acko has filed draft IPO papers with SEBI for a fresh issue of up to ₹1,250 Cr, plus a sale of up to 1.9 Cr existing shares. Its FY26 net loss fell 29.8% to ₹225.9 Cr, while insurance revenue grew 32.4% to ₹2,611.7 Cr. Founder-CEO Varun Dua plans to sell up to 15 lakh shares, and Amazon, Accel and Lightspeed are also among the sellers.",
+   "post_idea": "Breaking-news carousel. Slide 1: Varun Dua and the IPO size. Slide 2: loss down, revenue up. Slide 3: who is selling. Slide 4: where the money goes (₹800 Cr into the insurance businesses, ₹150 Cr for product, AI and tech salaries). Slide 5: ask followers 'Would you apply?'",
+   "cover": "AMAZON-BACKED ACKO FILES FOR IPO WITH A **₹1,250 CR** FRESH ISSUE",
+   "why": "Many young Indians know Acko from car and bike insurance, and it combines a familiar brand, a founder and a big IPO. It is also the freshest story here, with the filing reported on Dec 21-22.",
+   "sources": [
+    {
+     "title": "Inc42: Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+     "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"
+    },
+    {
+     "title": "Business Upturn: Acko files DRHP for IPO with Rs 1,250 crore fresh issue",
+     "url": "https://businessupturn.com/finance/ipo/acko-files-drhp-for-ipo-with-rs1-250-crore-fresh-issue-and-offer-for-sale-of-up-to-1-9-crore-shares/"
+    },
+    {
+     "title": "Free Press Journal: Acko Takes IPO Leap With SEBI Filing",
+     "url": "https://www.freepressjournal.in/business/acko-takes-ipo-leap-with-sebi-filing-targets-3000-crore-fundraise-2-billion-valuation"
+    }
+   ],
+   "check": "The ₹2,700-3,000 Cr total issue size and roughly $2 Bn valuation are media reports, not confirmed in the filing, so leave them out or say 'reportedly'. No price band or dates yet. A pre-IPO placement of up to ₹250 Cr would reduce the fresh issue. Acko is still loss-making.",
+   "photo": {
+    "src": "img/news-202612221016-acko.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221016-yu-foods-yu-foodlabs",
+   "added": "2026-12-22T10:16",
+   "published": "2026-12-21",
+   "headline": "Instant food brand Yu Foods reportedly raises about ₹65 Cr after doubling revenue to ₹75 Cr",
+   "company": "Yu Foods (Yu Foodlabs)",
+   "founder": "Bharat Bhalla",
+   "summary": "Yu Foods, founded in 2021 by former investment bankers Bharat Bhalla and Varun Kapur, has reportedly raised about $7 Mn (around ₹65 Cr) led by Capitar Ventures. FY26 operating revenue rose to ₹75 Cr from ₹35 Cr a year earlier, while the loss stayed around ₹8 Cr. It is reportedly targeting ₹180 Cr in revenue this fiscal year.",
+   "post_idea": "Founder-story carousel: 'Two bankers quit to sell noodles.' Show the ₹35 Cr to ₹75 Cr to ₹180 Cr (target) ladder, then explain that quick commerce brings in most of the revenue. End with 'Yu or Maggi?' to drive comments.",
+   "cover": "TWO EX-BANKERS BUILT A **₹75 CR** INSTANT FOOD BRAND IN 5 YEARS",
+   "why": "Instant noodles, a banking-to-startup switch and Hardik Pandya as an earlier backer make it relatable and easy to share.",
+   "sources": [
+    {
+     "title": "Inc42: Yu Foods Raises $7 Mn From Capitar Ventures",
+     "url": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+    },
+    {
+     "title": "Lapaas Voice: Yu Foods Targets ₹180 Crore Revenue After Raising $7 Million",
+     "url": "https://lapaasvoice.com/yu-foods-targets-%E2%82%B9180-crore-revenue-after-raising-7-million"
+    }
+   ],
+   "check": "The round is NOT company-confirmed: Inc42 cites unnamed sources and says Yu Foods declined to comment. The amount is given as $6-7 Mn, so say 'reportedly'. Lapaas Voice is a smaller outlet that largely relies on Inc42, so this is not independent confirmation. VCCircle reportedly broke the story, but its site could not be opened. Hardik Pandya invested earlier; he is not named in this round.",
+   "photo": {
+    "src": "img/news-202612221016-yu-foods-yu-foodlabs.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221016-startup-ipo-investors-kkr-accel-a91-partners",
+   "added": "2026-12-22T10:16",
+   "published": "2026-12-22",
+   "headline": "KKR, Accel and A91 top the list of 2026's biggest startup IPO paydays",
+   "company": "Startup IPO investors (KKR, Accel, A91 Partners)",
+   "founder": "",
+   "summary": "Inc42 has ranked investors that sold shares in at least two startup IPOs in 2026. KKR leads with ₹2,520 Cr, followed by Accel at ₹860.6 Cr and A91 Partners at ₹767 Cr. Some small early bets had the wildest multiples: Nazara founder Nitish Mittersain made about 152X on the RentoMojo shares he sold, collecting around ₹6 Cr.",
+   "post_idea": "Ranked-list carousel, one investor per slide with amount and multiple: KKR, Accel, A91. Then a twist slide on Mittersain's 152X from RentoMojo, and a reality-check slide showing that KKR sold its InCred shares at 0.81X. Close with 'Which startup would you have backed early?'",
+   "cover": "HE BACKED RENTOMOJO EARLY AND MADE **152X** AT ITS IPO",
+   "why": "Huge multiples and rankings get saves and shares, and the InCred loss adds a useful lesson that big funds lose money too.",
+   "sources": [
+    {
+     "title": "Inc42: KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
+     "url": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/"
+    },
+    {
+     "title": "Inc42: RentoMojo IPO: Accel Clocks 8.6X Return",
+     "url": "https://inc42.com/buzz/rentomojo-ipo-accel-clocks-8-6x-return-cofounder-geetansh-bamania-pockets-%E2%82%B934-cr/"
+    },
+    {
+     "title": "PrivateCircle: Rentomojo IPO: Who Turned Early Bets Into Massive Returns?",
+     "url": "https://blog.privatecircle.co/rentomojo-ipo-who-turned-early-bets-into-massive-returns/"
+    }
+   ],
+   "check": "The ranking and the 152X figure come only from Inc42; PrivateCircle supports just Accel's roughly 8.6X on RentoMojo. The ranking is new, but the RentoMojo IPO was in September 2026. Multiples are gross and cover only the shares sold. Inc42 says its list is not exhaustive. Sources close to InCred dispute the KKR loss, putting the stake at nearly 3X on merger-date value. Atomberg's IPO and Nazara's founder were covered recently, so keep both brief.",
+   "photo": {
+    "src": "img/news-202612221016-startup-ipo-investors-kkr-accel-a91-partners.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221016-milkbasket",
+   "added": "2026-12-22T10:16",
+   "published": "2026-12-21",
+   "headline": "Reliance-owned Milkbasket ends paid memberships, days after BigBasket shut bbDaily",
+   "company": "Milkbasket",
+   "founder": "Anant Goel",
+   "summary": "Milkbasket, the morning milk and grocery delivery service owned by Reliance Retail, ended its paid membership on December 18, including plans with time left. Members get automatic pro-rata refunds to their Milkbasket wallets, while deliveries continue with standard charges. BigBasket had already shut its bbDaily service across 18 cities from December 11.",
+   "post_idea": "Explainer carousel: 'Is the morning milk app dying?' Cover Milkbasket's change, the bbDaily shutdown and FreshToHome pausing FTH Daily in Bengaluru, then the lesson: tiny orders, thin margins and 10-minute delivery make this a hard business. Add a poll: milkman, app or quick commerce?",
+   "cover": "BBDAILY SHUT IN **18 CITIES**. NOW MILKBASKET ENDS PAID MEMBERSHIPS",
+   "why": "Milk delivery touches almost every urban home, and the pattern across three brands gives a clear business lesson people will debate.",
+   "sources": [
+    {
+     "title": "Inc42: Reliance-Owned Milkbasket Scraps Paid Membership Programme",
+     "url": "https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme/"
+    },
+    {
+     "title": "Lapaas Voice: Reliance's Milkbasket Ends Paid Membership, Announces Refunds",
+     "url": "https://lapaasvoice.com/reliances-milkbasket-ends-paid-membership-announces-refunds-for-customers"
+    }
+   ],
+   "check": "Milkbasket itself is NOT shutting down; only the paid membership has ended. The change took effect Dec 18, but Inc42 reported it on Dec 21. The company gave no strategic reason, so present the quick-commerce and margin angle as analysis. Lapaas Voice is a smaller outlet; check Milkbasket's closure terms on its website before posting. Anant Goel is one of four cofounders (with Ashish Goel, Anurag Jain and Yatish Talvadia); Reliance now owns the company, so do not attribute this decision to him.",
+   "photo": {
+    "src": "img/news-202612221016-milkbasket.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612211930-bharatpe-resilient-innovations-pvt-ltd",
    "added": "2026-12-21T19:30",
@@ -4486,337 +4614,6 @@
     "from": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
-  },
-  {
-   "id": "202612071945-comify",
-   "added": "2026-12-07T19:45",
-   "published": "2026-12-07",
-   "headline": "Lenskart invests in an AI startup started by its own former executive, and it was a customer first",
-   "company": "Comify",
-   "founder": "Anurag Srivastava",
-   "summary": "Peyush Bansal's Lenskart is the investor in the first funding round of Comify, an AI customer-engagement startup founded in 2025 by ex-Lenskart executive Anurag Srivastava. The amount was not disclosed. Comify says it reached 50 million customers and made over 1 billion decisions in its first year. Lenskart's head of tech and product, Ramneek Khurana, joins Comify's board.",
-   "post_idea": "Single image plus caption, or a Reel: 'He left Lenskart. Then Lenskart invested in him.' Angle: your old employer can become your first customer and investor. Use Khurana's line 'We were Comify's customers before we were its investors' as the quote card. Close with a tip on leaving a job without burning bridges.",
-   "cover": "HE QUIT LENSKART TO BUILD AN AI STARTUP. NOW LENSKART IS HIS INVESTOR. **50 MN** CUSTOMERS IN YEAR **1**",
-   "why": "The 'ex-employee backed by old boss' story is aspirational for young professionals thinking of starting up. Lenskart and Peyush Bansal are well-known names from Shark Tank India.",
-   "sources": [
-    {
-     "title": "Inc42: Lenskart Backs AI Customer Engagement Startup Comify",
-     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
-    },
-    {
-     "title": "Entrackr: Lenskart backs AI customer engagement startup Comify in maiden funding round",
-     "url": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060"
-    }
-   ],
-   "check": "Investment amount is undisclosed, so don't put a number on it. Entrackr names Suraj Prajapati as a co-founder; Inc42 names only Anurag Srivastava. '50 Mn customers' is the company's own claim and likely means end-customers reached through brand clients. Don't say Peyush Bansal invested personally: the investor is Lenskart.",
-   "photo": {
-    "src": "img/news-202612071945-comify.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071945-razorpay",
-   "added": "2026-12-07T19:45",
-   "published": "2026-12-07",
-   "headline": "Razorpay's IPO filing shows ₹16 lakh crore in payments in FY26, making it India's largest payment gateway",
-   "company": "Razorpay",
-   "founder": "Harshil Mathur",
-   "summary": "Razorpay's updated IPO filing says its platform processed ₹16,167.46 billion (about $182.9 Bn) in payments in FY26, up from ₹14,631.74 billion in FY25, across 4.52 billion transactions. Citing a Redseer report, the filing calls Razorpay India's largest payment gateway/aggregator by online payment value in FY26. Entrackr reports FY26 revenue of ₹4,401 Cr, up 16.9%, and a loss that narrowed to ₹392 Cr from ₹1,225 Cr.",
-   "post_idea": "Carousel 'From IIT Roorkee hostel to ₹16 lakh crore': 2014 founding, the YC moment, the numbers (4.52 billion transactions, roughly 12 million a day on average), the loss shrinking from ₹1,225 Cr to ₹392 Cr, and the IPO ahead. Use a 'how big is ₹16 lakh crore?' comparison graphic.",
-   "cover": "EVERY TIME YOU PAY ONLINE, THERE'S A GOOD CHANCE IT'S RAZORPAY: **₹16 LAKH CR** PROCESSED IN ONE YEAR",
-   "why": "Gen Z uses Razorpay checkout every day without knowing it. The huge number plus the run-up to the IPO make it easy to share.",
-   "sources": [
-    {
-     "title": "Entrackr: Razorpay crosses $100 Bn in platform TPV within nine years of inception: DRHP",
-     "url": "https://entrackr.com/news/razorpay-crosses-100-bn-in-platform-tpv-within-nine-years-of-inception-drhp-12874002"
-    },
-    {
-     "title": "SEBI: Razorpay Software Limited, abridged prospectus for the updated DRHP-I dated December 2, 2026",
-     "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf"
-    }
-   ],
-   "check": "The SEBI document confirms the FY26 TPV (₹16,167.46 bn), revenue (₹44,007.33 mn, i.e. ₹4,401 Cr) and the 'largest PAPG by online TPV' line. Entrackr's '$100 Bn within nine years' and 'fastest Indian platform' claims are NOT in the abridged document I checked, so treat them as Entrackr-only. The ₹392 Cr loss figure is from Entrackr only. Several Razorpay IPO stories are already covered, so frame this around scale, not the IPO filing itself. Co-founder: Shashank Kumar.",
-   "photo": {
-    "src": "img/news-202612071945-razorpay.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/razorpay-crosses-100-bn-in-platform-tpv-within-nine-years-of-inception-drhp-12874002",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071945-licious-delightful-gourmet",
-   "added": "2026-12-07T19:45",
-   "published": "2026-12-07",
-   "headline": "Licious crosses ₹1,100 Cr in revenue, but its loss grows 28% to ₹279 Cr",
-   "company": "Licious (Delightful Gourmet)",
-   "founder": "Abhay Hanjura",
-   "summary": "Meat and seafood D2C unicorn Licious grew operating revenue 46.1% to ₹1,164.3 Cr in FY26, from ₹797.2 Cr. Net loss rose 28% to ₹279.4 Cr from ₹218.3 Cr, as total expenses jumped 38.2% to ₹1,464.8 Cr. The company is targeting ₹1,800 Cr in revenue in FY27.",
-   "post_idea": "Breakdown carousel 'Where Licious' ₹1,465 Cr went': materials ₹750 Cr, employees ₹258 Cr, transport ₹116 Cr, ads ₹94 Cr. Angle: growth vs profit. Is the jump to offline stores and dark stores worth it? End with 'Growth or profit — which would you choose?'",
-   "cover": "LICIOUS NOW EARNS **₹1,164 CR**, BUT IT LOST **₹279 CR** DOING IT",
-   "why": "Posts that break down a well-known consumer brand's money do well. The growth-vs-loss tension starts debate in the comments.",
-   "sources": [
-    {
-     "title": "Inc42: Licious' FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr",
-     "url": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/"
-    },
-    {
-     "title": "BW Retailworld: Licious' FY26 Revenue Rises 47% To Rs 1,166 Cr",
-     "url": "https://bwretailworld.com/companies/licious-fy26-revenue-rises-47-to-rs-1166-cr"
-    }
-   ],
-   "check": "The audited net loss (₹279.4 Cr) and expense breakdown come from Inc42 only; I couldn't find a second outlet with the full results. The BW Retailworld link (seen in search results, not opened) is an earlier report of the company's own claim of ₹1,166 Cr revenue and the ₹1,800 Cr FY27 target. That roughly matches the audited ₹1,164.3 Cr, but the loss figure isn't confirmed elsewhere. Earlier reports cited an EBITDA burn of ₹187 Cr, which is a different metric from net loss. Co-founder: Vivek Gupta.",
-   "photo": {
-    "src": "img/news-202612071945-licious-delightful-gourmet.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071430-prism-oyo-formerly-oravel-stays",
-   "added": "2026-12-07T14:30",
-   "published": "2026-12-07",
-   "headline": "OYO parent PRISM sets IPO price at ₹12–13, about 48% below its peak valuation",
-   "company": "PRISM (OYO, formerly Oravel Stays)",
-   "founder": "Ritesh Agarwal",
-   "summary": "OYO parent PRISM has set its IPO price band at ₹12–13 per share. The ₹3,350 Cr issue opens December 11, closes December 15, and is entirely new shares, so no existing shareholder is selling. At the top price the company is worth about ₹23,000 Cr (around $2.5 Bn), roughly 48% below the $4.6 Bn valuation of a December 2024 secondary deal. This comes even though FY26 revenue rose to ₹9,358 Cr and net profit to ₹994 Cr.",
-   "post_idea": "Carousel: 'From a college dropout's budget hotels to the stock market.' Slide 1: the ₹13 share price. Slides 2–4: Ritesh starts OYO in 2012, the valuation peaks and falls, FY26 profit of ₹994 Cr. Slide 5: the lesson, that a lower valuation can still be a win if the business is profitable. End with a question: would you apply?",
-   "cover": "OYO GOES PUBLIC AT JUST **₹13** A SHARE, **48%** BELOW ITS PEAK VALUE",
-   "why": "Ritesh Agarwal is one of the best-known young founders in India, and OYO is a brand everyone has heard of. A ₹13 share price is easy for young first-time investors to relate to, and the 'down from the peak but profitable' angle gives people something to argue about.",
-   "sources": [
-    {
-     "title": "OYO parent PRISM fixes IPO price band at Rs 12-13 per share; issue to open on Dec 11 (Entrackr)",
-     "url": "https://entrackr.com/news/oyo-parent-prism-fixes-ipo-price-band-at-rs-12-13-per-share-issue-to-open-on-dec-11-12872469"
-    },
-    {
-     "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation (Inc42)",
-     "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/"
-    }
-   ],
-   "check": "This follows up the earlier 'PRISM fast-tracks its IPO' story; the new news is the price band and valuation. Entrackr puts the valuation at ₹22,957 Cr. Inc42 says 'nearly ₹23,000 Cr' and gives both $2.5 Bn and $2.4 Bn. The amount for repaying debt differs: ₹2,250 Cr (Entrackr) vs ₹2,512.5 Cr (Inc42). FY26 profit includes a deferred tax credit of about ₹678 Cr, so profit before tax was only ₹398.9 Cr. Say this so the post doesn't overstate profit. The 48% figure is Inc42's comparison with a December 2024 secondary deal.",
-   "photo": {
-    "src": "img/news-202612071430-prism-oyo-formerly-oravel-stays.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/oyo-parent-prism-fixes-ipo-price-band-at-rs-12-13-per-share-issue-to-open-on-dec-11-12872469",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071430-social-worth-technologies-fibe-formerly-earlysalar",
-   "added": "2026-12-07T14:30",
-   "published": "2026-12-07",
-   "headline": "Fibe IPO: early investors cash out ₹668 Cr, with Chiratae making 9.8X and one making 16.7X",
-   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
-   "founder": "Akshay Mehrotra, Ashish Goyal",
-   "summary": "Fibe has set its IPO price band at ₹170–179, valuing the lending app at about ₹6,800 Cr. Of the ₹1,418 Cr issue, ₹668 Cr is early investors selling their shares. At the top price, Chiratae Ventures makes about 9.84X, Eight Roads 5.82X and M/S Utkarsh 16.7X, while TPG's Rise Fund makes 1.98X.",
-   "post_idea": "Carousel: 'Who actually gets rich in an IPO?' Show a table of each seller and their return, from 1.27X to 16.7X. Explain why investing early pays: the same company returns 2X to one investor and 16X to another. Finish with Fibe's FY26 profit of ₹257 Cr.",
-   "cover": "ONE FIBE INVESTOR MADE **16.7X**. ANOTHER MADE JUST **2X**. HERE'S WHY",
-   "why": "Young readers are curious about how VC returns work. A side-by-side table showing that getting in early matters is easy to save and share. It's also timely, since the IPO opens December 10.",
-   "sources": [
-    {
-     "title": "Chiratae Ventures set for 9.8X returns as Fibe investors to offload Rs 668 Cr via IPO (Entrackr)",
-     "url": "https://entrackr.com/news-analysis/chiratae-ventures-set-for-98x-returns-as-fibe-investors-to-offload-rs-668-cr-via-ipo-12873337"
-    },
-    {
-     "title": "Fibe fixes IPO price band at Rs 170-179, eyes Rs 6,800 Cr valuation (Entrackr)",
-     "url": "https://entrackr.com/news/fibe-fixes-ipo-price-band-at-rs-170-179-eyes-rs-6800-cr-valuation-12872777"
-    },
-    {
-     "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation (Inc42)",
-     "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/"
-    }
-   ],
-   "check": "We already covered 'Fibe IPO opens Dec 10'. This post's new angles are the price band and investor returns. Only Entrackr reports the return multiples for each investor (9.84X, 16.7X and so on). Inc42 confirms the price band, valuation, OFS size and seller names, but not the multiples. Credit Entrackr for the returns. The OFS is ₹668.3 Cr in one place and ₹668.4 Cr in another.",
-   "photo": {
-    "src": "img/news-202612071430-social-worth-technologies-fibe-formerly-earlysalar.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news-analysis/chiratae-ventures-set-for-98x-returns-as-fibe-investors-to-offload-rs-668-cr-via-ipo-12873337",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071430-pathnsitu-biotechnologies",
-   "added": "2026-12-07T14:30",
-   "published": "2026-12-07",
-   "headline": "Hyderabad cancer diagnostics startup PathnSitu raises ₹105 Cr in its first institutional round, 13 years after starting",
-   "company": "PathnSitu Biotechnologies",
-   "founder": "Kamal Prasad, S K Doss",
-   "summary": "PathnSitu makes equipment and chemicals that labs use to diagnose cancer from tissue samples. It has raised ₹105 Cr (about $11.3 Mn), led by HealthQuad Fund III, with Inviga Healthcare Fund I also investing. Founded in 2013, it already sells in 22 countries and has US FDA registration. The money will go towards expanding abroad.",
-   "post_idea": "Single image plus caption: '13 years. 22 countries. First VC cheque: ₹105 Cr.' Use it as a story about patience: a quiet Hyderabad company that grew for over a decade before taking institutional money, and builds tools labs use to diagnose cancer.",
-   "cover": "13 YEARS WITHOUT VC MONEY. THEN A **₹105 CR** FIRST CHEQUE",
-   "why": "The audience responds to patient, overlooked founders. It's a made-in-India deeptech and healthcare story with a clear purpose (cancer diagnosis), a good balance to all the consumer and IPO news.",
-   "sources": [
-    {
-     "title": "Cancer diagnostics startup PathnSitu raises Rs 105 Cr from HealthQuad (Entrackr)",
-     "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580"
-    },
-    {
-     "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally (Inc42)",
-     "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/"
-    },
-    {
-     "title": "PathnSitu Biotechnologies raises Rs 105 Cr led by HealthQuad Fund III (YourStory)",
-     "url": "https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii"
-    }
-   ],
-   "check": "Reports call it the 'first institutional round'. Don't claim it was 'bootstrapped' unless that's confirmed, because the sources don't say whether it had angel funding before. The market size differs: Entrackr says about $5.5 Bn, while Inc42, citing MarketsandMarkets, says $6.7 Bn in 2025. Revenue isn't disclosed.",
-   "photo": {
-    "src": "img/news-202612071430-pathnsitu-biotechnologies.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612071430-moving-tech-innovations-namma-yatri",
-   "added": "2026-12-07T14:30",
-   "published": "2026-12-07",
-   "headline": "Dell Foundation puts ₹27 Cr into Namma Yatri, the zero-commission rival to Uber and Ola",
-   "company": "Moving Tech Innovations (Namma Yatri)",
-   "founder": "",
-   "summary": "Moving Tech is the Bengaluru company behind the ride app Namma Yatri, spun out of Juspay. It has raised ₹27 Cr (about $3.1 Mn) from the Michael & Susan Dell Foundation, with Narayana Hrudayalaya also investing. Drivers pay a subscription instead of a commission on each ride. The platform has handled more than 200 Mn trips with over 2 Mn drivers in 100+ cities.",
-   "post_idea": "Reel or carousel: 'The ride app that takes 0% from drivers.' Explain subscription vs commission with a simple ₹ example per ride. Add the scale numbers, the Dell Foundation backing, and the government apps it powers (Bharat Taxi, Kerala Savaari, Chennai One).",
-   "cover": "**0%** COMMISSION. **200 MN** RIDES. NOW BACKED BY MICHAEL DELL'S FOUNDATION",
-   "why": "Namma Yatri started as a Bengaluru favourite, and 'little Indian startup takes on Uber and Ola' is a popular story. Michael Dell's name and the driver-friendly model make it easy to share and comment on.",
-   "sources": [
-    {
-     "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network (Inc42)",
-     "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/"
-    },
-    {
-     "title": "Startup news and updates: daily roundup (December 7, 2026) (YourStory)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-7-2026"
-    }
-   ],
-   "check": "Neither source names the founders. Confirm them from the company before tagging anyone; Juspay's Vimal Kumar led an earlier round but isn't named as founder here. Other reports say it is ₹27.25 Cr (₹27 Cr from the Dell Foundation plus ₹25 lakh from Narayana Hrudayalaya) as part of a pre-Series A round that is still open. The type of round isn't confirmed. The scale figures (200 Mn+ trips, 2 Mn+ drivers) are as reported by Inc42.",
-   "photo": {
-    "src": "img/news-202612071430-moving-tech-innovations-namma-yatri.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612070930-trackk",
-   "added": "2026-12-07T09:30",
-   "published": "2026-12-07",
-   "headline": "Gen Z investing app Trackk raises $8M Series A led by Z47, with Samay Raina investing",
-   "company": "Trackk",
-   "founder": "Vedant Gupte",
-   "summary": "Trackk, an investing app founded in 2021 by Vedant Gupte, Siddharth Thakkar and Aryan Jain, raised $8M in a Series A led by Z47. Comedian Samay Raina and Scapia founder Anil Goteti joined as angels, and Lightspeed and Info Edge Ventures invested again. Nearly 90% of its users are Gen Z, 75–80% of new users are investing for the first time, and the round comes just months after a $3.7M seed in May.",
-   "post_idea": "Carousel. Slide 1: Samay Raina's face plus the cover line. Then: what Trackk is, its 20–24-year-old average user, and the CEO's quote 'We don't want the first experience of a user to be F&O and them blowing up the entire capital that they have'. Next, its plan to limit F&O until users hit certain milestones. Close with 'we will be directly competing with Groww, Angel One and Zerodha'. Angle: a startup that wants to stop Gen Z from losing money in F&O.",
-   "cover": "SAMAY RAINA BACKS A GEN Z INVESTING APP THAT JUST RAISED **$8M**",
-   "why": "A celebrity investor (Samay Raina) plus a product made for the audience itself. F&O losses are a hot topic among young Indians, and it's a David-vs-Goliath story against Groww and Zerodha.",
-   "sources": [
-    {
-     "title": "Invest Tech Trackk Raises $8 Mn To Fuel Expansion (Inc42)",
-     "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/"
-    },
-    {
-     "title": "Z47 leads $8 Mn Series A round in investment platform Trackk (Entrackr)",
-     "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
-    },
-    {
-     "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47 (YourStory)",
-     "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
-    }
-   ],
-   "check": "No total user count or revenue was disclosed, so don't claim one. Only the Inc42 article was read in full; the Entrackr and YourStory pieces were seen as headlines and search snippets. Total funding of about $11.7M comes from a search snippet citing Mint and wasn't verified; $3.7M seed + $8M Series A adds up to $11.7M.",
-   "photo": {
-    "src": "img/news-202612070930-trackk.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612070930-atomberg-technologies",
-   "added": "2026-12-07T09:30",
-   "published": "2026-12-07",
-   "headline": "Atomberg's IPO opens December 11; fresh issue cut to ₹425 Cr, and the founders aren't selling",
-   "company": "Atomberg Technologies",
-   "founder": "Manoj Kumar Meena & Sibabrata Das",
-   "summary": "Fan and appliance maker Atomberg has filed its red herring prospectus (RHP, the final IPO document). Its IPO runs December 11–15, with anchor bidding on December 10. The fresh issue is down to ₹425 Cr from ₹450 Cr in the draft papers, and the offer for sale is down to 7.12 Cr shares from 7.65 Cr. A91 is the biggest seller with 3.48 Cr shares. Co-founders Manoj Kumar Meena and Sibabrata Das are not selling any shares.",
-   "post_idea": "Founder story carousel: two IIT Bombay grads who took on India's ceiling-fan giants with an energy-saving BLDC fan, now going public. Slides: the problem with old fans, the product, the IPO numbers, and 'founders keep every share' as the closing hook. Post on December 10–11 to ride IPO week. Say 'IPO week' if PRISM's dates aren't confirmed.",
-   "cover": "THE FAN STARTUP THAT TOOK ON INDIA'S GIANTS IS GOING PUBLIC WITH A **₹425 CR** FRESH ISSUE",
-   "why": "Atomberg fans are in many young people's homes, and it's a classic engineer-founder underdog story. A busy IPO week alongside InCred and Fibe will keep IPOs trending.",
-   "sources": [
-    {
-     "title": "Atomberg's IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr (Inc42)",
-     "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/"
-    },
-    {
-     "title": "Atomberg files DRHP for Rs 450 Cr fresh issue; A91, Temasek, Jungle Ventures, and others to take partial exit (Entrackr)",
-     "url": "https://entrackr.com/news/atomberg-files-drhp-for-rs-450-cr-fresh-issue-a91-temasek-jungle-ventures-and-others-to-take-partial-exit-12400767"
-    },
-    {
-     "title": "IPO-bound Atomberg looks beyond appliances with ₹100 crore R&D push (Business Standard)",
-     "url": "https://www.business-standard.com/companies/start-ups/atomberg-ipo-rd-investment-consumer-appliances-drhp-126111300864_1.html"
-    }
-   ],
-   "check": "Only Inc42 reports the December 11 date and the ₹425 Cr cut, and its story was still being updated. Entrackr and Business Standard only back up the earlier draft-filing figures (₹450 Cr, 7.65 Cr shares). The price band and valuation weren't out yet, so add them once announced. FY26 revenue of ₹1,293.8 Cr (up 34.8%) and a net loss of ₹148.9 Cr came from search snippets, not opened pages, so check them in the RHP before using. The IIT Bombay detail in the post idea is general background, not from these sources, so verify it too.",
-   "photo": {
-    "src": "img/news-202612070930-atomberg-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612070930-breethr",
-   "added": "2026-12-07T09:30",
-   "published": "2026-12-07",
-   "headline": "Bootstrapped Indian startup Breethr gets $1.6M in preorders for a $1,299 all-in-one AC",
-   "company": "Breethr",
-   "founder": "Abhinav Gupta",
-   "summary": "Breethr, a bootstrapped Indian startup, has taken $1.6M in preorders for its P1. The P1 is one connected system that cools, heats, controls humidity, filters, and brings in fresh outdoor air. It sells for $1,299 in the US, is made in-house in India, and ships in phases from December 2026 to March 2027, starting with 1,200 units. The company is aiming for 20,000 units by summer 2027.",
-   "post_idea": "Made-in-India hardware story, as a reel or carousel: 'No VC money, $1.6M in preorders.' Show what the P1 does, the US price, the founder's 14 years in air quality, and his 'iPhone moment for air-conditioning' line. Angle: an Indian hardware startup selling to US buyers first and taking on Dyson.",
-   "cover": "NO VC MONEY. **$1.6M** IN PREORDERS. AN INDIAN STARTUP WANTS TO TAKE ON DYSON",
-   "why": "Bootstrapped plus made in India plus going global is the founder fantasy this audience loves. The 'iPhone moment' quote is easy to share, and pollution and heat make air products relevant to Indians.",
-   "sources": [
-    {
-     "title": "Bootstrapped Breethr targets 20,000 all-in-one AC sales by summer 2027 after $1.6 Mn in preorders (Entrackr)",
-     "url": "https://entrackr.com/interview/bootstrapped-breethr-targets-20000-all-in-one-ac-sales-by-summer-2027-after-16-mn-in-preorders-12872478"
-    }
-   ],
-   "check": "SINGLE SOURCE: this fails the 2+ source rule. It's an Entrackr interview, and no second outlet could be found. All figures are company-reported and unaudited: $1.6M in preorders, the 20,000-unit target, and the $1,299 price. Hold it until there's a second source, or credit it clearly as 'per an Entrackr interview'.",
-   "photo": {
-    "src": "img/news-202612070930-breethr.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/interview/bootstrapped-breethr-targets-20000-all-in-one-ac-sales-by-summer-2027-after-16-mn-in-preorders-12872478",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612070930-indian-startup-ecosystem-livspace-flipkart-freshwo",
-   "added": "2026-12-07T09:30",
-   "published": "2026-12-07",
-   "headline": "Indian startups and tech firms cut over 4,300 jobs in 2026, led by Livspace's 1,000",
-   "company": "Indian startup ecosystem (Livspace, Flipkart, Freshworks, Swiggy Instamart, Innovaccer, Zomato, Zupee, Krutrim and others)",
-   "founder": "",
-   "summary": "Inc42's year-end tally says Indian startups and tech firms cut over 4,300 jobs in 2026, with many companies pointing to AI. Livspace made the biggest cut at about 1,000 people (around 12%) as part of a push to become 'AI-native'. Freshworks (about 500), Flipkart (about 400–500), Even Healthcare (about 350), Swiggy Instamart (about 340) and Innovaccer (340) followed.",
-   "post_idea": "Year-end data carousel, '2026: The Year AI Took the Pink Slip Pen': one company per slide with its headcount cut and percentage, then Livspace's quote 'We are choosing to lean into the future of work rather than clinging to legacy operational models'. End with a slide on skills that stay AI-proof. Avoid repeating Spinny, which you've already covered.",
-   "cover": "**4,300+** STARTUP JOBS GONE IN 2026. AI WAS THE REASON GIVEN MOST OFTEN",
-   "why": "Job security and AI are the biggest worries for young Indian graduates. Year-end lists get saved and shared, and it pairs well with your earlier year-end shutdowns and exits posts.",
-   "sources": [
-    {
-     "title": "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026 (Inc42)",
-     "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/"
-    }
-   ],
-   "check": "SINGLE SOURCE: this fails the 2+ source rule. It's an Inc42 compilation, and only part of the article could be read. Many per-company numbers are approximate ('about'). Find the original report for each company you name before posting. It also overlaps with stories you've already covered: Spinny's 50 layoffs and the 2026 shutdowns list."
   }
  ]
 }
