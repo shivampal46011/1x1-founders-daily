@@ -1,6 +1,409 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "stories": [
+  {
+   "id": "2026-12-22-r-g-chandramogan",
+   "date": "2026-12-22",
+   "founder": "R. G. Chandramogan",
+   "company": "Hatsun Agro Product (Arun Icecreams, Arokya)",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "HE FAILED HIS EXAM AND EARNED **₹65 A MONTH** AT A TIMBER DEPOT -> HE BUILT A **₹9,972 CRORE** DAIRY GIANT",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Tamil Nadu, the **1960s**. A student from a small town walks out of his pre-university exam. He has failed. There will be no college degree. So what does he do now?"
+    },
+    {
+     "visual": "Photo: stacked logs at an old Indian timber depot",
+     "text": "His father finds him work at a timber depot in **Villupuram**. The pay is **₹65 a month**. He takes orders and does manual labour. And he learns one thing about himself..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "R. G. Chandramogan wants a business of his own. An uncle gives him the idea: an ice cream factory. But the family has already seen its Chennai provision store collapse. Where will the money come from?"
+    },
+    {
+     "visual": "Photo: old street in Royapuram, Chennai",
+     "text": "His father sells family property and raises **₹13,000**. In **1970**, Chandramogan starts in a rented **250 sq ft** space in **Royapuram, Chennai**. He calls the ice cream Arun."
+    },
+    {
+     "visual": "White text slide",
+     "text": "There is no big launch. The ice cream sells from pushcarts, and he often pushes one through the streets himself. But Chennai already has Kwality, Joy and Dasprakash. How does a pushcart beat them?"
+    },
+    {
+     "visual": "Photo: vintage ice cream pushcart on an Indian street",
+     "text": "**He goes where the big brands are weaker.** A breakthrough comes at IIT Madras. Then a university market in Chidambaram. Then smaller cities across Tamil Nadu. Only later does he win Chennai."
+    },
+    {
+     "visual": "White text slide",
+     "text": "By **1990**, Arun leads the ice cream market in Tamil Nadu. In the **1990s** he moves into dairy. First comes milkshake powder. In his words, it \"shook the balance sheet\"."
+    },
+    {
+     "visual": "Photo: farmers pouring milk at a village collection centre",
+     "text": "In **1995** he launches Arokya milk and buys directly from farmers, without middlemen. In **1996** the company goes public. He calls it \"a disaster\". Everybody congratulates them. Nobody invests."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today he chairs India's largest private dairy company. Its FY26 total income is **₹9,972 crore**. In **2025** he is named for the Padma Shri. He failed one exam. He didn't let it be the final result."
+    }
+   ],
+   "caption": "He failed his exam. Then he built India's largest private dairy company.\n\n₹65 a month at a timber depot.\n₹13,000 raised by selling family property.\nA 250 sq ft space in Royapuram, Chennai.\nIce cream sold from pushcarts.\nA public issue he himself calls \"a disaster\".\n\nHatsun Agro's total income in FY26: ₹9,972 crore.\n\nOne failed paper is not a failed life.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #indianfounders #hatsun #arunicecreams #ragstoriches #tamilnadu",
+   "sources": [
+    {
+     "title": "Meet RG Chandramogan, the entrepreneur who turned ₹13,000 into a nearly ₹20,000 crore dairy business",
+     "url": "https://www.businesstoday.in/latest/trends/story/meet-rg-chandramogan-the-entrepreneur-who-turned-rs13000-into-a-nearly-rs20000-crore-dairy-business-542132-2026-07-10"
+    },
+    {
+     "title": "Book Review: Charting the History of India's Largest Dairy Product Company",
+     "url": "https://thewire.in/books/book-review-charting-the-history-of-indias-largest-dairy-product-company"
+    },
+    {
+     "title": "A Leading Milk Supplier in The South - RG Chandramogan, Hatsun Agro",
+     "url": "https://www.outlookbusiness.com/magazine/business/story/doughty-milkman-4559"
+    },
+    {
+     "title": "Hatsun Agro Q4 Net Profit Rises 18 Per Cent To ₹51 Crore; FY26 PAT Jumps 28 Pc",
+     "url": "https://www.freepressjournal.in/business/hatsun-agro-q4-net-profit-rises-18-per-cent-to-51-crore-fy26-pat-jumps-28-pc"
+    },
+    {
+     "title": "R. G. Chandramogan - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/R._G._Chandramogan"
+    }
+   ],
+   "checks": [
+    "Failed subject: Business Today says mathematics, The Wire says he walked out of the chemistry paper. The story only says he failed the pre-university exam. The walkout is from The Wire's book review only.",
+    "₹13,000: Business Today says ancestral land was sold, The Wire says three shops owned by his father. The story says family property.",
+    "The Wire puts total starting investment at ₹25,000, including a ₹12,000 bank loan. ₹13,000 was the family's share, so do not present it as the entire capital.",
+    "Timing: The Wire dates the timber job to 1967, Business Today dates the store collapse to 1968 and mentions the job afterwards. The slides give no exact year for either.",
+    "Single-source details: the 250 sq ft Royapuram space and father's store (Business Today), the uncle and IIT Madras (The Wire), the milkshake powder and 1996 quotes (Outlook Business).",
+    "₹9,972.94 crore is FY26 total income as reported by PTI / Free Press Journal, checked in one source. It is not profit (₹356.20 crore) or market value.",
+    "Slide 9: Padma Shri 2025 is confirmed on Wikipedia and in the official Padma citation."
+   ],
+   "photo": {
+    "src": "img/2026-12-22-r-g-chandramogan.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/latest/trends/story/meet-rg-chandramogan-the-entrepreneur-who-turned-rs13000-into-a-nearly-rs20000-crore-dairy-business-542132-2026-07-10",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-22-r-g-chandramogan/01.jpg",
+    "slides/2026-12-22-r-g-chandramogan/02.jpg",
+    "slides/2026-12-22-r-g-chandramogan/03.jpg",
+    "slides/2026-12-22-r-g-chandramogan/04.jpg",
+    "slides/2026-12-22-r-g-chandramogan/05.jpg",
+    "slides/2026-12-22-r-g-chandramogan/06.jpg",
+    "slides/2026-12-22-r-g-chandramogan/07.jpg",
+    "slides/2026-12-22-r-g-chandramogan/08.jpg",
+    "slides/2026-12-22-r-g-chandramogan/09.jpg",
+    "slides/2026-12-22-r-g-chandramogan/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-22-meena-bindra",
+   "date": "2026-12-22",
+   "founder": "Meena Bindra",
+   "company": "BIBA",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "A HOMEMAKER WITH **NO DESIGN TRAINING** AND A **₹8,000 LOAN** -> A **₹758 CRORE** FASHION BRAND",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai**, the **1980s**. A Navy officer's wife is raising two sons. She has a degree, but no design training and no business experience. She just wants to do something of her own..."
+    },
+    {
+     "visual": "Photo: hand block printing on cotton fabric",
+     "text": "Her husband helps her get a loan of **₹8,000**. She finds some fabric and a young block printer. All she wants is a little extra pocket money. Will anyone buy?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Meena Bindra makes **40** salwar suits. Each costs her about **₹100**. She sells them from home at **₹170** each. They sell out."
+    },
+    {
+     "visual": "Photo: colourful cotton salwar suits on a rack",
+     "text": "She is so careful that she spends only about **₹4,000**, half the loan. She makes a profit of **₹2,800** and repays the bank within **five months**. Then the shops start calling."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Mumbai store Benzer wants her suits. But she has no brand name and no bill book. People just call them \"Mrs Bindra's suits\". So she picks a Punjabi word for a pretty young woman: BIBA."
+    },
+    {
+     "visual": "Photo: 1980s style Indian clothing boutique",
+     "text": "Benzer grows to **70%** of her orders. Then comes a condition: supply only to us, and nobody else. Say yes, and she is safe. Say no, and she could lose it all."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**She says no.** Benzer cancels its orders, and money gets tight. Other retailers keep buying and help her through. Later, Shoppers Stop starts stocking her clothes too."
+    },
+    {
+     "visual": "Photo: ethnic wear store inside an Indian mall",
+     "text": "In **2004**, about two decades after those first suits, BIBA opens its own store in a **Mumbai** mall. No single shop can decide her future now. How far can it go?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "BIBA reports **₹758 crore** in FY24 revenue, though it also posts a loss in a tough year. By 2026 it has over **430 stores**. She wanted pocket money. She built a household name."
+    }
+   ],
+   "caption": "She only wanted a little pocket money. She built BIBA.\n\nNo design training.\nA ₹8,000 loan, and she used only half.\n40 suits made, all sold out.\nHer biggest client demanded exclusivity.\nShe said no and lost the orders.\n\nBIBA Group's revenue in FY24: ₹758 crore.\n\nSometimes the order you refuse builds the brand.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #indianfounders #womenfounders #biba #meenabindra #womeninbusiness",
+   "sources": [
+    {
+     "title": "Self-taught fashionista — Meena Bindra",
+     "url": "https://www.outlookbusiness.com/specials/women-of-worth-2015/self-taught-fashionista-2048"
+    },
+    {
+     "title": "Breaking Barriers in Fashion & Business",
+     "url": "https://india.entrepreneur.com/en-in/news-and-trends/breaking-barriers-in-fashion-business/488877"
+    },
+    {
+     "title": "How Meena Bindra Launched Biba at 40 and Changed the Indian Fashion Market Forever",
+     "url": "https://www.mynation.com/india-untold/how-meena-bindra-launched-biba-at-40-and-changed-indian-fashion-market-forever-articleshow-0ka5d19"
+    },
+    {
+     "title": "BIBA Group's revenue drops by 13% to Rs 758 crore in FY24, reports a loss of Rs 95.5 crore",
+     "url": "https://indianstartupnews.com/news/biba-group-revenue-drops-by-13-percent-to-rs-758-crore-in-fy24-reports-a-loss-of-rs-95-5-crore-8561773"
+    },
+    {
+     "title": "Biba - About Us",
+     "url": "https://www.biba.in/about-us.html"
+    },
+    {
+     "title": "Biba embarks on a regional expansion strategy; eyes 100 stores by 2026-end",
+     "url": "https://dfupublications.com/index.php/news/apparel/biba-embarks-on-a-regional-expansion-strategy-eyes-100-stores-by-2026-end"
+    }
+   ],
+   "checks": [
+    "Start year differs: Outlook Business says 1985, Bindra's own article says the early 1980s, the BIBA website says 1988. The slides say only \"the 1980s\" and \"about two decades\".",
+    "₹758 crore is FY24 group revenue, down 13%, with a ₹95.5 crore loss. FY24 is the latest full-year revenue found. DFU Publications says BIBA returned to profit in late 2025, which was not confirmed elsewhere.",
+    "Single source (Outlook Business interview): 40 suits, ₹100 cost, ₹170 price, ₹4,000 spent, ₹2,800 profit, five-month repayment, the 70% share, and Benzer as the client that wanted exclusivity.",
+    "Her Entrepreneur India article confirms the exclusivity demand and her refusal, but does not name the client. Consider replacing Benzer with \"her biggest client\" on slides 6 and 7.",
+    "The meaning of BIBA varies: \"nice or elegant\" (Outlook), \"a young, pretty girl\" (her own article), \"pretty woman\" (company website).",
+    "The 430+ store count comes from DFU Publications in 2026. ICRA data reported by Indian Startup News gave 443 exclusive outlets in October 2024."
+   ],
+   "photo": {
+    "src": "img/2026-12-22-meena-bindra.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/specials/women-of-worth-2015/self-taught-fashionista-2048",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-22-meena-bindra/01.jpg",
+    "slides/2026-12-22-meena-bindra/02.jpg",
+    "slides/2026-12-22-meena-bindra/03.jpg",
+    "slides/2026-12-22-meena-bindra/04.jpg",
+    "slides/2026-12-22-meena-bindra/05.jpg",
+    "slides/2026-12-22-meena-bindra/06.jpg",
+    "slides/2026-12-22-meena-bindra/07.jpg",
+    "slides/2026-12-22-meena-bindra/08.jpg",
+    "slides/2026-12-22-meena-bindra/09.jpg",
+    "slides/2026-12-22-meena-bindra/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-22-c-k-ranganathan",
+   "date": "2026-12-22",
+   "founder": "C. K. Ranganathan",
+   "company": "CavinKare",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "HE **LEFT THE FAMILY BUSINESS** WITH **₹15,000** AND A RENTED ROOM -> HE BUILT A **₹1,450 CRORE** COMPANY",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Cuddalore**, Tamil Nadu, **1983**. A **22-year-old** walks out of his family home after differences with his elder brothers. He has **₹15,000** in savings. Where does he go?"
+    },
+    {
+     "visual": "Photo: small single room with a foldable cot and kerosene stove",
+     "text": "Barely **250 metres** away. He rents a single room for **₹250 a month**. He buys a kerosene stove, a foldable cot and a bicycle. Some people think he has made a mistake."
+    },
+    {
+     "visual": "White text slide",
+     "text": "C. K. Ranganathan studied in Tamil medium and struggled with English. His family makes Velvette, a popular sachet shampoo. He considers poultry farming. But there is only one thing he knows how to make..."
+    },
+    {
+     "visual": "Photo: shampoo sachets hanging in a small Indian kirana shop",
+     "text": "**Shampoo.** That means competing with his own brothers. He sets up a small unit in **Puducherry** with **four** employees. He names the brand Chik, from the initials of his father, Chinni Krishnan."
+    },
+    {
+     "visual": "White text slide",
+     "text": "On the **26th day** after leaving home, he raises his first invoice. But convincing shops to stock an unknown brand is a struggle. How does a tiny company get noticed?"
+    },
+    {
+     "visual": "Photo: empty shampoo sachets on a shop counter",
+     "text": "In **1988** he makes a strange offer: bring **five empty sachets** of any shampoo brand and get one Chik sachet free. Then he changes the rule..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Now only empty Chik sachets count.** To claim the offer, shops need customers who buy Chik. Demand shoots up. In **1989**, annual turnover crosses **₹1 crore**."
+    },
+    {
+     "visual": "Photo: Indian supermarket shelf with shampoo and dairy products",
+     "text": "In **1998** the company becomes CavinKare. It grows into salons, dairy and snacks. An investor puts in **₹250 crore** in **2013**. Four years later, Ranganathan buys the stake back. Why?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "To own **100%** of what he built. By **2017**, turnover is about **₹1,450 crore**, and he still leads CavinKare as chairman today. He left the family business with ₹15,000. He came back as its competition."
+    }
+   ],
+   "caption": "He left home with ₹15,000 and competed with his own family's shampoo.\n\nA single room at ₹250 a month.\nA stove, a cot and a bicycle.\nFour employees in Puducherry.\nFirst invoice on day 26.\nFive empty sachets for one free Chik.\n\nBy 2017, CavinKare's turnover was about ₹1,450 crore.\n\nSmall sachet. Big bet.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #indianfounders #cavinkare #chikshampoo #ckranganathan #businessstory",
+   "sources": [
+    {
+     "title": "The Weekend Leader - C K Ranganathan | CavinKare | Founder, Chairman | Success Story",
+     "url": "https://www.theweekendleader.com/Success/2685/the-giant-killer.html"
+    },
+    {
+     "title": "About CavinKare",
+     "url": "https://www.cavinkare.com/about-us/"
+    },
+    {
+     "title": "CavinKare does it again",
+     "url": "https://www.business-standard.com/article/management/cavinkare-does-it-again-112101200675_1.html"
+    },
+    {
+     "title": "Ranganathan's Rebellious Path to Brand Building",
+     "url": "https://india.entrepreneur.com/growth-strategies/ranganathans-rebellious-path-to-brand-building/281948"
+    },
+    {
+     "title": "ChrysCapital exits from CavinKare with 2X returns",
+     "url": "https://www.business-standard.com/article/companies/chryscapital-exits-from-cavinkare-with-2x-returns-117031300227_1.html"
+    },
+    {
+     "title": "The Indian punch to global FMCG giants!",
+     "url": "https://industrialeconomist.com/?p=988"
+    }
+   ],
+   "checks": [
+    "₹1,450 crore is an old figure, from about 2017 (The Weekend Leader; also in an undated Industrial Economist piece). Business Standard put it at ₹1,350 crore in March 2017.",
+    "A September 2024 Inshorts item, based on a LinkedIn post, says ₹1,962 crore revenue. It was not used because no stronger source was found.",
+    "Age differs: The Weekend Leader says 22 in 1983, Business Standard says he started at 19.",
+    "Launch price differs: 75 paise (The Weekend Leader) or 50 paise (Business Standard). Price is left out of the slides.",
+    "The sachet offer appears in three sources. The 1988 date and the \"any brand\" first version come from The Weekend Leader. Business Standard describes only the Chik-sachet version and places it in the initial days.",
+    "Single source (The Weekend Leader): room rent, stove, cot, bicycle, 250 metres, four employees, 26th-day invoice, 1989 turnover.",
+    "The slide 9 line about wanting to own 100% is our framing. Sources confirm the buyback and 100% ownership, but not his stated motive."
+   ],
+   "photo": {
+    "src": "img/2026-12-22-c-k-ranganathan.jpg",
+    "credit": "theweekendleader.com",
+    "license": "",
+    "from": "https://www.theweekendleader.com/Success/2685/the-giant-killer.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-22-c-k-ranganathan/01.jpg",
+    "slides/2026-12-22-c-k-ranganathan/02.jpg",
+    "slides/2026-12-22-c-k-ranganathan/03.jpg",
+    "slides/2026-12-22-c-k-ranganathan/04.jpg",
+    "slides/2026-12-22-c-k-ranganathan/05.jpg",
+    "slides/2026-12-22-c-k-ranganathan/06.jpg",
+    "slides/2026-12-22-c-k-ranganathan/07.jpg",
+    "slides/2026-12-22-c-k-ranganathan/08.jpg",
+    "slides/2026-12-22-c-k-ranganathan/09.jpg",
+    "slides/2026-12-22-c-k-ranganathan/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-22-ankush-sachdeva",
+   "date": "2026-12-22",
+   "founder": "Ankush Sachdeva",
+   "company": "ShareChat (Mohalla Tech)",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "A STUDENT STARTED **10 WHATSAPP GROUPS** OUT OF CURIOSITY -> HIS STARTUP NOW EARNS **₹1,016 CRORE** A YEAR",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**IIT Kanpur**, final year. A computer science student is building a debate product with two friends. He keeps posting the link in Facebook groups, hoping someone will click. Then he notices something odd..."
+    },
+    {
+     "visual": "Photo: cricket fans holding phones at an Indian stadium",
+     "text": "In a Sachin Tendulkar fan group, strangers are openly posting their phone numbers. He takes **1,000** of them and creates **10 WhatsApp groups** with 100 people each. Then he waits."
+    },
+    {
+     "visual": "White text slide",
+     "text": "An hour later, Ankush Sachdeva sees over **100 messages in every group**. Strangers are sharing photos and videos of Sachin. He realises there is huge demand for content in Indian languages. Who is building for them?"
+    },
+    {
+     "visual": "Photo: IIT Kanpur campus building",
+     "text": "Campus placements are about to start. His friends Farid Ahsan and Bhanu Pratap Singh are already in **Mumbai**. He has to choose: sit for a job, or join them."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**He picks Mumbai.** Two days later, newspapers report that an IIT Kanpur student has landed a **₹2 crore** job. His family calls to ask what he is doing there."
+    },
+    {
+     "visual": "Photo: person scrolling a smartphone in a small Indian town",
+     "text": "ShareChat launches in **2015** in Indian languages, not English. Investors are sceptical. At one point there is no money to pay salaries. For **three years**, his parents think he is going the wrong way."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then it takes off. TikTok is banned in **2020**, and the team quickly launches Moj, a short video app. By **2022**, investors value the company at **$5 billion**. What could go wrong?"
+    },
+    {
+     "visual": "Photo: empty office desks",
+     "text": "In early **2023**, ShareChat cuts more than **400 jobs**, about **20%** of its team. Sachdeva admits they overestimated how fast the market would grow. The company has to find a new way to earn."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In FY26, revenue rises 40% to **₹1,016 crore**, helped by one-minute dramas. It still reports a loss, so the fight isn't over. But it all began with **10 WhatsApp groups** and one curious student."
+    }
+   ],
+   "caption": "He made 10 WhatsApp groups out of curiosity. It became ShareChat.\n\n1,000 phone numbers from a Sachin fan group.\nOver 100 messages in each group within an hour.\nHe chose a startup over campus placements.\nOnce, there was no money for salaries.\nIn 2023, more than 400 people lost their jobs.\n\nFY26 revenue: ₹1,016 crore, up 40%. Still loss-making, still building.\n\nWatch what people already do. The idea may be hiding there.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #indianfounders #sharechat #ankushsachdeva #iitkanpur #startupindia",
+   "sources": [
+    {
+     "title": "ShareChat CEO Ankush Sachdeva's Success Mantra: Every Failure Is A Leap To Success",
+     "url": "https://outlookindia.com/opinion/business-news-sharechat-ceo-ankush-sachdevas-success-mantra-every-failure-is-a-leap-to-success-news-305165"
+    },
+    {
+     "title": "ShareChat Is Changing How Next Billion Users Will Interact On Internet: Co-founder Bhanu Pratap Singh",
+     "url": "https://india.entrepreneur.com/technology/sharechat-is-changing-how-next-billion-users-will-interact/367196"
+    },
+    {
+     "title": "ShareChat parent crosses Rs 1,000 Cr revenue in FY26",
+     "url": "https://entrackr.com/fintrackr/sharechat-parent-crosses-rs-1000-cr-revenue-in-fy26-posts-rs-672-cr-loss-12797478"
+    },
+    {
+     "title": "ShareChat Couldn't Beat Meta. So, It Put Saas-Bahu in Your Pocket",
+     "url": "https://openthemagazine.com/business/sharechat-couldnt-beat-meta-so-it-put-saas-bahu-in-your-pocket"
+    },
+    {
+     "title": "Inside ShareChat's Financial Turnaround & the Next Big Bet on Microdrama",
+     "url": "https://india.entrepreneur.com/technology/inside-sharechats-financial-turnaround-the-next-big-bet-on-microdrama"
+    }
+   ],
+   "checks": [
+    "The company is still loss-making. Entrackr reports a FY26 net loss of ₹672 crore. A search summary of Inc42 coverage put it at about ₹1,978 crore, but that article was not opened. The slide gives no loss figure.",
+    "₹1,016 crore is FY26 operating revenue of parent Mohalla Tech (ShareChat, Moj and QuickTV together), not profit.",
+    "The $5 billion valuation is from 2022 and Open magazine says it has fallen since. It is kept in dollars because the source gives dollars, so this breaks the rupees-only rule. Convert it at a 2022 rate if needed.",
+    "The 10 WhatsApp groups are confirmed by both Sachdeva (Outlook) and Bhanu Pratap Singh (Entrepreneur India). The 1,000 numbers and message count are from Sachdeva only.",
+    "Single source (Sachdeva's Outlook interview): skipping placements, the ₹2 crore job news, unpaid salaries, his parents' doubts. The 2023 layoffs and his admission are from Open magazine.",
+    "The popular claim of 14 or 17 failed products before ShareChat was left out because the YourStory articles carrying it could not be opened.",
+    "Sachdeva's current title was not confirmed in a 2026 source, so the slides do not state it. ShareChat has three co-founders, all named."
+   ],
+   "photo": {
+    "src": "img/2026-12-22-ankush-sachdeva.jpg",
+    "credit": "outlookindia.com",
+    "license": "",
+    "from": "https://outlookindia.com/opinion/business-news-sharechat-ceo-ankush-sachdevas-success-mantra-every-failure-is-a-leap-to-success-news-305165",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-22-ankush-sachdeva/01.jpg",
+    "slides/2026-12-22-ankush-sachdeva/02.jpg",
+    "slides/2026-12-22-ankush-sachdeva/03.jpg",
+    "slides/2026-12-22-ankush-sachdeva/04.jpg",
+    "slides/2026-12-22-ankush-sachdeva/05.jpg",
+    "slides/2026-12-22-ankush-sachdeva/06.jpg",
+    "slides/2026-12-22-ankush-sachdeva/07.jpg",
+    "slides/2026-12-22-ankush-sachdeva/08.jpg",
+    "slides/2026-12-22-ankush-sachdeva/09.jpg",
+    "slides/2026-12-22-ankush-sachdeva/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-20-govindappa-venkataswamy",
    "date": "2026-12-20",
@@ -7160,18 +7563,6 @@
     "'2 workers to 200' comes from SME Post plus YourStory's 'two-person start'. SME Post is a smaller outlet.",
     "These source links didn't open when checked: From 2 workers to 200 employees: Patricia Narayan, a true inspiration (SME Post). Confirm the facts elsewhere.",
     "No usable photo found automatically: pick one before posting."
-   ],
-   "slide_imgs": [
-    "slides/2026-11-30-patricia-narayan/01.jpg",
-    "slides/2026-11-30-patricia-narayan/02.jpg",
-    "slides/2026-11-30-patricia-narayan/03.jpg",
-    "slides/2026-11-30-patricia-narayan/04.jpg",
-    "slides/2026-11-30-patricia-narayan/05.jpg",
-    "slides/2026-11-30-patricia-narayan/06.jpg",
-    "slides/2026-11-30-patricia-narayan/07.jpg",
-    "slides/2026-11-30-patricia-narayan/08.jpg",
-    "slides/2026-11-30-patricia-narayan/09.jpg",
-    "slides/2026-11-30-patricia-narayan/10.jpg"
    ]
   },
   {
@@ -7259,19 +7650,7 @@
     "license": "",
     "from": "https://blogs.worldbank.org/en/jobs/poverty-entrepreneurship-0",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-30-sarathbabu-elumalai/01.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/02.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/03.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/04.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/05.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/06.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/07.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/08.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/09.jpg",
-    "slides/2026-11-30-sarathbabu-elumalai/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-11-30-aadit-palicha",
@@ -7362,19 +7741,7 @@
     "license": "",
     "from": "https://india.entrepreneur.com/starting-a-business/the-delivery-wonderboys/447692",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-30-aadit-palicha/01.jpg",
-    "slides/2026-11-30-aadit-palicha/02.jpg",
-    "slides/2026-11-30-aadit-palicha/03.jpg",
-    "slides/2026-11-30-aadit-palicha/04.jpg",
-    "slides/2026-11-30-aadit-palicha/05.jpg",
-    "slides/2026-11-30-aadit-palicha/06.jpg",
-    "slides/2026-11-30-aadit-palicha/07.jpg",
-    "slides/2026-11-30-aadit-palicha/08.jpg",
-    "slides/2026-11-30-aadit-palicha/09.jpg",
-    "slides/2026-11-30-aadit-palicha/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-11-30-srikanth-bolla",
@@ -7467,19 +7834,7 @@
     "license": "",
     "from": "https://thebetterindia.com/51264/ceo-fifty-crore-blind-srikanth-bolla-bollant-industries",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-30-srikanth-bolla/01.jpg",
-    "slides/2026-11-30-srikanth-bolla/02.jpg",
-    "slides/2026-11-30-srikanth-bolla/03.jpg",
-    "slides/2026-11-30-srikanth-bolla/04.jpg",
-    "slides/2026-11-30-srikanth-bolla/05.jpg",
-    "slides/2026-11-30-srikanth-bolla/06.jpg",
-    "slides/2026-11-30-srikanth-bolla/07.jpg",
-    "slides/2026-11-30-srikanth-bolla/08.jpg",
-    "slides/2026-11-30-srikanth-bolla/09.jpg",
-    "slides/2026-11-30-srikanth-bolla/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-11-29-chinu-kala",
@@ -7567,19 +7922,7 @@
     "license": "",
     "from": "https://thebetterindia.com/193124/bengaluru-woman-entrepreneur-chinu-kala-rubans-accessories-inspiring-india",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-chinu-kala/01.jpg",
-    "slides/2026-11-29-chinu-kala/02.jpg",
-    "slides/2026-11-29-chinu-kala/03.jpg",
-    "slides/2026-11-29-chinu-kala/04.jpg",
-    "slides/2026-11-29-chinu-kala/05.jpg",
-    "slides/2026-11-29-chinu-kala/06.jpg",
-    "slides/2026-11-29-chinu-kala/07.jpg",
-    "slides/2026-11-29-chinu-kala/08.jpg",
-    "slides/2026-11-29-chinu-kala/09.jpg",
-    "slides/2026-11-29-chinu-kala/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-11-29-renuka-aradhya",
@@ -7660,19 +8003,7 @@
     "license": "",
     "from": "https://thebetterindia.com/193434/karnataka-earning-crores-man-begging-food-cab-company-inspiring-india",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-renuka-aradhya/01.jpg",
-    "slides/2026-11-29-renuka-aradhya/02.jpg",
-    "slides/2026-11-29-renuka-aradhya/03.jpg",
-    "slides/2026-11-29-renuka-aradhya/04.jpg",
-    "slides/2026-11-29-renuka-aradhya/05.jpg",
-    "slides/2026-11-29-renuka-aradhya/06.jpg",
-    "slides/2026-11-29-renuka-aradhya/07.jpg",
-    "slides/2026-11-29-renuka-aradhya/08.jpg",
-    "slides/2026-11-29-renuka-aradhya/09.jpg",
-    "slides/2026-11-29-renuka-aradhya/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-11-29-sanjeev-bikhchandani",
@@ -7758,19 +8089,7 @@
     "license": "",
     "from": "https://www.outlookbusiness.com/magazine/story/you-only-fail-when-you-give-up-3372",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-sanjeev-bikhchandani/01.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/02.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/03.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/04.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/05.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/06.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/07.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/08.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/09.jpg",
-    "slides/2026-11-29-sanjeev-bikhchandani/10.jpg"
-   ]
+   }
   },
   {
    "angle": "Bet everything",
@@ -7855,19 +8174,7 @@
     "license": "CC BY-SA 3.0",
     "from": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-kiran-mazumdar-shaw/01.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/02.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/03.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/04.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/05.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/06.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/07.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/08.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/09.jpg",
-    "slides/2026-11-29-kiran-mazumdar-shaw/10.jpg"
-   ]
+   }
   },
   {
    "angle": "Rags to riches",
@@ -7949,19 +8256,7 @@
     "license": "",
     "from": "https://thebetterindia.com/165557/tamil-nadu-entrepreneur-dosa-plaza-mumbai-news",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-prem-ganapathy/01.jpg",
-    "slides/2026-11-29-prem-ganapathy/02.jpg",
-    "slides/2026-11-29-prem-ganapathy/03.jpg",
-    "slides/2026-11-29-prem-ganapathy/04.jpg",
-    "slides/2026-11-29-prem-ganapathy/05.jpg",
-    "slides/2026-11-29-prem-ganapathy/06.jpg",
-    "slides/2026-11-29-prem-ganapathy/07.jpg",
-    "slides/2026-11-29-prem-ganapathy/08.jpg",
-    "slides/2026-11-29-prem-ganapathy/09.jpg",
-    "slides/2026-11-29-prem-ganapathy/10.jpg"
-   ]
+   }
   },
   {
    "angle": "Bootstrapped",
@@ -8042,19 +8337,7 @@
     "license": "",
     "from": "https://entrackr.com/news/sridhar-vembu-steps-down-as-ceo-of-zoho-corp-8658226",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-11-29-sridhar-vembu/01.jpg",
-    "slides/2026-11-29-sridhar-vembu/02.jpg",
-    "slides/2026-11-29-sridhar-vembu/03.jpg",
-    "slides/2026-11-29-sridhar-vembu/04.jpg",
-    "slides/2026-11-29-sridhar-vembu/05.jpg",
-    "slides/2026-11-29-sridhar-vembu/06.jpg",
-    "slides/2026-11-29-sridhar-vembu/07.jpg",
-    "slides/2026-11-29-sridhar-vembu/08.jpg",
-    "slides/2026-11-29-sridhar-vembu/09.jpg",
-    "slides/2026-11-29-sridhar-vembu/10.jpg"
-   ]
+   }
   }
  ]
 }
