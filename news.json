@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-22T10:16",
+ "updated": "2026-12-22T14:30",
  "items": [
+  {
+   "id": "202612221430-traya",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-22",
+   "headline": "Hair health startup Traya raises ₹500 Cr from Verlinvest, reportedly at up to ₹3,200 Cr valuation",
+   "company": "Traya",
+   "founder": "Saloni Anand and Altaf Saiyed",
+   "summary": "Traya raised ₹500 Cr in a Series C round, with Belgium-based Verlinvest as the only investor. About ₹150 Cr is new money for the company, and about ₹350 Cr went to buying shares from existing holders. Founded in 2019, Traya has served over 20 lakh customers and runs 42 offline centres.",
+   "post_idea": "Carousel: a familiar problem (oil, shampoo, guesswork), then Traya's free hair test and doctor-led plan, then the ₹500 Cr deal. Add one slide explaining primary vs secondary: only 30% of the money goes to the company.",
+   "cover": "THEY TURNED HAIR FALL INTO A **₹500 CR** DEAL",
+   "why": "Hair fall is highly relatable for young Indians, many already know the brand from its ads, and the primary vs secondary split teaches something useful.",
+   "sources": [
+    {
+     "title": "Mint: Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
+     "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html"
+    },
+    {
+     "title": "Entrackr: Traya raises $54 Mn from Verlinvest in Series C round",
+     "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+    },
+    {
+     "title": "Economic Times: Traya closes Rs 500 crore deal with Verlinvest",
+     "url": "https://economictimes.indiatimes.com/tech/funding/traya-closes-rs-500-crore-deal-with-verlinvest-at-rs-3200-crore-valuation/articleshow/136926365.cms"
+    },
+    {
+     "title": "Inc42: Traya Raises ₹500 Cr From Verlinvest",
+     "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+    }
+   ],
+   "check": "Valuation is not officially confirmed. ET cites unnamed sources for ₹3,000-3,200 Cr, and Inc42 says the companies did not disclose it. Write 'reportedly'. Do not say the company received the full ₹500 Cr.",
+   "photo": {
+    "src": "img/news-202612221430-traya.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221430-narayana-health-narayana-hrudayalaya",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-22",
+   "headline": "Dr Devi Shetty's son Viren Shetty quits his executive role at Narayana Health to start his own business",
+   "company": "Narayana Health (Narayana Hrudayalaya)",
+   "founder": "Viren Shetty",
+   "summary": "Viren Shetty has stepped down as Executive Vice-Chairman of the hospital group founded by his father, Dr Devi Shetty, effective December 18. He told investors he has wanted to start a business since childhood, and that it will have 'zero overlap' with Narayana Health. The stock fell as much as 12.65% on December 21 before recovering part of the loss.",
+   "post_idea": "Story carousel: the heir who walked away from the top job. Slides: his college venture repairing hospital equipment, the board blocking payments to his company over related-party concerns, the IPO pulling him back, and now a third attempt at his own business.",
+   "cover": "HE LEFT HIS FATHER'S HOSPITAL EMPIRE TO **START UP**",
+   "why": "Family business vs own dream is an emotional and very Indian debate, and it should drive comments.",
+   "sources": [
+    {
+     "title": "The Hindu BusinessLine: Viren Shetty wants to step out of his father's shadow, not into his business",
+     "url": "https://www.thehindubusinessline.com/companies/viren-shetty-wants-to-step-out-of-his-fathers-shadow-not-into-his-business/article71843877.ece"
+    },
+    {
+     "title": "Mint: Who is Viren Shetty?",
+     "url": "https://www.livemint.com/companies/people/who-is-viren-shetty-devi-shettys-son-stanford-alumnus-and-narayana-hrudayalaya-executive-calls-it-quits-whats-next-11797847923954.html"
+    }
+   ],
+   "check": "The resignation took effect December 18; the fresh news is the December 21 stock reaction and his remarks to investors. He has not named the new venture. He remains a non-executive director (shareholder approval pending), promoter and significant shareholder, so do not say he left completely.",
+   "photo": {
+    "src": "img/news-202612221430-narayana-health-narayana-hrudayalaya.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/companies/viren-shetty-wants-to-step-out-of-his-fathers-shadow-not-into-his-business/article71843877.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221430-akasa-air",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-22",
+   "headline": "Akasa Air targets an IPO between 2028 and 2030 and plans fresh aircraft orders within two years",
+   "company": "Akasa Air",
+   "founder": "Vinay Dube",
+   "summary": "CEO Vinay Dube told Bloomberg that Akasa is preparing to list between summer 2028 and summer 2030. It flies 47 Boeing 737 MAX jets, has 179 more on order, and may consider widebody planes in future. The airline started flying in 2022 and is not yet profitable.",
+   "post_idea": "David vs Goliath carousel: IndiGo at 65% of domestic capacity, Air India Group at 26% and Akasa at 8%. Then show Akasa's 48% capacity growth in November while the industry shrank 5%. End with: would you buy this IPO?",
+   "cover": "FROM ZERO TO **47 PLANES** IN 4 YEARS. NEXT STOP: **IPO**",
+   "why": "Everyone has an opinion on Indian airlines, and the underdog angle is timely with SpiceJet's flights suspended.",
+   "sources": [
+    {
+     "title": "Business Today: Akasa Air eyes IPO by 2030, fresh aircraft orders",
+     "url": "https://www.businesstoday.in/latest/corporate/story/akasa-air-eyes-ipo-by-2030-fresh-aircraft-orders-can-it-break-the-indigo-air-india-duopoly-574933-2026-12-22"
+    },
+    {
+     "title": "Mint: Akasa Air considering adding widebody aircraft to its fleet",
+     "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html"
+    }
+   ],
+   "check": "Both reports are based on one Bloomberg interview, which I did not open. The IPO is a target, not a filing. The 8% is November capacity share (Nomura analysis of DGCA data); Mint gives a 6.7% market share for October, so do not mix the two. The articles call Dube CEO; confirm the 'founder' label before using it.",
+   "photo": {
+    "src": "img/news-202612221430-akasa-air.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/latest/corporate/story/akasa-air-eyes-ipo-by-2030-fresh-aircraft-orders-can-it-break-the-indigo-air-india-duopoly-574933-2026-12-22",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221430-scaler",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-22",
+   "headline": "Scaler commits ₹3,000 Cr over 30 years to AI education, starting with a 20-acre Bengaluru campus",
+   "company": "Scaler",
+   "founder": "Abhimanyu Saxena and Anshuman Singh",
+   "summary": "Scaler has announced a 30-year, ₹3,000 Cr plan for AI education, research and startup incubation. The first step is ₹300 Cr over four to five years on a 20-acre campus in Electronic City, Bengaluru, designed for up to 10,000 students. Its offline business makes up about 35% of revenue and is expected to reach half in two to three years.",
+   "post_idea": "Carousel: 'An edtech startup is building a campus for 10,000 students'. Break down ₹2,000 Cr for campus and infrastructure and ₹1,000 Cr for faculty, research and incubation. Close with a poll: new-age college or traditional engineering degree?",
+   "cover": "THIS EDTECH STARTUP IS BETTING **₹3,000 CR** ON A REAL CAMPUS",
+   "why": "Students and young engineers are the core audience, and the value of a degree in the AI era is a strong comment trigger.",
+   "sources": [
+    {
+     "title": "Economic Times: Scaler to double down on offline education biz, develop 20-acre campus in Bengaluru",
+     "url": "https://economictimes.indiatimes.com/tech/startups/scaler-to-spend-rs-3000-crore-over-30-years-to-expand-offline-education-business/articleshow/136941206.cms"
+    },
+    {
+     "title": "Startup Success Stories: Scaler Commits ₹3,000 Crore to Build an AI Institution (based on company release)",
+     "url": "https://startupsuccessstories.in/scaler-3000-crore-ai-campus-bengaluru-2056/"
+    }
+   ],
+   "check": "The second source is a smaller outlet working from the company release. YourStory also carried the story, but its page blocked access, so check the ₹2,000 Cr/₹1,000 Cr split and the 10,000-student figure there or in the release. ₹3,000 Cr is a 30-year commitment, not a fundraise; only ₹300 Cr is planned for the next four to five years. The campus is leased.",
+   "photo": {
+    "src": "img/news-202612221430-scaler.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/scaler-to-spend-rs-3000-crore-over-30-years-to-expand-offline-education-business/articleshow/136941206.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221430-fitt-iit-delhi",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-21",
+   "headline": "13 IIT Delhi professors launch deeptech startups as its incubator's companies raise $120 Mn",
+   "company": "FITT, IIT Delhi",
+   "founder": "",
+   "summary": "Startups incubated at IIT Delhi's FITT have raised over $120 Mn since April 2025. In that period, 13 professors started deeptech companies there, which the institute calls its largest group of faculty founders in a single year. Faculty members now lead 53 of the 233 startups in its full-time incubation programme.",
+   "post_idea": "Carousel: 'Your professor might be a founder'. Show the 13 professors, the 53 of 233 stat, and what they build: quantum computing, AI, advanced materials, energy storage and aerospace. End with: which professor of yours should start up?",
+   "cover": "**13** IIT PROFESSORS BECAME STARTUP FOUNDERS",
+   "why": "The IIT tag plus the surprise of professors as founders is very shareable among students, who can tag their own professors.",
+   "sources": [
+    {
+     "title": "Economic Times: IIT Delhi startup incubator raises $120 million, sees record faculty spin-offs",
+     "url": "https://economictimes.indiatimes.com/tech/startups/iit-delhi-startup-incubator-raises-120-million-sees-record-faculty-spin-offs/articleshow/136919836.cms"
+    },
+    {
+     "title": "Entrackr: IIT Delhi incubator startups raise over $120 Mn since April 2025",
+     "url": "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
+    }
+   ],
+   "check": "The figures come from an IIT Delhi statement. ET's wording says the incubator raised the money, while Entrackr says its startups did; use the startups version. The coverage says 'since April 2025' and also 'in a single year', so confirm the period for the 13 professors. The total includes Green Aero's $14 Mn round, which the page has already covered, so keep that to a brief mention.",
+   "photo": {
+    "src": "img/news-202612221430-fitt-iit-delhi.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/iit-delhi-startup-incubator-raises-120-million-sees-record-faculty-spin-offs/articleshow/136919836.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612221430-metafin",
+   "added": "2026-12-22T14:30",
+   "published": "2026-12-22",
+   "headline": "Rural solar lender Metafin raises ₹150 Cr led by Lightrock after funding projects in 7,000 villages",
+   "company": "Metafin",
+   "founder": "Sandeep Chopra and Aditya Shah",
+   "summary": "Metafin raised ₹150 Cr in a Series B round led by London-based Lightrock, with existing investors joining. Founded in 2018, it gives loans for off-grid solar to rural homes and small businesses, and has financed 11,000 projects across 7,000 villages. CEO Sandeep Chopra says four in ten customers are borrowing for the first time.",
+   "post_idea": "Founder-story carousel: 'The startup lending where conventional credit often doesn't reach'. Go from the problem (power can be up to 70% of a micro business's operating costs) to the solar loan model, then the 1 million solar users by 2030 goal.",
+   "cover": "**7,000 VILLAGES** LATER, THIS SOLAR STARTUP RAISED **₹150 CR**",
+   "why": "A Bharat-first story with real impact and a reportedly profitable business, which balances the usual metro consumer brands.",
+   "sources": [
+    {
+     "title": "pv magazine India: Metafin secures INR 150 crore in Lightrock-led funding round",
+     "url": "http://www.pv-magazine-india.com/2026/12/22/metafin-rural-solar-financing-lightrock-funding/"
+    },
+    {
+     "title": "Elets BFSI: Metafin Raises ₹150 Crore Series B Funding Led by Lightrock",
+     "url": "https://bfsi.eletsonline.com/metafin-series-b-funding-lightrock/"
+    }
+   ],
+   "check": "Both sources are trade publications. YourStory also reported the round, but its page blocked access. The project, village and customer numbers are company claims, and profitability since 2024 appears only in Elets.",
+   "photo": {
+    "src": "img/news-202612221430-metafin.jpg",
+    "credit": "pv-magazine-india.com",
+    "license": "",
+    "from": "http://www.pv-magazine-india.com/2026/12/22/metafin-rural-solar-financing-lightrock-funding/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612221016-acko",
    "added": "2026-12-22T10:16",
