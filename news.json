@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-23T09:30",
+ "updated": "2026-12-23T14:30",
  "items": [
+  {
+   "id": "202612231430-prism-oyo",
+   "added": "2026-12-23T14:30",
+   "published": "2026-12-23",
+   "headline": "Days after listing, OYO parent PRISM moves to repay at least ₹2,500 Cr of debt with its IPO money",
+   "company": "PRISM (OYO)",
+   "founder": "Ritesh Agarwal",
+   "summary": "OYO parent PRISM has told lenders it will prepay between ₹2,500 Cr and ₹3,350 Cr of an $830 Mn loan. It listed on December 18 after a ₹3,350 Cr IPO made up entirely of fresh shares, with about 75% of the money earmarked for debt.",
+   "post_idea": "4-slide carousel, 'Where does IPO money actually go?': the ₹3,350 Cr raised, the $830 Mn loan, the ₹2,500 Cr minimum prepayment, then the lesson that less debt can mean lower interest costs. Use a Ritesh Agarwal photo on the cover.",
+   "cover": "OYO JUST WENT PUBLIC. NOW IT'S PAYING BACK **₹2,500 CR**",
+   "why": "Ritesh Agarwal is one of the best-known young founders in India, and the story explains IPO money simply. It is a new development after the listing and shareholder-meet posts.",
+   "sources": [
+    {
+     "title": "Entrackr: PRISM initiates Rs 2,500 Cr debt repayment using OYO's IPO proceeds",
+     "url": "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192"
+    },
+    {
+     "title": "Inc42: PRISM Moves To Pare Debt After IPO",
+     "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/"
+    }
+   ],
+   "check": "Notice has been given, but the repayment is not complete. It needs regulatory approvals, may be paid in tranches, and lenders can decline their share. Do not write 'has repaid'. Neither article names Ritesh Agarwal.",
+   "photo": {
+    "src": "img/news-202612231430-prism-oyo.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231430-flipkart",
+   "added": "2026-12-23T14:30",
+   "published": "2026-12-22",
+   "headline": "Madras High Court declines interim relief to Flipkart founders Sachin and Binny Bansal in ED's FEMA case",
+   "company": "Flipkart",
+   "founder": "Sachin Bansal and Binny Bansal",
+   "summary": "On December 22, the Madras High Court declined interim relief to Flipkart's co-founders, who are challenging a 2021 ED notice over alleged foreign investment rule violations. They filed their appeals 458 and 459 days late, so the court must first decide whether to excuse the delay. The matter returns in January.",
+   "post_idea": "Neutral explainer carousel: what the 2021 notice alleges, what the founders argue, what the court said, what happens next. Angle: startup compliance questions can follow founders for years.",
+   "cover": "FLIPKART'S FOUNDERS ARE STILL FIGHTING A **2021** ED NOTICE",
+   "why": "The Bansals are among India's most famous founders, and many young followers will not know this case is still running.",
+   "sources": [
+    {
+     "title": "Storyboard18: Flipkart founders Sachin, Binny Bansal move Madras HC against ED notice over alleged FEMA violations",
+     "url": "https://www.storyboard18.com/brand-marketing/flipkart-cofounders-challenge-ed-fema-notice-in-madras-high-court-ws-l-117276.htm"
+    },
+    {
+     "title": "Inc42: Sachin, Binny Bansal Move Madras HC Over ED's FEMA Notice",
+     "url": "https://inc42.com/buzz/sachin-binny-bansal-move-madras-hc-over-eds-fema-notice/"
+    },
+    {
+     "title": "Adgully: Flipkart founders challenge ED's FEMA notice before Madras HC, seek delay waiver",
+     "url": "https://www.adgully.com/post/25355/flipkart-founders-challenge-eds-fema-notice-before-madras-hc-seek-delay-waiver"
+    }
+   ],
+   "check": "Legally sensitive, so get an editor's review. These are allegations: no violation has been found and the appeals have not been dismissed. Keep it separate from the Myntra case in the Karnataka High Court. Inc42's report is second-hand, citing Bar and Bench.",
+   "photo": {
+    "src": "img/news-202612231430-flipkart.jpg",
+    "credit": "storyboard18.com",
+    "license": "",
+    "from": "https://www.storyboard18.com/brand-marketing/flipkart-cofounders-challenge-ed-fema-notice-in-madras-high-court-ws-l-117276.htm",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231430-zoomedo",
+   "added": "2026-12-23T14:30",
+   "published": "2026-12-22",
+   "headline": "Jaipur healthtech startup Zoomedo raises $350,000, led by the founders of Utkarsh Classes",
+   "company": "Zoomedo",
+   "founder": "Garvit Maharwal and Nandita Munjal",
+   "summary": "Zoomedo, a Jaipur startup founded in 2024 that helps patients find and book surgeries, has raised a $350,000 pre-seed round. It was led by Utkarsh Classes founders Nirmal and Tarun Gehlot. The company says it has 100+ partner hospitals, and it plans surgery EMIs and an AI patient care assistant.",
+   "post_idea": "Single image or 3-slide carousel on founders backing founders: the people behind a coaching brand are now funding a Jaipur healthtech startup. End with: 'Would you book a surgery through an app?'",
+   "cover": "COACHING FOUNDERS JUST PUT MONEY INTO A JAIPUR STARTUP. IT RAISED **$350,000**",
+   "why": "It has a non-metro startup, a coaching name many students know, and a problem most Indian families understand: the cost of surgery.",
+   "sources": [
+    {
+     "title": "Entrackr: Healthcare startup Zoomedo raises pre-seed round led by Utkarsh Classes founders",
+     "url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
+    },
+    {
+     "title": "IndianStartupNews: Jaipur healthtech Zoomedo raises $350,000 pre-seed round, plans AI care assistant and surgery EMIs",
+     "url": "https://indianstartupnews.com/funding/jaipur-healthtech-zoomedo-raises-350000-pre-seed-round-plans-ai-care-assistant-and-surgery-emis-12935766"
+    }
+   ],
+   "check": "The hospital count is a company claim. EMIs and the AI assistant are plans, not live products. IndianStartupNews says the platform currently lists only knee replacement in Jaipur. Other angels also joined, so do not credit the full amount to the Gehlots.",
+   "photo": {
+    "src": "img/news-202612231430-zoomedo.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231430-atomgrid-truuchem-technologies",
+   "added": "2026-12-23T14:30",
+   "published": "2026-12-22",
+   "headline": "Chemicals startup Atomgrid, founded in 2023, gets ₹20 Cr from Aavishkaar Capital",
+   "company": "Atomgrid (Truuchem Technologies)",
+   "founder": "Siddharth Gupta and Lakshit Bansal",
+   "summary": "Aavishkaar Capital has committed ₹20 Cr to Bengaluru's Atomgrid, which develops specialty chemicals and has them made by partner factories. The startup says it works with 10+ small manufacturers and has customers on four continents. The money will go into R&D, new products and international growth.",
+   "post_idea": "3-slide 'boring business, big opportunity' carousel: what Atomgrid makes, how it works through partner factories, and why founders are looking beyond apps.",
+   "cover": "NO APP. JUST CHEMICALS. THIS 2023 STARTUP JUST GOT **₹20 CR**",
+   "why": "It is a fresh change from D2C and AI stories, and the partner-factory model is an easy business lesson to share.",
+   "sources": [
+    {
+     "title": "Entrackr: Aavishkaar Capital leads Rs 20 Cr in specialty chemicals startup Atomgrid",
+     "url": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144"
+    },
+    {
+     "title": "BW Disrupt: Aavishkaar Capital Invests Rs 20 Cr In Specialty Chemicals Firm Atomgrid",
+     "url": "https://www.bwdisrupt.com/article/aavishkaar-capital-invests-rs-20-cr-in-specialty-chemicals-firm-atomgrid-639482"
+    },
+    {
+     "title": "Entrepreneur India: Aavishkaar Capital Commits INR 20 Crore to Atomgrid Through Global Supply Chain Support Fund",
+     "url": "https://india.entrepreneur.com/business-news/aavishkaar-capital-commits-inr-20-crore-atomgrid"
+    }
+   ],
+   "check": "The fund describes its financing as structured and non-dilutive, so do not call this an equity round or mention a valuation. Customer and partner counts are company claims.",
+   "photo": {
+    "src": "img/news-202612231430-atomgrid-truuchem-technologies.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231430-triton-investment-advisors",
+   "added": "2026-12-23T14:30",
+   "published": "2026-12-22",
+   "headline": "Triton closes its second fund at ₹275 Cr to back 10-15 Indian B2B tech startups",
+   "company": "Triton Investment Advisors",
+   "founder": "",
+   "summary": "Triton Investment Advisors has closed its second fund at ₹275 Cr, above its ₹240 Cr target. It plans to invest ₹15-25 Cr each in 10-15 startups that already have revenue, across areas such as enterprise software, AI and deeptech. PagarBook and SCIKIQ are already in the portfolio.",
+   "post_idea": "Save-worthy 'Founders, this fund is writing cheques' carousel: fund size, cheque size, stage, sectors, and who should pitch.",
+   "cover": "**₹275 CR** FUND. **₹15-25 CR** CHEQUES. IS YOUR STARTUP READY?",
+   "why": "Early founders will save and share practical funding information. This is the most niche of the five, so use it as a story or a backup post.",
+   "sources": [
+    {
+     "title": "Entrackr: Triton Investment Advisors closes second fund at Rs 275 Cr",
+     "url": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320"
+    },
+    {
+     "title": "IndianStartupNews: B2B tech investor Triton raises Rs 275 crore for Fund II, over five times the size of its first fund",
+     "url": "https://indianstartupnews.com/news/b2b-tech-investor-triton-raises-rs-275-crore-for-fund-ii-over-five-times-the-size-of-its-first-fund-12937040"
+    }
+   ],
+   "check": "Neither article names Triton's partners. Avoid the 'five times its first fund' claim, as the first fund's size is only 'reportedly' known. Desk note, separate story: Zouk raising ₹75 Cr from Tata Capital (Entrackr exclusive, December 23) could be a stronger post, but I found only one source, so it is left out. Recheck for a second source: https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
+   "photo": {
+    "src": "img/news-202612231430-triton-investment-advisors.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612230930-hocco",
    "added": "2026-12-23T09:30",
