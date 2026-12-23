@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-23T14:30",
+ "updated": "2026-12-23T19:30",
  "items": [
+  {
+   "id": "202612231930-bounce-wickedride-adventure-services",
+   "added": "2026-12-23T19:30",
+   "published": "2026-12-23",
+   "headline": "EV scooter rental startup Bounce raises $27 Mn led by Sofina, with Royal Enfield parent Eicher Motors joining",
+   "company": "Bounce (WickedRide Adventure Services)",
+   "founder": "Vivekananda Hallekere",
+   "summary": "Bounce has raised $27 Mn in a round led by Belgium's Sofina, with Eicher Motors, Razor Capital, Accel and B Capital also taking part. Eicher is also a strategic partner for manufacturing and supply chain. Bounce rents electric scooters to gig and delivery workers, and plans to grow its fleet from 15,000 to 1 lakh scooters in 24 months.",
+   "post_idea": "Carousel on the pivot: started as a bike rental platform in 2014, bought 22Motors in 2021 to make scooters, now rents EVs to delivery workers and has Royal Enfield's parent as a backer. End on the 1 lakh scooter target.",
+   "cover": "ROYAL ENFIELD'S PARENT JUST BACKED THIS SCOOTER STARTUP IN A **$27 MN** ROUND",
+   "why": "Royal Enfield is a name young Indians love, many remember Bounce's rental scooters, and the pivot gives the post a clear founder story.",
+   "sources": [
+    {
+     "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round - Entrackr",
+     "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+    },
+    {
+     "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor - Inc42",
+     "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+    }
+   ],
+   "check": "Use the dollar figure: Entrackr converts it to about ₹240 Cr, Inc42 to about ₹243 Cr. Eicher's individual cheque and the valuation are not disclosed. Do not call Bounce profitable: Entrackr reports a ₹5.48 Cr net loss in FY26. Cofounders are Anil G and Varun Agni.",
+   "photo": {
+    "src": "img/news-202612231930-bounce-wickedride-adventure-services.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231930-groww",
+   "added": "2026-12-23T19:30",
+   "published": "2026-12-23",
+   "headline": "Groww crosses 5 crore demat accounts, about one in five in India",
+   "company": "Groww",
+   "founder": "Lalit Keshre",
+   "summary": "Groww has crossed 5 crore demat accounts, which Entrackr says makes it the first investment platform in India to do so. Company figures put its share at 20.48% of India's 24.6 crore demat accounts. It had 1.38 crore active NSE clients in November, against 69.98 lakh for Angel One and 67.75 lakh for Zerodha.",
+   "post_idea": "Single bold stat post, or a 3-slide carousel: the 5 crore milestone, a bar chart of active clients (Groww vs Angel One vs Zerodha), then the difference between opening an account and actually investing.",
+   "cover": "1 IN 5 DEMAT ACCOUNTS IN INDIA IS NOW ON GROWW: **5 CRORE** AND COUNTING",
+   "why": "Many followers use Groww or Zerodha themselves, so the comparison should drive comments and shares.",
+   "sources": [
+    {
+     "title": "Groww crosses 5 Cr demat accounts, commands over 20% market share - Entrackr",
+     "url": "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263"
+    },
+    {
+     "title": "Groww Reports 2.46 Crore Transacting Users and ₹3.97 Lakh Crore in Customer Assets - Lapaas Voice",
+     "url": "https://lapaasvoice.com/groww-crosses-5-crore-users-as-its-demat-market-share-tops-20"
+    }
+   ],
+   "check": "Only Entrackr confirms the 5 crore and 20.48% figures among the pages I opened. Lapaas Voice supports the 1.38 crore active clients but says it could not verify the 5 crore or market share claims. Before posting, open the BusinessLine report, which I could not load: https://www.thehindubusinessline.com/markets/groww-crosses-5-crore-demat-account-mark-captures-2048-of-indias-total/article71848797.ece. Say 'accounts', not 'users' or 'investors'. The founder's name is from background knowledge, not these articles.",
+   "photo": {
+    "src": "img/news-202612231930-groww.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231930-zouk",
+   "added": "2026-12-23T19:30",
+   "published": "2026-12-23",
+   "headline": "Bag brand Zouk raises ₹75 Cr from Tata Capital at a reported ₹805 Cr valuation",
+   "company": "Zouk",
+   "founder": "Disha Singh",
+   "summary": "Cruelty-free bag brand Zouk has raised ₹75 Cr in a Series C led by Tata Capital Growth Fund, which will hold 9.32%. Its valuation is estimated at about ₹805 Cr, up from ₹610 Cr less than six months ago. FY26 revenue grew 59% to ₹199 Cr, while its net loss widened to ₹23.13 Cr.",
+   "post_idea": "Founder-led carousel on Disha Singh and Pradeep Krishnakumar: started in 2016, revenue from ₹125 Cr to ₹199 Cr in a year, valuation up ₹195 Cr in under six months. Include the loss for balance.",
+   "cover": "HER BAG BRAND IS NOW WORTH **₹805 CR**, AND TATA CAPITAL JUST PUT IN **₹75 CR**",
+   "why": "It combines a homegrown consumer brand, a woman cofounder and the Tata name, and the product is easy to show visually.",
+   "sources": [
+    {
+     "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation - Entrackr",
+     "url": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+    },
+    {
+     "title": "Zouk Raises Rs 75 Crore in Series C Round Led by Tata Capital - SiliconIndia",
+     "url": "https://www.siliconindia.com/startup/startup-funding/zouk-raises-rs-75-crore-in-series-c-round-led-by-tata-capital-nwid-56108.html"
+    }
+   ],
+   "check": "The ₹805 Cr valuation is Entrackr's estimate and could change if more money comes into the round. Entrackr's allotment details come from internal documents, with no company comment. SiliconIndia carries the same figures without naming a source, so it may not be independent. Look for a company statement before posting.",
+   "photo": {
+    "src": "img/news-202612231930-zouk.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612231930-stable-money",
+   "added": "2026-12-23T19:30",
+   "published": "2026-12-23",
+   "headline": "Stable Money reports ₹2,439 Cr gross revenue in FY26, but 99% of it is bond sales",
+   "company": "Stable Money",
+   "founder": "Saurabh Jain",
+   "summary": "FD and bond investing app Stable Money reported FY26 gross revenue of ₹2,439 Cr, up from ₹104 Cr a year earlier. About ₹2,414.5 Cr of that was the value of bonds it sold, and it spent ₹2,412 Cr buying bonds. Commission income was ₹24.3 Cr, and its loss widened to ₹109 Cr from ₹45 Cr.",
+   "post_idea": "Explainer carousel, 'How to read a startup's revenue': show ₹2,439 Cr, then remove the bond purchases, then show the ₹24.3 Cr commission and ₹109 Cr loss. Close with the gross vs net revenue lesson.",
+   "cover": "**₹2,439 CR** REVENUE. **₹109 CR** LOSS. HERE'S WHAT THE HEADLINE HIDES",
+   "why": "The surprising gap between the two numbers is a strong hook, and it teaches a finance lesson worth saving.",
+   "sources": [
+    {
+     "title": "Stable Money reports Rs 2,439 Cr gross revenue in FY26; losses jumps 2.4X - Entrackr",
+     "url": "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799"
+    },
+    {
+     "title": "Stable Money FY26 Gross Revenue Surges 23x to ₹2,439 Crore - Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/stable-money-fy26-revenue-loss/"
+    }
+   ],
+   "check": "Always write 'gross revenue'. Counting bond sales at full value is not wrongdoing, so keep the tone educational. Expenses of ₹2,567 Cr minus gross revenue is about ₹128 Cr, not ₹109 Cr, and the articles do not explain the gap. Cofounder is Harish Reddy.",
+   "photo": {
+    "src": "img/news-202612231930-stable-money.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612231430-prism-oyo",
    "added": "2026-12-23T14:30",
