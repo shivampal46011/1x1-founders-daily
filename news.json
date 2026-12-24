@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-23T19:30",
+ "updated": "2026-12-24T09:30",
  "items": [
+  {
+   "id": "202612240930-longshot-capital",
+   "added": "2026-12-24T09:30",
+   "published": "2026-12-23",
+   "headline": "Unacademy cofounders Roman Saini and Sumit Jain set up VC firm Longshot Capital, with Gaurav Munjal as advisory partner",
+   "company": "Longshot Capital",
+   "founder": "Roman Saini",
+   "summary": "Unacademy cofounders Roman Saini and Sumit Jain are setting up Longshot Capital to back AI and deeptech startups, with Gaurav Munjal joining as advisory partner. The fund is reportedly targeting ₹700 Cr, with first cheques of $500,000 to $1.5 Mn. It comes months after upGrad bought Unacademy at ₹1,955 Cr, more than 90% below its $3.4 Bn peak valuation.",
+   "post_idea": "Second-act carousel: 1) Unacademy's $3.4 Bn peak, 2) the ₹1,955 Cr sale to upGrad, 3) 200+ angel cheques by Munjal and Saini, including Pine Labs, Ultrahuman and Snabbit, 4) the new fund. End with: 'Would you take their cheque?'",
+   "cover": "THEY SOLD UNACADEMY. NOW THEY WANT TO FUND YOU WITH A **₹700 CR** FUND",
+   "why": "Many young Indians studied on Unacademy, and a comeback after a 90% valuation fall invites debate.",
+   "sources": [
+    {
+     "title": "Unacademy's Roman Saini, Sumit Jain set up Longshot Capital; Gaurav Munjal joins as advisory partner - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/startups/unacademys-roman-saini-sumit-jain-set-up-longshot-capital-gaurav-munjal-joins-as-advisory-partner/articleshow/136986997.cms"
+    },
+    {
+     "title": "Unacademy Co-Founders Set Up Longshot Capital For AI, Deeptech Bets - BW Businessworld",
+     "url": "https://www.businessworld.in/article/unacademy-founders-target-rs-700-cr-for-ai-deeptech-fund-639756"
+    },
+    {
+     "title": "Unacademy Cofounders Plan ₹700 Cr AI, Deeptech Fund Longshot Capital - Inc42 (October background)",
+     "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%E2%82%B9700-cr-ai-deeptech-fund-longshot-capital/"
+    }
+   ],
+   "check": "The ₹700 Cr target, roughly ₹250-300 Cr of commitments and cheque sizes come from source-based October reports. The founders have not confirmed them, so write 'reportedly' and do not say the money is already raised. The October reports named Munjal as a general partner; he is now an advisory partner.",
+   "photo": {
+    "src": "img/news-202612240930-longshot-capital.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/unacademys-roman-saini-sumit-jain-set-up-longshot-capital-gaurav-munjal-joins-as-advisory-partner/articleshow/136986997.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612240930-shoffr",
+   "added": "2026-12-24T09:30",
+   "published": "2026-12-23",
+   "headline": "Electric cab startup Shoffr halts rides in Bengaluru and Delhi NCR amid a reported cash crunch",
+   "company": "Shoffr",
+   "founder": "Vikas Bardia",
+   "summary": "Premium electric cab startup Shoffr has reportedly stopped services in Bengaluru and Delhi NCR, and riders say bookings have failed since early December and refunds are pending. Founded in November 2022, it had completed more than 3 lakh rides, according to its website. Reports point to trouble raising funds, alleged vehicle loan defaults and a cofounder dispute at the NCLT.",
+   "post_idea": "'What went wrong' carousel: the 3 lakh rides, the funding squeeze after BluSmart's 2025 shutdown, the short-lived Hyderabad launch, and the cofounder case that froze the shareholding pattern. Closing lesson: owning cars needs steady capital, and a cofounder dispute can make raising it harder.",
+   "cover": "**3 LAKH** RIDES. THEN THE CABS STOPPED.",
+   "why": "It is a relatable shutdown story for metro audiences who remember BluSmart, with a clear lesson on cash flow and cofounder disputes.",
+   "sources": [
+    {
+     "title": "Ride Hailing Startup Shoffr Halts Services Amid 'Precarious Financial Condition' - Inc42",
+     "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/"
+    },
+    {
+     "title": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch - Mint",
+     "url": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html"
+    }
+   ],
+   "check": "No official shutdown statement was reported, so say 'halts services', not 'shuts down'. The loan defaults and car repossessions are allegations from unnamed industry sources quoted by Moneycontrol. The NCLT case is still pending, with the next hearing in January 2027. Check for a company response before posting.",
+   "photo": {
+    "src": "img/news-202612240930-shoffr.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612240930-sarvam-ai",
+   "added": "2026-12-24T09:30",
+   "published": "2026-12-23",
+   "headline": "Sarvam AI's operating revenue jumps from ₹1.5 Cr to ₹45 Cr in FY26, but its loss widens to ₹366 Cr",
+   "company": "Sarvam AI",
+   "founder": "",
+   "summary": "Sarvam AI's operating revenue rose about 30 times to ₹45 Cr in FY26, from ₹1.5 Cr a year earlier. Its net loss more than tripled to ₹366 Cr, with ₹340 Cr reportedly spent on GPUs and infrastructure. The company raised $234 Mn in June at a $1.5 Bn valuation.",
+   "post_idea": "Single-stat post plus a 'where the money went' carousel: ₹45 Cr operating revenue, ₹104 Cr government grant income, ₹340 Cr on GPUs and infrastructure, ₹366 Cr loss. Ask: 'Is this the price of building India's own AI?'",
+   "cover": "INDIA'S AI UNICORN MADE **₹45 CR** AND LOST **₹366 CR**",
+   "why": "India's own AI is a topic people argue about, and the gap between revenue and compute cost is easy to grasp in one slide.",
+   "sources": [
+    {
+     "title": "Sarvam AI's operating revenue surges to Rs 45 crore in FY26, net loss more than triples - The Reader (Moneycontrol's headline and report)",
+     "url": "https://thereader.ai/news/business/sarvam-ais-operating-revenue-surges-to-rs-45-crore-in-fy26-net-loss-more-than-triples-6b2bf8492efa4167e1ae5a87"
+    },
+    {
+     "title": "Sarvam AI's Revenue Jumps 30x to ₹45 Crore in FY26, Losses Hit ₹366 Crore - Lapaas Voice",
+     "url": "https://lapaasvoice.com/sarvam-ais-revenue-jumps-30x-to-%E2%82%B945-crore-in-fy26-losses-hit-%E2%82%B9366-crore"
+    }
+   ],
+   "check": "SOURCING BELOW YOUR BAR: neither page opened is on your reputable list. Economic Times, Moneycontrol, Times of India and YourStory all ran this story on 23 Dec, but I saw only their headlines, so open one before posting. Lapaas Voice supports the revenue figure but says it could not independently confirm the loss, grant and GPU figures, which are attributed elsewhere to regulatory filings via TheKredible.",
+   "photo": {
+    "src": "img/news-202612240930-sarvam-ai.jpg",
+    "credit": "thereader.ai",
+    "license": "",
+    "from": "https://thereader.ai/news/business/sarvam-ais-operating-revenue-surges-to-rs-45-crore-in-fy26-net-loss-more-than-triples-6b2bf8492efa4167e1ae5a87",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612240930-lenskart",
+   "added": "2026-12-24T09:30",
+   "published": "2026-12-22",
+   "headline": "Lenskart's Peyush Bansal says he left Shark Tank India because the fame was 'just too much'",
+   "company": "Lenskart",
+   "founder": "Peyush Bansal",
+   "summary": "Lenskart cofounder Peyush Bansal said on Raj Shamani's podcast that he stopped appearing on Shark Tank India because the fame was 'just too much' for him. He also cited growing work at Lenskart and the days spent shooting in Mumbai. He appeared across three seasons, and season 6 is now running without him.",
+   "post_idea": "Quote post with a clean portrait: 'I'm somebody who believes I shouldn't have an identity... Lenskart needs an identity.' Second slide: his three reasons for leaving. Caption question: 'Should founders be famous, or should the company be?'",
+   "cover": "HE WALKED AWAY FROM SHARK TANK AFTER **3 SEASONS** BECAUSE OF THE FAME",
+   "why": "He is one of the show's best-known sharks, season 6 is on air, and turning down fame is an unusual founder take.",
+   "sources": [
+    {
+     "title": "Fame was too much for me, so I quit Shark Tank: Peyush Bansal - Inshorts",
+     "url": "https://inshorts.com/en/news/fame-was-too-much-for-me--so-i-quit-shark-tank--peyush-bansal-1797956110786"
+    },
+    {
+     "title": "Peyush Bansal Breaks Silence On His Absence From Shark Tank India - IWMBuzz",
+     "url": "https://www.iwmbuzz.com/digital/news-digital/peyush-bansal-breaks-silence-on-his-absence-from-shark-tank-india-reveals-why-he-declined-the-show/2026/12/24"
+    }
+   ],
+   "check": "SOURCING BELOW YOUR BAR: Inshorts and IWMBuzz are not on your reputable list. The Indian Express ran the story on 23 Dec, but I saw only its headline, which also says he 'would never go back'. Check the quote's exact wording against the podcast before making a quote card.",
+   "photo": {
+    "src": "img/news-202612240930-lenskart.jpg",
+    "credit": "inshorts.com",
+    "license": "",
+    "from": "https://inshorts.com/en/news/fame-was-too-much-for-me--so-i-quit-shark-tank--peyush-bansal-1797956110786",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612240930-coratia-technologies",
+   "added": "2026-12-24T09:30",
+   "published": "2026-12-23",
+   "headline": "NIT Rourkela graduates' startup Coratia begins delivering underwater robots to the Indian Navy under a ₹66 Cr contract",
+   "company": "Coratia Technologies",
+   "founder": "Debendra Pradhan",
+   "summary": "Rourkela startup Coratia Technologies has begun delivering its JalaSimha underwater robots to the Indian Navy under a ₹66 Cr contract. The robot works at depths of up to 300 metres and can inspect and clean ship hulls, reducing risk to divers. Debendra Pradhan and Biswajit Swain began the work in NIT Rourkela's labs and founded the company in 2021.",
+   "post_idea": "Campus-to-Navy carousel or Reel: 1) a college lab prototype, 2) company founded in 2021, 3) naval trials cleared, 4) ₹66 Cr contract, 5) deliveries begin. Use visuals of the robot and both founders.",
+   "cover": "FROM A COLLEGE LAB TO THE INDIAN NAVY: A **₹66 CR** CONTRACT",
+   "why": "College project, small-city founders and Made-in-India defence tech make this a proud, shareable story for students.",
+   "sources": [
+    {
+     "title": "Odisha startup begins delivery of indigenous underwater robots to Indian Navy under Rs 66 Cr deal - OTV",
+     "url": "https://odishatv.in/odisha/odisha-startup-begins-delivery-of-indigenous-underwater-robots-to-indian-navy-under-rs-66-cr-deal-12939863"
+    },
+    {
+     "title": "Odisha Startup Begins Supplying Indigenous Underwater ROVs To Indian Navy - ETV Bharat",
+     "url": "https://www.etvbharat.com/en/bharat/odisha-startup-begins-supplying-indigenous-underwater-rovs-to-indian-navy-enn26122305175"
+    },
+    {
+     "title": "From NIT Raurkela Lab To Naval Fleet: Coratia Begins Delivery Of JalaSimha ROVs - Odisha Bytes",
+     "url": "https://odishabytes.com/from-nit-raurkela-lab-to-naval-fleet-coratia-begins-delivery-of-jalasimha-rovs/"
+    }
+   ],
+   "check": "The sources are regional and national news outlets, not the business titles on your list. Deliveries have started but are not reported as complete. The contract was signed in September 2025, so do not present it as a new order. 'First and largest' contract of its kind is the company's own claim.",
+   "photo": {
+    "src": "img/news-202612240930-coratia-technologies.jpg",
+    "credit": "odishatv.in",
+    "license": "",
+    "from": "https://odishatv.in/odisha/odisha-startup-begins-delivery-of-indigenous-underwater-robots-to-indian-navy-under-rs-66-cr-deal-12939863",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612231930-bounce-wickedride-adventure-services",
    "added": "2026-12-23T19:30",
@@ -4492,438 +4650,6 @@
     "credit": "yourstory.com",
     "license": "",
     "from": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-p-tal",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "Shark Tank-backed P-TAL raises ₹15.78 Cr, and its valuation is up 75%",
-   "company": "P-TAL",
-   "founder": "Aditya Agrawal",
-   "summary": "P-TAL, the handmade brass and copper kitchenware brand that got ₹1 Cr on Shark Tank India Season 3, has raised ₹15.78 Cr more in an extension of its pre-Series A round. Zerodha's Rainmatter put in ₹5 Cr and Venture Catalysts ₹3.55 Cr. Entrackr estimates the valuation rose from about ₹120 Cr to ₹210 Cr. FY26 revenue grew 40% to ₹29.86 Cr, but the net loss more than tripled to ₹9.4 Cr.",
-   "post_idea": "Carousel titled 'From Shark Tank to ₹210 Cr'. Slide 1: the pitch moment. Slide 2: three founders reviving traditional Indian metal craft. Slide 3: revenue of ₹21 Cr in FY25 vs ₹30 Cr in FY26. Slide 4: Rainmatter's backing. Last slide: the loss, which shows the cost of growing fast.",
-   "cover": "SHARK TANK BRAND NOW WORTH **₹210 CR**, UP **75%**",
-   "why": "Shark Tank alumni stories are the easiest win with a young Indian audience. It's also a 'Made in India' craft brand that Nithin Kamath's Rainmatter backs, so it carries both national pride and a big-investor name.",
-   "sources": [
-    {
-     "title": "Entrackr: Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
-     "url": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723"
-    },
-    {
-     "title": "Entrackr (background, 2025): Kitchenware brand P-Tal raises $3 Mn led by VC Grid and Rainmatter",
-     "url": "https://entrackr.com/snippets/kitchenware-brand-p-tal-raises-3-mn-led-by-vc-grid-and-rainmatter-10495972"
-    },
-    {
-     "title": "Inc42 (background): D2C Brand P-TAL In Talks To Raise INR 30 Cr Funding",
-     "url": "https://inc42.com/buzz/d2c-startup-p-tal-in-talks-to-raise-inr-30-cr-funding/"
-    }
-   ],
-   "check": "Only one outlet has the new round so far: an Entrackr exclusive based on regulatory filings. The ₹210 Cr valuation is Entrackr's estimate, not a company figure. The other two links are older background, not a second source for today's news. Older reports value the September 2025 round at ₹170–175 Cr, not ₹120 Cr, so say 'about 75% higher, per Entrackr'. Some outlets disagree on the Shark Tank season (3 vs 4), but Entrackr says Season 3. Wait for a second outlet before posting.",
-   "photo": {
-    "src": "img/news-202612091930-p-tal.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-sid-s-farm",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "Sid's Farm grows revenue 46% to ₹237 Cr, but its loss doubles to ₹55 Cr",
-   "company": "Sid's Farm",
-   "founder": "Kishore Indukuri",
-   "summary": "Hyderabad dairy brand Sid's Farm grew revenue from operations 45.7% to ₹237.4 Cr in FY26, up from ₹162.9 Cr. Its net loss more than doubled to ₹55.3 Cr from ₹26.7 Cr, as ad spending rose 3.5X to ₹25.1 Cr. It had about ₹6 Cr in cash and bank balance at year-end, after raising ₹81 Cr in a pre-Series B in July 2026.",
-   "post_idea": "Founder story carousel: an engineer quits a US chip job (Intel) and starts with 20 cows, and now it's a ₹237 Cr milk brand. End on the tension: growth costs money, with a 2X loss and a 3.5X ad bill.",
-   "cover": "20 COWS TO **₹237 CR** — BUT LOSSES JUST **DOUBLED**",
-   "why": "The quit-a-foreign-job-to-start-a-dairy-farm story gets shared a lot in India. The honest 'growth vs burn' angle also makes it a lesson post, not just good news.",
-   "sources": [
-    {
-     "title": "Entrackr: Sid's Farm revenue grows 46% to Rs 237 Cr in FY26; losses double",
-     "url": "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199"
-    },
-    {
-     "title": "Inc42 (background): How Sid's Farm Grew To ₹167.58 Cr By Making Freshness The Differentiator",
-     "url": "https://inc42.com/startups/how-sids-farm-grew-to-%E2%82%B9167-58-cr-by-making-freshness-the-differentiator/"
-    }
-   ],
-   "check": "Only one outlet has the FY26 numbers so far (Entrackr, from filings). The Inc42 link is background only. Entrackr gives FY25 revenue as ₹162.9 Cr, but older Inc42 and Entrackr reports say about ₹167.6–168 Cr, so check which base is right. Entrackr doesn't name the founder in this story. Kishore Indukuri and the '20 cows' and Intel details come from earlier coverage, so confirm them before using.",
-   "photo": {
-    "src": "img/news-202612091930-sid-s-farm.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-swara-baby-products-firstcry-parent-brainbees-solu",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "FirstCry's sister company Swara Baby lists flat after a weak IPO",
-   "company": "Swara Baby Products (FirstCry parent Brainbees Solutions)",
-   "founder": "",
-   "summary": "Swara Baby Products listed at ₹111 on BSE, the same as its IPO price, and at ₹112.10 on NSE, about 1% higher. The IPO had been cut from ₹1,000 Cr to ₹631.69 Cr and was still only 0.66X subscribed. The company is profitable: FY26 revenue was ₹1,163.9 Cr and net profit ₹95.6 Cr.",
-   "post_idea": "Single image or Reel: 'A profitable company. A ₹1,163 Cr business. And the market still said no.' Explain in three beats why IPO investors stayed away, as a lesson about valuations and timing in a crowded December IPO month.",
-   "cover": "₹1,000 CR IPO DREAM ENDS IN A **0%** LISTING GAIN",
-   "why": "December is full of startup IPOs (Atomberg, Fibe, OYO, InCred), and young retail investors are watching. A flat debut by a FirstCry-linked company is a sharp contrast story.",
-   "sources": [
-    {
-     "title": "Entrackr: Swara Baby Products makes flat debut on bourses after weak IPO response",
-     "url": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384"
-    },
-    {
-     "title": "Outlook Money: Swara Baby Products Shares Make Flat Debut On BSE, List At 1% Premium On NSE",
-     "url": "https://www.outlookmoney.com/invest/swara-baby-products-ipo-listing-share-price-financial-performance"
-    },
-    {
-     "title": "Zee Business: Swara Baby Products shares debut flat after 0.66 times subscription",
-     "url": "https://www.zeebiz.com/markets/stocks/news-swara-baby-products-shares-debut-flat-after-066-times-subscription-what-anil-singhvi-says-406698"
-    }
-   ],
-   "check": "This follows the IPO-cut story you've already covered, so present it as the listing-day result. The Outlook Money and Zee Business pages appeared in search results with matching details, but only the Entrackr article was opened in full. The cover's '₹1,000 CR' was the original planned size, not what was raised. Check the closing price before posting, since one report had it at ₹109.10 by late morning.",
-   "photo": {
-    "src": "img/news-202612091930-swara-baby-products-firstcry-parent-brainbees-solu.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-phonepe-flipkart-finance",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "PhonePe to buy Flipkart's lending company for just ₹56.7 Cr",
-   "company": "PhonePe / Flipkart Finance",
-   "founder": "Sameer Nigam",
-   "summary": "PhonePe will buy 100% of Flipkart Finance for ₹56.7 Cr. The agreement was signed on December 3 and the RBI application filed on December 4. PhonePe's own lending revenue rose 142.7% to ₹901.9 Cr in H1 FY27, as it heads toward an IPO at a targeted $12–15 Bn valuation.",
-   "post_idea": "Quick-hit Reel or static post: 'Flipkart sells its lending arm to PhonePe for ₹56.7 Cr, about the price of a Mumbai sea-view flat.' Then explain why the deal makes sense as a 'sibling deal' (both are owned by Walmart) and how lending is now nearly a fifth of PhonePe's revenue.",
-   "cover": "PHONEPE BUYS FLIPKART'S LENDING ARM FOR **₹56.7 CR**",
-   "why": "PhonePe and Flipkart are household names. The small price set against PhonePe's $12–15 Bn IPO target is a surprising, easy-to-share comparison.",
-   "sources": [
-    {
-     "title": "Inc42: PhonePe To Acquire Flipkart's Lending Arm For ₹56.7 Cr",
-     "url": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/"
-    },
-    {
-     "title": "Entrackr: PhonePe to acquire Flipkart's lending arm for Rs 56.7 Cr ahead of IPO",
-     "url": "https://entrackr.com/news/phonepe-to-acquire-flipkarts-lending-arm-for-rs-567-cr-ahead-of-ipo-12879645"
-    }
-   ],
-   "check": "Close to two stories you've already covered: 'Flipkart asks RBI to move its lending business to PhonePe' and the PhonePe profit story. The new part is the ₹56.7 Cr price and the signed deal. Only post it as a follow-up, or skip it. The Entrackr link was seen on its homepage but not opened in full. The deal still needs RBI approval. Don't use the flat-price comparison as a fact.",
-   "photo": {
-    "src": "img/news-202612091930-phonepe-flipkart-finance.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-mindgrove-technologies",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "IIT Madras chip startup Mindgrove: 'We have sold zero chips' but plans to ship up to 5 lakh",
-   "company": "Mindgrove Technologies",
-   "founder": "Shashwath TR",
-   "summary": "Chennai's Mindgrove, an IIT Madras-incubated chip startup, expects to start commercial shipments in January–March 2027 and to ship 1.5–5 lakh chips in FY27. Its first production run at TSMC should finish this month. It has raised $10.3 Mn and has about 20 months of cash left. FY26 income was ₹6 Cr, all government DLI reimbursements, and the net loss was ₹9.8 Cr.",
-   "post_idea": "'Made-in-India chip' carousel: a four-year-old startup gets a run at TSMC, the factory that makes Apple's chips. Use the founder's honest line 'We have sold zero chips' as the hook, then show the countdown to first shipments.",
-   "cover": "**0** CHIPS SOLD SO FAR. UP TO **5 LAKH** BY MARCH?",
-   "why": "Semiconductors, IIT, TSMC and 'India building its own chips' are national-pride topics. The founder's frank quote makes it feel real and relatable for young builders.",
-   "sources": [
-    {
-     "title": "Inc42: Mindgrove Targets Commercial Chip Shipments By March 2027",
-     "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/"
-    }
-   ],
-   "check": "Only one source. No second reputable outlet covering this was found, so this does NOT meet the 2-source rule yet. The shipment numbers are company targets, and an investor's blog cites a different target (up to 2 million chips). Hold until a second outlet covers it, or frame it as 'targets'. FY26 'income' is government reimbursements, not chip sales.",
-   "photo": {
-    "src": "img/news-202612091930-mindgrove-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091930-makemytrip",
-   "added": "2026-12-09T19:30",
-   "published": "2026-12-09",
-   "headline": "MakeMyTrip founder Deep Kalra: India shouldn't build frontier AI models",
-   "company": "MakeMyTrip",
-   "founder": "Deep Kalra",
-   "summary": "Speaking at the TiE Delhi-NCR Summit, MakeMyTrip founder Deep Kalra said India should focus on AI applications instead of frontier models, which he called 'super expensive'. He said: 'I can definitely tell you we shouldn't be building frontier models.' MakeMyTrip itself returned to a net profit of $1.8 Mn in Q2 FY27, on $2.72 Bn in gross bookings.",
-   "post_idea": "Bold-statement quote card with Kalra's photo, then a 'Do you agree?' carousel comparing his view with the push for Indian AI models (Sarvam, Krutrim). Ask the audience to vote in the comments.",
-   "cover": "\"WE SHOULDN'T BE BUILDING FRONTIER MODELS\" — DEEP KALRA",
-   "why": "A big founder taking a clear side in the India AI debate gets lots of comments and shares from students and young techies.",
-   "sources": [
-    {
-     "title": "Inc42: India Should Focus On AI Applications, Not Frontier Models: MakeMyTrip's Deep Kalra",
-     "url": "https://inc42.com/buzz/india-should-focus-on-ai-applications-not-frontier-models-makemytrips-deep-kalra/"
-    }
-   ],
-   "check": "Only one source; no second outlet was found, so this does NOT meet the 2-source rule yet. Inc42 published it on Dec 9, but says the remarks were made 'last week' at TiE Delhi-NCR, so it's slightly older than 36 hours. Check the quote against the event video before using it on a card.",
-   "photo": {
-    "src": "img/news-202612091930-makemytrip.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/india-should-focus-on-ai-applications-not-frontier-models-makemytrips-deep-kalra/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091430-basil",
-   "added": "2026-12-09T14:30",
-   "published": "2026-12-09",
-   "headline": "Lunchbox brand Basil raises ₹60 Cr Series A led by Vertex Ventures, less than 2 years after launch",
-   "company": "Basil",
-   "founder": "Harini Rajagopalan",
-   "summary": "Basil is a Bengaluru kids' lifestyle brand founded in February 2024 by ex-Amazon and ex-Uber executives Harini Rajagopalan and Mahesh Muraleedharan. It raised ₹60 Cr in a Series A led by Vertex Ventures SEA & India, and existing investor Prime Venture Partners joined. Its first product was a steel lunchbox. It grew 5X between FY25 and FY26 to an annual run-rate of ₹80 Cr, serves more than 3 lakh families and is targeting ₹200 Cr ARR by the end of FY27.",
-   "post_idea": "Carousel titled 'From one lunchbox to ₹80 Cr run-rate in 2 years'. Slide 1: the Bento OG steel lunchbox. Then: they researched with 900+ parents, the 5X growth, the 5 design patents, and the ₹200 Cr target. End on the founder quote: 'We started with lunchboxes. Eventually, we want to build a multi-category kids brand.'",
-   "cover": "A LUNCHBOX BRAND JUST RAISED **₹60 CR**. IT'S NOT EVEN **2** YEARS OLD",
-   "why": "A simple, relatable product most young Indians grew up carrying, a fast founder story and big numbers. It shows that boring everyday categories can build real brands, and it has a woman founder-CEO angle.",
-   "sources": [
-    {
-     "title": "Entrackr: Kids' lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
-     "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174"
-    },
-    {
-     "title": "Inc42: D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
-     "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/"
-    },
-    {
-     "title": "YourStory: Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
-     "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures"
-    }
-   ],
-   "check": "The ₹80 Cr figure is an annual run-rate, not audited revenue. Total funding is reported as ₹81.4 Cr (Entrackr, YourStory) and about $8.5 Mn (Inc42). The ₹200 Cr ARR target is reported only by Inc42.",
-   "photo": {
-    "src": "img/news-202612091430-basil.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091430-eternal-zomato-blinkit-swiggy-instamart",
-   "added": "2026-12-09T14:30",
-   "published": "2026-12-09",
-   "headline": "Eternal hits record high and passes ITC in market value; Swiggy jumps ~10% on report Instamart will exit 10 cities",
-   "company": "Eternal (Zomato, Blinkit) / Swiggy (Instamart)",
-   "founder": "Deepinder Goyal",
-   "summary": "Eternal shares rose nearly 7% to a record of about ₹404 on BSE. Its market value went up about ₹24,000 Cr in one session to ₹3.90 lakh Cr (about $42 Bn), moving it past ITC to become India's 22nd most valuable company. Swiggy rose as much as about 10% after Inc42 reported that Instamart plans to leave around 10 Tier-II/III cities to cut cash burn. Even after the jump, Swiggy is still about 51% below its ₹390 IPO price.",
-   "post_idea": "Side-by-side 'Quick-commerce war scorecard' carousel. Show Eternal's $42 Bn and its pass of ITC against Swiggy, still about half its IPO price. Then the reasons: Blinkit's price premium over the cheapest rival fell from about 28% to 12% (Kotak), and Instamart is pulling back from smaller cities. Ask the audience: 'Is the quick-commerce discount war ending?'",
-   "cover": "ZOMATO'S PARENT IS NOW WORTH MORE THAN ITC: **$42 BN**",
-   "why": "Zomato, Blinkit and Swiggy are apps the audience uses every day. A startup passing a 115-year-old cigarettes-to-FMCG giant makes a shareable 'new India vs old India' moment, and the Swiggy contrast adds tension.",
-   "sources": [
-    {
-     "title": "Inc42: Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn",
-     "url": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/"
-    },
-    {
-     "title": "Business Today: Eternal pips ITC, adds Rs 24,000 crore in market cap; here's why",
-     "url": "https://www.businesstoday.in/markets/stocks/story/eternal-pips-itc-adds-rs-24000-crore-in-market-cap-heres-why-572111-2026-12-09"
-    },
-    {
-     "title": "Business Today: Eternal shares rise 7%, hit record high; here's why",
-     "url": "https://www.businesstoday.in/markets/stocks/story/eternal-shares-rise-7-hit-record-high-heres-why-572077-2026-12-09"
-    },
-    {
-     "title": "Inc42: Swiggy Jumps Nearly 10% Amid Instamart's Plans To Exit 10 Cities",
-     "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/"
-    }
-   ],
-   "check": "Share prices change during the day. Inc42 has ₹404.65 and Business Today has ₹403.95, and market cap was reported as ₹3.86 lakh Cr at 11:30 and ₹3.90 lakh Cr at 13:05, so recheck closing figures before posting. The Instamart 10-city exit is based on unnamed sources: Swiggy has not confirmed it and only said it is 'recalibrating' in some smaller markets, so present it as a report. Deepinder Goyal is listed as founder from general knowledge; the articles don't name him.",
-   "photo": {
-    "src": "img/news-202612091430-eternal-zomato-blinkit-swiggy-instamart.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612091430-mela-ventures",
-   "added": "2026-12-09T14:30",
-   "published": "2026-12-08",
-   "headline": "Mindtree founders' VC firm Mela Ventures raises ₹440 Cr first close of its second fund, targeting ₹1,000 Cr",
-   "company": "Mela Ventures",
-   "founder": "Krishnakumar Natarajan",
-   "summary": "Mela Ventures is a Bengaluru VC firm co-founded by Mindtree founders Krishnakumar Natarajan and Parthasarathy N S. It closed the first ₹440 Cr of its second fund, which is targeting ₹1,000 Cr, and has ₹523 Cr in signed commitments so far. The target is about 3X the size of its ₹320 Cr first fund. More than 90% of the money is from Indian investors. It plans to back 16–20 deeptech and enterprise-tech startups with first cheques of $2–4 Mn.",
-   "post_idea": "'IT founders turned VCs' carousel: how the people who built Mindtree are now funding India's deeptech. Show Fund I at ₹320 Cr against Fund II at ₹1,000 Cr, the cheque size, and what they look for (B2B deeptech, products that already work). End with a CTA: 'Building in deeptech? This is who to pitch.'",
-   "cover": "MINDTREE'S FOUNDERS ARE NOW BACKING STARTUPS WITH A **₹1,000 CR** FUND",
-   "why": "Useful for the many aspiring founders in the audience (who's writing cheques and for how much). It also ties into the popular 'founder comes back to fund the next generation' theme and 'Indian money backing Indian deeptech'.",
-   "sources": [
-    {
-     "title": "Entrackr: Mela Ventures raises Rs 440 Cr in first close of second fund, targets Rs 1,000 Cr corpus",
-     "url": "https://entrackr.com/snippets/mela-ventures-raises-rs-440-cr-in-first-close-of-second-fund-targets-rs-1000-cr-corpus-12875768"
-    },
-    {
-     "title": "YourStory: Mela Ventures raises Rs 440 Cr as first close of Fund II",
-     "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii"
-    }
-   ],
-   "check": "₹1,000 Cr is a target, not money raised; only ₹440 Cr has closed. Entrackr says the ₹523 Cr in signed commitments is 'subject to milestones'. The Mindtree co-founder detail comes from YourStory.",
-   "photo": {
-    "src": "img/news-202612091430-mela-ventures.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/mela-ventures-raises-rs-440-cr-in-first-close-of-second-fund-targets-rs-1000-cr-corpus-12875768",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612090930-phonepe",
-   "added": "2026-12-09T09:30",
-   "published": "2026-12-09",
-   "headline": "PhonePe makes its first-ever profit, ₹201 Cr in H1 FY27, months before its IPO",
-   "company": "PhonePe",
-   "founder": "Sameer Nigam (co-founders Rahul Chari, Burzin Engineer)",
-   "summary": "PhonePe made a consolidated net profit of ₹201.2 Cr in the six months to September 30, 2026. A year earlier it lost ₹1,249.7 Cr in the same period. Revenue rose about 25% to ₹4,889 Cr, and lending revenue grew about 143% to ₹901.9 Cr. The numbers come from an addendum to its draft IPO papers, and both outlets say the profit has no adjustments or one-time gains.",
-   "post_idea": "A 5-slide carousel called 'From ₹1,250 Cr loss to ₹201 Cr profit in one year'. Slide 1 is the swing. Slide 2 covers founding in 2015 and the UPI dominance. Slide 3 shows lending as the new money-maker (now 18.4% of revenue). Slide 4 shows costs down nearly 20%. Slide 5 covers the IPO next, with the caption question 'Would you buy PhonePe shares?'",
-   "cover": "PHONEPE JUST MADE ITS FIRST EVER PROFIT: **₹201 CR**",
-   "why": "Nearly every young Indian uses PhonePe for UPI. The 'free app finally makes money' story is easy to follow, and the upcoming IPO keeps people engaged.",
-   "sources": [
-    {
-     "title": "YourStory: Ahead of IPO, PhonePe posts maiden profit of Rs 201 Cr",
-     "url": "https://yourstory.com/2026/12/phonepe-turns-profitable"
-    },
-    {
-     "title": "Inc42: PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
-     "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/"
-    }
-   ],
-   "check": "The year-ago loss is ₹1,249.7 Cr per YourStory and Inc42. Reuters, in a syndicated copy I did not open, reportedly says ₹1,444 Cr. Use YourStory and Inc42's figure. The Business Standard version (business-standard.com/amp/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html) blocked access, so I couldn't read it. The IPO timing (Jan–Mar 2027) and the $12–15 Bn valuation are only reported, not confirmed.",
-   "photo": {
-    "src": "img/news-202612090930-phonepe.jpg",
-    "credit": "yourstory.com",
-    "license": "",
-    "from": "https://yourstory.com/2026/12/phonepe-turns-profitable",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612090930-ixigo-le-travenues-technology-confirmtkt",
-   "added": "2026-12-09T09:30",
-   "published": "2026-12-08",
-   "headline": "ConfirmTkt founders leave ixigo nearly 6 years after selling their train-booking app to it",
-   "company": "ixigo (Le Travenues Technology) / ConfirmTkt",
-   "founder": "Dinesh Kumar Kotha, Sripad Vaidya",
-   "summary": "ConfirmTkt co-founders Dinesh Kumar Kotha (CEO of ixigo trains and ConfirmTkt) and Sripad Vaidya (COO) have resigned to 'pursue opportunities outside the company', according to a regulatory filing. ixigo is combining its bus and train businesses into one Ground Transportation Business. AbhiBus's Lenin Koduru becomes CEO and Rohit Sharma becomes COO. ixigo bought ConfirmTkt in 2021, and the founders stay in operating roles until February 26, 2027.",
-   "post_idea": "A 'Life after the exit' founder story as a reel or carousel. It covers two founders who built the app that predicts whether your waitlisted ticket will confirm, sold it to ixigo in 2021, stayed well past their lock-in, and are now leaving. End with 'What do you think they build next?'",
-   "cover": "THEY SOLD CONFIRMTKT TO IXIGO. **6 YEARS** LATER, THEY'RE WALKING AWAY",
-   "why": "ConfirmTkt is a name students and train travellers know. Founder exits after an acquisition, with a hint of a new startup, get a lot of comments.",
-   "sources": [
-    {
-     "title": "Inc42: Confirmtkt Cofounders Exit ixigo As Company Unifies Bus, Train Businesses",
-     "url": "https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/"
-    },
-    {
-     "title": "Business Standard: Stocks to watch: SpiceJet, Swiggy, Ixigo, SML Mahindra, Infosys, Tata Steel",
-     "url": "https://business-standard.com/amp/markets/news/stocks-to-watch-spicejet-swiggy-ixigo-sml-mahindra-infosys-tata-steel-126120900090_1.html"
-    }
-   ],
-   "check": "Only Inc42 was fully read. The Business Standard page showed up in search with ixigo in its headline but blocked access, so it isn't independently confirmed. Check ixigo's BSE/NSE filing from Dec 8 before posting. Nothing is reported about what the founders will do next, so don't guess.",
-   "photo": {
-    "src": "img/news-202612090930-ixigo-le-travenues-technology-confirmtkt.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612090930-hesper-ai",
-   "added": "2026-12-09T09:30",
-   "published": "2026-12-07",
-   "headline": "Two BITS Pilani grads raise $1.5M from Y Combinator and Afore for an AI that processes insurance claims",
-   "company": "Hesper AI",
-   "founder": "Nitish Badu, Pankaj Dhariwal",
-   "summary": "Hesper AI, founded in 2026 by BITS Pilani alumni Nitish Badu and Pankaj Dhariwal, raised $1.5M (about ₹13.5 Cr) in pre-seed funding. Afore Capital put in $1M and Y Combinator $500K as part of the Fall 2026 batch. Its AI agents check claims for US insurers. With one customer, it says it cut adjusters' time per claim by 82% and flagged $230,000 of questionable claims within three weeks.",
-   "post_idea": "A carousel called 'From BITS Pilani to YC in year one'. Cover the founders, the boring-but-huge problem (insurance claims paperwork), the 82% and $230K proof points, and a paying Nasdaq-listed insurer as a customer. Angle: you don't need a flashy consumer app to raise from YC.",
-   "cover": "2 BITS GRADS. YC-BACKED. THEIR AI CUTS CLAIM TIME BY **82%**",
-   "why": "College-to-YC stories motivate students. The 'unsexy B2B problem, real revenue' angle teaches something while staying aspirational.",
-   "sources": [
-    {
-     "title": "Entrackr: Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
-     "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308"
-    },
-    {
-     "title": "YourStory: Startup news and updates: Daily roundup (December 8, 2026)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-8-2026"
-    }
-   ],
-   "check": "Entrackr published at 17:40 IST on Dec 7, just outside the 36-hour window; YourStory carried it on Dec 8. The company is headquartered in New York, so call it 'Indian-founded'. The 82% and $230K figures are the company's own claims from one customer.",
-   "photo": {
-    "src": "img/news-202612090930-hesper-ai.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612090930-earthen-energy",
-   "added": "2026-12-09T09:30",
-   "published": "2026-12-08",
-   "headline": "Bengaluru-made 'heat battery' startup EarthEn Energy raises $4.2M seed",
-   "company": "EarthEn Energy",
-   "founder": "Manas Pathak, Palash Panja",
-   "summary": "EarthEn Energy raised a $4.2M seed round led by Transition VC, with industrial families and family offices joining. Founded in 2021, it makes thermal batteries that store factories' waste heat in ceramic pebbles for 4–24 hours and release it later as steam or hot air. It builds them at a 13,000 sq ft plant in Bengaluru for India, the UAE and Europe. It says it has received about $3.5M in non-dilutive grants, including from the US DOE and NSF.",
-   "post_idea": "An explainer reel: 'Factories throw away heat. This startup puts it in a battery.' Use simple visuals (pebbles, steam, factory), then the founders, the funding, and payback in under 3 years. Angle: climate tech you can actually picture.",
-   "cover": "THIS STARTUP STORES FACTORY HEAT IN A BATTERY. JUST RAISED **$4.2M**",
-   "why": "A new, visual idea with a climate angle and 'Made in Bengaluru' manufacturing. It works well as a Reel for curious young viewers.",
-   "sources": [
-    {
-     "title": "Entrackr: EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
-     "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137"
-    },
-    {
-     "title": "YourStory: Startup news and updates: Daily roundup (December 8, 2026)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-8-2026"
-    }
-   ],
-   "check": "YourStory calls it US-headquartered with operations in India. The ~90% efficiency and 'payback under 3 years' figures are company claims, each reported by only one outlet.",
-   "photo": {
-    "src": "img/news-202612090930-earthen-energy.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612090930-venture-catalysts-ashv-holdings",
-   "added": "2026-12-09T09:30",
-   "published": "2026-12-08",
-   "headline": "Angel network Venture Catalysts moves into the stock market with a ₹300 Cr small-cap fund",
-   "company": "Venture Catalysts (Ashv Holdings)",
-   "founder": "Anuj Golecha, Apoorv Ranjan Sharma (co-founders also include Anil Jain, Gaurav Jain)",
-   "summary": "Venture Catalysts, which has backed 400+ startups including BharatPe, InsuranceDekho and Renee Cosmetics, launched Ashv Holdings. It is a SEBI-registered Category III fund that will invest an initial ₹300 Cr in 20–25 listed small- and micro-cap companies. It is run with investor Hem Shah and the 15-member InVed Research team.",
-   "post_idea": "A short static post or 3-slide carousel: 'Why startup investors are now buying stocks'. Explain the shift from private startups to listed small-caps as more startups go public. Keep it simple for beginners.",
-   "cover": "THE INVESTORS BEHIND BHARATPE NOW WANT TO BUY STOCKS: **₹300 CR** FUND",
-   "why": "It links startups and the stock market, two things the Gen Z investing crowd follows. It's a secondary pick to fill out the feed.",
-   "sources": [
-    {
-     "title": "Entrackr: Venture Catalysts launches Rs 300 Cr fund, enters listed equities",
-     "url": "https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440"
-    },
-    {
-     "title": "Inc42: Venture Catalysts Enters Listed Equities Space With Launch Of ₹300 Cr Fund",
-     "url": "https://inc42.com/buzz/venture-catalysts-enters-listed-equities-space-with-launch-of-%e2%82%b9300-cr-fund/"
-    }
-   ],
-   "check": "The two outlets differ. Entrackr says the network was built since 2016 and manages over ₹5,000 Cr; Inc42 says it started in 2015 with over $500 Mn AUM. Leave AUM and founding year off the cover. Inc42's founder list names 'Udit Sharma', who Entrackr says is an InVed partner, so confirm the co-founder names before tagging anyone.",
-   "photo": {
-    "src": "img/news-202612090930-venture-catalysts-ashv-holdings.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
