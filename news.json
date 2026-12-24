@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-24T09:30",
+ "updated": "2026-12-24T14:31",
  "items": [
+  {
+   "id": "202612241431-palmonas",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-24",
+   "headline": "Shraddha Kapoor-backed Palmonas grows revenue 6X to ₹231 Cr, but slips into a loss",
+   "company": "Palmonas",
+   "founder": "Pallavi Mohadikar",
+   "summary": "Demi-fine jewellery brand Palmonas grew operating revenue from ₹39 Cr in FY25 to ₹231 Cr in FY26, per its annual report reviewed by Entrackr. Ad spending rose from ₹17 Cr to ₹112 Cr, and it moved from a ₹4 Cr profit to an ₹11 Cr loss. EBITDA stayed positive at ₹3.75 Cr.",
+   "post_idea": "Carousel: 1) ₹39 Cr to ₹231 Cr in one year, 2) founders Pallavi Mohadikar and Amol Patwari, with Shraddha Kapoor joining as co-founder in 2024, 3) where the money went: ₹112 Cr on ads vs ₹61 Cr on materials, 4) profit to loss, 5) question: would you spend about 48 paise of every rupee earned on ads?",
+   "cover": "SHRADDHA KAPOOR'S JEWELLERY BRAND GREW FROM **₹39 CR** TO **₹231 CR** IN ONE YEAR",
+   "why": "Combines a Bollywood co-founder, a Shark Tank India brand and a clear debate about growth versus profit.",
+   "sources": [
+    {
+     "title": "Entrackr: Palmonas clocks 6X revenue growth to Rs 231 Cr in FY26, ad cost balloons 7X",
+     "url": "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569"
+    },
+    {
+     "title": "Indian Jeweller: Palmonas's $40 Million Story (background only)",
+     "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16123/what-every-jeweller-should-learn-from-palmonass-40-million-story-what-happened"
+    },
+    {
+     "title": "Jewel Clarity: Palmonas Series B (background only)",
+     "url": "https://jewelclarity.com/palmonas-series-b-funding-2026-demi-fine-jewellery-retail-expansion/"
+    }
+   ],
+   "check": "All FY26 figures come from Entrackr alone. The other two sources support only the FY25 numbers, founders, Shark Tank India appearance and funding. The 48 paise figure is our calculation (112/231).",
+   "photo": {
+    "src": "img/news-202612241431-palmonas.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241431-swara-baby-products",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-24",
+   "headline": "FirstCry-backed diaper maker Swara Baby posts ₹407 Cr quarterly revenue in its first results since listing",
+   "company": "Swara Baby Products",
+   "founder": "",
+   "summary": "Swara Baby Products' Q2 FY27 revenue rose 46% to ₹407.2 Cr, and net profit rose 35% to ₹21.8 Cr. The stock was up 10% at ₹103.12 at 12:36 PM on December 24, still below its ₹111 issue price. Margins fell as raw material costs rose.",
+   "post_idea": "Explainer carousel on a 'boring business': the company behind FirstCry's Babyhug diapers, how contract manufacturing works, the ₹407 Cr quarter, and why the stock is still below its IPO price.",
+   "cover": "THIS DIAPER MAKER MADE **₹407 CR** IN JUST **3 MONTHS**",
+   "why": "People know the Babyhug brand but not the manufacturer behind it, and unglamorous businesses with big numbers are easy to share.",
+   "sources": [
+    {
+     "title": "Entrackr: Swara Baby Products crosses Rs 400 Cr revenue in Q2 FY27, profit rises 35%",
+     "url": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628"
+    },
+    {
+     "title": "Kotak Neo: Swara Baby Products share price rises almost 6% as Q2 FY27 profit jumps 35%",
+     "url": "https://www.kotakneo.com/news/stocks/swara-baby-products-share-price-rises-almost-6-percent-as-q2-fy27-profit-jumps-35-and-revenue-grows-46-3-percent/"
+    }
+   ],
+   "check": "Refresh the share price before posting. On the cover, 'made' means revenue, not profit, so consider 'earned ₹407 Cr in revenue'. Neither article names the founder. EBITDA differs by source (₹50 Cr vs ₹47.8 Cr excluding other income).",
+   "photo": {
+    "src": "img/news-202612241431-swara-baby-products.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241431-scripbox",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-24",
+   "headline": "Wealth platform Scripbox confidentially files for an IPO, 14 years after it was founded",
+   "company": "Scripbox",
+   "founder": "Atul Shinghal",
+   "summary": "Bengaluru wealthtech startup Scripbox filed confidential draft IPO papers with SEBI, BSE and NSE on December 22. Founded in 2012 by Atul Shinghal and Sanjiv Singhal, it made a ₹12.7 Cr profit on ₹107.2 Cr operating revenue in FY25. The company has not disclosed the issue size.",
+   "post_idea": "Founder timeline: started in 2012, raised over $70 Mn in equity and debt from backers including Accel, turned a ₹12.7 Cr profit in FY25, became a public company, and filed in December 2026. Add one slide on what a confidential IPO filing means.",
+   "cover": "STARTED IN **2012**. **14 YEARS** LATER, SCRIPBOX FILES FOR AN IPO",
+   "why": "Young investors follow mutual funds and IPOs, and the 14-year journey is a good patience story.",
+   "sources": [
+    {
+     "title": "Entrackr: Scripbox files confidential IPO papers with SEBI",
+     "url": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808"
+    },
+    {
+     "title": "Inc42: Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
+     "url": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/"
+    },
+    {
+     "title": "Elets BFSI: Scripbox Files Confidential IPO Papers With SEBI",
+     "url": "https://bfsi.eletsonline.com/scripbox-confidential-ipo-filing-sebi/"
+    }
+   ],
+   "check": "The ₹700-800 Cr IPO size is a Mint report cited by Inc42, not confirmed by the company. Customer figures conflict: Inc42 says 1 lakh families and ₹20,000 Cr, Elets says about 60,000 active families and over ₹22,000 Cr. FY26 results are not out, and a confidential filing does not guarantee an IPO.",
+   "photo": {
+    "src": "img/news-202612241431-scripbox.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241431-indian-startup-ecosystem-tracxn-annual-report",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-23",
+   "headline": "India's 2026 startup funding: $11.9 Bn raised, but 38% fewer rounds",
+   "company": "Indian startup ecosystem (Tracxn annual report)",
+   "founder": "",
+   "summary": "Indian tech companies raised $11.9 Bn between January 1 and December 22, 2026, up 1% from $11.8 Bn in 2025, according to Tracxn. Funding rounds fell 38% to 1,623, and first-time funded companies dropped 32% to 463. New unicorns rose from five to nine.",
+   "post_idea": "Year-end data carousel, '2026 in 5 numbers': $11.9 Bn raised, 1,623 rounds, 463 first-time funded startups, 9 new unicorns, and the top 10 rounds taking 29% of the money. End with: is it harder to be a first-time founder now?",
+   "cover": "INDIAN STARTUPS RAISED **$11.9 BN** IN 2026, BUT ONLY **463** GOT THEIR FIRST CHEQUE",
+   "why": "A year-end recap is timely and saveable, and the first-time founder number matters directly to this audience.",
+   "sources": [
+    {
+     "title": "Nation Press: India tech funding rises 1% to $11.9 billion in 2026: Tracxn",
+     "url": "https://www.nationpress.com/business/india-tech-funding-edges-up-to-dollar119-billion"
+    },
+    {
+     "title": "Lapaas Voice: India Slips to Fifth in Reported 2026 Tech Funding With $11.9 Billion and Fewer Deals",
+     "url": "https://lapaasvoice.com/india-drops-to-5th-in-global-tech-funding-rankings-in-2026"
+    }
+   ],
+   "check": "Both are smaller outlets citing Tracxn, and Lapaas Voice also cites Financial Express. Confirm with the original Tracxn report or Financial Express. The unicorn count is only in Nation Press, and the top-10 share is only in Lapaas Voice. The data covers tech companies and equity funding only. This is the full-year picture, separate from the weekly funding post already covered.",
+   "photo": {
+    "src": "img/news-202612241431-indian-startup-ecosystem-tracxn-annual-report.jpg",
+    "credit": "nationpress.com",
+    "license": "",
+    "from": "https://www.nationpress.com/business/india-tech-funding-edges-up-to-dollar119-billion",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241431-five-lasercut-metal-technology",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-24",
+   "headline": "Five Lasercut, founded in 2022, raises ₹20 Cr to make parts for mining, railways and defence",
+   "company": "Five Lasercut Metal Technology",
+   "founder": "Akhil Shrimal",
+   "summary": "Precision manufacturing company Five Lasercut raised ₹20 Cr: ₹15 Cr from Negen Undiscovered Value Fund and ₹5 Cr from wealthy individuals. Founded in 2022 by Akhil Shrimal and Ishwar Singh Rathore, it lists Mahindra, Tata Advanced Systems and Bharat Forge among its customers. The money will go into land, machinery and working capital.",
+   "post_idea": "Single-image news post plus a short carousel: two founders, a 2022 start, big industrial customers, and a patented lightweight trailer design the company says can cut freight costs by 10-12%.",
+   "cover": "STARTED IN **2022**. NOW IT SUPPLIES MAHINDRA AND TATA, AND JUST RAISED **₹20 CR**",
+   "why": "A fresh factory-floor story that stands out from app and AI startups and fits the Make in India mood.",
+   "sources": [
+    {
+     "title": "Entrackr: Five Lasercut raises Rs 20 Cr led by Negen Capital",
+     "url": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+    },
+    {
+     "title": "Scoopearth: Five Lasercut Secures ₹20 Crore Funding Led By Negen Capital",
+     "url": "https://scoopearth.com/five-lasercut-20-crore-funding-negen-capital/"
+    }
+   ],
+   "check": "Scoopearth is a smaller outlet and wrongly writes '$20 crore' in one place; the amount is ₹20 Cr. The customer list, freight savings and roughly 160% annual growth are company claims. On the cover, 'Tata' refers to Tata Advanced Systems.",
+   "photo": {
+    "src": "img/news-202612241431-five-lasercut-metal-technology.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241431-atomberg-innovation",
+   "added": "2026-12-24T14:31",
+   "published": "2026-12-24",
+   "headline": "Days after its parent's IPO, Atomberg's motor-making arm is reported to have raised ₹82 Cr",
+   "company": "Atomberg Innovation",
+   "founder": "Manoj Meena",
+   "summary": "Atomberg Innovation, the components subsidiary of fan maker Atomberg Technologies, raised about ₹82 Cr in a Series A led by Mirae Asset Venture Investments and Jungle Ventures. It supplies motors and controllers to companies such as Voltas, Godrej and Blue Star.",
+   "post_idea": "Carousel on 'the business inside the business': Atomberg became known for fans, and its subsidiary now sells motors and controllers to other big appliance brands. Lesson: the technology you build for yourself can become a second company.",
+   "cover": "ATOMBERG'S SECOND BUSINESS JUST RAISED **₹82 CR**",
+   "why": "Atomberg is a familiar home brand fresh from its IPO, and selling to other appliance makers is a surprising angle.",
+   "sources": [
+    {
+     "title": "StartupCorners: Funding Recap Dec 24, 2026",
+     "url": "https://startupcorners.com/digest/funding-digest-2026-12-24"
+    },
+    {
+     "title": "NewsAgent Data: Atomberg Innovation raises Rs 81.99 Cr in Series A (feed copy)",
+     "url": "https://newsagentdata.com/news/a/1480335082-atomberg-innovation-raises-rs-81-99-cr-in-series-a-funding"
+    }
+   ],
+   "check": "Weakest sourcing in this list: it does not meet the two-reputable-outlets rule yet. YourStory has the main report (https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round), but the page blocked my access, so open it before posting. The exact amount is reported as ₹81.99 Cr. Search summaries say the round closed on December 10, before the parent's December 18 listing, so avoid implying it was raised after the IPO. Manoj Meena is named as co-founder with Sibabrata Das in search summaries only.",
+   "photo": {
+    "src": "img/news-202612241431-atomberg-innovation.jpg",
+    "credit": "startupcorners.com",
+    "license": "",
+    "from": "https://startupcorners.com/digest/funding-digest-2026-12-24",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612240930-longshot-capital",
    "added": "2026-12-24T09:30",
