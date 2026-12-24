@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-24T14:31",
+ "updated": "2026-12-24T19:30",
  "items": [
+  {
+   "id": "202612241930-milld",
+   "added": "2026-12-24T19:30",
+   "published": "2026-12-24",
+   "headline": "Food YouTuber Bharat Wadhwa of Bharatzkitchen becomes co-founder of protein atta brand MillD, which claims ₹100 Cr ARR in its first year",
+   "company": "MillD",
+   "founder": "Sivaram Briyas",
+   "summary": "High-protein atta brand MillD has made Bharat Wadhwa, the creator behind Bharatzkitchen, a co-founder. He first found the product as a customer, then spent two months helping rework the recipe. The brand launched in November 2025, says it crossed ₹100 Cr in annualised revenue run rate within its first year, and is targeting ₹1,000 Cr in two years.",
+   "post_idea": "Carousel: 'He was a customer. Now he's a co-founder.' Slide 1: Wadhwa with a roti. Slide 2: how he found the product and began recommending it. Slide 3: the numbers (about 15g protein and ₹7 per roti, nearly 6 lakh households, 47% repeat transactions). Slide 4: the ₹1,000 Cr target. Close with: should creators take equity instead of ad fees?",
+   "cover": "HE WAS A CUSTOMER. NOW HE'S CO-FOUNDER OF A **₹100 CR** ATTA BRAND",
+   "why": "It has a familiar face with over 20 million followers, an everyday product and the protein trend. Creator-turned-co-founder is also an aspirational story that people will debate and share.",
+   "sources": [
+    {
+     "title": "ETRetail: MillD brings food creator Bharat Wadhwa on board as co-founder after crossing Rs 100 crore ARR",
+     "url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/milld-brings-food-creator-bharat-wadhwa-on-board-as-co-founder-after-crossing-rs-100-crore-arr/137005475"
+    },
+    {
+     "title": "ETFoodWorld: MillD adds Bharat Wadhwa as co-founder after crossing ₹100 crore ARR",
+     "url": "https://food.economictimes.indiatimes.com/news/food-start-ups/milld-adds-bharat-wadhwa-as-co-founder-after-crossing-100-crore-arr/137010710"
+    }
+   ],
+   "check": "Both sources are Economic Times group sites, and ETFoodWorld largely cites ETRetail. Exchange4media and MediaBrief also covered it, but their pages would not open. The ₹100 Cr is a company-claimed run rate, not audited revenue, so write 'ARR' and 'says'. His equity stake was not mentioned in the text I read.",
+   "photo": {
+    "src": "img/news-202612241930-milld.jpg",
+    "credit": "retail.economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/milld-brings-food-creator-bharat-wadhwa-on-board-as-co-founder-after-crossing-rs-100-crore-arr/137005475",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241930-indmoney",
+   "added": "2026-12-24T19:30",
+   "published": "2026-12-24",
+   "headline": "INDmoney's operating revenue jumps 63% to ₹269 Cr in FY26, and it says it has been profitable since January-March 2026",
+   "company": "INDmoney",
+   "founder": "Ashish Kashyap",
+   "summary": "INDmoney's operating revenue rose 63% to ₹269 Cr in FY26, while its operating expenses fell 14%. Its EBITDA loss shrank 86% to ₹23.6 Cr from ₹164.7 Cr. The company says it has been profitable since the January-March 2026 quarter, based on unaudited accounts.",
+   "post_idea": "Turnaround carousel. Slide 1: the revenue climb, ₹41 Cr (FY23), ₹70 Cr (FY24), ₹165 Cr (FY25), ₹269 Cr (FY26). Slide 2: the EBITDA loss, ₹164.7 Cr to ₹23.6 Cr. Slide 3: where the money comes from, with global investing the biggest share at 34% and F&O at 20%. Lesson: grow revenue faster than costs.",
+   "cover": "REVENUE UP **63%**. COSTS DOWN **14%**. INDMONEY'S BIG TURNAROUND",
+   "why": "Many young investors know or use the app. Revenue rising while costs fall is a simple business lesson that fits a save-worthy carousel.",
+   "sources": [
+    {
+     "title": "Entrackr: INDmoney's operating revenue grows 63% to Rs 269 Cr in FY26",
+     "url": "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101"
+    },
+    {
+     "title": "Business Standard: INDmoney FY26 revenue rises 42% to Rs 302 crore, operating loss narrows",
+     "url": "https://www.business-standard.com/companies/news/indmoney-fy26-revenue-rises-42-to-rs-302-crore-operating-loss-narrows-126122400782_1.html"
+    }
+   ],
+   "check": "Do not write that FY26 was a profitable year: it still had an EBITDA loss. The profit claim comes from the company's unaudited accounts. The 63% is operating revenue; total revenue grew 42% to ₹302 Cr. The EBITDA and cost figures are in Entrackr, not in the Business Standard text I read.",
+   "photo": {
+    "src": "img/news-202612241930-indmoney.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241930-axonwise-sarvam-ai-lohum-and-21-others",
+   "added": "2026-12-24T19:30",
+   "published": "2026-12-24",
+   "headline": "Government commits ₹1,214 Cr to 23 deeptech companies, with ₹250 Cr each for Sarvam AI's parent and Lohum's magnet arm",
+   "company": "Axonwise (Sarvam AI), Lohum and 21 others",
+   "founder": "",
+   "summary": "The Technology Development Board has picked 23 companies for the second cohort of the Research, Development and Innovation (RDI) Scheme, with ₹1,214.33 Cr in committed support. Sarvam AI's parent Axonwise and Lohum Magnets and Energy Solutions are reported to get ₹250 Cr each. Other projects include humanoid robots, surgical robotics, iron-air batteries and quantum technology.",
+   "post_idea": "List carousel: 'India just backed these 23 startups.' Give one slide each to the most visual projects: Sarvam's AI (₹250 Cr), Lohum's rare-earth magnet plant (₹250 Cr), Vyuti's robotics platform (₹189.21 Cr), Chara's rare-earth-free motors (₹107 Cr) and Perceptyne's humanoid robots (₹20 Cr). Close with: which one would you bet on?",
+   "cover": "**₹1,214 CR** FOR **23** STARTUPS: INDIA'S BIG DEEPTECH BET",
+   "why": "Robots, AI and batteries built in India tap into national pride. The list format is easy to save and share, and most of these names will be new to the audience.",
+   "sources": [
+    {
+     "title": "The Hindu BusinessLine: Govt picks Sarvam's Axonwise and 22 others for second Cohort of 23 projects under RDI Scheme",
+     "url": "https://www.thehindubusinessline.com/economy/govt-picks-sarvams-axonwise-and-22-others-for-second-cohort-of-23-projects-under-rdi-scheme/article71852734.ece"
+    },
+    {
+     "title": "Inc42: Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+     "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/"
+    },
+    {
+     "title": "Analytics India Magazine: India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort",
+     "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort"
+    }
+   ],
+   "check": "Company-wise amounts come from Analytics India Magazine; I did not see them in the BusinessLine or Inc42 text I read. Confirm whether the support is a loan, equity or grant before calling it 'free money' or a 'grant'. Sarvam's FY26 results are already covered, so lead with the 23-company list.",
+   "photo": {
+    "src": "img/news-202612241930-axonwise-sarvam-ai-lohum-and-21-others.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/economy/govt-picks-sarvams-axonwise-and-22-others-for-second-cohort-of-23-projects-under-rdi-scheme/article71852734.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241930-indian-startup-ecosystem-longhouse-data",
+   "added": "2026-12-24T19:30",
+   "published": "2026-12-24",
+   "headline": "Indian startups cut nearly 6,400 jobs in 2026, fewer than last year, but AI is now a recurring reason",
+   "company": "Indian startup ecosystem (Longhouse data)",
+   "founder": "",
+   "summary": "Indian startups cut nearly 6,400 jobs across 49 companies in 2026, down from around 9,000 in 2025, according to Longhouse data analysed for ET. AI-led restructuring and cost cutting were recurring reasons this year, while 2025's cuts were driven largely by funding constraints and regulation. Entry-level tech hiring also fell 15-20% from 2025.",
+   "post_idea": "Data carousel: 'Layoffs fell. So why does it feel worse?' Slide 1: 9,000 vs 6,400. Slide 2: what changed, from funding trouble to AI restructuring. Slide 3: entry-level tech hiring down 15-20%, mainly routine development, testing and support roles. Slide 4: what startups want now, people who can deploy, supervise and improve AI systems.",
+   "cover": "**6,400** STARTUP JOBS GONE IN 2026. AI IS A BIG REASON WHY",
+   "why": "It speaks directly to students and early-career followers worried about jobs. The useful takeaway on skills gives them a reason to save it and tag friends.",
+   "sources": [
+    {
+     "title": "The Economic Times: Year in review: How AI-led layoffs reshaped startup workforce in 2026",
+     "url": "https://economictimes.indiatimes.com/tech/startups/year-in-review-ai-led-job-cuts-reshape-startup-workforce-as-layoffs-ease-to-6400-in-2026/articleshow/136990288.cms"
+    },
+    {
+     "title": "ETHRWorld: India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
+     "url": "https://hr.economictimes.indiatimes.com/news/trends/india-startups-cut-nearly-6400-jobs-in-2026-as-ai-adoption-reshapes-the-workforce/137000808"
+    }
+   ],
+   "check": "Both sources are from the Economic Times group and use the same Longhouse dataset, so this is not independently confirmed. The count covers reported cuts only. Do not say AI caused all 6,400: restructuring, cost cutting and closures also played a part.",
+   "photo": {
+    "src": "img/news-202612241930-indian-startup-ecosystem-longhouse-data.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/year-in-review-ai-led-job-cuts-reshape-startup-workforce-as-layoffs-ease-to-6400-in-2026/articleshow/136990288.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612241930-evenflow-brands",
+   "added": "2026-12-24T19:30",
+   "published": "2026-12-23",
+   "headline": "Evenflow adds 10% to its employee stock pool, taking it to about 18.1% of the company, and targets an IPO by 2029",
+   "company": "Evenflow Brands",
+   "founder": "Utsav Agarwal",
+   "summary": "House-of-brands startup Evenflow has expanded its ESOP pool by another 10%, taking it to around 18.1% of the company's equity. Founder and CEO Utsav Agarwal said 5-6% will go to existing employees and the rest is reserved for new hires. The company had FY26 net sales of ₹53.06 Cr, says it is on track to grow 125% this year, and is targeting an IPO by Q4 2029.",
+   "post_idea": "Explainer carousel: 'This founder set aside 18% of his company for his team.' Slide 1: the number. Slide 2: ESOPs explained in two lines. Slide 3: how the new 10% is split. Slide 4: the catch, that ESOPs pay off only if there is an IPO, buyback or sale. Close with: higher salary or ESOPs?",
+   "cover": "THIS STARTUP SET ASIDE **18.1%** OF THE COMPANY FOR ITS TEAM",
+   "why": "Salary versus ESOPs is a proven debate for young professionals, and the post teaches something useful through a real example.",
+   "sources": [
+    {
+     "title": "Entrackr: Evenflow expands ESOP pool to 18.1%, adds another 10% for employees",
+     "url": "https://entrackr.com/snippets/evenflow-expands-esop-pool-to-181-adds-another-10-for-employees-12939202"
+    },
+    {
+     "title": "Scoopearth: Evenflow Expands ESOP Pool To 18.1% With Additional 10% For Employees",
+     "url": "https://scoopearth.com/evenflow-expanded-esop-pool-to-18-1-after-adding-10-for-employees/"
+    }
+   ],
+   "check": "Weakest sourcing of the five: Scoopearth is a smaller outlet and closely mirrors Entrackr. YourStory also covered the growth and IPO plan (https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029), but the page would not open, so check it by hand. The 125% growth and positive cash flow are the founder's claims. The pool is reserved equity, not shares already handed out.",
+   "photo": {
+    "src": "img/news-202612241930-evenflow-brands.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/evenflow-expands-esop-pool-to-181-adds-another-10-for-employees-12939202",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612241431-palmonas",
    "added": "2026-12-24T14:31",
