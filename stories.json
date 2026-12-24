@@ -1,6 +1,421 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "stories": [
+  {
+   "id": "2026-12-24-c-p-krishnan-nair",
+   "date": "2026-12-24",
+   "founder": "C. P. Krishnan Nair",
+   "company": "The Leela Palaces, Hotels and Resorts",
+   "angle": "Late starter",
+   "status": "verified",
+   "cover": "**1 OF 8 CHILDREN** IN A KERALA VILLAGE. AT ABOUT 65, HE OPENS **HIS FIRST HOTEL**. TODAY THE LEELA RUNS **15 HOTELS**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1922.** A village in **Kannur**, Kerala. A government bill collector's family has eight children and very little money. One of the boys is about to get lucky..."
+    },
+    {
+     "visual": "Photo: a rural Kerala schoolroom from the 1930s, archival style",
+     "text": "The local ruler, the raja of **Chirakkal**, notices the boy and is so impressed that he pays for his **entire education**. What will he do with it?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **C. P. Krishnan Nair**. He becomes a captain in the Maratha Light Infantry. In **1951**, he leaves the army. Now he has to start again."
+    },
+    {
+     "visual": "Photo: handloom fabric being woven on a traditional Indian loom",
+     "text": "He goes into textiles, exporting Indian handloom to the West. Then his wife, **Leela**, pushes him to make lace. He sets up his unit in **Sahar, Mumbai**. But his work trips are showing him something else..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "On those trips abroad, he sees the world's grand hotels, like the **Waldorf Astoria**. He has never run a hotel in his life. The idea stays with him anyway."
+    },
+    {
+     "visual": "Photo: Mumbai's Sahar international airport in the 1980s",
+     "text": "**1981.** A new international terminal opens in Sahar, close to his factory. He sees room for a luxury hotel nearby. He is already **59**. Who starts a hotel business at that age?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He does. But it is no quick win. About **five years** pass between the airport opening and the first guests checking in. Most people his age are retiring..."
+    },
+    {
+     "visual": "Photo: The Leela Mumbai hotel exterior",
+     "text": "The Leela Mumbai opens when he is about **65**. He names it after his wife. By the time he dies in **2014**, aged 92, the chain has **eight hotels**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **2019**, Brookfield buys the hotel business. In 2026, The Leela runs **15 hotels**, still carrying his wife's name. He didn't start early. He just started."
+    }
+   ],
+   "caption": "He opened his first hotel at the age most people retire.\n\nOne of eight children in a Kannur village.\nA raja paid for his education.\nHe became an army captain, then left in 1951.\nHe built a textile export business.\nAt 59, he spotted a gap next to Mumbai's new airport terminal.\nAt about 65, he opened The Leela Mumbai, named after his wife.\n\nToday The Leela runs 15 hotels across India.\n\nYour best chapter may not have started yet.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #TheLeela #CaptainNair #LateStarter #IndianFounders #StartupIndia",
+   "sources": [
+    {
+     "title": "C. P. Krishnan Nair - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/C._P._Krishnan_Nair"
+    },
+    {
+     "title": "Captain C.P. Krishnan Nair: The unlikely Indian hotelier",
+     "url": "https://www.khaleejtimes.com/lifestyle/books/captain-c-p-krishnan-nair-the-unlikely-indian-hotelier"
+    },
+    {
+     "title": "Leela Group's Captain Krishnan Nair – Visionary with a keen sense of destiny",
+     "url": "https://www.ibtimes.co.in/leela-groups-captain-krishnan-nair-visionary-keen-sense-destiny-794162"
+    },
+    {
+     "title": "Leela founder Captain Nair dead at 92",
+     "url": "https://hotelsmag.com/news/leela-founder-captain-nair-dead-at-92/"
+    },
+    {
+     "title": "The Leela marks 40 years of Indian luxury hospitality",
+     "url": "https://www.asianhospitality.com/the-leela-40-years-indian-luxury-expansion/"
+    },
+    {
+     "title": "The Leela: Scaling luxury without diluting the brand",
+     "url": "https://www.bwhotelier.com/article/the-leela-scaling-luxury-without-diluting-the-brand-625194"
+    }
+   ],
+   "checks": [
+    "First hotel year: The Leela says 1986; Wikipedia's biography and IBTimes say 1987. He was born on 9 Feb 1922, so he was 64 or 65. HOTELSMag says he entered hotels at 65. Keep the word 'about'.",
+    "Age 59 in 1981 is calculated from his birth date, not quoted from a source.",
+    "The raja paying for his education is in Khaleej Times (biographer Bachi Karkaria) and Wikipedia. They describe the moment differently, so the slide leaves out the details.",
+    "The wife's push to make lace comes only from the biographer's interview. The Sahar lace unit is from Wikipedia.",
+    "The date he joined the army differs (1942 or 1946), so it is left out.",
+    "The 15 hotels figure is from 2026 (company press release and BW Hotelier). It is the company's size under Brookfield, not what Nair built himself.",
+    "Left out as single-source: his father's Rs 9 a month salary and disputes over permissions for the first hotel.",
+    "Business Standard, Mint and Economic Times obituaries could not be opened. Check one by hand if possible."
+   ],
+   "photo": {
+    "src": "img/2026-12-24-c-p-krishnan-nair.jpg",
+    "credit": "Akashthiruvoth",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/C._P._Krishnan_Nair",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-24-c-p-krishnan-nair/01.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/02.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/03.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/04.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/05.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/06.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/07.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/08.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/09.jpg",
+    "slides/2026-12-24-c-p-krishnan-nair/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-24-anita-dongre",
+   "date": "2026-12-24",
+   "founder": "Anita Dongre",
+   "company": "House of Anita Dongre",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "**2 SEWING MACHINES** ON A MUMBAI BALCONY. STORES REJECT HER CLOTHES. SO SHE BUILDS HER OWN BRAND, WITH NEARLY **₹800 CRORE** IN SALES.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**Mumbai.** A middle-class family with **six children**. No woman in this family has ever gone out to work. One daughter wants to change that..."
+    },
+    {
+     "visual": "Photo: two old sewing machines on a small Mumbai apartment balcony",
+     "text": "She studies fashion at SNDT and works for a couple of years. Then she sets up **two sewing machines** on her balcony. Her family isn't convinced. Will anyone buy the clothes?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Anita Dongre**. She carries suitcases full of samples into wholesale markets run mostly by men. By **1995**, she is making western clothes for Indian women. Then she hits a wall."
+    },
+    {
+     "visual": "Photo: a busy Mumbai garment wholesale market",
+     "text": "Stores **refuse** to stock her designs. Malls and brands turn her down too. She has the clothes, but nowhere to sell them. What now?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "She stops waiting for a yes. If nobody will stock her clothes, she'll sell them under **her own label**. She calls it **AND**, western wear for Indian women."
+    },
+    {
+     "visual": "Photo: an AND store front in an Indian mall",
+     "text": "**1999.** She opens her own store at **Crossroads**, one of India's first malls. The designer who was turned away now has her own front door. But one label isn't enough..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her brother and sister help run the business. **Global Desi** follows, then bridal wear. In **2015**, she launches **Grassroot**, built around the work of rural artisans."
+    },
+    {
+     "visual": "Photo: Anita Dongre with artisans or at a fashion show",
+     "text": "Her clothes reach Priyanka Chopra and **Beyoncé**. The balcony business grows to more than **270 stores** and about **2,500 people**. And the sales?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Nearly **₹800 crore** in the year before the pandemic. Today her name is on the door in India and abroad. They wouldn't give her a shelf. So she built the store."
+    }
+   ],
+   "caption": "Stores refused to stock her clothes. So she opened her own.\n\nOne of six children in a middle-class Mumbai family.\nThe first woman in her family to go out and work.\nShe started with two sewing machines on a balcony.\nStores and malls said no to her designs.\nShe launched her own label, AND.\nIn 1999, she opened her own store in one of India's first malls.\n\nBy FY 2019-20, sales were nearly ₹800 crore.\n\nIf they won't give you a shelf, build the store.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #AnitaDongre #WomenFounders #IndianFashion #IndianFounders #WomenInBusiness",
+   "sources": [
+    {
+     "title": "Blazing a Trail: Women in Leadership | Anita Dongre",
+     "url": "https://www.egonzehnder.com/functions/diversity-equity-inclusion/insights/blazing-a-trail-women-in-leadership-anita-dongre"
+    },
+    {
+     "title": "A Fashion Empire That Stayed Rooted: Anita Dongre's Enduring Legacy",
+     "url": "https://elle.in/fashion/anita-dongres-enduring-legacy-11882460"
+    },
+    {
+     "title": "Combining Creativity With Commercials is World-famous Designer Anita Dongre",
+     "url": "https://india.entrepreneur.com/growth-strategies/combining-creativity-with-commercials-is-world-famous/286015"
+    },
+    {
+     "title": "Meet Anita Dongre, who earned Rs 3.33 crore per day selling dresses; had started with 2 sewing machines",
+     "url": "https://dnaindia.com/business/report-meet-anita-dongre-woman-who-started-with-2-sewing-machines-now-earns-rs-1000-crore-revenue-3037398"
+    },
+    {
+     "title": "Meet India's richest fashion designer, who owns Rs 1000 crore firm, styles Nita Ambani, Radhika Merchant, net worth is Rs...",
+     "url": "https://www.india.com/lifestyle/meet-indias-richest-fashion-designer-who-owns-rs-1000-crore-firm-styles-nita-ambani-radhika-merchant-net-worth-is-rs-7248060/"
+    },
+    {
+     "title": "Anita Dongre - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anita_Dongre"
+    }
+   ],
+   "checks": [
+    "Sales are an old figure: DNA gives Rs 789 crore for 2019 and India.com says nearly Rs 800 crore in FY 2019-20. No confirmed newer number was found. Reports of Rs 1,000 crore and Rs 1,400 crore are estimates or valuations, so they are left out.",
+    "Start date is unclear: Elle says she started in 1995, DNA says the company was formed in 1995 after earlier work, and Entrepreneur dates AND to 1998. The slides give no date for the sewing machines or for AND.",
+    "She describes the start as a balcony (Egon Zehnder, Entrepreneur). Elle says 'a small unit'.",
+    "The rejections come from Elle and India.com (also a 2024 DNA article), not from a direct quote by her. No source gives a number of rejections.",
+    "The 1999 Crossroads store is confirmed in Elle only among the pages opened. DNA says vaguely that another store came within four years of 1995.",
+    "Store count is from press reports (over 270 in India.com, 280 in DNA). Staff count of about 2,500 is from 2023.",
+    "The suitcase detail comes only from her Egon Zehnder interview.",
+    "A small loan from her father appears in India.com, but no amount is given, so it is left out."
+   ],
+   "photo": {
+    "src": "img/2026-12-24-anita-dongre.jpg",
+    "credit": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "from": "https://en.wikipedia.org/wiki/Anita_Dongre",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-24-anita-dongre/01.jpg",
+    "slides/2026-12-24-anita-dongre/02.jpg",
+    "slides/2026-12-24-anita-dongre/03.jpg",
+    "slides/2026-12-24-anita-dongre/04.jpg",
+    "slides/2026-12-24-anita-dongre/05.jpg",
+    "slides/2026-12-24-anita-dongre/06.jpg",
+    "slides/2026-12-24-anita-dongre/07.jpg",
+    "slides/2026-12-24-anita-dongre/08.jpg",
+    "slides/2026-12-24-anita-dongre/09.jpg",
+    "slides/2026-12-24-anita-dongre/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-24-dinesh-agarwal",
+   "date": "2026-12-24",
+   "founder": "Dinesh Agarwal",
+   "company": "IndiaMART",
+   "angle": "Bootstrapped",
+   "status": "verified",
+   "cover": "HE QUITS HIS US JOB AND STARTS UP IN DELHI WITH **₹40,000**. 23 YEARS LATER, HIS COMPANY LAUNCHES A **₹474 CRORE IPO**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**August 1995.** India gets public internet access. Across the world in America, an Indian engineer with a well-paid job at **HCL** hears the news. He can't stop thinking about it..."
+    },
+    {
+     "visual": "Photo: a 1990s desktop computer with a dial-up modem",
+     "text": "He comes from **Nanpara**, a small town in Uttar Pradesh. He has already worked on India's first railway reservation system. Now he wants to go home and build something online. But what?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Dinesh Agarwal** quits and moves back to India. In **1996**, he and his cousin Brijesh start IndiaMART with **₹40,000**. The whole country has only about **15,000** internet users."
+    },
+    {
+     "visual": "Photo: stacks of paper envelopes ready for posting",
+     "text": "His plan is to put India's exporters online. The government won't let him use its exporter directories. So he posts a **free listing form** to the sellers himself. Who will pack all those envelopes?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**His family.** His mother and his wife help with the mailers. Few sellers use email, so buyer enquiries are sent on to them on paper. An internet company, running on the post office."
+    },
+    {
+     "visual": "Photo: Nirula's restaurant in Delhi, archival",
+     "text": "The food chain **Nirula's** becomes an early big client. By around 2001, IndiaMART has about **1,000 customers**. Then comes **9/11**. Export business slumps and clients drop away."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The company survives, with **no outside investors** for its first 10 years. Then, in **2007-08**, trouble hits the US market. A business built on exports needs a new plan..."
+    },
+    {
+     "visual": "Photo: a small Indian factory or wholesale trader at work",
+     "text": "So he **turns to India**. Instead of chasing foreign buyers, IndiaMART helps Indian businesses find each other. In **2019**, it goes public with a **₹474 crore IPO**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In the September 2026 quarter, IndiaMART earns **₹429 crore** in revenue, with about **2.17 lakh** paying suppliers. It began with ₹40,000, a free form and a family packing envelopes."
+    }
+   ],
+   "caption": "His internet company ran on envelopes packed by his family.\n\nDinesh Agarwal left a well-paid US job to come home.\nHe started IndiaMART in 1996 with ₹40,000.\nIndia had only about 15,000 internet users.\nHe posted free listing forms to sellers, with his mother and wife helping.\n9/11 hit his export business hard.\nIn 2007-08, he turned the company towards India.\n\nIn 2019, IndiaMART went public with a ₹474 crore IPO.\n\nStart with what you have, and who you have.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #IndiaMART #DineshAgarwal #Bootstrapped #IndianFounders #StartupIndia",
+   "sources": [
+    {
+     "title": "The making of IndiaMart from Rs 40,000 to Rs 474 crore IPO | YourStory",
+     "url": "https://corporate.indiamart.com/2019/06/29/the-making-of-indiamart-from-rs-40000-to-rs-474-crore-ipo/"
+    },
+    {
+     "title": "How Dinesh Agarwal built a Rs 200-crore firm IndiaMart from a seed capital for Rs 40,000",
+     "url": "https://corporate.indiamart.com/2014/08/11/how-dinesh-agarwal-built-a-rs-200-crore-firm"
+    },
+    {
+     "title": "How Dinesh Agarwal built the Alibaba of India",
+     "url": "https://corporate.indiamart.com/2016/07/20/how-dinesh-agarwal-built-the-alibaba-of-india"
+    },
+    {
+     "title": "Dinesh Agarwal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dinesh_Agarwal"
+    },
+    {
+     "title": "IndiaMART - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/IndiaMART"
+    },
+    {
+     "title": "IndiaMART InterMESH Limited releases Q2FY27 results, reports consolidated Revenue Rs. 429 Crore, representing a growth of 10%",
+     "url": "https://corporate.indiamart.com/2026/10/27/indiamart-intermesh-limited-releases-q2fy27-results-reports-consolidated-revenue-rs-429-crore-representing-a-growth-of-10/"
+    }
+   ],
+   "checks": [
+    "Return date differs: Wikipedia says he resigned in August 1995, Tech in Asia says he returned in 1995, and his own 2014 account says he decided to return in 1996. The slides date only the internet launch and the founding.",
+    "He says he came from a business family with some savings, so do not present this as a rags to riches story.",
+    "The 1,000 customers date differs: his 2014 account says 1999, Tech in Asia says 1,000 paying customers in 2001.",
+    "Accounts of 9/11 conflict: YourStory says staff were laid off, but Tech in Asia says he fired no one. The slides do not mention layoffs. His figure of a nearly 40% revenue fall is also left out as single-source.",
+    "The IPO opened for subscription in June 2019 and Wikipedia dates the listing to July 2019. The 23 years is counted from 1996.",
+    "The Rs 429 crore is one quarter's consolidated revenue (Q2 FY27), not annual. It and the 217K paying suppliers come from the company's own press release.",
+    "Several sources are press articles republished on IndiaMART's own site. The original YourStory page could not be opened."
+   ],
+   "photo": {
+    "src": "img/2026-12-24-dinesh-agarwal.jpg",
+    "credit": "corporate.indiamart.com",
+    "license": "",
+    "from": "https://corporate.indiamart.com/2019/06/29/the-making-of-indiamart-from-rs-40000-to-rs-474-crore-ipo/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-24-dinesh-agarwal/01.jpg",
+    "slides/2026-12-24-dinesh-agarwal/02.jpg",
+    "slides/2026-12-24-dinesh-agarwal/03.jpg",
+    "slides/2026-12-24-dinesh-agarwal/04.jpg",
+    "slides/2026-12-24-dinesh-agarwal/05.jpg",
+    "slides/2026-12-24-dinesh-agarwal/06.jpg",
+    "slides/2026-12-24-dinesh-agarwal/07.jpg",
+    "slides/2026-12-24-dinesh-agarwal/08.jpg",
+    "slides/2026-12-24-dinesh-agarwal/09.jpg",
+    "slides/2026-12-24-dinesh-agarwal/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-24-tarun-mehta",
+   "date": "2026-12-24",
+   "founder": "Tarun Mehta",
+   "company": "Ather Energy",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "TWO IIT FRIENDS MISS THEIR LAUNCH DATE BY YEARS. A **₹154 CRORE** QUARTERLY LOSS BECOMES ATHER'S **FIRST PROFIT: ₹1.26 CRORE**.",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2013.** Two young engineers from **IIT Madras** have an idea. They want to build a better battery for India's electric scooters. Then they start talking to the people who ride them..."
+    },
+    {
+     "visual": "Photo: a basic early electric scooter on an Indian street",
+     "text": "The battery isn't the only problem. Riders are unhappy with **the scooters themselves**. Many are built on imported designs. So a better battery won't be enough. What will?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Tarun Mehta** and **Swapnil Jain** decide to build the **whole scooter**, from scratch, in India. They call the company Ather Energy. Now they need someone to believe in them."
+    },
+    {
+     "visual": "Photo: Tarun Mehta and Swapnil Jain in the early Ather workshop",
+     "text": "**December 2014.** Flipkart founders Sachin and Binny Bansal lead a seed round of about **₹6 crore**. Tiger Global invests the next year. The pressure is on to show a real scooter."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**February 2016.** They unveil the **S340**. The plan is to have it ready for production by the end of the year. Within months, it's clear that won't happen..."
+    },
+    {
+     "visual": "Photo: the Ather S340 prototype on stage",
+     "text": "Designing everything from scratch is slow, and experienced people are hard to find. The scooter reaches the road only in **2018**, about **two years late**. Can they ever build it at scale?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They bet on their own factory in **Hosur**, Tamil Nadu, and get it ready during the pandemic. Production starts in **January 2021**. Sales grow. But so do the bills."
+    },
+    {
+     "visual": "Photo: the Ather factory line in Hosur",
+     "text": "**May 2025.** Ather lists on the stock market, still making losses. In the September 2025 quarter alone, it loses **₹154 crore**. Will this company ever make money?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "One year later, it does. In the September 2026 quarter, Ather sells **93,211** scooters and posts its first profit, **₹1.26 crore**. It took **13 years**. They were late. They weren't wrong."
+    }
+   ],
+   "caption": "It took them 13 years to make their first quarterly profit.\n\nTwo IIT Madras friends set out to build a better battery in 2013.\nRiders told them the scooters were the real problem.\nSo they built a whole scooter from scratch.\nThey missed their launch target by about two years.\nThey built their own factory in Hosur and got it ready during the pandemic.\nThey went public in 2025, still making losses.\n\nIn the September 2026 quarter, Ather made a ₹1.26 crore profit on 93,211 scooters sold.\n\nLate is not the same as wrong.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #AtherEnergy #TarunMehta #YoungFounders #IndianFounders #ElectricVehicles",
+   "sources": [
+    {
+     "title": "Ather and the Art of Survival: How the EV Start-up Held Its Ground Against India's Auto Giants",
+     "url": "https://www.outlookbusiness.com/amp/story/magazine/ather-and-the-art-of-survival-how-the-ev-start-up-held-its-ground-against-indias-auto-giants"
+    },
+    {
+     "title": "Tarun Mehta & Swapnil Jain: Electrifying scooters",
+     "url": "https://www.forbesindia.com/article/30-under-30-2018/tarun-mehta-swapnil-jain-electrifying-scooters/49385/1"
+    },
+    {
+     "title": "Flipkart's Founders Lead $1M Investment In Electric Scooter Startup Ather",
+     "url": "https://techcrunch.com/2014/12/03/flipkarts-founders-lead-1m-investment-in-electric-scooter-startup-ather/"
+    },
+    {
+     "title": "Ather Energy Turns Profitable in Q2 FY27 as Revenue Jumps 63%",
+     "url": "https://www.autocarpro.in/news/ather-energy-turns-profitable-in-q2-fy27-as-revenue-jumps-63-percent-135469"
+    },
+    {
+     "title": "Ather Turns Profitable In Q2, Posts ₹1.3 Cr PAT",
+     "url": "https://inc42.com/buzz/ather-turns-profitable-in-q2-posts-%E2%82%B91-3-cr-pat/"
+    },
+    {
+     "title": "Ather Energy - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ather_Energy"
+    }
+   ],
+   "checks": [
+    "The profit is for one quarter only (Q2 FY27). Ather still had a net loss of Rs 49.83 crore for the first half of FY27, so never call it profitable for the year.",
+    "Inc42 notes the profit was helped by Rs 62.7 crore of other income. Operating revenue alone was below total expenses.",
+    "'First profit' relies on Outlook Business, which says Ather turned profitable in the September quarter, and a Finimize headline seen in search but not opened.",
+    "The seed round was reported as $1 million. About Rs 6 crore is our own conversion at roughly the 2014 exchange rate.",
+    "'About two years late' is calculated from the December 2016 production target and the 2018 road launch in Outlook Business. The exact 2018 delivery date was not confirmed.",
+    "The May 2025 listing is confirmed on Wikipedia. A Business Standard search result also mentions a May listing, but that page was not opened.",
+    "Outlook Business says the early 450 cost nearly Rs 3.7 lakh to make and sold for about Rs 1.2 lakh. It is a strong detail but single-source, so it is left out.",
+    "Tarun Mehta has no Wikipedia page of his own; his name redirects to Ather Energy. Swapnil Jain is an equal co-founder, so tag both."
+   ],
+   "photo": {
+    "src": "img/2026-12-24-tarun-mehta.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/amp/story/magazine/ather-and-the-art-of-survival-how-the-ev-start-up-held-its-ground-against-indias-auto-giants",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-24-tarun-mehta/01.jpg",
+    "slides/2026-12-24-tarun-mehta/02.jpg",
+    "slides/2026-12-24-tarun-mehta/03.jpg",
+    "slides/2026-12-24-tarun-mehta/04.jpg",
+    "slides/2026-12-24-tarun-mehta/05.jpg",
+    "slides/2026-12-24-tarun-mehta/06.jpg",
+    "slides/2026-12-24-tarun-mehta/07.jpg",
+    "slides/2026-12-24-tarun-mehta/08.jpg",
+    "slides/2026-12-24-tarun-mehta/09.jpg",
+    "slides/2026-12-24-tarun-mehta/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-23-ram-chandra-agarwal",
    "date": "2026-12-23",
@@ -7185,19 +7600,7 @@
     "license": "CC BY-SA 4.0",
     "from": "https://en.wikipedia.org/wiki/Arunachalam_Muruganantham",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-02-arunachalam-muruganantham/01.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/02.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/03.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/04.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/05.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/06.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/07.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/08.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/09.jpg",
-    "slides/2026-12-02-arunachalam-muruganantham/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-02-rajni-bector",
@@ -7286,19 +7689,7 @@
     "license": "",
     "from": "https://thebetterindia.com/244880/rajni-bector-mrs-bectors-cremica-ipo-biscuits-sauces-bread-ice-cream-women-entrepreneur-success-story-him16",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-02-rajni-bector/01.jpg",
-    "slides/2026-12-02-rajni-bector/02.jpg",
-    "slides/2026-12-02-rajni-bector/03.jpg",
-    "slides/2026-12-02-rajni-bector/04.jpg",
-    "slides/2026-12-02-rajni-bector/05.jpg",
-    "slides/2026-12-02-rajni-bector/06.jpg",
-    "slides/2026-12-02-rajni-bector/07.jpg",
-    "slides/2026-12-02-rajni-bector/08.jpg",
-    "slides/2026-12-02-rajni-bector/09.jpg",
-    "slides/2026-12-02-rajni-bector/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-02-paras-chopra",
@@ -7382,19 +7773,7 @@
     "license": "",
     "from": "https://inc42.com/startups/wingify-paras-chopra-saas-startup/",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-02-paras-chopra/01.jpg",
-    "slides/2026-12-02-paras-chopra/02.jpg",
-    "slides/2026-12-02-paras-chopra/03.jpg",
-    "slides/2026-12-02-paras-chopra/04.jpg",
-    "slides/2026-12-02-paras-chopra/05.jpg",
-    "slides/2026-12-02-paras-chopra/06.jpg",
-    "slides/2026-12-02-paras-chopra/07.jpg",
-    "slides/2026-12-02-paras-chopra/08.jpg",
-    "slides/2026-12-02-paras-chopra/09.jpg",
-    "slides/2026-12-02-paras-chopra/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-02-jyothi-reddy",
@@ -7480,19 +7859,7 @@
     "license": "",
     "from": "https://gulfnews.com/friday/art-people/from-farm-labourer-to-ceo-1.1717706",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-02-jyothi-reddy/01.jpg",
-    "slides/2026-12-02-jyothi-reddy/02.jpg",
-    "slides/2026-12-02-jyothi-reddy/03.jpg",
-    "slides/2026-12-02-jyothi-reddy/04.jpg",
-    "slides/2026-12-02-jyothi-reddy/05.jpg",
-    "slides/2026-12-02-jyothi-reddy/06.jpg",
-    "slides/2026-12-02-jyothi-reddy/07.jpg",
-    "slides/2026-12-02-jyothi-reddy/08.jpg",
-    "slides/2026-12-02-jyothi-reddy/09.jpg",
-    "slides/2026-12-02-jyothi-reddy/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-01-kalpana-saroj",
