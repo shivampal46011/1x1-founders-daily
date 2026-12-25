@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-25T14:47",
+ "updated": "2026-12-25T19:30",
  "items": [
+  {
+   "id": "202612251930-straive",
+   "added": "2026-12-25T19:30",
+   "published": "2026-12-25",
+   "headline": "AI and data firm Straive files for a ₹3,000 Cr IPO, but none of the money goes to the company",
+   "company": "Straive",
+   "founder": "",
+   "summary": "Straive, formerly SPi Global, has filed draft papers for an IPO of up to ₹3,000 Cr. It is entirely an offer for sale, so the money goes to entities of its owner EQT, not to Straive. FY26 revenue rose about 20% to ₹3,483 Cr.",
+   "post_idea": "5-slide explainer: the ₹3,000 Cr filing, who is selling, fresh issue vs offer for sale, the revenue growth, then ask 'Would you buy an IPO where the company gets ₹0?'",
+   "cover": "THIS COMPANY FILED FOR A **₹3,000 CR** IPO. IT WILL GET **₹0**",
+   "why": "The ₹0 twist stops the scroll and teaches first-time investors how an offer for sale works.",
+   "sources": [
+    {
+     "title": "Free Press Journal: Data Analytics Firm Straive Files For ₹3,000 Crore IPO In India",
+     "url": "https://www.freepressjournal.in/business/data-analytics-firm-straive-files-for-3000-crore-ipo-in-india"
+    },
+    {
+     "title": "TheReader.AI (crediting Economic Times): EQT-backed Straive files DRHP for Rs 3,000 crore IPO",
+     "url": "https://thereader.ai/news/market/eqt-backed-straive-files-drhp-for-rs-3000-crore-ipo-6b2e54f88d467c95401cf792"
+    },
+    {
+     "title": "Lapaas Voice: Straive's Draft Prospectus Confirms ₹3,000 Crore IPO Entirely an OFS",
+     "url": "https://lapaasvoice.com/eqt-backed-straive-files-drhp-for-%E2%82%B93000-crore-ipo-in-india"
+    }
+   ],
+   "check": "The Reuters and Economic Times originals could not be opened, and TheReader.AI uses AI-written summaries, so confirm the seller split and revenue in the draft prospectus. Only Lapaas Voice reports that FY26 profit fell to about ₹374 Cr from ₹408 Cr. Reports differ on whether Straive is based in Mumbai or Singapore. The $2.5 Bn valuation is from a July report, not the filing. No founder is named in the sources.",
+   "photo": {
+    "src": "img/news-202612251930-straive.jpg",
+    "credit": "freepressjournal.in",
+    "license": "",
+    "from": "https://www.freepressjournal.in/business/data-analytics-firm-straive-files-for-3000-crore-ipo-in-india",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251930-cloudsek",
+   "added": "2026-12-25T19:30",
+   "published": "2026-12-25",
+   "headline": "CloudSEK's CEO says a ransomware gang hit back with a 'massive AI attack' after his startup exposed it",
+   "company": "CloudSEK",
+   "founder": "Rahul Sasi",
+   "summary": "Cybersecurity startup CloudSEK published an investigation into ransomware group WhiteArmor on December 17. CEO Rahul Sasi now alleges the group launched an AI-driven attack campaign to get the research deleted, and says 'We won't be backing down'. WhiteArmor claims it stole about 18 GB of CloudSEK data, which has not been independently verified.",
+   "post_idea": "Timeline carousel: the exposé on Dec 17, the gang's leak-site listing on Dec 22, Sasi's LinkedIn reply on Dec 23, what each side claims, and what is still unverified. Put the quote on its own slide.",
+   "cover": "HE EXPOSED A RANSOMWARE GANG. THEN CAME A **'MASSIVE AI ATTACK'**",
+   "why": "It is a founder-versus-hackers story with a strong quote and a timely AI angle.",
+   "sources": [
+    {
+     "title": "Inc42: CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+     "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/"
+    },
+    {
+     "title": "IANS: CloudSEK allegedly hit by cyberattack, hackers claim data theft",
+     "url": "https://ianslive.in/cloudsek-allegedly-hit-by-cyberattack-hackers-claim-data-theft--20261223155202"
+    }
+   ],
+   "check": "The AI attack is Sasi's allegation and the 18 GB theft is the hackers' claim, so keep 'alleges' and 'claims' in the post. Unnamed sources close to CloudSEK deny a breach, but the company had not replied to Inc42. The story first broke on Dec 23; Inc42's report is from Dec 25. Look for an official CloudSEK statement before posting.",
+   "photo": {
+    "src": "img/news-202612251930-cloudsek.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251930-indian-startup-ipos-sedemac-tonbo-imaging-turtlemi",
+   "added": "2026-12-25T19:30",
+   "published": "2026-12-25",
+   "headline": "India's 22 new-age tech IPOs of 2026 were worth ₹32,860 Cr: one stock is up 180%, another is down 64%",
+   "company": "Indian startup IPOs (SEDEMAC, Tonbo Imaging, Turtlemint)",
+   "founder": "",
+   "summary": "Inc42 counts 22 new-age tech IPOs in 2026, worth about ₹32,860 Cr in total. As of December 22, SEDEMAC was up 180% from its issue price and Tonbo Imaging was up 173%. Turtlemint was down 64% and Snapdeal parent AceVector was down 51%.",
+   "post_idea": "Winners vs losers scoreboard carousel: the total, top 3 (SEDEMAC, Tonbo, Shadowfax), bottom 3 (Turtlemint, AceVector, Purple Style Labs), and the lesson that a big IPO does not guarantee returns.",
+   "cover": "**22** STARTUP IPOS IN 2026. ONE IS UP **180%**, ANOTHER IS DOWN 64%",
+   "why": "Year-end scoreboards get saved and shared, and people will comment with the IPOs they applied for.",
+   "sources": [
+    {
+     "title": "Inc42: Big Offers, Uneven Rewards: Inside India's 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+     "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/"
+    },
+    {
+     "title": "Inc42: Ather Soars, Fino Falters: Inside New-Age Tech Stocks' Divided 2026",
+     "url": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/"
+    },
+    {
+     "title": "Groww: Tonbo Imaging India Shares List at 65% Premium on NSE",
+     "url": "https://groww.in/blog/tonbo-imaging-india-shares-list-at-65-percent-premium-on-nse"
+    }
+   ],
+   "check": "The 22-IPO total and the return figures come only from Inc42; Groww confirms just Tonbo's listing. This does not fully meet the two-outlet rule, so check current prices against issue prices on NSE or BSE first. Your page has already covered 2026's biggest IPO paydays for investors, so keep this one on stock returns. Add a 'not investment advice' line.",
+   "photo": {
+    "src": "img/news-202612251930-indian-startup-ipos-sedemac-tonbo-imaging-turtlemi.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251930-milky-mist",
+   "added": "2026-12-25T19:30",
+   "published": "2026-12-24",
+   "headline": "He left school at 16 to rescue the family milk business. Milky Mist was worth about ₹13,970 Cr on listing day",
+   "company": "Milky Mist",
+   "founder": "T. Sathish Kumar",
+   "summary": "A December 24 list of small-town founders who made it big in 2026 features Milky Mist's T. Sathish Kumar, who left school at 16 in 1994 to rescue his family's milk business in Erode. He stopped selling liquid milk, and the company was making paneer by 1995. Its ₹1,553 Cr IPO listed in August, and FY26 profit rose 176% to ₹127 Cr.",
+   "post_idea": "Founder-story reel or carousel: Erode in 1994, the decision to stop selling liquid milk, paneer in 1995, ₹3,138 Cr FY26 revenue, then listing day. Lesson: change the product, not just the effort.",
+   "cover": "LEFT SCHOOL AT **16**. BUILT A DAIRY BRAND WORTH **₹13,970 CR** ON LISTING DAY",
+   "why": "A small-town founder, a familiar product and one clear decision make this easy to relate to and share.",
+   "sources": [
+    {
+     "title": "IndianStartupNews: 10 founders from small-town India who made it big in 2026",
+     "url": "https://indianstartupnews.com/isn-rewind/10-founders-from-small-town-india-who-made-it-big-in-2026-12943928"
+    },
+    {
+     "title": "Entrackr: Milky Mist makes strong debut, lists at 18% premium",
+     "url": "https://entrackr.com/news/milky-mist-makes-strong-debut-lists-at-18-premium-12391136"
+    }
+   ],
+   "check": "This is a year-end feature, not breaking news: the listing was on August 18, 2026. The market value is from listing day, so check today's figure. The school and paneer details come only from IndianStartupNews. He took over a family business, so do not say he started from zero.",
+   "photo": {
+    "src": "img/news-202612251930-milky-mist.jpg",
+    "credit": "indianstartupnews.com",
+    "license": "",
+    "from": "https://indianstartupnews.com/isn-rewind/10-founders-from-small-town-india-who-made-it-big-in-2026-12943928",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612251447-quest-global",
    "added": "2026-12-25T14:47",
