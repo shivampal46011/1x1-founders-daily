@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-24T19:30",
+ "updated": "2026-12-25T14:47",
  "items": [
+  {
+   "id": "202612251447-quest-global",
+   "added": "2026-12-25T14:47",
+   "published": "2026-12-24",
+   "headline": "Quest Global files for a ₹10,766 Cr IPO after a year of ₹10,147 Cr revenue",
+   "company": "Quest Global",
+   "founder": "Ajit Prabhu",
+   "summary": "Engineering services company Quest Global filed draft IPO papers with SEBI on December 24 to raise up to ₹10,766 Cr. That is a fresh issue of up to ₹4,800 Cr plus up to ₹5,966 Cr of shares sold by founders and existing investors. FY26 revenue rose 19.39% to ₹10,146.8 Cr and profit rose 25.53% to ₹897.8 Cr.",
+   "post_idea": "Carousel: 'The ₹10,000 Cr company you have never heard of'. Slide 1 the IPO size, slide 2 what engineering R&D services are, slide 3 revenue and profit, slide 4 only 12.9% of revenue comes from India, slide 5 where the IPO money goes, slide 6 Prabhu's February line to Reuters that the next five to ten years are 'a time for engineering renaissance'.",
+   "cover": "HE CO-FOUNDED A **₹10,147 CR** COMPANY. NOW IT WANTS A **₹10,766 CR** IPO",
+   "why": "A huge, profitable founder-led company that most young Indians don't know. Engineering students will tag each other.",
+   "sources": [
+    {
+     "title": "Economic Times (Bloomberg): Carlyle-backed Quest Global files for $1.2 billion IPO",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
+    },
+    {
+     "title": "Kotak Neo: Quest Global IPO seeks up to ₹10,766 crore",
+     "url": "https://www.kotakneo.com/news/ipos/quest-global-ipo-seeks-up-to-10766-crore-as-carlyle-backed-engineering-firm-files-draft-papers-with-sebi/"
+    },
+    {
+     "title": "Reuters via Yahoo Finance (Feb 2026, background and quote): Quest Global plans India IPO, CEO says",
+     "url": "https://finance.yahoo.com/news/carlyle-backed-quest-global-plans-183230564.html"
+    }
+   ],
+   "check": "SEBI approval is pending, and there is no price band or date yet. More than half the issue is existing holders selling, so do not write that the company is raising the full ₹10,766 Cr. The revenue and profit figures come from Kotak Neo; match them to the DRHP.",
+   "photo": {
+    "src": "img/news-202612251447-quest-global.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251447-vasudeva",
+   "added": "2026-12-25T14:47",
+   "published": "2026-12-25",
+   "headline": "'This boy from Mumbai's slums': 20-year-old founder thanks Anand Mahindra for praising his water startup",
+   "company": "Vasudeva",
+   "founder": "Piyush Jha",
+   "summary": "Anand Mahindra praised Vasudeva, a startup founded by 20-year-old IIT Madras student Piyush Jha. Its VarunaX reactor treats factory wastewater without energy-hungry blowers or a grid connection. Jha replied, 'Anand sir, your words mean more than I can express to this boy from Mumbai's slums,' and Mahindra answered, 'Your success is vital for the future.'",
+   "post_idea": "Reel or 5-slide story: open on Jha's reply as a quote card, then who he is, what VarunaX does in one simple diagram, what Mahindra said, and the takeaway: pick a boring, dirty problem that every factory has.",
+   "cover": "FROM MUMBAI'S SLUMS TO ANAND MAHINDRA'S PRAISE **AT 20**",
+   "why": "An underdog story with a very young founder, a well-known name and a real product. Highly shareable among students.",
+   "sources": [
+    {
+     "title": "Hindustan Times: IITian founder recalls Mumbai slum roots while thanking Anand Mahindra",
+     "url": "https://www.hindustantimes.com/trending/iitian-founder-recalls-mumbai-slum-roots-while-thanking-anand-mahindra-for-hailing-his-clean-tech-startup-101798194371445.html"
+    },
+    {
+     "title": "Briev: Anand Mahindra praises Vasudeva Water's wastewater reactor",
+     "url": "https://briev.ai/story/anand-mahindra-praises-vasudeva-water-s-low-energy-container-d3fb05e8"
+    }
+   ],
+   "check": "The second source is weak: Briev is an aggregator summarising one report. Economic Times also ran a story on December 24, but I saw only its headline, so open it before posting. The exchange took place on social media, though HT reported it. HT says Jha is still studying at IIT Madras (2025-2028), so say 'IIT Madras student', not 'graduate'. The technology claims are not independently verified.",
+   "photo": {
+    "src": "img/news-202612251447-vasudeva.jpg",
+    "credit": "hindustantimes.com",
+    "license": "",
+    "from": "https://www.hindustantimes.com/trending/iitian-founder-recalls-mumbai-slum-roots-while-thanking-anand-mahindra-for-hailing-his-clean-tech-startup-101798194371445.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251447-cars24",
+   "added": "2026-12-25T14:47",
+   "published": "2026-12-25",
+   "headline": "Cars24 targets ₹40,000 Cr revenue by FY31, more than 3X today, as it prepares for an IPO",
+   "company": "Cars24",
+   "founder": "Vikram Chopra",
+   "summary": "Cars24 wants to grow global revenue from ₹12,000 Cr now to ₹40,000 Cr by FY31, CFO Shivanshu Makkar told BusinessLine. It sold around 2 lakh vehicles in 2026, up 55%, and is targeting 3 lakh in 2027. It says it still has barely 3% of India's used-car market.",
+   "post_idea": "Data carousel: 'Cars24 has only 3% of the market'. Show 2 lakh cars to 3 lakh cars, ₹12,000 Cr to ₹40,000 Cr, then the insight that 70-75% of used-car buyers are first-time customers. Close with a poll: would your first car be new or used?",
+   "cover": "ONLY **3%** OF THE MARKET. NOW IT WANTS **₹40,000 CR** IN REVENUE",
+   "why": "Everyone knows the brand, and buying a first car is a real decision for this audience. The poll should bring comments.",
+   "sources": [
+    {
+     "title": "BusinessLine: Cars24 eyes ₹40,000 crore revenue by FY31",
+     "url": "https://www.thehindubusinessline.com/companies/cars24-eyes-40000-crore-revenue-by-fy31-as-used-car-market-shifts-into-fast-lane/article71852108.ece"
+    },
+    {
+     "title": "Inc42 (Sept 2026, background): Cars24 trims FY26 net loss by 19% to ₹441 Cr, revenue slides 18%",
+     "url": "https://inc42.com/buzz/cars24-trims-fy26-net-loss-by-19-yoy-to-%e2%82%b9441-cr-revenue-slides-18/"
+    }
+   ],
+   "check": "The ₹40,000 Cr target appears only in BusinessLine; Inc42 supports the background, not the target. The ₹12,000 Cr is a company figure for global revenue. Inc42 reports audited operating revenue of ₹5,091.7 Cr, down 18.3%, and a ₹441.1 Cr loss for FY26, so mention that for balance. The statements are from the CFO, not Chopra.",
+   "photo": {
+    "src": "img/news-202612251447-cars24.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/companies/cars24-eyes-40000-crore-revenue-by-fy31-as-used-car-market-shifts-into-fast-lane/article71852108.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251447-pilgrim",
+   "added": "2026-12-25T14:47",
+   "published": "2026-12-25",
+   "headline": "Beauty brand Pilgrim's revenue jumps 69% to ₹691 Cr, but it still lost ₹73 Cr",
+   "company": "Pilgrim",
+   "founder": "Anurag Kedia",
+   "summary": "Pilgrim's operating revenue grew from ₹408 Cr in FY25 to ₹691 Cr in FY26, according to its filings. It was ₹73 Cr in FY23, so sales have grown nearly 9.5X in three years. The loss rose 6.5% to ₹73 Cr, and the brand spent ₹1.12 to earn every ₹1 of revenue.",
+   "post_idea": "Breakdown carousel: 'Where does ₹1 of Pilgrim's sales go?' Show the ₹73 Cr to ₹691 Cr growth curve, then materials (₹235 Cr), staff (₹64 Cr) and transport (₹48.5 Cr), and end with the question: grow fast or make profit first?",
+   "cover": "**₹73 CR** TO **₹691 CR** IN 3 YEARS. STILL NOT PROFITABLE",
+   "why": "A familiar skincare brand with a clear growth-versus-profit lesson. Good for saves from aspiring D2C founders.",
+   "sources": [
+    {
+     "title": "Entrackr: Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+     "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017"
+    },
+    {
+     "title": "NewsBytes: Pilgrim posts 69% revenue growth, but losses widen in FY26",
+     "url": "https://www.newsbytesapp.com/news/business/pilgrim-posts-69-revenue-growth-but-losses-widen-in-fy26/tldr"
+    }
+   ],
+   "check": "I read the Entrackr story in full, but the NewsBytes page did not load and I saw it only through search results. It may be based on Entrackr, so this could be one original source. The FY23 loss was not checked. Entrackr does not give an advertising figure, so do not guess one.",
+   "photo": {
+    "src": "img/news-202612251447-pilgrim.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612251447-scimplify",
+   "added": "2026-12-25T14:47",
+   "published": "2026-12-25",
+   "headline": "Chemicals startup Scimplify says it is now profitable, and is reportedly in talks to raise $100 Mn",
+   "company": "Scimplify",
+   "founder": "Sachin Santhosh (co-founder)",
+   "summary": "Bengaluru's Scimplify is in talks to raise around $100 Mn led by UK investor Just Climate at a valuation of over $500 Mn, up from around $300 Mn, sources told Economic Times. A day earlier, co-founder Sachin Santhosh told BusinessLine, 'We are not burning a single rupee anymore.' The company is targeting ₹3,500-4,000 Cr in the next financial year.",
+   "post_idea": "Quote-led carousel: open with 'We are not burning a single rupee anymore', then explain what Scimplify does (turns lab chemicals into factory-scale products), its 500 manufacturing partners and 70 scientists, and its Japanese backers Hitachi and Mitsui Chemicals. Put the funding talks last, labelled 'reported'.",
+   "cover": "'WE ARE NOT BURNING A **SINGLE RUPEE**': THE STARTUP TARGETING **₹4,000 CR**",
+   "why": "A strong founder quote and proof that unglamorous businesses can get big. It stands out from the usual app and D2C stories.",
+   "sources": [
+    {
+     "title": "Economic Times: Scimplify in talks to raise $100 million from UK climate investor",
+     "url": "https://economictimes.indiatimes.com/tech/startups/scimplify-in-talks-to-raise-100-million-from-just-climate-existing-backers-sources/articleshow/137021840.cms"
+    },
+    {
+     "title": "BusinessLine: Scimplify targets ₹4,000 crore as it expands in advanced materials",
+     "url": "https://www.thehindubusinessline.com/companies/scimplify-targets-4000-crore-as-it-expands-in-advanced-materials/article71852194.ece"
+    }
+   ],
+   "check": "The funding round is not closed or confirmed; it rests on unnamed sources in ET, so keep it out of the cover line. Profitability is the co-founder's own claim for the past few months, not an audited figure. BusinessLine does not spell out in the section I read that the ₹3,500-4,000 Cr target is revenue, so confirm that.",
+   "photo": {
+    "src": "img/news-202612251447-scimplify.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/scimplify-in-talks-to-raise-100-million-from-just-climate-existing-backers-sources/articleshow/137021840.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612241930-milld",
    "added": "2026-12-24T19:30",
@@ -4608,390 +4762,6 @@
     "credit": "entrackr.com",
     "license": "",
     "from": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101930-ultrahuman",
-   "added": "2026-12-10T19:30",
-   "published": "2026-12-10",
-   "headline": "US patent office rejects all 10 Oura claims behind the ban on Ultrahuman's Ring Air",
-   "company": "Ultrahuman",
-   "founder": "Mohit Kumar",
-   "summary": "In an order dated December 8, the US Patent and Trademark Office (USPTO) rejected all 10 claims in Oura's patent that Ultrahuman challenged. Those claims include the five behind the 2025 US import ban on Ultrahuman's Ring Air. The ban is still in place for now: Oura says the claims can still be enforced, and Ultrahuman's appeal against the ban goes to a US appeals court in the first half of 2027. Ultrahuman was founded in 2019 by Mohit Kumar and Vatsal Singhal, raised $70 Mn in September 2026 and has raised more than $173 Mn in total.",
-   "post_idea": "Carousel in a 'David vs Goliath' style. Slide 1: an Indian ring startup vs the world's biggest smart-ring brand. Then a timeline: 2023 lawsuit → 2025 US ban → Ring PRO keeps selling in the US → December 2026, all 10 challenged claims rejected. End by asking: can Indian hardware startups win global patent fights?",
-   "cover": "AN INDIAN STARTUP JUST BEAT A GLOBAL GIANT ON ALL **10** PATENT CLAIMS IN THE US",
-   "why": "Gen Z knows smart rings, and an Indian hardware brand standing up to a global leader is a strong underdog and national-pride story.",
-   "sources": [
-    {
-     "title": "Inc42: Ultrahuman Gets Breakthrough In Oura Dispute As US Rejects Latter's Patent Claims",
-     "url": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/"
-    },
-    {
-     "title": "Android Authority: Oura's patent dispute that got Ultrahuman's Ring Air banned in the US just lost its teeth",
-     "url": "https://www.androidauthority.com/ultrahuman-victory-against-oura-patent-claim-3745096/"
-    }
-   ],
-   "check": "Don't call it 'ban lifted'. The decision does not end the ITC import ban, and Oura can appeal. Neither article quotes Mohit Kumar. Android Authority is a reputable tech outlet but isn't on our preferred list.",
-   "photo": {
-    "src": "img/news-202612101930-ultrahuman.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101930-ninjacart",
-   "added": "2026-12-10T19:30",
-   "published": "2026-12-10",
-   "headline": "Flipkart puts ₹57 Cr into Ninjacart at a ~$700 Mn valuation, below its 2021 peak",
-   "company": "Ninjacart",
-   "founder": "Thirukumaran Nagarajan",
-   "summary": "According to regulatory filings reported by Entrackr, Flipkart is putting ₹57.28 Cr (about $6 Mn) into agritech startup Ninjacart's ongoing Series D. Entrackr estimates the valuation at about ₹6,485 Cr (~$700 Mn), the same as the July 2026 round and below the $815 Mn of 2021. Ninjacart's FY25 revenue fell to ₹1,634 Cr from ₹2,007 Cr and its loss was ₹256 Cr. It says it turned EBITDA profitable in July 2026 and plans an IPO within two years.",
-   "post_idea": "Reel or carousel: 'The startup that moves your sabzi from farm to store.' Explain the model simply, then show the valuation going down (2021: $815 Mn → 2026: ~$700 Mn) while the company reached EBITDA profit. Lesson: being profitable now matters more than a big valuation.",
-   "cover": "FLIPKART BACKS NINJACART AGAIN, BUT AT **$700 MN**, BELOW ITS **$815 MN** PEAK",
-   "why": "Everyone buys vegetables. Big brand names and a 'valuation down, profits up' twist make it a useful explainer for young people who want to start companies.",
-   "sources": [
-    {
-     "title": "Entrackr: Exclusive: Flipkart set to invest in Ninjacart at $700 Mn valuation",
-     "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
-    },
-    {
-     "title": "Inc42: Ninjacart funding history (July 2026 round of about $6 Mn from Accel and others)",
-     "url": "https://inc42.com/company/ninjacart/funding/"
-    }
-   ],
-   "check": "SINGLE-SOURCE STORY: only Entrackr reports the new Flipkart investment (the Inc42 page only confirms the July round). Flipkart confirmed the investment but not the valuation, and the round hasn't closed. The ~$700 Mn is Entrackr's estimate. Wait for a second outlet before posting.",
-   "photo": {
-    "src": "img/news-202612101930-ninjacart.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101930-the-healthy-binge",
-   "added": "2026-12-10T19:30",
-   "published": "2026-12-10",
-   "headline": "Pune brothers' millet chips brand The Healthy Binge raises ₹7.5 Cr seed round",
-   "company": "The Healthy Binge",
-   "founder": "Pranav Korke",
-   "summary": "The Healthy Binge, a Pune millet-snacks brand started by Pranav and Karan Korke about five years ago, raised ₹7.5 Cr in a seed round led by family office Avacado LLC. It says it has reached over 60 lakh consumers, more than 30% buy again, and it runs 500+ vending machines in offices such as Google, Meta and JPMorgan. Next it plans high-protein chips, Korean Sweet Chilli and dosa-flavoured chips, and vrat snacks, with quick commerce as its biggest growth channel.",
-   "post_idea": "Carousel in a 'brothers build a brand' style: 'No palm oil, no maida: two Pune brothers took millet chips to 60 lakh people.' Slides on the vending-machine trick inside big tech offices, quick commerce as the engine, and new flavours. Close with Karan Korke's line: 'Quick commerce is our strongest growth engine.'",
-   "cover": "TWO PUNE BROTHERS SOLD MILLET CHIPS TO **60 LAKH** PEOPLE, AND JUST RAISED **₹7.5 CR**",
-   "why": "A relatable snack brand with a healthy-eating angle, brother founders and a small-city-to-big-tech-office story fits Gen Z interest in D2C brands.",
-   "sources": [
-    {
-     "title": "Entrackr: The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
-     "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345"
-    },
-    {
-     "title": "YourStory: Startup news and updates: daily roundup (December 10, 2026)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-10-2026"
-    },
-    {
-     "title": "SMEStreet: The Healthy Binge Raises ₹7.5 Crore in Seed Funding Round",
-     "url": "https://smestreet.in/infocus/the-healthy-binge-raises-7-5-crore-seed-funding-12894230"
-    }
-   ],
-   "check": "The ₹100 Cr revenue target conflicts: the articles say 2028, but Karan Korke's quote says 2030, so leave the target out. The 60 lakh consumers and 30% repeat rate are the company's own numbers. One aggregator says Fireside Ventures led the round; Entrackr and YourStory say Avacado LLC.",
-   "photo": {
-    "src": "img/news-202612101930-the-healthy-binge.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101430-blackbuck-zinka-logistics-solutions",
-   "added": "2026-12-10T14:30",
-   "published": "2026-12-10",
-   "headline": "Accel sells ₹136 Cr of BlackBuck shares as the trucking app's profit rises 42%",
-   "company": "BlackBuck (Zinka Logistics Solutions)",
-   "founder": "Rajesh Kumar Naidu Yabaji",
-   "summary": "Accel India IV (Mauritius) sold 27 lakh BlackBuck shares at ₹505 each in a block deal worth about ₹136 Cr, and SBI Mutual Fund bought all of them. This is Accel's second sale since September, and Entrackr reports that its stake drops to about 4.2%. BlackBuck's Q2 FY27 profit rose about 42% to ₹41.4 Cr and revenue rose about 56% to ₹235 Cr, yet the stock is down about 23% this year.",
-   "post_idea": "Carousel: 'Profit up, stock down: why is BlackBuck's earliest VC selling?' Slides: the trucker problem BlackBuck solves, its 3 founders, the Q2 numbers, Accel selling twice in 3 months, SBI MF buying the whole block. End with: 'VCs selling ≠ company failing.' Explain how VC funds have to return money to their own investors.",
-   "cover": "ACCEL SELLS **₹136 CR** OF BLACKBUCK, EVEN AS PROFIT JUMPS **42%**",
-   "why": "The 'profit up, stock down' puzzle drives comments. It also teaches young readers how VC exits and block deals work, using a profitable, made-in-India logistics startup.",
-   "sources": [
-    {
-     "title": "Accel trims stake in BlackBuck through Rs 136 Cr block deal (Entrackr)",
-     "url": "https://entrackr.com/news/accel-trims-stake-in-blackbuck-through-rs-136-cr-block-deal-12882718"
-    },
-    {
-     "title": "Accel Offloads ₹136 Cr Stake In BlackBuck Via Block Deal (Inc42)",
-     "url": "https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/"
-    }
-   ],
-   "check": "The two sources round the deal differently: Entrackr says ₹136.35 Cr, Inc42 says ₹136.4 Cr. Only Entrackr gives the ~4.2% stake after the sale.",
-   "photo": {
-    "src": "img/news-202612101430-blackbuck-zinka-logistics-solutions.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/accel-trims-stake-in-blackbuck-through-rs-136-cr-block-deal-12882718",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101430-go-zero-kwality-wall-s-india",
-   "added": "2026-12-10T14:30",
-   "published": "2026-12-10",
-   "headline": "Kwality Wall's in talks to buy a majority stake in Shark-backed sugar-free ice cream brand Go Zero",
-   "company": "Go Zero / Kwality Wall's (India)",
-   "founder": "Kiran Shah",
-   "summary": "Inc42, citing unnamed sources, reports that Kwality Wall's, now controlled by The Magnum Ice Cream Company, is in advanced talks to buy a majority stake in Go Zero. Kiran Shah started Go Zero in 2022. It has raised about $6 Mn, including a ₹30 Cr Series A, and its backers include Aman Gupta and Namita Thapar. Nothing is signed, and no deal value has been reported.",
-   "post_idea": "Reel or carousel: 'From 2022 launch to a possible buyout by the Kwality Wall's group in about 4 years.' Show the guilt-free ice cream idea, the two Shark Tank sharks on its cap table, and why big FMCG companies buy healthy D2C brands instead of building their own. Say clearly that the deal is still in talks.",
-   "cover": "THE KWALITY WALL'S GROUP WANTS TO BUY THIS **4-YEAR-OLD** SUGAR-FREE ICE CREAM BRAND",
-   "why": "It's a food brand everyone knows, the Shark Tank names (Aman Gupta, Namita Thapar) pull attention, and 'big company buys young startup' is a classic win story.",
-   "sources": [
-    {
-     "title": "Kwality Wall's To Acquire Majority Stake In Go Zero (Inc42)",
-     "url": "https://inc42.com/buzz/kwality-walls-to-acquire-majority-stake-in-go-zero/"
-    },
-    {
-     "title": "Kwality Wall's In Talks To Acquire Stake In Sugar-Free Ice Cream Brand Go Zero (Sahi)",
-     "url": "https://www.sahi.com/news/kwality-wall-s-in-talks-to-acquire-stake-in-sugar-free-ice-cream-brand-go-zero"
-    }
-   ],
-   "check": "The deal is NOT confirmed: Inc42 says 'advanced talks', Sahi calls them 'preliminary non-binding', and neither company has confirmed. The second source is a brokerage news page that says it may be AI-assisted, which is not on our approved outlet list. Find ET or Mint coverage before posting, or label the post 'in talks'. Sahi alone claims Go Zero passed ₹100 Cr in annualised revenue in FY26, so don't use that figure without confirming it.",
-   "photo": {
-    "src": "img/news-202612101430-go-zero-kwality-wall-s-india.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/kwality-walls-to-acquire-majority-stake-in-go-zero/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101430-paytm-one97-communications",
-   "added": "2026-12-10T14:30",
-   "published": "2026-12-09",
-   "headline": "Vijay Shekhar Sharma's comeback year: Paytm earns ₹445 Cr in 6 months and its stock touches the IPO price again",
-   "company": "Paytm (One97 Communications)",
-   "founder": "Vijay Shekhar Sharma",
-   "summary": "Inc42's year-end review says Paytm made ₹552 Cr profit in FY26 and ₹445 Cr in April–September 2026, for six profitable quarters in a row. The stock rose more than 36% in 2026 and touched its ₹1,950 IPO price for the first time since listing day. The RBI also gave preliminary approval for Paytm to restart its wallet business. On its Q2 call Paytm said: \"We do not depend on UPI MDR for profitable growth; any MDR on UPI would be an upside, not its foundation.\"",
-   "post_idea": "Carousel: 'From the RBI crackdown to six profitable quarters.' Slides: the 2021 IPO crash, the 2024 Payments Bank ban, the first profit in mid-2025, ₹552 Cr profit in FY26, back at the IPO price, wallet approval. Close with the 'comeback founder' angle on Vijay Shekhar Sharma.",
-   "cover": "PAYTM IS BACK AT ITS IPO PRICE OF **₹1,950** AFTER **6** PROFITABLE QUARTERS IN A ROW",
-   "why": "Comeback stories do best with young Indian audiences. Everyone remembers the IPO crash and the RBI ban, so 'he turned it around' is easy to share.",
-   "sources": [
-    {
-     "title": "2026 In Review: How Paytm Cracked The Profitability Code (Inc42)",
-     "url": "https://inc42.com/features/2026-in-review-how-paytm-cracked-the-profitability-code/"
-    },
-    {
-     "title": "Paytm's Year Of Profits, YouTube's Voice Police & More (Inc42 Daily Brief)",
-     "url": "https://inc42.com/buzz/paytms-year-of-profits-youtubes-voice-police-more/"
-    }
-   ],
-   "check": "Both sources are Inc42; add an ET, Mint or Moneycontrol link for the profit numbers. This is a different angle from the Elevation Capital share sale we already covered, so don't make that sale the hook. Check the stock price on the day you post, since the 'touched ₹1,950' claim may have changed.",
-   "photo": {
-    "src": "img/news-202612101430-paytm-one97-communications.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/features/2026-in-review-how-paytm-cracked-the-profitability-code/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101430-physicswallah",
-   "added": "2026-12-10T14:30",
-   "published": "2026-12-10",
-   "headline": "PhysicsWallah names ex-Atlassian and Swiggy engineer Puneet Kala as CTO",
-   "company": "PhysicsWallah",
-   "founder": "Alakh Pandey",
-   "summary": "PhysicsWallah has named Puneet Kala, an IIT Kharagpur graduate who worked at Atlassian, Swiggy, Nutanix, Apna and Walmart Labs, as its CTO. He replaces Devesh Mishra, who left in March to start SketchMind. The listed edtech plans AI-translated classes in 12 Indian languages, and its Q2 FY27 profit roughly doubled to ₹143.6 Cr from ₹69.7 Cr.",
-   "post_idea": "Single image or carousel: 'Alakh Pandey just hired Big Tech talent to run PW's AI push.' Cover Kala's career path (IIT KGP → Walmart → Swiggy → Atlassian), the plan for classes in 12 languages, and the doubled profit. Add a careers angle: 'what a CTO actually does'.",
-   "cover": "PHYSICSWALLAH HIRES AN EX-ATLASSIAN CTO AS PROFIT DOUBLES TO **₹143.6 CR**",
-   "why": "PW and Alakh Pandey are very popular with students and young aspirants. A Big Tech hire plus the AI and regional-language angle works well with this audience.",
-   "sources": [
-    {
-     "title": "PhysicsWallah Appoints Former Atlassian Executive Puneet Kala As CTO (Inc42)",
-     "url": "https://inc42.com/buzz/physicswallah-appoints-former-atlassian-executive-puneet-kala-as-cto/"
-    },
-    {
-     "title": "Puneet Kala appointed as Chief Technology Officer at PhysicsWallah (exchange4media)",
-     "url": "https://www.exchange4media.com/people-movement-news/puneet-kala-appointed-as-chief-technology-officer-at-physicswallah-160806.html"
-    }
-   ],
-   "check": "Only Inc42 was opened and read. The exchange4media page blocked access (403); a search snippet dates it November 30, 2026, which suggests Kala first announced the move on LinkedIn about 10 days ago, so the news may not fall inside the 36-hour window. That snippet also calls his Atlassian role 'Head of Engineering'. The ~35% cut in cost per delivery at Swiggy is the company's claim. Add an ET or Mint source before posting.",
-   "photo": {
-    "src": "img/news-202612101430-physicswallah.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/physicswallah-appoints-former-atlassian-executive-puneet-kala-as-cto/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101217-oolka",
-   "added": "2026-12-10T12:17",
-   "published": "2026-12-10",
-   "headline": "Oolka raises $45M Series B led by Bessemer to grow its AI credit assistant",
-   "company": "Oolka",
-   "founder": "Utkrishta Kumar",
-   "summary": "Bengaluru personal-finance AI startup Oolka raised $45 Mn (about ₹415 Cr) in a Series B led by Bessemer Venture Partners. Prosus Ventures joined as a new investor, and Accel, Lightspeed and Z47 invested again. Founded in 2024 by former Meesho CBO Utkrishta Kumar, it has more than 1.5 Cr registered users, up from over 60 lakh at its April Series A, and its AI agent Dhruva handled 6 Cr messages in November.",
-   "post_idea": "Carousel: 'From seed to Series B in about 15 months'. Slides: $7M seed (Sep 2025), $14M Series A (Apr 2026), $45M Series B (Dec 2026); 60 lakh to 1.5 Cr users in 8 months; what Dhruva does (fixes everyday credit problems); founder card for Utkrishta Kumar, ex-Meesho CBO.",
-   "cover": "EX-MEESHO CBO RAISES **$45M** FOR AN AI THAT FIXES YOUR CREDIT, **1.5 CR** USERS IN 2 YEARS",
-   "why": "Credit scores and loans are a daily worry for young Indians. The fast funding run, the ex-Meesho founder and the AI angle make a strong ambition story.",
-   "sources": [
-    {
-     "title": "Inc42: Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services",
-     "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
-    },
-    {
-     "title": "Entrackr: Oolka raises $45 Mn in Series B round led by Bessemer",
-     "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364"
-    },
-    {
-     "title": "YourStory: Oolka raises $45M in Series B led by Bessemer Venture Partners",
-     "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
-    },
-    {
-     "title": "Business Standard: Oolka raises $45 million in Series B funding to scale personal finance AI",
-     "url": "https://www.business-standard.com/companies/start-ups/oolka-raises-45-million-in-series-b-funding-to-scale-personal-finance-ai-126120901162_1.html"
-    }
-   ],
-   "check": "I read the full Inc42 article. The Entrackr, YourStory and Business Standard pieces were confirmed only through search results, not opened. The valuation of about $200M appears in one search summary and is unconfirmed, so leave it out. The founder's name comes from Inc42 only.",
-   "photo": {
-    "src": "img/news-202612101217-oolka.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101217-curium",
-   "added": "2026-12-10T12:17",
-   "published": "2026-12-09",
-   "headline": "Princeton researchers who coined 'GEO' raise $9M; their startup hit $2M ARR in 6 months",
-   "company": "Curium",
-   "founder": "Ameet Deshpande",
-   "summary": "Curium came out of stealth with a $9 Mn (₹83.3 Cr) seed round led by General Catalyst and Nexus Venture Partners, with Vicus Ventures also investing. It helps brands get named in answers from AI assistants like ChatGPT. It was founded in 2025 by Ameet Deshpande, Vishvak Murahari and Karthik Narasimhan, who co-wrote the 2023 research paper on Generative Engine Optimisation (GEO). It is based in San Francisco with most of its team in Bengaluru, and says it reached $2 Mn ARR and 20 enterprise clients within six months.",
-   "post_idea": "Reel or carousel: 'SEO is dying. Meet the people who invented GEO.' Explain GEO simply (getting your brand named when someone asks ChatGPT what to buy), then the research-paper-to-startup story, then the numbers: $9M seed, $2M ARR in 6 months, 20 clients (NYSE and HelloFresh among them). End with Deshpande's line: 'We do the O in GEO.'",
-   "cover": "THEY WROTE THE PAPER ON GEO. NOW THEIR STARTUP MAKES **$2M** A YEAR AND JUST RAISED **$9M**",
-   "why": "AI search is a hot topic with students and marketers. The research-paper-to-startup arc and the Bengaluru team make it relatable and easy to share.",
-   "sources": [
-    {
-     "title": "Inc42: Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
-     "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/"
-    },
-    {
-     "title": "Analytics India Magazine: Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth",
-     "url": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth"
-    },
-    {
-     "title": "YourStory (via Dailyhunt): GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
-     "url": "https://m.dailyhunt.in/news/india/english/yourstory-epaper-yourstory/geo+ai+startup+curium+raises+9m+led+by+general+catalyst+and+nexus+venture+partners-newsid-n2000560887"
-    }
-   ],
-   "check": "It is headquartered in San Francisco, so call it 'Indian-founded with a Bengaluru team', not 'Indian startup'. The $2M ARR is the company's own claim. The 'Princeton' link to the paper comes from AIM's headline; I didn't confirm it independently. Valuation not disclosed.",
-   "photo": {
-    "src": "img/news-202612101217-curium.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101217-table-space-tablespace-technologies",
-   "added": "2026-12-10T12:17",
-   "published": "2026-12-10",
-   "headline": "Table Space gets SEBI nod for ₹800 Cr+ IPO as its loss narrows 74%",
-   "company": "Table Space (Tablespace Technologies)",
-   "founder": "Late Amit Banerji and Karan Chopra",
-   "summary": "SEBI cleared Bengaluru managed-workspace provider Table Space to go public. The IPO has a fresh issue of up to ₹800 Cr plus an offer for sale of up to 6.55 Cr shares, and ₹550 Cr of the fresh money will repay debt. FY26 operating revenue grew 66.3% to ₹2,262.3 Cr, and its net loss narrowed 74% to ₹403.4 Cr from ₹1,554.1 Cr. The company was founded in 2017. Co-founder Amit Banerji died in January 2025, and Karan Chopra and Kunal Mehra now lead it as co-CEOs.",
-   "post_idea": "Carousel: 'The co-working company going public after losing its founder'. Slides: 2017 start, Banerji's death in 2025, co-CEOs take over, revenue up 66%, loss down 74%, ₹800 Cr IPO, clients like Google and IBM, compared with listed rivals Awfis, Smartworks and IndiQube.",
-   "cover": "TABLE SPACE CUT ITS LOSS **74%**, NOW IT'S HEADED FOR AN **₹800 CR** IPO",
-   "why": "An IPO story with an emotional angle: the team carried on after the founder's death. Office space for companies like Google is also easy to picture.",
-   "sources": [
-    {
-     "title": "Inc42: Table Space Gets SEBI Nod For ₹800 Cr+ IPO",
-     "url": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/"
-    },
-    {
-     "title": "Upstox: Tablespace Technologies receives SEBI approval to launch IPO with fresh issue and OFS component",
-     "url": "https://upstox.com/news/market-news/ipo/tablespace-technologies-receives-sebi-approval-to-launch-ipo-with-fresh-issue-and-ofs-component/article-204735/"
-    },
-    {
-     "title": "Free Press Journal: Table Space Gets Green Light For IPO",
-     "url": "https://www.freepressjournal.in/business/table-space-gets-green-light-for-ipo-can-800-crore-fresh-issue-unlock-its-next-growth-chapter"
-    }
-   ],
-   "check": "Upstox and FPJ are weaker than the preferred outlets, and I saw them only in search results. One report gives the SEBI date as Dec 7; Inc42 says 'Monday'. Price band and dates are not announced. FY26 revenue figures differ by source: ₹2,262.3 Cr operating revenue vs ₹2,477.68 Cr 'normalised'. Use the ₹2,262.3 Cr operating figure.",
-   "photo": {
-    "src": "img/news-202612101217-table-space-tablespace-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/table-space-gets-sebi-nod-for-%e2%82%b9800-cr-ipo/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101217-paytm-one97-communications-elevation-capital",
-   "added": "2026-12-10T12:17",
-   "published": "2026-12-10",
-   "headline": "Paytm's first big backer Elevation sells ~₹2,000 Cr of shares, its third sale this year",
-   "company": "Paytm (One97 Communications) / Elevation Capital",
-   "founder": "Vijay Shekhar Sharma",
-   "summary": "Elevation Capital, through its affiliates (including the old SAIF Partners funds), sold about 1.17–1.2 Cr Paytm shares at ₹1,709.15 each in a ₹1,999.7 Cr block deal on December 9. Societe Generale, Morgan Stanley and BNP Paribas were among the buyers. Elevation first invested in Paytm in 2007, reportedly putting in more than $100 Mn over the years. It still held nearly 10% at the end of September. Paytm stock is up over 60% in six months, and its Q2 FY27 profit was ₹225 Cr.",
-   "post_idea": "Carousel: 'The investor who backed Paytm in 2007 is still cashing out in 2026'. Timeline: 2007 bet, 2021 IPO crash, 2024 RBI crisis, 2026 profits and the stock up 60% in 6 months. Elevation has sold three times this year: ₹630 Cr in May, ₹2,038 Cr in August, ~₹2,000 Cr now. Lesson: patient capital.",
-   "cover": "THEY BACKED PAYTM IN **2007**. THIS WEEK THEY SOLD SHARES WORTH **₹2,000 CR**",
-   "why": "Paytm's comeback is one of the biggest founder stories of the year. A 19-year investor exit shows how long-term startup investing pays off, which interests young investors.",
-   "sources": [
-    {
-     "title": "Inc42: Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr",
-     "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/"
-    },
-    {
-     "title": "IndiaInfoline: Paytm shares fall 3% after Rs 2,000 crore block deal",
-     "url": "https://www.indiainfoline.com/news/companies/paytm-shares-fall-3-after-rs-2000-crore-block-deal"
-    }
-   ],
-   "check": "Morgan Stanley's purchase differs: Inc42 says ₹530.2 Cr (with an obvious '31 Cr shares' typo), another report says ₹352 Cr. Leave out Morgan Stanley's amount. IIFL was seen only in search results. The 'over $100 Mn invested' figure is marked 'reportedly' by Inc42. Avoid stating a return multiple.",
-   "photo": {
-    "src": "img/news-202612101217-paytm-one97-communications-elevation-capital.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612101217-pratilipi",
-   "added": "2026-12-10T12:17",
-   "published": "2026-12-09",
-   "headline": "Pratilipi CEO: 'We expect to become profitable from January 2027' as the storytelling app plans an IPO",
-   "company": "Pratilipi",
-   "founder": "Ranjeet Pratap Singh",
-   "summary": "In a YourStory interview, Pratilipi co-founder and CEO Ranjeet Pratap Singh said the Bengaluru storytelling platform expects to be profitable at a consolidated level from January 2027 and has decided to go public. Pratilipi has more than 21 million stories in 12 Indian languages, over 7.2 lakh authors, about 5 lakh premium subscribers at ₹150 a month, and women make up 70% of readers. It raised $20 Mn in its last round, a Series E led by Jungle Ventures in 2025, at a $100 Mn valuation, down from $265 Mn in 2021.",
-   "post_idea": "Founder story carousel: 'His valuation fell from $265M to $100M. Now he's taking the company public.' Slides: 2014 start with 5 co-founders, regional-language stories, 9 TV shows and 150+ micro-dramas from its stories, 70% women readers, the down round, the profitability target, and the US expansion goal (Singh says 20–50% of revenue could come from the US in FY28).",
-   "cover": "VALUATION FELL FROM **$265M** TO **$100M**. NOW PRATILIPI IS GOING FOR AN IPO",
-   "why": "A comeback after a down round, with Bharat and regional-language appeal and a strong quote from the founder. That mix does well with aspiring founders.",
-   "sources": [
-    {
-     "title": "YourStory: How Pratilipi built for India's evolving storytelling landscape",
-     "url": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo"
-    },
-    {
-     "title": "Entrackr: Pratilipi raises $20 Mn in Series E led by Jungle Ventures",
-     "url": "https://entrackr.com/news/pratilipi-raises-20-mn-in-series-e-led-by-jungle-ventures-8919558"
-    },
-    {
-     "title": "YourStory (2025): Storytelling app Pratilipi bags $20M in Series E funding led by Jungle Ventures",
-     "url": "https://yourstory.com/2025/04/pratilipi-bags-20-million-series-e-funding-jungle-ventures"
-    }
-   ],
-   "check": "The new claims (January 2027 profitability, IPO decision, US revenue goal) come from a single YourStory interview. The other sources only back the 2025 Series E and the valuations. No IPO filing yet, so frame it as 'plans an IPO' and attribute the quotes to Singh. Lowest-priority item.",
-   "photo": {
-    "src": "img/news-202612101217-pratilipi.jpg",
-    "credit": "yourstory.com",
-    "license": "",
-    "from": "https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
