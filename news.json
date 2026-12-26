@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-26T11:52",
+ "updated": "2026-12-26T14:31",
  "items": [
+  {
+   "id": "202612261431-skyroot-aerospace",
+   "added": "2026-12-26T14:31",
+   "published": "2026-12-25",
+   "headline": "Skyroot starts work on a ₹400 Cr Tirupati campus, aiming for 40 rockets a year",
+   "company": "Skyroot Aerospace",
+   "founder": "Pawan Kumar Chandana",
+   "summary": "Skyroot broke ground on December 25 on Xpanse, a 294.67-acre rocket campus in Tirupati that will cost ₹400 Cr. Once it is fully running, the company expects its four campuses together to support up to 40 Vikram rockets a year. The campus is expected to create around 300 direct jobs, and follows Vikram-1 reaching orbit in July 2026.",
+   "post_idea": "Carousel: founded in 2018 > Vikram-S suborbital launch in 2022 > $1.1 Bn valuation in May 2026 > Vikram-1 in orbit in July > 300-acre campus now. Angle: reaching orbit once was step one, and building rockets regularly is the next challenge. Use CTO Naga Bharath Daka's line: \"With the successful first flight of Vikram-1, we are scaling up our manufacturing capacity.\"",
+   "cover": "THEY REACHED ORBIT IN JULY. NOW THEY WANT TO BUILD **40 ROCKETS** A YEAR",
+   "why": "Space, national pride and two Indian founders thinking big. The number is easy to grasp and the timeline is very shareable.",
+   "sources": [
+    {
+     "title": "CIOL: Skyroot to Build ₹400 Crore Spacetech Campus in Andhra Pradesh",
+     "url": "https://www.ciol.com/startups/skyroot-to-build-400-crore-spacetech-campus-in-andhra-pradesh-12948740"
+    },
+    {
+     "title": "Inc42: Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+     "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/"
+    },
+    {
+     "title": "The Hans India (IANS): Skyroot Aerospace to invest Rs 400 crore in rocket manufacturing campus in Tirupati",
+     "url": "https://www.thehansindia.com/business/skyroot-aerospace-to-invest-rs-400-crore-in-rocket-manufacturing-campus-in-tirupati-1155741"
+    }
+   ],
+   "check": "40 a year is a future target across all four campuses, not current output or Tirupati alone. CIOL notes that actual launches depend on demand and mission readiness. Some outlets spell the campus 'Expanse'.",
+   "photo": {
+    "src": "img/news-202612261431-skyroot-aerospace.jpg",
+    "credit": "ciol.com",
+    "license": "",
+    "from": "https://www.ciol.com/startups/skyroot-to-build-400-crore-spacetech-campus-in-andhra-pradesh-12948740",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261431-cred",
+   "added": "2026-12-26T14:31",
+   "published": "2026-12-26",
+   "headline": "CRED gets RBI nod to fully own lender Newtap, three years after a reported rejection",
+   "company": "CRED",
+   "founder": "Kunal Shah",
+   "summary": "The RBI has cleared CRED to buy the 74.78% of NBFC Newtap Finance that it does not already own, taking it from 25.22% to 100%. The RBI had rejected an earlier application to raise its stake in August 2023, according to Entrackr. Full ownership would give CRED direct control of a licensed lender.",
+   "post_idea": "Single news post or 4-slide explainer: 2022, Kunal Shah and CRED take control of the NBFC > 2023, RBI says no to a higher stake > 2026, RBI says yes to 100%. Last slide: why a credit card bill app wants its own lender (control over lending and a larger share of lending revenue).",
+   "cover": "RBI SAID NO IN 2023. NOW CRED CAN OWN **100%** OF ITS LENDER",
+   "why": "Young Indians know CRED and Kunal Shah well, and the 'rejected, then approved' arc is a simple comeback story.",
+   "sources": [
+    {
+     "title": "Entrackr: CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+     "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
+    },
+    {
+     "title": "Elets BFSI: CRED Gets RBI Nod for 100% Ownership of Newtap Finance",
+     "url": "https://bfsi.eletsonline.com/cred-rbi-nod-newtap-finance/"
+    }
+   ],
+   "check": "The deal is approved, not completed: it takes effect 30 days after the December 26 public notice, subject to conditions. Entrackr dates the RBI letter to December 22, while Elets says December 26. The deal value is not disclosed. Elets says Shah left CRED's day-to-day operations in June 2026 to lead WhatsApp at Meta and that Miten Sampat is interim CEO, so do not call Shah the current CEO.",
+   "photo": {
+    "src": "img/news-202612261431-cred.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261431-mapmyindia-mappls",
+   "added": "2026-12-26T14:31",
+   "published": "2026-12-26",
+   "headline": "MapmyIndia's Rohan Verma calls out WhatsApp for leaving out Mappls, asks government to step in",
+   "company": "MapmyIndia (Mappls)",
+   "founder": "Rakesh Verma and Rashmi Verma",
+   "summary": "MapmyIndia joint MD Rohan Verma alleged in a December 25 X post that WhatsApp supports Google Maps and Apple Maps but leaves out Mappls. Verma tagged IT Minister Ashwini Vaishnaw and asked for government action, saying the company has been asking WhatsApp's teams for years. Inc42 has asked Meta for comment and reported no response.",
+   "post_idea": "Quote post with Verma's words: \"We have been asking Whatsapp teams for years, but no action. It would be nice to get a level playing field\". Second slide: MapmyIndia was founded in 1995 by Rakesh and Rashmi Verma. End with a poll: should WhatsApp add Mappls?",
+   "cover": "INDIA'S OWN MAPS APP, STARTED IN **1995**, SAYS WHATSAPP IS SHUTTING IT OUT",
+   "why": "Everyone shares locations on WhatsApp, so it is instantly relatable. The Indian company versus Big Tech angle should drive comments.",
+   "sources": [
+    {
+     "title": "Inc42: MapmyIndia's Rohan Verma Seeks Govt Action Over WhatsApp's Mappls Exclusion",
+     "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/"
+    },
+    {
+     "title": "KhanList, carrying an India Today story: Unfair and discriminatory: MapmyIndia Joint MD slams WhatsApp",
+     "url": "https://khanlist.com/story/unfair-and-discriminatory-mapmyindia-joint-md-slams-7098090a"
+    }
+   ],
+   "check": "The second source is weak: KhanList is an aggregator, and the India Today original could not be opened, so open it by hand before posting. This is Verma's allegation, not a proven fact, and no government action has been reported. Rohan Verma is joint MD, not the founder.",
+   "photo": {
+    "src": "img/news-202612261431-mapmyindia-mappls.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261431-etherealx-ethereal-exploration-guild",
+   "added": "2026-12-26T14:31",
+   "published": "2026-12-25",
+   "headline": "EtherealX's ₹578 Cr rocket engine test facility inaugurated in Tirupati",
+   "company": "EtherealX (Ethereal Exploration Guild)",
+   "founder": "",
+   "summary": "Andhra Pradesh Chief Minister N Chandrababu Naidu inaugurated EtherealX's Anchorage Pegasus Static Test Facility in Tirupati district on December 25. The ₹578 Cr project covers 149 acres and is expected to create 582 direct and indirect jobs. It will make and test rocket engines and refurbish reusable parts for a rocket whose two stages are both being designed for reuse.",
+   "post_idea": "3-4 slide explainer: what a rocket test site does > why reusing both stages could cut launch costs > the numbers (₹578 Cr, 149 acres, 582 jobs). Keep the focus on the startup and the technology, not the political event. If Skyroot is also posted, combine both as 'two space startups, one day, ₹978 Cr'.",
+   "cover": "THIS INDIAN STARTUP WANTS TO REUSE THE WHOLE ROCKET. IT NOW HAS A **₹578 CR** TEST SITE",
+   "why": "Reusable rockets are a topic young audiences already follow, and this startup is much less known than Skyroot, so it feels like a discovery.",
+   "sources": [
+    {
+     "title": "The South First: Naidu launches Rs 978-crore space projects in Tirupati",
+     "url": "https://thesouthfirst.com/andhrapradesh/naidu-launches-rs-978-crore-space-projects-in-tirupati-eyes-rocket-manufacturing-and-reusable-technology/"
+    },
+    {
+     "title": "Deccan Chronicle: AP Set To Expand Role From Rocket Launches to Manufacturing",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-set-to-expand-role-from-rocket-launches-to-manufacturing-naidu-2017464"
+    }
+   ],
+   "check": "Both outlets say 'inaugurated' but describe the work in future terms, so confirm whether testing has started. It is not clear whether ₹578 Cr is already spent or planned. Neither article names the founders, so confirm names with the company. The rocket is spelled 'Razor Crest Mk-1' in one report and 'Mach 1' in the other.",
+   "photo": {
+    "src": "img/news-202612261431-etherealx-ethereal-exploration-guild.jpg",
+    "credit": "thesouthfirst.com",
+    "license": "",
+    "from": "https://thesouthfirst.com/andhrapradesh/naidu-launches-rs-978-crore-space-projects-in-tirupati-eyes-rocket-manufacturing-and-reusable-technology/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612261152-trainradar-personal-project-the-founder-s-startup-",
    "added": "2026-12-26T11:52",
