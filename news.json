@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-25T19:30",
+ "updated": "2026-12-26T11:52",
  "items": [
+  {
+   "id": "202612261152-trainradar-personal-project-the-founder-s-startup-",
+   "added": "2026-12-26T11:52",
+   "published": "2026-12-24",
+   "headline": "YC-backed founder builds a 'Flightradar24 for Indian trains' in about a day, reports 8.5 lakh+ visits in days",
+   "company": "TrainRadar (personal project; the founder's startup is Decawork)",
+   "founder": "Sarthak Aggarwal",
+   "summary": "Sarthak Aggarwal, co-founder and CTO of Y Combinator-backed Decawork, built TrainRadar, an interactive map of Indian trains, in about a day using AI coding tools. It launched on December 17 with 12,411 train services and 8,414 stations, and he says it crossed 8.5 lakh visits by December 21. It is open source, and he reportedly has no plans to monetise it.",
+   "post_idea": "Reel or 5-slide carousel. Hook: 'A train passed him and no app could tell him which one it was.' Then the one-day build, the visit count, a screen recording of the map, and the lesson: solve your own small irritation and ship fast.",
+   "cover": "HE BUILT A LIVE-STYLE MAP OF INDIA'S TRAINS IN ABOUT **1 DAY**. IT GOT **8.5 LAKH+** VISITS",
+   "why": "Almost everyone in India takes trains, the product is very visual, and 'built in a day with AI' is a story young builders will share and try themselves.",
+   "sources": [
+    {
+     "title": "KhanList (aggregating India Today): Bengaluru founders launch AI agent for Indians, gets support from Y Combinator (TrainRadar covered in the second half)",
+     "url": "https://khanlist.com/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-948eba38"
+    },
+    {
+     "title": "GitHub: CodeSarthak/trainradar (project page)",
+     "url": "https://github.com/CodeSarthak/trainradar"
+    }
+   ],
+   "check": "Coverage is from Dec 24, so it is slightly outside the 36-hour window. The main report is YourStory (https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains), which showed up in search but blocked opening, so read it before posting. The visit count is the founder's own claim. Do not call it live GPS tracking: positions are estimated from timetables, past running times and available reports. KhanList misspells his name as 'Arthak'.",
+   "photo": {
+    "src": "img/news-202612261152-trainradar-personal-project-the-founder-s-startup.jpg",
+    "credit": "khanlist.com",
+    "license": "",
+    "from": "https://khanlist.com/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-948eba38",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261152-eternal-zomato-blinkit",
+   "added": "2026-12-26T11:52",
+   "published": "2026-12-25",
+   "headline": "Zomato parent Eternal gets a ₹98.51 Cr GST demand from Maharashtra and says it will appeal",
+   "company": "Eternal (Zomato, Blinkit)",
+   "founder": "Deepinder Goyal",
+   "summary": "Eternal received a ₹98.51 Cr order from the Deputy Commissioner of State Tax, Pune, for alleged short payment of output tax in FY23. It is made up of ₹50.52 Cr GST, ₹42.94 Cr interest and ₹5.05 Cr penalty. Eternal disagrees, plans to appeal and expects no financial impact.",
+   "post_idea": "Single news card or 4-slide explainer: the demand, the three-part break-up, the company's response, then scale: ₹125 Cr net profit in Q2 FY27 on ₹24,138 Cr revenue. Founder lesson: a tax dispute can surface years later, with interest nearly as big as the tax.",
+   "cover": "ZOMATO'S PARENT GETS A **₹98.51 CR** GST DEMAND. IT SAYS IT WILL APPEAL",
+   "why": "Zomato and Blinkit are apps the audience uses daily, and the near-equal tax and interest amounts make a simple, surprising money lesson.",
+   "sources": [
+    {
+     "title": "Inc42: Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+     "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/"
+    },
+    {
+     "title": "Free Press Journal (IANS): Zomato Parent Eternal Faces ₹98.51 Crore GST Demand From Maharashtra Tax Authorities",
+     "url": "https://www.freepressjournal.in/business/zomato-parent-eternal-faces-9851-crore-gst-demand-from-maharashtra-tax-authorities-over-alleged-short-payment-company-to-file-appeal"
+    }
+   ],
+   "check": "Keep the word 'alleged': this is a disputed demand, not a finding of tax evasion. The filing does not say which transactions it covers, so do not link it to delivery charges. Confirm Deepinder Goyal's current role before naming or picturing him, as the articles were not checked for this.",
+   "photo": {
+    "src": "img/news-202612261152-eternal-zomato-blinkit.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261152-indian-startup-ecosystem-weekly-funding",
+   "added": "2026-12-26T11:52",
+   "published": "2026-12-26",
+   "headline": "Indian startup funding slows in Christmas week: Entrackr counts $197.6 Mn, Inc42 counts $184.7 Mn",
+   "company": "Indian startup ecosystem (weekly funding)",
+   "founder": "",
+   "summary": "Entrackr says 19 Indian startups raised $197.6 Mn this week, down 41.9% from $340 Mn the week before. Inc42 counts $184.7 Mn across 16 rounds, down 27% from $253.1 Mn. Consumer brands led: Traya raised $54 Mn and ice cream maker Hocco $49.5 Mn.",
+   "post_idea": "Carousel: 'Who got funded this week?' Slide 1 the total, slides 2-5 one deal each (Traya $54 Mn, Hocco $49.5 Mn, Bounce $27 Mn, Bergner $27 Mn), last slide asks 'Which one would you have backed?' Angle: hair care, ice cream and cookware drew some of the week's biggest cheques.",
+   "cover": "HAIR CARE, ICE CREAM, COOKWARE: WHERE THIS WEEK'S **$197.6 MN** WENT",
+   "why": "It is today's news, easy to save and share, and the consumer names are familiar. It can also become a repeatable weekly series for the page.",
+   "sources": [
+    {
+     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+    },
+    {
+     "title": "Inc42: From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+     "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+    }
+   ],
+   "check": "The individual deals were already covered on the page, so run this only as a weekly wrap. The two trackers use different deal lists: name the one you quote and never mix their totals. Bergner is in Entrackr's list but not Inc42's. Traya and Hocco totals include secondary share sales, so not all the money went to the companies.",
+   "photo": {
+    "src": "img/news-202612261152-indian-startup-ecosystem-weekly-funding.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612261152-jakson-powergen",
+   "added": "2026-12-26T11:52",
+   "published": "2026-12-25",
+   "headline": "Genset maker Jakson Powergen confidentially files for an IPO, the second Jakson Group company to do so",
+   "company": "Jakson Powergen",
+   "founder": "",
+   "summary": "Noida-based Jakson Group's generator company has filed confidential draft IPO papers with SEBI for a mainboard listing. It makes Cummins-powered gensets and has capacity for more than 15,000 a year. Issue size and financials are not public; sister company Jakson Green filed confidentially in December 2025.",
+   "post_idea": "3-4 slide explainer: 'What is a confidential IPO filing?' using Jakson as the example. Cover what is known, what stays hidden, and why companies choose this route.",
+   "cover": "ONE GROUP, **2** IPO FILINGS: THE GENERATOR MAKER HEADING TO THE STOCK MARKET",
+   "why": "IPO content suits young first-time investors, and explaining the confidential route gives the post value beyond the news. It is the weakest viral pick of this set.",
+   "sources": [
+    {
+     "title": "BusinessToday: Upcoming IPOs: Straive, Quest Global & Vertis InvIT file DRHPs; Jakson Power files confidential papers",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/upcoming-ipos-straive-quest-global-vertis-invit-file-drhps-jakson-power-files-confidential-papers-575695-2026-12-25"
+    },
+    {
+     "title": "Free Press Journal: Jakson Powergen Files Confidential IPO With SEBI",
+     "url": "https://www.freepressjournal.in/business/jakson-powergen-files-confidential-ipo-with-sebi"
+    }
+   ],
+   "check": "This is an established business group, not a startup. Do not state an IPO size or valuation, as neither is disclosed. The company itself says the filing does not necessarily mean the IPO will happen.",
+   "photo": {
+    "src": "img/news-202612261152-jakson-powergen.jpg",
+    "credit": "businesstoday.in",
+    "license": "",
+    "from": "https://www.businesstoday.in/markets/ipo-corner/story/upcoming-ipos-straive-quest-global-vertis-invit-file-drhps-jakson-power-files-confidential-papers-575695-2026-12-25",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612251930-straive",
    "added": "2026-12-25T19:30",
@@ -4762,134 +4882,6 @@
     "credit": "inc42.com",
     "license": "",
     "from": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612110930-frido-pune",
-   "added": "2026-12-11T09:30",
-   "published": "2026-12-10",
-   "headline": "Frido raises ₹250 Cr as its yearly revenue run rate grows 10X to ₹600 Cr",
-   "company": "Frido (Pune)",
-   "founder": "Ganesh Sonawane (co-founder & CEO), with Arif Khan (co-founder & COO)",
-   "summary": "Pune-based Frido, which makes ergonomic cushions, comfort footwear, ergonomic furniture and wellness products, has raised ₹250 Cr (about $26.9 Mn). The round was led by Claypond Capital, linked to Dr Ranjan Pai's Manipal group, and existing investor OrbiMed also put in money. Frido says its annualised revenue run rate is now ₹600 Cr, up from ₹60 Cr when OrbiMed first invested less than three years ago.",
-   "post_idea": "Carousel: 'The ₹600 Cr company selling things to fix your back.' Slide 1 is the cover. Slide 2: founded in Pune in 2015 by Ganesh Sonawane and Arif Khan, and it took 11 years to get here. Slide 3: ₹60 Cr to ₹600 Cr run rate in under 3 years. Slide 4: who invested (Manipal family office, OrbiMed). Slide 5: what the money is for (R&D, manufacturing, brand stores). Last slide asks: 'Would you buy posture products online?'",
-   "cover": "FROM **₹60 CR** TO **₹600 CR**: THE PUNE BRAND FIXING INDIA'S BACK PAIN",
-   "why": "Young people who sit at desks all day know the back-pain problem, the 10X jump is easy to understand, and a non-metro founder who kept building for 11 years makes a good story.",
-   "sources": [
-    {
-     "title": "Inc42: Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
-     "url": "https://inc42.com/buzz/frido-raises-%E2%82%B9250-cr-to-expand-product-portfolio-retail-footprint/"
-    },
-    {
-     "title": "Entrackr: Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
-     "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
-    },
-    {
-     "title": "Storyboard18: Frido raises ₹250 crore from Claypond Capital, OrbiMed as revenue run rate hits ₹600 crore",
-     "url": "https://www.storyboard18.com/brand-marketing/frido-raises-250-crore-in-funding-led-by-claypond-capital-ws-l-116544.htm"
-    }
-   ],
-   "check": "The ₹600 Cr is a run rate the company states, not audited revenue, so call it 'run rate' in the post. Outlets word the lead investor differently: Storyboard18 says Claypond is the Manipal group's investment office, while Inc42 and Entrackr say Claypond 'and' the investment office. The valuation was not disclosed.",
-   "photo": {
-    "src": "img/news-202612110930-frido-pune.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/frido-raises-%E2%82%B9250-cr-to-expand-product-portfolio-retail-footprint/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612110930-prism-oyo-oravel-stays",
-   "added": "2026-12-11T09:30",
-   "published": "2026-12-11",
-   "headline": "OYO's parent PRISM raises ₹1,507 Cr from anchor investors led by LIC and GIC; its ₹3,350 Cr IPO opens today",
-   "company": "PRISM (OYO, Oravel Stays)",
-   "founder": "Ritesh Agarwal",
-   "summary": "Before its IPO, OYO's parent PRISM raised ₹1,507 Cr from anchor investors at ₹13 a share. LIC and Singapore's GIC put in about ₹250 Cr each and Malaysia's Khazanah about ₹122 Cr. The ₹3,350 Cr IPO is entirely new shares, with no existing investors selling. It opens December 11 and closes December 15, valuing the company at about ₹23,000 Cr at the top of the price band. In FY26, PRISM reported revenue of ₹9,358 Cr and a net profit of ₹994 Cr.",
-   "post_idea": "Timeline carousel or Reel: 'Ritesh Agarwal started OYO at 19 in 2012. Today it goes public.' Show the key moments: started 2012, peak valuation, COVID crash, turned profitable in FY26, LIC and GIC now backing the IPO. End with what to watch: the listing day after December 15.",
-   "cover": "OYO'S IPO OPENS TODAY: LIC AND GIC PUT IN **₹1,507 CR** BEFORE IT STARTS",
-   "why": "Ritesh Agarwal is one of the best-known Indian founders among young people. The IPO opens today, and the 'big institutions are backing it' angle is a natural next post after we already covered the price band.",
-   "sources": [
-    {
-     "title": "Entrackr: LIC, GIC and Khazanah lead OYO parent PRISM's Rs 1,507 Cr IPO anchor book",
-     "url": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881"
-    },
-    {
-     "title": "Inc42: LIC & Singapore Govt Lead IPO-Bound PRISM's ₹1,507 Cr Anchor Round",
-     "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/"
-    }
-   ],
-   "check": "This follows on from a story we already covered ('PRISM sets IPO price at ₹12–13, ~48% below peak'), so frame it around the anchor book and the IPO opening and don't repeat the price-band angle. The sources disagree: Entrackr says 'more than 25' anchors and Inc42 says 32, citing BSE data. Inc42's BSE update names the Government of Singapore and the Monetary Authority of Singapore together for about ₹250 Cr, while Entrackr says GIC. The ₹994 Cr FY26 profit includes a ₹678 Cr deferred tax credit, so don't call it purely operating profit.",
-   "photo": {
-    "src": "img/news-202612110930-prism-oyo-oravel-stays.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612110930-groww-billionbrains-garage-ventures-meesho",
-   "added": "2026-12-11T09:30",
-   "published": "2026-12-10",
-   "headline": "Peak XV and Elevation sell ₹4,179 Cr of Groww and Meesho shares in one day",
-   "company": "Groww (Billionbrains Garage Ventures) / Meesho",
-   "founder": "Lalit Keshre (Groww); Vidit Aatrey (Meesho)",
-   "summary": "Peak XV Partners and Sequoia's growth fund sold 10 Cr Groww shares for ₹2,313 Cr at ₹231.30 each, about 10% of the 15.48% stake they held. Buyers included HDFC MF, Goldman Sachs and Norway's sovereign wealth fund. The same day, Elevation Capital and Peak XV sold 7 Cr Meesho shares for about ₹1,866 Cr at ₹266.51, and Goldman Sachs, SocGen and BNP Paribas were among the buyers.",
-   "post_idea": "Explainer carousel: 'Why early VCs are selling India's hottest startup stocks.' Slides: the two sales in numbers. What a block deal is. Why selling is a sign of success (Groww's Q2 profit was ₹724.7 Cr, and Meesho's loss fell 68%). Who is buying (HDFC MF, Goldman). What it means for retail investors. Call to action: 'Save this before your next stock-market debate.'",
-   "cover": "VCs CASH OUT **₹4,179 CR** FROM GROWW AND MEESHO IN ONE DAY",
-   "why": "Groww and Meesho are apps young Indians use every day. Explaining why the first investors sell, and who buys from them, helps people learn about money, and posts like that get saved and shared.",
-   "sources": [
-    {
-     "title": "Inc42: Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr",
-     "url": "https://inc42.com/buzz/peak-xv-partners-sells-groww-shares-worth-%e2%82%b92313-cr/"
-    },
-    {
-     "title": "Inc42: Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr",
-     "url": "https://inc42.com/buzz/meesho-bulk-deals-elevation-capital-peak-xv-partners-sell-shares-worth-%e2%82%b91866-cr/"
-    }
-   ],
-   "check": "Both pages I opened are from Inc42. A second outlet (NewsBytes) reported the sales, but I only saw it in search results, and a Moneycontrol report on the planned deals I only saw through a reprint. Before publishing, open an ET or Moneycontrol article on the deal, or check the NSE/BSE bulk-deal data. ₹4,179 Cr is my own sum of ₹2,313 Cr and ₹1,865.6 Cr. The founder names come from public knowledge, not from these articles. We already covered Groww's record-high run and Elevation's Paytm sale, so keep the focus on these two sales.",
-   "photo": {
-    "src": "img/news-202612110930-groww-billionbrains-garage-ventures-meesho.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/peak-xv-partners-sells-groww-shares-worth-%e2%82%b92313-cr/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612110930-grokalp-h2cnt-atomcrest",
-   "added": "2026-12-11T09:30",
-   "published": "2026-12-10",
-   "headline": "First cheques for two deeptech startups: Jodhpur's GroKalp turns methane into battery material, and AtomCrest raises ₹10 Cr",
-   "company": "GroKalp H2CNT / AtomCrest",
-   "founder": "Lokesh Joshi (GroKalp H2CNT); AtomCrest founders not named",
-   "summary": "Jodhpur-based GroKalp H2CNT, founded in 2024 by Lokesh Joshi, raised a ₹6.3 Cr seed round to make battery-grade carbon nanotubes from methane, with hydrogen as a by-product. ₹6 Cr of it came from YourNest, and it is the first investment from YourNest's new ₹1,500 Cr Fund IV. In a separate round, AtomCrest raised ₹10 Cr in pre-seed funding led by Speciale Invest and co-led by IIMA Ventures. It is building material-inspection technology that uses cold plasma and AI, and it is incubated at the Institute for Plasma Research.",
-   "post_idea": "'Made in Bharat deeptech' carousel: 'A startup from Jodhpur is turning gas into battery parts.' Explain GroKalp's methane-to-nanotube process in 3 simple slides, note that it is the first bet from a ₹1,500 Cr fund, then add AtomCrest as 'one more deeptech bet this week.' Angle: deeptech startups are coming from Tier-2 India, not just Bengaluru.",
-   "cover": "A JODHPUR STARTUP TURNS GAS INTO BATTERY PARTS AND GETS THE FIRST CHEQUE FROM A **₹1,500 CR** FUND",
-   "why": "Young readers like a 'science-fiction made in a small city' story, battery technology connects to EVs, and a founder from outside the metros is easy to root for.",
-   "sources": [
-    {
-     "title": "Entrackr: YourNest invests Rs 6 Cr in battery materials startup GroKalp H2CNT",
-     "url": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603"
-    },
-    {
-     "title": "Entrackr: AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
-     "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520"
-    },
-    {
-     "title": "StartupTalky: Daily Indian Funding Roundup & Key News, 10 December 2026",
-     "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-10-december-2026/"
-    }
-   ],
-   "check": "Apart from Entrackr, the only other source is StartupTalky, which isn't on our approved list. My search found no ET, Mint, Inc42 or YourStory coverage of GroKalp, so look for a YourNest press release or another outlet before posting. AtomCrest's founders are not named in any source I read, so don't put a founder's face on the cover. Both startups are early-stage: GroKalp has no reported revenue, and AtomCrest has only a lab-scale prototype.",
-   "photo": {
-    "src": "img/news-202612110930-grokalp-h2cnt-atomcrest.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
