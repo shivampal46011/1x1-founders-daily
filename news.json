@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-28T14:30",
+ "updated": "2026-12-28T19:30",
  "items": [
+  {
+   "id": "202612281930-fullife-healthcare-fast-up",
+   "added": "2026-12-28T19:30",
+   "published": "2026-12-28",
+   "headline": "Fast&Up parent Fullife grows revenue 55% to ₹396 Cr, but spends ₹150 Cr on ads and its loss widens",
+   "company": "Fullife Healthcare (Fast&Up)",
+   "founder": "Varun Khanna",
+   "summary": "Fullife Healthcare, the company behind nutrition brand Fast&Up, grew operating revenue 55% to ₹396 Cr in FY26 from ₹256 Cr in FY25. Ad spending more than doubled to ₹150 Cr from ₹68 Cr. Its loss rose 74% to ₹23.4 Cr from ₹13.4 Cr.",
+   "post_idea": "5-slide carousel. Slide 1: the cover. Slide 2: revenue ₹256 Cr to ₹396 Cr. Slide 3: ad spend ₹68 Cr to ₹150 Cr. Slide 4: loss ₹13.4 Cr to ₹23.4 Cr. Slide 5: ask 'Smart growth or expensive growth?' Angle: what it costs to build a fitness brand in India.",
+   "cover": "FAST&UP'S PARENT SPENT **₹150 CR** ON ADS TO REACH **₹396 CR** REVENUE",
+   "why": "Gym-going young Indians are likely to know the brand, and the growth versus profit question invites comments.",
+   "sources": [
+    {
+     "title": "Entrackr: Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
+     "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601"
+    },
+    {
+     "title": "Lapaas Voice: Fullife Revenue Jumps 55%, but Losses Rise to ₹23.4 Crore",
+     "url": "https://lapaasvoice.com/fullife-revenue-jumps-55-but-losses-rise-to-%E2%82%B923-4-crore"
+    }
+   ],
+   "check": "Effectively one source: Lapaas Voice credits Entrackr for its figures and is a smaller outlet. Verify against the company's filing if possible. The ₹400 Cr+ figure in Entrackr's headline is total income (₹405 Cr), not operating revenue. Neither article was confirmed to name a founder: Inc42's company profile lists Shilpa Khanna, Varun Khanna and Vijayaraghavan Venugopal, so confirm before using a founder photo.",
+   "photo": {
+    "src": "img/news-202612281930-fullife-healthcare-fast-up.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281930-unmannd",
+   "added": "2026-12-28T19:30",
+   "published": "2026-12-28",
+   "headline": "Defence startup UNMANND, founded in 2025, raises $5 Mn to build drone interceptors in India",
+   "company": "UNMANND",
+   "founder": "Yeshwanth Reddy",
+   "summary": "Bengaluru-based UNMANND has raised a $5 Mn seed round backed by Accel and Speciale Invest, taking its total funding to about $7 Mn. The money will help develop FURY, an interceptor built to stop hostile drones. FURY is still at the proof-of-concept stage, with service planned in 12 to 24 months.",
+   "post_idea": "Reel or 4-slide carousel. Hook: 'This Indian startup is building drones that hunt drones.' Then explain what FURY does, who the founders are, the money raised and what still has to be proven. Use company product visuals with permission.",
+   "cover": "THIS 2025 STARTUP RAISED **$5 MN** TO BUILD DRONES THAT STOP DRONES",
+   "why": "Made-in-India defence tech is easy to visualise, and a company this young raising this much gives students and engineers a strong hook.",
+   "sources": [
+    {
+     "title": "Entrackr: Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+     "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252"
+    },
+    {
+     "title": "Inc42: UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+     "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/"
+    },
+    {
+     "title": "IndianStartupNews: UNMANND raises $5 million to put its FURY drone interceptor into service",
+     "url": "https://indianstartupnews.com/funding/defence-tech-startup-unmannd-raises-5-million-to-put-its-fury-drone-interceptor-into-service-12956478"
+    }
+   ],
+   "check": "Inc42 says Accel led and Speciale Invest participated; Entrackr and IndianStartupNews say both led. Inc42 names the co-founder as Hemaditya Prasad, while IndianStartupNews uses both 'Prasad' and 'Prakash', so confirm the name. Do not say FURY is already in service. Speed and range figures are company claims.",
+   "photo": {
+    "src": "img/news-202612281930-unmannd.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281930-eternal-zomato-blinkit-district",
+   "added": "2026-12-28T19:30",
+   "published": "2026-12-28",
+   "headline": "Zomato and Blinkit parent Eternal crosses ₹500 Cr in Christmas Day orders from about 1 crore customers",
+   "company": "Eternal (Zomato, Blinkit, District)",
+   "founder": "Deepinder Goyal",
+   "summary": "Eternal's apps together recorded more than ₹500 Cr in net order value on Christmas Day, with about 1 crore customers ordering, according to CFO Akshant Goyal. It was the seventh ₹500 Cr+ day of 2026. The year's highest was Dhanteras, at over ₹700 Cr.",
+   "post_idea": "Single big-number post or 3-slide carousel. Slide 1: ₹500 Cr in one day. Slide 2: 1 crore customers, which works out to roughly ₹500 each. Slide 3: Christmas versus Dhanteras. End with 'What did you order on Christmas?'",
+   "cover": "**1 CRORE** INDIANS. ONE DAY. **₹500 CR+** IN ORDERS",
+   "why": "Much of the audience uses these apps, so the number feels personal and the closing question is easy to answer.",
+   "sources": [
+    {
+     "title": "Inc42: Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+     "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/"
+    },
+    {
+     "title": "BW Marketing World: Eternal Clocks Rs 500 Cr In Net Order Value On Christmas",
+     "url": "https://www.bwmarketingworld.com/article/eternal-clocks-rs-500-cr-in-net-order-value-on-christmas-640204"
+    }
+   ],
+   "check": "The two articles are dated 28 December, but the CFO's X post was on 26 December and other outlets ran it by 27 December, so the news itself is older than 36 hours. This is order value, not revenue or profit. Eternal gave no split by app. The ₹500 per customer figure is our rough calculation. Neither article names Goyal; confirm his current role before calling him CEO. You recently covered Eternal's GST demand, which is a separate story.",
+   "photo": {
+    "src": "img/news-202612281930-eternal-zomato-blinkit-district.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281930-kleenest",
+   "added": "2026-12-28T19:30",
+   "published": "2026-12-28",
+   "headline": "Homecare startup KleeNest raises $2.4 Mn from the Mariwala family's investment office",
+   "company": "KleeNest",
+   "founder": "Sumit Batra",
+   "summary": "Gurugram-based KleeNest has raised a $2.4 Mn seed round led by Sharrp Ventures, the investment office of Marico founder Harsh Mariwala's family. Existing investor Sauce also took part. Founded in 2022 by Sumit Batra and Jatin Mahendru, it sells plant-based cleaning and fabric care products and says it has reached over 10 lakh households.",
+   "post_idea": "4-slide founder story. Slide 1: the cover. Slide 2: the two founders and the 2022 start. Slide 3: 10 lakh households reached. Slide 4: the 2 crore target. Angle: a boring category can still be a big opportunity.",
+   "cover": "TWO FOUNDERS. **10 LAKH** HOMES. **$2.4 MN** FROM THE MARIWALA FAMILY OFFICE",
+   "why": "The Mariwala name adds credibility, and it shows young founders that everyday household products can attract investors.",
+   "sources": [
+    {
+     "title": "Entrackr: Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+     "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941"
+    },
+    {
+     "title": "Inc42: KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
+     "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/"
+    }
+   ],
+   "check": "Use the dollar figure: Inc42's ₹26 Cr conversion looks high against the exchange rate in its other stories. The household count and the 2 crore target are company claims. Revenue is not disclosed.",
+   "photo": {
+    "src": "img/news-202612281930-kleenest.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281930-uppercase-acefour-accessories",
+   "added": "2026-12-28T19:30",
+   "published": "2026-12-28",
+   "headline": "Luggage brand Uppercase raises ₹29 Cr at an estimated ₹575 Cr valuation",
+   "company": "Uppercase (Acefour Accessories)",
+   "founder": "Sudip Ghose",
+   "summary": "Mumbai luggage brand Uppercase has raised ₹29.06 Cr in its ongoing Series B, led by Equentis with India Accelerator, Accel India and others. Entrackr estimates its valuation at about ₹575 Cr, up from ₹534 Cr in April. Revenue grew 34% to ₹83 Cr in FY25, with a loss of ₹35 Cr.",
+   "post_idea": "4-slide carousel. Slide 1: the cover. Slide 2: who invested. Slide 3: ₹83 Cr revenue against a ₹35 Cr loss. Slide 4: ask 'Which brand is your travel bag?' Angle: a young Indian brand trying to win in luggage.",
+   "cover": "THIS INDIAN LUGGAGE BRAND IS NOW VALUED AT ABOUT **₹575 CR**",
+   "why": "It is a familiar product with a clear valuation number, and it fits the year-end travel season.",
+   "sources": [
+    {
+     "title": "Entrackr Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+     "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
+    },
+    {
+     "title": "siliconindia: Uppercase Raises Rs 29.06 Crore in Series B Round from Equentis, India Accelerator, Accel",
+     "url": "https://www.siliconindia.com/startup/startup-funding/uppercase-raises-rs-2906-crore-in-series-b-round-from-equentis-india-accelerator-accel-nwid-56120.html"
+    }
+   ],
+   "check": "Entrackr broke this from regulatory filings, and siliconindia's matching report may not be independent. No company statement was found. The ₹575 Cr valuation is Entrackr's estimate, so keep 'about' or 'estimated'. The revenue and loss are for FY25; FY26 results are not yet filed.",
+   "photo": {
+    "src": "img/news-202612281930-uppercase-acefour-accessories.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612281430-zerodha",
    "added": "2026-12-28T14:30",
