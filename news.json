@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-26T14:31",
+ "updated": "2026-12-28T14:30",
  "items": [
+  {
+   "id": "202612281430-zerodha",
+   "added": "2026-12-28T14:30",
+   "published": "2026-12-28",
+   "headline": "Nikhil Kamath says many of his Amazon purchases looked 'fake or refurbished', bets on trusted local brands",
+   "company": "Zerodha",
+   "founder": "Nikhil Kamath",
+   "summary": "Zerodha co-founder Nikhil Kamath wrote on X that 'a surprising amount' of what he bought on Amazon over the last year 'has appeared either fake or refurbished'. He asked whether the next phase of shopping will be less about Amazon and Flipkart and more about buying directly from brands people trust. His line: 'Convenience was the moat of the last decade, maybe trust and emotion will be the moat of the next.'",
+   "post_idea": "Quote carousel. Slide 1: the 'fake or refurbished' line. Slide 2: his argument about marketplaces that 'distribute everything but stand for very little'. Slide 3: the convenience vs trust quote. Slide 4: the other side, that speed and price still win for daily essentials. Slide 5: disclose that he invests in consumer brands such as indē wild. End with a poll: marketplace or the brand's own website?",
+   "cover": "NIKHIL KAMATH: MUCH OF WHAT I BOUGHT ON AMAZON APPEARED **'FAKE OR REFURBISHED'**",
+   "why": "A famous founder, a problem most online shoppers recognise, and a clear debate for the comments.",
+   "sources": [
+    {
+     "title": "Economic Times: Nikhil Kamath shares many of his Amazon purchases appeared fake or refurbished",
+     "url": "https://economictimes.indiatimes.com/news/new-updates/zerodhas-nikhil-kamath-shares-many-of-his-amazon-purchases-over-the-past-year-appeared-fake-or-refurbished-says-shoppers-may-turn-to-local-brands-they-trust/articleshow/137098414.cms"
+    },
+    {
+     "title": "Business Today: Why Nikhil Kamath is losing faith in ecommerce",
+     "url": "https://www.businesstoday.in/india/story/a-surprising-amount-appeared-fake-why-nikhil-kamath-is-losing-faith-in-ecommerce-says-bet-on-local-575860-2026-12-28"
+    }
+   ],
+   "check": "This is his personal claim from an X post, and he did not name products or sellers. Keep the word 'appeared' and do not state it as fact about Amazon. I did not see an Amazon response in the articles I read, so check for one before posting.",
+   "photo": {
+    "src": "img/news-202612281430-zerodha.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/news/new-updates/zerodhas-nikhil-kamath-shares-many-of-his-amazon-purchases-over-the-past-year-appeared-fake-or-refurbished-says-shoppers-may-turn-to-local-brands-they-trust/articleshow/137098414.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281430-daalchini-technologies",
+   "added": "2026-12-28T14:30",
+   "published": "2026-12-27",
+   "headline": "Vending machine startup Daalchini doubles revenue to ₹142 Cr, now targets ₹1,000 Cr in three years",
+   "company": "Daalchini Technologies",
+   "founder": "Prerna Kalra",
+   "summary": "Daalchini's consolidated revenue rose to ₹142 crore in FY26 from ₹69 crore a year earlier, and CEO Prerna Kalra says it is free cash flow positive. It runs more than 6,000 smart vending machines across 100 cities, with about 60% of them in tier-2 and tier-3 cities. It now targets ₹1,000 crore revenue in three years with 15,000-20,000 machines.",
+   "post_idea": "Business breakdown carousel: 'How much does one vending machine make?' Show monthly revenue per machine: offices ₹15,000-25,000, colleges ₹60,000 to ₹1 lakh, hospitals and public places about ₹50,000 to ₹1 lakh. Then show the jump from ₹69 Cr to ₹142 Cr, the small-town share, and the ₹1,000 Cr target.",
+   "cover": "HER VENDING MACHINES MADE **₹142 CR** IN A YEAR. NEXT TARGET: **₹1,000 CR**",
+   "why": "A familiar product with surprising numbers, a woman founder and a small-town growth story. The per-machine figures are easy to save and share.",
+   "sources": [
+    {
+     "title": "Economic Times: Daalchini targets Rs 1,000 crore revenue in 3 years",
+     "url": "https://economictimes.indiatimes.com/industry/services/retail/daalchini-targets-rs-1000-crore-revenue-in-3-years-plans-20000-smart-vending-machines/articleshow/137076019.cms"
+    },
+    {
+     "title": "Business Standard: Daalchini targets ₹1,000 cr revenue",
+     "url": "https://www.business-standard.com/companies/news/daalchini-targets-1-000-cr-revenue-plans-expansion-across-smaller-cities-126122700159_1.html"
+    }
+   ],
+   "check": "Both reports come from the same PTI interview, so the numbers are the company's own. Per-machine figures are revenue, not profit. ₹1,000 Cr is a target. Kalra is a co-founder, so do not call her the only founder.",
+   "photo": {
+    "src": "img/news-202612281430-daalchini-technologies.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/industry/services/retail/daalchini-targets-rs-1000-crore-revenue-in-3-years-plans-20000-smart-vending-machines/articleshow/137076019.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281430-chilzo",
+   "added": "2026-12-28T14:30",
+   "published": "2026-12-27",
+   "headline": "Mumbai mother and two daughters' lockdown sauce brand Chilzo gets a mention on Mann Ki Baat",
+   "company": "Chilzo",
+   "founder": "Dikshita, Ojasvi and Hema Sharma",
+   "summary": "PM Modi named two Mumbai sauce startups, Chilzo and Naagin, on the December 27 episode of Mann Ki Baat while asking people to try Indian-made sauces. Sisters Dikshita and Ojasvi Sharma and their mother Hema started Chilzo in their kitchen during Covid, then put ₹40 lakh into a Vasai factory in 2021. It reported ₹1.2 crore revenue in 2023.",
+   "post_idea": "Founder story carousel: home kitchen in lockdown, selling to neighbours, the ₹40 lakh factory, ₹1.2 Cr revenue, then a national radio mention. Add a slide on Naagin and one on India's roughly 44% share of global dried chilli exports in 2024. Keep the focus on the founders, not politics.",
+   "cover": "MOM + 2 DAUGHTERS PUT **₹40 LAKH** INTO A SAUCE FACTORY. NOW THE PM HAS NAMED THEIR BRAND",
+   "why": "A warm family story with a small, relatable starting amount. People will tag their mothers, sisters and foodie friends.",
+   "sources": [
+    {
+     "title": "Economic Times: Meet Chilzo's founders",
+     "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/pm-modi-draws-spotlight-on-mumbai-mother-and-her-two-daughters-for-taking-on-foreign-chilli-sauces-with-indian-varieties-meet-chilzos-founders/articleshow/137086750.cms"
+    },
+    {
+     "title": "Moneycontrol: Meet Chilzo founders",
+     "url": "https://www.moneycontrol.com/education/pm-modi-spotlights-mumbai-mother-daughters-trio-taking-on-foreign-chilli-sauces-with-indian-flavours-meet-chilzo-founders-behind-a-rs-1-2-crore-business-article-14112451.html"
+    },
+    {
+     "title": "Storyboard18: PM Modi gives shoutout to Naagin and Chilzo",
+     "url": "https://www.storyboard18.com/brand-marketing/pm-modi-praises-mumbai-food-startups-naagin-and-chilzo-in-mann-ki-baat-ws-l-117598.htm"
+    }
+   ],
+   "check": "₹1.2 Cr is an old 2023 figure. Both reports also cite Tracxn showing ₹57 lakh as of March 2025, so revenue may have fallen; do not present ₹1.2 Cr as current. Modi named the brand, and the quote I read does not mention the family. Ask Chilzo for the latest numbers. This touches a political figure, so keep the tone neutral.",
+   "photo": {
+    "src": "img/news-202612281430-chilzo.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/lifestyle/human-interest/pm-modi-draws-spotlight-on-mumbai-mother-and-her-two-daughters-for-taking-on-foreign-chilli-sauces-with-indian-varieties-meet-chilzos-founders/articleshow/137086750.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281430-newgen-software-technologies",
+   "added": "2026-12-28T14:30",
+   "published": "2026-12-27",
+   "headline": "Newgen Software founder Diwakar Nigam, a founding member of NASSCOM, passes away",
+   "company": "Newgen Software Technologies",
+   "founder": "Diwakar Nigam",
+   "summary": "Newgen Software said its founder, chairman and managing director Diwakar Nigam died on the night of December 26. An IIT Delhi and IIT Madras alumnus from Prayagraj, he co-founded Newgen in 1992 after 12 years at Softek, a company he also founded. Newgen reported ₹422 crore revenue and ₹86.9 crore net profit in its latest reported quarter (Q2 FY27).",
+   "post_idea": "Respectful tribute carousel in black and white: from Prayagraj to the IITs, Softek, starting again with Newgen in 1992, helping found NASSCOM, and the listed company he leaves behind. Close with one lesson: his best-known company was his second one. No sales call-to-action.",
+   "cover": "HE STARTED AGAIN IN **1992** AND BUILT A COMPANY MAKING **₹422 CR** A QUARTER",
+   "why": "Many young followers use Indian software but do not know its early builders. A dignified tribute earns shares and gives the page depth.",
+   "sources": [
+    {
+     "title": "Economic Times: Newgen founder & CMD Diwakar Nigam dies",
+     "url": "https://economictimes.indiatimes.com/tech/technology/newgen-software-technologies-founder-cmd-diwakar-nigam-dies/articleshow/137084271.cms"
+    },
+    {
+     "title": "Business Standard: Newgen founder Diwakar Nigam passes away",
+     "url": "https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html"
+    }
+   ],
+   "check": "The two reports I read do not give a cause of death or his age, so leave both out unless confirmed. ET says he co-founded Newgen, so credit it as co-founded. Make clear on the post that he has passed away, since the cover line does not say it.",
+   "photo": {
+    "src": "img/news-202612281430-newgen-software-technologies.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/technology/newgen-software-technologies-founder-cmd-diwakar-nigam-dies/articleshow/137084271.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612281430-applywizz",
+   "added": "2026-12-28T14:30",
+   "published": "2026-12-28",
+   "headline": "Bootstrapped Telangana startup ApplyWizz gives 100+ employees 12 days of paid leave and pays salaries early",
+   "company": "ApplyWizz",
+   "founder": "Shyam Sankeerth Chanda",
+   "summary": "ApplyWizz has shut for a fully paid 12-day break from December 24 to January 4 for its 100+ employees, and paid December salaries before it began. CEO Shyam Sankeerth Chanda said Duolingo's two-week December break inspired him, and that no investor money is paying for it. 'The work will wait. Your people shouldn't have to,' he wrote.",
+   "post_idea": "Quote-led carousel: open with '12 days is not a gift. It's a thank you.' Follow with the dates, the early salaries, the bootstrapped angle and the Duolingo inspiration. End with: 'Would your boss do this? Tag them.'",
+   "cover": "NO INVESTORS. TIER-3 CITY. **100+** EMPLOYEES GOT **12 DAYS** OF PAID LEAVE",
+   "why": "Very taggable in the last week of the year, and work-life balance always starts a discussion among young employees.",
+   "sources": [
+    {
+     "title": "Mint: Hyderabad CEO announces 12-days paid break for 100+ employees",
+     "url": "https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html"
+    },
+    {
+     "title": "Economic Times: Over 100 employees get 12 days of extra paid leave",
+     "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/not-in-silicon-valley-or-bengaluru-over-100-employees-of-hyderabad-it-company-get-12-days-of-extra-paid-leave-to-enjoy-year-end-and-new-year/articleshow/137095719.cms"
+    }
+   ],
+   "check": "The break began Dec 24 and coverage started by Dec 26, so the announcement is older than 36 hours; the linked reports are from Dec 27-28. The claims come from the founders' own Instagram and LinkedIn posts. Reports call it both Hyderabad-based and run from a tier-3 Telangana city, so confirm the location. The 12 days include weekends and holidays.",
+   "photo": {
+    "src": "img/news-202612281430-applywizz.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612261431-skyroot-aerospace",
    "added": "2026-12-26T14:31",
@@ -4570,442 +4724,6 @@
     "credit": "inc42.com",
     "license": "",
     "from": "https://inc42.com/features/meeshos-year-of-new-tricks/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131930-svatantra-microfin",
-   "added": "2026-12-13T19:30",
-   "published": "2026-12-11",
-   "headline": "Ananya Birla's Svatantra Microfin sets ₹104–110 price band for its ₹2,115 Cr IPO",
-   "company": "Svatantra Microfin",
-   "founder": "Ananya Birla",
-   "summary": "Svatantra Microfin, which Ananya Birla started in 2012, has set a price band of ₹104–110 per share for a ₹2,115 Cr IPO. That is ₹1,365 Cr of new shares plus a ₹750 Cr offer for sale. At the top of the band the company would be worth about ₹10,200 Cr. Bidding runs Dec 16–18 and listing is set for Dec 23.",
-   "post_idea": "Founder-story carousel. Slide 1: she started a microfinance company at about 17 while also building a music career. Slides 2–4: 14 years to an IPO, now India's second-largest NBFC-MFI. Slide 5: IPO dates and lot size (136 shares = ₹14,960). Angle: the Birla heir who built her own company instead of joining the family business.",
-   "cover": "SHE STARTED IT AT 17. NOW IT'S WORTH **₹10,200 CR**",
-   "why": "A young, well-known founder with a music career and a self-built company is very shareable for a Gen Z audience. The IPO opens next week, so it's timely and people can act on it.",
-   "sources": [
-    {
-     "title": "Business Today: Ananya Birla-led Svatantra Microfin IPO to open on Dec 16: Check key issue details",
-     "url": "https://www.businesstoday.in/markets/ipo-corner/story/ananya-birla-led-svatantra-microfin-ipo-to-open-on-dec-16-check-key-issue-details-572575-2026-12-11"
-    },
-    {
-     "title": "YourStory: Ananya Birla-led Svatantra Microfin's Rs 2,115-cr IPO to open on Dec 16",
-     "url": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16"
-    }
-   ],
-   "check": "Published Dec 11 at 1:03 PM, so this is slightly older than 36 hours. Only Business Today was read in full; YourStory blocked the page (403), so treat it as a second source I could not open. 'Started at 17' is not stated in the source I read. It is based on the 2012 founding date and her widely reported age, so confirm it before using it on the cover. The ~$1.1 Bn figure came from a non-Indian aggregator only.",
-   "photo": {
-    "src": "img/news-202612131930-svatantra-microfin.jpg",
-    "credit": "businesstoday.in",
-    "license": "",
-    "from": "https://www.businesstoday.in/markets/ipo-corner/story/ananya-birla-led-svatantra-microfin-ipo-to-open-on-dec-16-check-key-issue-details-572575-2026-12-11",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131930-social-worth-technologies-fibe-formerly-earlysalar",
-   "added": "2026-12-13T19:30",
-   "published": "2026-12-11",
-   "headline": "Fibe IPO only 38% subscribed after day 2: big funds bid 1.2X, but retail investors bid just 6% of their quota",
-   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
-   "founder": "Akshay Mehrotra",
-   "summary": "Fibe's ₹1,418 Cr IPO was only 38% subscribed at the end of day 2. Large institutions bid for 1.2X their share, but retail investors bid for just 6% of theirs. This is despite strong profits: ₹257.5 Cr in FY26 (up from ₹113.7 Cr) and ₹224.6 Cr in H1 FY27 (up 78.5%). It raised ₹424.3 Cr from 31 anchor investors at ₹179 per share, including BlackRock and HDFC Life.",
-   "post_idea": "'Profitable but ignored' explainer reel or carousel. Show the profit numbers next to the 6% retail demand, then ask: why are regular investors skipping a profitable fintech? Name the context (many IPOs at once in December, heavy supply). End with a poll: 'Would you apply?'",
-   "cover": "PROFIT UP **126%**. RETAIL DEMAND: **6%**",
-   "why": "The mismatch between strong profits and weak demand starts debates in the comments. The IPO closes Dec 14 (tomorrow), so it's time-sensitive. This angle is new: the earlier Fibe post was about early investors cashing out.",
-   "sources": [
-    {
-     "title": "Inc42: [Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
-     "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
-    },
-    {
-     "title": "Inc42: IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
-     "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%E2%82%B9424-cr-from-anchor-investors/"
-    },
-    {
-     "title": "BW Disrupt: Fibe IPO Subscribed 38% On Day 2, QIB Demand Leads At 1.2X",
-     "url": "https://www.bwdisrupt.com/article/fibe-ipo-subscribed-38-on-day-2-qib-demand-leads-at-1-2x-637937"
-    }
-   ],
-   "check": "Both sources I read in full are from Inc42. The BW Disrupt page returned no content, so its 38% match comes only from the search snippet. Day 3 numbers were not available. Get the final number when bidding closes on Dec 14 before posting, because it could change the angle. The co-founder is Ashish Goyal.",
-   "photo": {
-    "src": "img/news-202612131930-social-worth-technologies-fibe-formerly-earlysalar.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131930-indian-startup-ipo-market-inc42-ipo-tracker-2026",
-   "added": "2026-12-13T19:30",
-   "published": "2026-12-13",
-   "headline": "18 new-age startups have listed on the stock market in 2026, and 25+ more have filed IPO papers",
-   "company": "Indian startup IPO market (Inc42 IPO Tracker 2026)",
-   "founder": "",
-   "summary": "Inc42's IPO tracker, updated Dec 13, says 18 new-age tech companies have listed on the stock market in 2026. Another 25–29 have filed draft IPO papers with SEBI, and over 25 more are finalising plans. For comparison, 18 startups listed in 2025 and raised a record ₹41,248 Cr.",
-   "post_idea": "Year-end recap carousel 'India's startup IPO year 2026': one slide per notable listing or IPO from this month (Travelstack flat debut, InCred 4.41X, Atomberg, PRISM/OYO, Fibe, Svatantra next week), ending with 'who's next' (Navi, Razorpay, PhonePe filings). Angle: December is the busiest month for startup IPOs.",
-   "cover": "**18** STARTUPS WENT PUBLIC IN 2026. **25+** MORE ARE IN LINE",
-   "why": "Year-end roundups are easy to save and share, and the audience already follows these names. It also ties together several stories the page has covered, so it builds on earlier posts without repeating them.",
-   "sources": [
-    {
-     "title": "Inc42: Indian Startup IPO Tracker 2026",
-     "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
-    },
-    {
-     "title": "Inc42: December's New-Age Tech IPO Rush Tests Investor Appetite",
-     "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/"
-    }
-   ],
-   "check": "Both sources are Inc42, and I only opened the tracker. The tracker gives two different DRHP counts (25 in the article text, 29 in its summary box), so say '25+'. The table I read showed 17 companies marked as listed, and the article text says 18. The total money raised by 2026 listings is not stated. Look for a second outlet (for example Moneycontrol or ET) before publishing.",
-   "photo": {
-    "src": "img/news-202612131930-indian-startup-ipo-market-inc42-ipo-tracker-2026.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131430-prism-oyo",
-   "added": "2026-12-13T14:30",
-   "published": "2026-12-12",
-   "headline": "Marriott puts ₹50 Cr into OYO parent PRISM's IPO",
-   "company": "PRISM (OYO)",
-   "founder": "Ritesh Agarwal",
-   "summary": "Marriott International has bid for about ₹50 Cr of shares in the ₹3,350 Cr IPO of PRISM, OYO's parent company, according to people familiar with the deal. Marriott declined to comment. The IPO was about 40% subscribed on day 1, with bids of over ₹800 Cr, and it closes on December 15. ₹2,512.5 Cr of the money raised will go to repaying debt.",
-   "post_idea": "Carousel titled 'From rival to backer'. Slide 1: a big global hotel chain is now an investor in OYO. Then: why Marriott says it was drawn in (PRISM's tech platform, its 35+ countries, its Sunday-branded upscale hotels), the IPO details (₹12–13 price band, ~₹22,957 Cr valuation, ₹1,507 Cr anchor round), and Ritesh Agarwal's path from dropout to an IPO founder with Marriott as a shareholder. End with: 'Would you subscribe?'",
-   "cover": "MARRIOTT JUST BET **₹50 CR** ON OYO'S IPO",
-   "why": "Ritesh Agarwal is one of the best-known founder stories for young Indians. A global legacy hotel brand backing a startup that started as a budget-room aggregator is a 'respect earned' moment, and with the IPO open until December 15 it's timely.",
-   "sources": [
-    {
-     "title": "Entrackr: Marriott joins OYO parent PRISM's IPO with Rs 50 Cr investment",
-     "url": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527"
-    },
-    {
-     "title": "CNBC-TV18 (via TradingView): Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
-     "url": "https://www.tradingview.com/news/cnbctv:5138b6d92094b:0/"
-    },
-    {
-     "title": "Inc42: Marriott Invests ₹50 Cr In OYO Parent PRISM's IPO",
-     "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
-    }
-   ],
-   "check": "Based on unnamed sources, and Marriott declined to comment. CNBC-TV18 says Marriott 'bid' while Entrackr says it 'invested', so write 'bid for' until final allotment is confirmed. I didn't open the Inc42 article itself; I saw it only as a headline on its news listing. Don't repeat the anchor, price band or listing angles covered earlier.",
-   "photo": {
-    "src": "img/news-202612131430-prism-oyo.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131430-navi-navi-limited",
-   "added": "2026-12-13T14:30",
-   "published": "2026-12-12",
-   "headline": "Sachin Bansal still owns 81% of Navi before its IPO, and took under ₹1 lakh in pay last year",
-   "company": "Navi (Navi Limited)",
-   "founder": "Sachin Bansal",
-   "summary": "Navi's IPO filing shows Sachin Bansal holds 81.13% of the company on a fully diluted basis. Prosus holds 12.26% and Elevation Capital 2.67%, and the top three shareholders together own about 96%. Bansal was paid under ₹1 lakh in FY26, while co-founder and CFO Ankit Agarwal earned ₹4.7 Cr and CEO Rajiv Naresh ₹2.58 Cr.",
-   "post_idea": "Two-panel 'Founder who refused to dilute' post. Panel 1: a pie chart of Navi's ownership (Bansal 81%, Prosus 12%, Elevation 3%, others). Panel 2: 'Paid himself under ₹1 lakh' next to his team's crore-level salaries. Caption: he used his Flipkart exit money to fund Navi himself, and took his first institutional money only in 2026. Ask: 'Bootstrapping with your own money, genius or risky?'",
-   "cover": "HE OWNS **81%** OF HIS COMPANY AND PAID HIMSELF UNDER **₹1 LAKH**",
-   "why": "Founder ownership and salary details are rare and get people talking. The contrast of a billionaire founder taking almost no salary while owning most of the company is easy to share and leads to debate. It's a new angle on Navi, not a repeat of the IPO filing or fundraise news.",
-   "sources": [
-    {
-     "title": "Inc42: Inside IPO-Bound Navi's Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
-     "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/"
-    },
-    {
-     "title": "YourStory: Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
-     "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo"
-    }
-   ],
-   "check": "The YourStory page blocked my fetch (HTTP 403). Its 81.13% / 12.26% / 2.67% figures come from search results, but they match Inc42. The salary figures are from Inc42 only. Navi was already covered twice (the IPO filing and the $100M raise), so keep this post on ownership and pay.",
-   "photo": {
-    "src": "img/news-202612131430-navi-navi-limited.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612131430-insurancedekho-girnar-insurance-brokers-go-digit-g",
-   "added": "2026-12-13T14:30",
-   "published": "2026-12-12",
-   "headline": "InsuranceDekho's broking arm takes Go Digit to arbitration over ₹204 Cr in unpaid commission",
-   "company": "InsuranceDekho (Girnar Insurance Brokers) / Go Digit General Insurance",
-   "founder": "Ankit Agrawal (InsuranceDekho); Kamesh Goyal (Go Digit)",
-   "summary": "Girnar Insurance Brokers has started arbitration against Go Digit General Insurance, claiming about ₹204.2 Cr in unpaid brokerage across 158 invoices, plus 12% interest. Go Digit says no money is due and that it cannot yet say what the financial impact will be.",
-   "post_idea": "Explainer post: 'When two unicorns fight over ₹204 Cr'. Explain in simple terms how insurance brokers earn commission from insurers, what arbitration means, and what's at stake for each side. Keep it neutral, both sides' positions only, no speculation.",
-   "cover": "STARTUP VS INSURER: A **₹204 CR** COMMISSION FIGHT",
-   "why": "A clash between two well-known insurtech names, explained simply, helps young readers understand how this business makes money. Disputes like this get comments.",
-   "sources": [
-    {
-     "title": "Inc42: New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week (includes the Go Digit arbitration item)",
-     "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/"
-    },
-    {
-     "title": "IndiaIPO (CNBC-TV18 report): Go Digit faces arbitration notice from Girnar Insurance over Rs 204 crore brokerage claim",
-     "url": "https://www.indiaipo.in/news/detail/go-digit-general-insurance-faces-arbitration-notice-from-girnar-insurance-over-rs-204-crore-brokerage-claim"
-    }
-   ],
-   "check": "Weakest item. Inc42's headline names InsuranceDekho, but the CNBC-TV18 reprint names Girnar Insurance Brokers; confirm that Girnar is InsuranceDekho's broking company before posting. IndiaIPO isn't on the approved outlet list; try to find Go Digit's stock exchange filing or the original CNBC-TV18 or ET story. This is a legal dispute, so don't call either side right or wrong.",
-   "photo": {
-    "src": "img/news-202612131430-insurancedekho-girnar-insurance-brokers-go-digit-g.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612121438-raphe-mphibr",
-   "added": "2026-12-12T14:38",
-   "published": "2026-12-11",
-   "headline": "Drone maker Raphe mPhibr becomes India's first defence-tech unicorn at a $2.25 Bn valuation",
-   "company": "Raphe mPhibr",
-   "founder": "Vivek Mishra",
-   "summary": "Noida drone maker Raphe mPhibr raised ₹200 Cr (about $21.6 Mn) in an oversubscribed Series C. General Catalyst and other existing investors took part. The round values it at $2.25 Bn, up from about $900 Mn a year ago, making it India's 144th unicorn and its first in defence tech. Inc42 reports it has built about 1,900 drones, supplied more than 300 logistics drones to the Army and had drones in use during Operation Sindoor.",
-   "post_idea": "Carousel titled 'From a US PhD lab to India's first defence unicorn'. Slide 1 is the valuation jump ($900 Mn to $2.25 Bn in a year). Then the founder brothers building their first drone prototype during doctoral studies in the US and coming back to India. Then the products (Bharat drone, mR10 swarm, mR20 high-altitude logistics) and customers (Army, Navy, Air Force, BSF, CRPF, ITBP). End with the plan to raise $400–500 Mn by 2027.",
-   "cover": "THESE BROTHERS LEFT THEIR US PHDS TO BUILD DRONES. NOW THEIR STARTUP IS WORTH **$2.25 BN**",
-   "why": "Young Indian audiences respond strongly to deeptech, patriotism and 'came back to build in India' stories. Being India's first defence-tech unicorn is a clear milestone, and the link to Operation Sindoor will get people talking.",
-   "sources": [
-    {
-     "title": "Inc42: Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
-     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/"
-    },
-    {
-     "title": "Inc42: From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
-     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
-    },
-    {
-     "title": "BW Disrupt: Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
-     "url": "https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934"
-    }
-   ],
-   "check": "Only one outlet has reported this independently. Both opened sources are Inc42. The BW Disrupt page loaded empty, and other coverage seems to repeat Inc42. No company filing or press release is linked, and Inc42's weekly roundup gives the valuation as $2.3 Bn. Founder names also differ between reports (Vivek, Vikash Mishra and Nitin Katiyar in Inc42; Vivek and Ankit Mishra elsewhere), so confirm them with the company or a filing before naming anyone. Revenue was not disclosed. Wait for ET, Moneycontrol or a company statement before posting.",
-   "photo": {
-    "src": "img/news-202612121438-raphe-mphibr.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612121438-incred-holdings",
-   "added": "2026-12-12T14:38",
-   "published": "2026-12-11",
-   "headline": "InCred's ₹1,494 Cr IPO closes 4.41X subscribed: big funds bid 13X, retail doesn't fill its quota",
-   "company": "InCred Holdings",
-   "founder": "",
-   "summary": "Lending group InCred's ₹1,494 Cr IPO (₹750 Cr fresh issue plus ₹744 Cr sold by KKR and Moore Strategic Ventures) closed 4.41X subscribed on December 11. Institutional buyers bid 13.05X their quota, but retail investors bid for only 88% of theirs. At the top of the ₹123–130 price band InCred is valued at about ₹9,475 Cr (about $1 Bn), and it is set to list on December 16.",
-   "post_idea": "Single image or 3-slide carousel titled 'Big money vs small money'. Show the gap: institutions 13X, retail 0.88X. Explain what QIB and retail quotas mean in one line each, then ask: 'Do the big funds know something retail doesn't? Listing on Dec 16.' A follow-up post can cover listing day.",
-   "cover": "BIG FUNDS BID **13X**. RETAIL DIDN'T EVEN FILL ITS QUOTA",
-   "why": "December is full of IPOs and the audience is curious about the market. The gap between institutional and retail demand is easy to explain and invites comments. It also sets up a natural second post on listing day.",
-   "sources": [
-    {
-     "title": "Inc42: [Update] InCred IPO Closes With 4.41X Oversubscription",
-     "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
-    },
-    {
-     "title": "Inc42: From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
-     "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
-    }
-   ],
-   "check": "Both opened sources are Inc42. I couldn't find final-day coverage from ET, Moneycontrol, Mint or Business Standard, so check the final figures on NSE/BSE. Smaller sites (IPO Guru, The Terminal, Paterson Capital) also report 4.41X, while Chittorgarh's headline says 4.50X. The founder field is empty because the article names none; confirm the founder (widely known as Bhupinder Singh) before naming them. The listing date of December 16 is tentative.",
-   "photo": {
-    "src": "img/news-202612121438-incred-holdings.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612121438-zfunds",
-   "added": "2026-12-12T14:38",
-   "published": "2026-12-11",
-   "headline": "ZFunds raises ₹50 Cr from Elevation and Policybazaar's Yashish Dahiya, and the advisers using it invested too",
-   "company": "ZFunds",
-   "founder": "Manish Kothari",
-   "summary": "ZFunds gives independent wealth managers investment products, research and AI tools. It raised a ₹50 Cr Series A led by Elevation Capital, with PB Fintech's Yashish Dahiya also investing. Some of the wealth managers who use the platform also invested and became shareholders. ZFunds says assets on the platform grew 4X to over ₹3,000 Cr since 2024 and that more than 20,000 wealth managers use it to serve over 2 lakh investors.",
-   "post_idea": "Reel or carousel titled 'The startup whose own users became its investors'. Explain in one line what an independent wealth manager (local MFD/adviser) is, then the numbers (₹3,000 Cr in assets, 20,000 advisers, contribution-margin positive since June 2026). End on Kothari's quote: 'Good wealth management shouldn't depend on how much wealth you already have.'",
-   "cover": "20,000 ADVISERS USE THIS APP. SOME OF THEM JUST BECAME ITS INVESTORS IN A **₹50 CR** ROUND",
-   "why": "The users-turned-investors angle is unusual. Fintech for small-town India and a quotable mission line work well with young people who think about money.",
-   "sources": [
-    {
-     "title": "Inc42: Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
-     "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/"
-    },
-    {
-     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
-     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
-    }
-   ],
-   "check": "The assets, user counts and contribution-margin claims come from the company and haven't been independently verified. Valuation was not disclosed. Entrackr's standalone story (https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819) showed up in its headline list, but I only opened its weekly report.",
-   "photo": {
-    "src": "img/news-202612121438-zfunds.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612121438-qpiai",
-   "added": "2026-12-12T14:38",
-   "published": "2026-12-11",
-   "headline": "Bengaluru quantum startup QpiAI raises ₹50 Cr; it has a 25-qubit computer and is aiming for 1,000 qubits by 2030",
-   "company": "QpiAI",
-   "founder": "Nagendra Nagaraja",
-   "summary": "QpiAI, a Bengaluru startup building quantum computers and enterprise AI, raised ₹50 Cr through convertible debentures, according to regulatory filings. Pennives Venture led with ₹15 Cr, and several individual investors and the Wallfort funds joined. Founded in 2019 by Nagendra Nagaraja, it has built a 25-qubit quantum computer and plans 1,000 qubits by 2030. FY25 revenue was only about ₹2 Cr, against a loss of ₹16.67 Cr.",
-   "post_idea": "Explainer carousel titled 'India is building its own quantum computer'. Slide 1 explains a qubit in one simple line. Then QpiAI's progress (25 qubits now, 1,000 by 2030), what it could be used for (drug discovery, finance, materials), and the honest picture: ₹2 Cr revenue, a big bet on the future. Fits a 'deeptech founders to know' series.",
-   "cover": "THIS BENGALURU STARTUP BUILT A **25-QUBIT** QUANTUM COMPUTER. NEXT TARGET: **1,000**",
-   "why": "Quantum computing is a 'future tech made in India' topic that students and engineers share widely. An honest version that includes the small revenue builds trust with the audience.",
-   "sources": [
-    {
-     "title": "Entrackr: Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
-     "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843"
-    },
-    {
-     "title": "Entrackr: Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
-     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
-    }
-   ],
-   "check": "Both opened sources are Entrackr. Other coverage I found (NewsBytes, Startup77, Malik Times) is from smaller sites, so look for an ET, YourStory or Inc42 story. The round is convertible debentures, not plain equity, and Startup77 says it follows a separate ₹50 Cr debt raise from InnoVen in October 2026. The roughly ₹2,050 Cr valuation is Entrackr's estimate from the July 2025 round, not this one. Entrackr calls QpiAI 'pre-revenue' but also reports ₹2 Cr FY25 revenue.",
-   "photo": {
-    "src": "img/news-202612121438-qpiai.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612120930-navi-navi-limited",
-   "added": "2026-12-12T09:30",
-   "published": "2026-12-11",
-   "headline": "Sachin Bansal's Navi files for a ₹3,000 Cr IPO after earning its first half-year profit",
-   "company": "Navi (Navi Limited)",
-   "founder": "Sachin Bansal",
-   "summary": "Navi has filed draft papers with SEBI for a ₹3,000 Cr IPO. All of it is new shares, so no existing shareholder is selling. The company made a profit of ₹130.8 Cr in the six months to September 2026, after losing ₹269.4 Cr in the same period a year earlier. Sachin Bansal owns 81.13% of Navi, and this is its second try at an IPO after it dropped the 2022 plan.",
-   "post_idea": "Carousel called 'The Flipkart co-founder's second act'. Slides: he left Flipkart, put his own money into Navi, the IPO plan was shelved in 2022, the company swung from loss to profit, and now he is filing again while still owning 81%. End with the risk factors in the filing, such as the ED notices from his Flipkart and Myntra years, to keep it balanced.",
-   "cover": "SACHIN BANSAL'S NAVI FILES FOR A **₹3,000 CR** IPO, AND HE STILL OWNS **81%**",
-   "why": "Sachin Bansal is one of India's best-known founders. A comeback story with a clear swing from loss to profit and an IPO is the kind of founder story young readers save and share.",
-   "sources": [
-    {
-     "title": "Entrackr: Navi files DRHP for Rs 3,000 Cr IPO; to infuse Rs 1,200 Cr into lending arm",
-     "url": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
-    },
-    {
-     "title": "Business Standard: Sachin Bansal-led Navi files draft papers with Sebi for ₹3,000 cr IPO",
-     "url": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"
-    },
-    {
-     "title": "Inc42: Sachin Bansal's Navi Files DRHP For ₹3,000 Cr IPO",
-     "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%E2%82%B93000-cr-ipo/"
-    }
-   ],
-   "check": "Entrackr was read in full. The Business Standard page returned a 403 error and the Inc42 page was not opened, so those two are confirmed from search results only. Outlets disagree on the marketing budget (₹620 Cr per Entrackr and Business Standard, ₹580 Cr in other reports). FY26, the full year before this half, was still a loss of ₹466 Cr, so don't say Navi is profitable for the year. Not a repeat: the story already covered was Navi's $100M fundraise.",
-   "photo": {
-    "src": "img/news-202612120930-navi-navi-limited.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612120930-travelstack-tech-fabhotels-travelplus",
-   "added": "2026-12-12T09:30",
-   "published": "2026-12-11",
-   "headline": "Anupam Mittal makes 44X on FabHotels, but its parent Travelstack ends its first trading day below the IPO price",
-   "company": "Travelstack Tech (FabHotels, TravelPlus)",
-   "founder": "Vaibhav Aggarwal",
-   "summary": "Travelstack, the company that owns FabHotels, listed at ₹175.05 on BSE, almost exactly its ₹175 IPO price. It fell as low as ₹142 during the day and closed 3.9% lower at ₹168.25. Shark Tank's Anupam Mittal sold his entire stake in the IPO for ₹18.2 Cr, a 44.1X return. The ₹662.7 Cr IPO was only 96% subscribed.",
-   "post_idea": "Two-part story: 'Investor wins, IPO buyers lose (for now)'. Slide 1 shows Anupam Mittal's 44X return on a 2015 angel cheque. Slide 2 shows the flat listing and the drop on day 1. Slide 3 explains why: most of the IPO was early investors selling (₹462.7 Cr of the ₹662.7 Cr), and the issue wasn't fully subscribed. End with this lesson: an early investor's exit and a good IPO buy are not the same thing.",
-   "cover": "ANUPAM MITTAL MADE **44X** ON FABHOTELS. IPO BUYERS ARE DOWN **3.9%**",
-   "why": "Anupam Mittal is very well known to Shark Tank India viewers. The contrast between his 44X and the IPO buyers' loss is a strong hook, and it teaches retail investors something useful.",
-   "sources": [
-    {
-     "title": "Inc42: [Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
-     "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%E2%82%B9175-on-bse/"
-    },
-    {
-     "title": "Entrackr: FabHotels parent Travelstack Tech makes muted debut, lists at 0.6% discount",
-     "url": "https://entrackr.com/news/fabhotels-parent-travelstack-tech-makes-muted-debut-lists-at-06-discount-12897810"
-    }
-   ],
-   "check": "The ₹18.2 Cr sale and the 44.1X return come from Inc42 only. Entrackr lists Mittal as a seller but gives no figures. Both outlets spell the co-founders 'Vaibhav Aggarwal and Adarssh Mnpuria', so confirm the spelling before printing. Entrackr's 10:32 AM figure of ₹147 doesn't match Inc42's numbers, so use Inc42's closing prices. Note that FY26 profit of about ₹43 Cr includes a one-time ₹37.5 Cr tax credit.",
-   "photo": {
-    "src": "img/news-202612120930-travelstack-tech-fabhotels-travelplus.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%E2%82%B9175-on-bse/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612120930-tbx-formerly-transbnk",
-   "added": "2026-12-12T09:30",
-   "published": "2026-12-11",
-   "headline": "Shravin Bharti Mittal's Unbound leads $30M Series C in banking-tech startup TBX (formerly TransBnk)",
-   "company": "TBX (formerly TransBnk)",
-   "founder": "Vaibhav Tambe",
-   "summary": "TBX is a Mumbai startup, founded in 2022, that builds software banks and companies use to move money. It raised $30M (about ₹279 Cr) in a Series C led by Unbound, with Bessemer, Arkam, Fundamentum and GMO Venture Partners investing again. The company says it handles over 1 billion transactions a month for 400+ clients and works with banks like SBI, HDFC Bank and ICICI. It will use the money to expand into the Middle East and the US.",
-   "post_idea": "Single-image or carousel with the angle 'The startup you've never heard of that moves money for your bank'. Show how it went from founding in 2022 to a Series C in about 4 years, with about $60M raised in total. Add the 1 Bn+ transactions a month figure and the Bharti family connection through Unbound.",
-   "cover": "THIS 4-YEAR-OLD STARTUP HANDLES **1 BN+** BANK TRANSACTIONS A MONTH AND JUST RAISED **$30M**",
-   "why": "It's a fresh B2B fintech story with one big, easy-to-grasp number (1 Bn transactions a month). The Bharti link through Unbound gives it a well-known name, and it shows young founders that 'boring' infrastructure can scale fast.",
-   "sources": [
-    {
-     "title": "Inc42: Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
-     "url": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/"
-    },
-    {
-     "title": "YourStory: Fintech startup TBX raises $30M in Series C round led by Unbound",
-     "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
-    }
-   ],
-   "check": "Inc42 was read in full. YourStory returned a 403 error, so it is confirmed from search results only. The 1 Bn+ transactions a month and 400+ clients are the company's own claims. No valuation was disclosed. A secondary report says FY26 revenue was ₹79.6 Cr, but it was not in the Inc42 article, so leave it out unless you can confirm it. Unbound's $200M fund was covered before, but this deal is new.",
-   "photo": {
-    "src": "img/news-202612120930-tbx-formerly-transbnk.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612120930-atomberg-technologies",
-   "added": "2026-12-12T09:30",
-   "published": "2026-12-11",
-   "headline": "Atomberg's IPO is subscribed 2X on day 1, with retail investors bidding nearly 5X their quota",
-   "company": "Atomberg Technologies",
-   "founder": "Manoj Kumar Meena",
-   "summary": "Atomberg's ₹1,329 Cr IPO was fully booked within hours of opening and ended day 1 subscribed 2X. Retail investors bid 4.92X their portion, ahead of HNIs at 2.74X and institutions at 66%. Before opening, the IIT Bombay-born fan brand raised ₹596.4 Cr from anchor investors such as BlackRock, Fidelity and SBI MF. Its revenue grew 47.8% to ₹963.6 Cr in H1 FY27. The IPO closes on December 15, and listing is set for December 18.",
-   "post_idea": "Reel or carousel called 'From an IIT Bombay project to a ₹6,969 Cr IPO'. Cover Manoj Meena and Sibabrata Das starting in 2012 with energy-saving BLDC fans, then the day-1 demand numbers, with the retail rush as the hook. Mention that the founders aren't selling any shares. Ask: 'Did you apply?'",
-   "cover": "INDIANS BID **4.9X** FOR ATOMBERG'S IPO ON DAY 1",
-   "why": "Almost everyone knows Atomberg fans, and it's an IIT founder story. Strong retail demand is a story readers feel part of, and it builds up to the December 18 listing.",
-   "sources": [
-    {
-     "title": "Inc42: [Update] Atomberg's IPO Oversubscribed 2X On Day 1",
-     "url": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/"
-    },
-    {
-     "title": "Upstox: Atomberg Technologies IPO fully subscribed on Day 1 as retail investors lead",
-     "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-fully-subscribed-on-day-1-as-retail-investors-lead-check-category-wise-subscription-details/article-204895/"
-    }
-   ],
-   "check": "We have already covered Atomberg's price band and the IPO opening, so run this only as a follow-up on demand. A better option may be to wait for the final subscription figures after December 15. Day-1 numbers vary with the time they were taken: Upstox says fully subscribed at 1:24 PM, Inc42 says 1.51X at 2:57 PM and 2X at the end of the day. Check exchange data before printing 4.92X. The H1 profit of ₹15.9 Cr includes ₹93 Cr of one-time income. Upstox is a broker news site, not on the preferred list.",
-   "photo": {
-    "src": "img/news-202612120930-atomberg-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
