@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-29T14:30",
+ "updated": "2026-12-29T19:30",
  "items": [
+  {
+   "id": "202612291930-minus-zero",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "Self-driving startup Minus Zero shuts down after five years: 'Not the market. Us'",
+   "company": "Minus Zero",
+   "founder": "Gagandeep Reehal",
+   "summary": "Bengaluru's Minus Zero, founded in 2021 by Gagandeep Reehal and Gursimran Kalra, is winding down after five years of building self-driving technology for Indian roads. It worked with $3 Mn and a team of 20, tested on public roads under supervision and signed co-engineering deals with two major automakers, but could not build a sustainable business before the money ran out. Reehal says the founders should have checked much earlier who would pay, how much and when.",
+   "post_idea": "Carousel, 6-7 slides: the dream (zPod, a vehicle with no steering wheel), what they achieved with $3 Mn, why it still failed, the founder's quote, then the lesson: 'Technology working is not the same as a business working.' Keep the tone respectful.",
+   "cover": "**5 YEARS**. **$3 MN**. INDIA'S SELF-DRIVING STARTUP IS SHUTTING DOWN",
+   "why": "A founder openly owning the failure is rare and shareable, and the lesson about finding paying customers early is useful to any young builder.",
+   "sources": [
+    {
+     "title": "Inc42: Chiratae-Backed Minus Zero Winds Down After Five Years",
+     "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/"
+    },
+    {
+     "title": "Economic Times: Self-driving startup Minus Zero to shut down after five years",
+     "url": "https://economictimes.indiatimes.com/tech/startups/self-driving-startup-minus-zero-to-shut-down-after-five-years-we-underestimated-the-gap/articleshow/137140444.cms"
+    },
+    {
+     "title": "Business Today: 'We are winding down Minus Zero'",
+     "url": "https://www.businesstoday.in/technology/startups/story/we-are-winding-down-minus-zero-how-a-bengaluru-startups-self-driving-ambitions-ran-out-of-runway-576219-2026-12-29"
+    }
+   ],
+   "check": "Exact quote: 'That's the part we own. Not the market. Us.' The $3 Mn is the founder's figure; the publicly reported seed round was $1.7 Mn in 2022. Business Today words it as starting with $3 Mn, Inc42 as having worked with $3 Mn.",
+   "photo": {
+    "src": "img/news-202612291930-minus-zero.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291930-naagin-miksar-foods",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "Naagin, the hot sauce started by three friends with their own ₹30-40 lakh, gets named by PM Modi on Mann Ki Baat",
+   "company": "Naagin (Miksar Foods)",
+   "founder": "Arjun Rastogi, Mikhel Rajani and Kshitij Neelakantan",
+   "summary": "Mumbai hot sauce brand Naagin was named on the December 27 episode of Mann Ki Baat, and its founders now want to take Indian chilli sauces global. Three friends started it in 2019, reportedly with ₹30-40 lakh of their own money, using Indian chillies such as Sankeshwari and bhut jolokia. KFC India serves its sauces as dips, in more than 800 restaurants as of April 2026.",
+   "post_idea": "Founder-story carousel: the name came before the sauce (a cricket team's naagin dance), then own savings, factories that changed the recipe, making it themselves, KFC and the national mention. Focus on the brand and Indian chillies, not politics.",
+   "cover": "3 FRIENDS. **₹30-40 LAKH**. NOW THEIR SAUCE IS IN **800+ KFCs**",
+   "why": "Many followers may have tasted it at KFC without knowing the brand, and the origin story is funny and very Indian.",
+   "sources": [
+    {
+     "title": "Storyboard18: PM Modi's Mann Ki Baat shoutout gives Naagin, Chilzo a hot boost",
+     "url": "https://www.storyboard18.com/brand-marketing/pm-modi-mann-ki-baat-shoutout-boosts-naagin-and-chilzo-ws-l-117672.htm"
+    },
+    {
+     "title": "BestMediaInfo: Who is behind Naagin, the hot sauce PM Modi named?",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/naagin-hot-sauce-founders-pm-modi-mann-ki-baat-kfc-chilzo-12957155"
+    }
+   ],
+   "check": "Same Mann Ki Baat episode as your Chilzo post, so keep this one on Naagin's own story. The mention was on December 27; the coverage is from December 28-29. The ₹30-40 lakh and KFC details come only from BestMediaInfo, which credits a StartupPedia profile for the investment figure. BestMediaInfo cites Tofler data showing a negative net margin in FY25, so do not call it profitable.",
+   "photo": {
+    "src": "img/news-202612291930-naagin-miksar-foods.jpg",
+    "credit": "storyboard18.com",
+    "license": "",
+    "from": "https://www.storyboard18.com/brand-marketing/pm-modi-mann-ki-baat-shoutout-boosts-naagin-and-chilzo-ws-l-117672.htm",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291930-tvs-motor-bajaj-auto-ather-energy-ola-electric",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "India's electric two-wheeler registrations jump 63% in 2026, but Ola Electric's fall 35%",
+   "company": "TVS Motor, Bajaj Auto, Ather Energy, Ola Electric",
+   "founder": "",
+   "summary": "India registered about 21.8 lakh electric two-wheelers in 2026 so far, up 63%, according to Vahan data reported by ET. TVS led with 5.75 lakh, followed by Bajaj with 4.91 lakh and Ather with 3.55 lakh, up 64%. Ola Electric's registrations fell 35% to 1.34 lakh, and its share dropped from 15.2% to 6.1%.",
+   "post_idea": "Ranking carousel or animated bar chart: TVS, Bajaj, Ather, Ola. Angle: the market boomed, one startup grew with it and another shrank. End with 'Which EV would you buy?'",
+   "cover": "EV SCOOTERS GREW **63%**. OLA ELECTRIC FELL **35%**",
+   "why": "Everyone has an opinion on Ola versus Ather, so the comments should be active, and the numbers are easy to grasp.",
+   "sources": [
+    {
+     "title": "Economic Times: Electric two-wheeler sales rise over 60% in 2026 as legacy players pull ahead",
+     "url": "https://economictimes.indiatimes.com/tech/startups/electric-two-wheeler-sales-rise-over-60-in-2026-as-legacy-players-pull-ahead/articleshow/137119385.cms"
+    },
+    {
+     "title": "CNBC-TV18: December vehicle registrations and EV market share (Vahan data)",
+     "url": "https://www.cnbctv18.com/auto/vahan-vehicle-registration-india-december-electric-vehicle-ev-two-wheeler-auto-industry-growth-20058579.htm"
+    }
+   ],
+   "check": "The full-year brand figures come only from ET. CNBC-TV18 (December 22) separately supports the December trend, with Ola's share at 3.3%. The year is not over, so say '2026 so far'. These are registrations, a proxy for sales. You recently covered Ola Electric's share price; this is a different story.",
+   "photo": {
+    "src": "img/news-202612291930-tvs-motor-bajaj-auto-ather-energy-ola-electric.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/electric-two-wheeler-sales-rise-over-60-in-2026-as-legacy-players-pull-ahead/articleshow/137119385.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291930-masai-school",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "Masai School set to raise ₹37 Cr at an estimated ₹1,050 Cr valuation, 2.5X its last round",
+   "company": "Masai School",
+   "founder": "Prateek Shukla",
+   "summary": "Edtech startup Masai School is set to raise ₹37.22 Cr led by Saral Incorporated VCC, with Capria Ventures, Omidyar Network and DSS Investments, according to filings accessed by Entrackr. Entrackr estimates the valuation at ₹1,050 Cr, up from ₹420 Cr in its 2022 Series B. FY26 revenue more than doubled to ₹129.5 Cr, while the loss narrowed to ₹37.8 Cr.",
+   "post_idea": "Single-image news post or short carousel: revenue ₹59.5 Cr to ₹129.5 Cr, loss down 13.8%, valuation 2.5X. Angle: a job-focused coding school grows nearly four years after its last big round.",
+   "cover": "THIS CODING SCHOOL IS NOW WORTH **₹1,050 CR**, UP **2.5X**",
+   "why": "Students and job seekers are the core audience for this kind of course, and it is a growth story from edtech.",
+   "sources": [
+    {
+     "title": "Entrackr: Masai School valuation surges 2.5X to Rs 1,050 Cr in new round",
+     "url": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280"
+    },
+    {
+     "title": "Lapaas Voice: Masai School Raises ₹37.22 Crore at ₹1,050 Crore Valuation",
+     "url": "https://lapaasvoice.com/masai-school-raises-%E2%82%B937-22-crore-at-%E2%82%B91050-crore-valuation"
+    }
+   ],
+   "check": "Does not fully meet the two-source rule: Lapaas Voice is a smaller outlet repeating Entrackr's exclusive, so there is no independent confirmation. The valuation is Entrackr's estimate. The board has approved the share issue, so say 'set to raise', and add 'estimated' near the cover number.",
+   "photo": {
+    "src": "img/news-202612291930-masai-school.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291930-mantys",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "Ranchi-born IIT Bombay graduate makes Forbes Middle East 30 Under 30 with hospital insurance AI startup Mantys",
+   "company": "Mantys",
+   "founder": "Sudhanshu Sahil and Kriti Arora",
+   "summary": "Mantys co-founders Sudhanshu Sahil and Kriti Arora are on Forbes Middle East's 30 Under 30 list for 2026. Their AI platform, started in 2022, automates insurance checks and approvals for hospitals. Forbes says it works across more than 120 facilities in the Middle East, reports handling workflows for over 60,000 patients daily, and has raised $1 Mn from backers including Y Combinator and Peak XV.",
+   "post_idea": "Founder-journey carousel: Ranchi school, IIT Bombay, spotting slow hospital insurance paperwork, building Mantys, then Forbes. Feature both co-founders equally.",
+   "cover": "FROM RANCHI TO FORBES: THEIR AI HANDLES **60,000 PATIENTS'** PAPERWORK A DAY",
+   "why": "A small-city-to-global story is highly relatable, and anyone who has waited for insurance approval at a hospital understands the problem.",
+   "sources": [
+    {
+     "title": "India Today: IIT Bombay graduate makes Forbes list with AI startup simplifying hospital insurance",
+     "url": "https://www.indiatoday.in/education-today/news/story/iit-bombay-graduate-mantys-forbes-middle-east-30-under-30-healthcare-ai-co-founders-hospital-operations-3070671-2026-12-29"
+    },
+    {
+     "title": "Moneycontrol: From IIT Bombay to Forbes Middle East 30 Under 30",
+     "url": "https://www.moneycontrol.com/education/from-iit-bombay-to-forbes-middle-east-30-under-30-meet-ranchi-born-sudhanshu-sahil-who-built-ai-healthcare-startup-mantys-article-14112913.html"
+    },
+    {
+     "title": "Forbes Middle East: Kriti Arora, Sudhanshu Sahil",
+     "url": "https://www.forbesmiddleeast.com/lists/30-under-30-2026/kriti-arora-sudhanshu-sahil/"
+    }
+   ],
+   "check": "The Forbes page is dated December 21; the Indian coverage is from December 29. The 60,000 patients figure is reported by the company. Only Sahil is described as being from Ranchi. The parent entity is US-based, so avoid calling it simply an Indian company.",
+   "photo": {
+    "src": "img/news-202612291930-mantys.jpg",
+    "credit": "indiatoday.in",
+    "license": "",
+    "from": "https://www.indiatoday.in/education-today/news/story/iit-bombay-graduate-mantys-forbes-middle-east-30-under-30-healthcare-ai-co-founders-hospital-operations-3070671-2026-12-29",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291930-boat",
+   "added": "2026-12-29T19:30",
+   "published": "2026-12-29",
+   "headline": "boAt's Aman Gupta ranks 25th among the world's most-followed people on LinkedIn",
+   "company": "boAt",
+   "founder": "Aman Gupta",
+   "summary": "boAt co-founder Aman Gupta is 25th on MagicPost's 2026 ranking of the most-followed people on LinkedIn, with 3,335,605 followers. The only other person representing India in the top 25 is Prime Minister Narendra Modi, at 15th. Bill Gates leads with about 4.09 crore followers.",
+   "post_idea": "Single-image post or 3-slide carousel: Gates at No. 1, Nadella at No. 3, Aman Gupta at No. 25. Angle: how a founder's personal brand becomes an asset. Ask 'Which Indian founder do you follow on LinkedIn?'",
+   "cover": "AMAN GUPTA IS NOW IN LINKEDIN'S **GLOBAL TOP 25** WITH **33 LAKH+** FOLLOWERS",
+   "why": "Aman Gupta is a familiar face from Shark Tank India, and the global comparison is quick to understand and share.",
+   "sources": [
+    {
+     "title": "BW Disrupt: Aman Gupta Features Among LinkedIn's 25 Most-Followed People Worldwide",
+     "url": "https://www.bwdisrupt.com/article/aman-gupta-features-among-linkedin-s-25-most-followed-people-worldwide-640472"
+    },
+    {
+     "title": "IMPACT: India Secures Two Spots In LinkedIn's Global Top 25",
+     "url": "https://www.impactonnet.com/more-from-impact/india-secures-two-spots-in-linkedins-global-top-25-pm-modi-ranks-15th-aman-gupta-25th-18330.html"
+    }
+   ],
+   "check": "The ranking is by MagicPost, a third party, not LinkedIn, so credit MagicPost on the post. Both articles rely on that one ranking, which was updated on December 24. Lightest story of the six; use it as a filler.",
+   "photo": {
+    "src": "img/news-202612291930-boat.jpg",
+    "credit": "impactonnet.com",
+    "license": "",
+    "from": "https://www.impactonnet.com/more-from-impact/india-secures-two-spots-in-linkedins-global-top-25-pm-modi-ranks-15th-aman-gupta-25th-18330.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612291430-fareye-technologies",
    "added": "2026-12-29T14:30",
