@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-28T19:30",
+ "updated": "2026-12-29T14:30",
  "items": [
+  {
+   "id": "202612291430-fareye-technologies",
+   "added": "2026-12-29T14:30",
+   "published": "2026-12-29",
+   "headline": "FarEye files for an IPO after cutting its loss from ₹52.1 Cr to ₹9.4 Cr, with Microsoft and DHL among the sellers",
+   "company": "FarEye Technologies",
+   "founder": "Kushal Nahata",
+   "summary": "Delivery software company FarEye has filed draft IPO papers for about 4.81 crore shares. All of them are being sold by existing holders, including Microsoft, DHL Group, TCV, Elevation Capital and the three founders, so the company itself gets no money. FY26 revenue rose 24.6% to ₹246.6 Cr, the loss fell to ₹9.4 Cr from ₹52.1 Cr, and the June 2026 quarter showed a ₹2.8 Cr profit.",
+   "post_idea": "Carousel: 1) Microsoft and DHL own part of this Indian startup. 2) What FarEye does: software that helps companies manage deliveries. 3) Over 90% of revenue comes from outside India, with customers in 64 countries. 4) Loss cut from ₹52.1 Cr to ₹9.4 Cr in a year. 5) Who is selling, and what an offer for sale means. 6) Question: would you buy into an IPO where the company gets no money?",
+   "cover": "MICROSOFT-BACKED INDIAN STARTUP FILES FOR IPO AFTER CUTTING ITS LOSS FROM **₹52 CR** TO **₹9.4 CR**",
+   "why": "Microsoft and DHL are names everyone knows, while few people know the Indian company behind the software. It also teaches a simple IPO concept.",
+   "sources": [
+    {
+     "title": "Entrackr: FarEye files DRHP for OFS-only IPO; Microsoft, Elevation and DHL among sellers",
+     "url": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467"
+    },
+    {
+     "title": "Inc42: Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+     "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+    },
+    {
+     "title": "Angel One: FarEye Technologies Files DRHP for IPO to Offer 4.81 Crore Shares Through OFS",
+     "url": "https://www.angelone.in/news/ipos/fareye-technologies-files-drhp-for-ipo-to-offer-4-81-crore-shares-through-ofs"
+    }
+   ],
+   "check": "No price band, valuation or rupee issue size in the sources opened, so do not state one. Do not call FarEye profitable for the full year: only the June 2026 quarter was in profit, and other income of ₹4.4 Cr helped. The FY26 loss was also helped by a one-time ₹4.2 Cr tax credit. Founding year differs: Inc42 says founded 2013, Entrackr says incorporated 2009.",
+   "photo": {
+    "src": "img/news-202612291430-fareye-technologies.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291430-livspace",
+   "added": "2026-12-29T14:30",
+   "published": "2026-12-29",
+   "headline": "Livspace's revenue falls 8.3% to ₹1,339 Cr after it exits two businesses, now targets EBITDA breakeven by March 2027",
+   "company": "Livspace",
+   "founder": "Anuj Srivastava",
+   "summary": "Home interiors company Livspace reported FY26 revenue of ₹1,339 Cr, down from ₹1,460 Cr, after exiting its Singapore interiors execution and India luxury interiors businesses. Its adjusted EBITDA loss widened to ₹205 Cr from ₹131 Cr, including about ₹55 Cr of one-time costs. It says revenue grew 10% and the EBITDA loss halved in the first half of FY27, and it is targeting EBITDA breakeven in January-March 2027.",
+   "post_idea": "Carousel on 'shrinking to survive': 1) Revenue fell 8.3%. 2) What it shut: Singapore interiors execution and India luxury interiors. 3) The human cost: around 1,000 jobs cut and a cofounder's exit after nearly 11 years. 4) The loss got bigger first. 5) What the company says has improved since. 6) Lesson: closing a business line can cost more before it saves money.",
+   "cover": "LIVSPACE SHUT 2 BUSINESSES AND REVENUE FELL TO **₹1,339 CR**. NOW IT WANTS TO BREAK EVEN BY **MARCH 2027**",
+   "why": "A well-known consumer brand with a real comeback question. Layoffs, a cofounder's exit and a public deadline give people something to debate.",
+   "sources": [
+    {
+     "title": "Entrackr: Livspace posts Rs 1,339 Cr revenue in FY26; targets EBITDA breakeven in Q4 FY27",
+     "url": "https://entrackr.com/news/livspace-posts-rs-1339-cr-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959010"
+    },
+    {
+     "title": "Viestories: Livspace Reports Rs 1,339 Crore Revenue in FY26; Targets EBITDA Breakeven in Q4 FY27",
+     "url": "https://viestories.com/insight/startup-insight/livspace-reports-rs-1339-crore-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959565"
+    }
+   ],
+   "check": "The second source, Viestories, is smaller than the outlets on your list; confirm against Economic Times or Business Standard, which I could not open. The first-half FY27 improvement and breakeven target are company claims. EBITDA breakeven is not net profit. Viestories, crediting The Economic Times, puts the FY26 net loss at ₹296 Cr, which I did not verify. Entrackr dates the layoffs to February 2026, while another outlet spreads them over the six months to February.",
+   "photo": {
+    "src": "img/news-202612291430-livspace.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/livspace-posts-rs-1339-cr-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959010",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291430-olyv-formerly-smartcoin",
+   "added": "2026-12-29T14:30",
+   "published": "2026-12-28",
+   "headline": "Lending app Olyv, once called SmartCoin, nearly triples profit to ₹73 Cr as revenue rises 37%",
+   "company": "Olyv (formerly SmartCoin)",
+   "founder": "Rohit Garg",
+   "summary": "Bengaluru lending app Olyv's profit rose to ₹73 Cr in FY26 from ₹26 Cr a year earlier. Operating revenue grew 37% to ₹472 Cr from ₹345 Cr, with processing fees bringing in ₹245 Cr, more than half of it. CEO Rohit Garg said in November that 70-75% of customers come from Tier II-IV towns.",
+   "post_idea": "Carousel: 1) Profit from ₹26 Cr to ₹73 Cr in one year. 2) Four cofounders started it as SmartCoin and renamed it Olyv in 2024. 3) Most customers are from smaller towns. 4) Where each rupee comes from: processing fees ₹245 Cr, consultancy and support ₹115 Cr, loan interest ₹86 Cr. 5) The other side: ₹52 Cr in bad-loan provisions and write-offs. 6) Takeaway: read the fees, not just the interest rate, before you borrow.",
+   "cover": "THIS SMALL-TOWN LENDING APP'S PROFIT JUMPED FROM **₹26 CR** TO **₹73 CR** IN ONE YEAR",
+   "why": "A profitable startup serving smaller towns is a refreshing change from loss stories, and the fee breakdown is useful to young borrowers.",
+   "sources": [
+    {
+     "title": "Entrackr: Olyv reports Rs 500 Cr income in FY26; profits tripples",
+     "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690"
+    },
+    {
+     "title": "Elets BFSI: Olyv FY26 Profit Nearly Triples to ₹73 Crore, Revenue Up 37%",
+     "url": "https://bfsi.eletsonline.com/olyv-fy26-profit-revenue/"
+    },
+    {
+     "title": "IndianStartupNews (18 Nov 2026, background): Bengaluru's lending app Olyv raises $6 million as it chases $1 billion AUM by FY29",
+     "url": "https://indianstartupnews.com/funding/bengalurus-lending-app-olyv-raises-6-million-as-it-chases-1-billion-aum-by-fy29-12819724"
+    }
+   ],
+   "check": "Say 'nearly tripled', not 'tripled' (about 2.8X). The Elets figures match Entrackr's closely, so it may not be independent confirmation; check the company filing if possible. FY25 revenue is ₹345 Cr in these reports but ₹338 Cr in IndianStartupNews. In November the CEO described FY26 growth as about 50% in revenue and 80-90% in profit, which does not match these figures. Founding year is given as 2015 or 2016.",
+   "photo": {
+    "src": "img/news-202612291430-olyv-formerly-smartcoin.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612291430-ola-electric",
+   "added": "2026-12-29T14:30",
+   "published": "2026-12-29",
+   "headline": "Ola Electric shares jump as much as 8.28% on F&O entry news, but are still about 80% below their peak",
+   "company": "Ola Electric",
+   "founder": "Bhavish Aggarwal",
+   "summary": "Ola Electric shares rose as much as 8.28% to ₹30.44 on Tuesday after the NSE said futures and options trading in the stock will start on 27 January 2027. Meesho is also among the seven stocks being added. Ola Electric listed after an IPO at ₹76 and later touched ₹157, so it remains about 80% below its high.",
+   "post_idea": "Single image or 4-slide explainer: 1) Today's jump. 2) The bigger picture: IPO price ₹76, high ₹157, now around ₹30. 3) The business: September-quarter revenue fell 39% to ₹421 Cr, while the net loss narrowed to ₹362 Cr. 4) What F&O entry means, and why it says nothing about whether the business is improving. Add 'not investment advice'.",
+   "cover": "OLA ELECTRIC JUMPED **8%** TODAY. IT IS STILL ABOUT **80%** BELOW ITS PEAK",
+   "why": "Ola Electric always draws strong opinions, many young investors followed the stock, and the contrast in the cover is easy to share.",
+   "sources": [
+    {
+     "title": "Inc42: Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+     "url": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/"
+    },
+    {
+     "title": "Free Press Journal: Ola Electric Shares Surge Over 8% After NSE Announces F&O Inclusion From Jan 27",
+     "url": "https://www.freepressjournal.in/business/ola-electric-shares-surge-over-8-after-nse-announces-fo-inclusion-from-jan-27"
+    }
+   ],
+   "check": "8.28% was the intraday high, not the close. The stock had eased to ₹29.36 (+4.45%) by 11:20 IST, so update the price and cover after the market closes at 15:30 IST. The founder's name is from general knowledge, not from these two articles.",
+   "photo": {
+    "src": "img/news-202612291430-ola-electric.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612281930-fullife-healthcare-fast-up",
    "added": "2026-12-28T19:30",
@@ -4588,296 +4716,6 @@
     "credit": "businessworld.in",
     "license": "",
     "from": "https://www.businessworld.in/article/itc-in-talks-to-acquire-premium-tea-brand-vahdam-india-report-636659",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141932-freefly",
-   "added": "2026-12-14T19:32",
-   "published": "2026-12-14",
-   "headline": "Ex-Swiggy executives raise $2.2 Mn for FreeFly, a pay-per-class fitness studio, with Swiggy's three co-founders investing",
-   "company": "FreeFly",
-   "founder": "Siddharth Pareek, Abhinav Panyala",
-   "summary": "Bengaluru fitness startup FreeFly raised a $2.2 Mn (about ₹20 Cr) pre-seed round. OTP Ventures and Centre Court Capital led it, and WestBridge Capital joined. Angel investors include Swiggy co-founders Sriharsha Majety, Nandan Reddy and Phani Kishan, plus Mokobara's founders. The first studio opens in HSR Layout in January 2027, with 50-minute classes of about 15 people and packs of 5–20 sessions instead of memberships. FreeFly plans about 10 studios in 12–15 months.",
-   "post_idea": "Carousel. Slide 1 shows their former bosses investing. Slide 2 explains the model: no gym membership, buy session packs. Slide 3 makes the economics point that setup costs 30–40% of a normal gym. Slide 4 is the plan, 10 studios in about 15 months. End with a question: 'Would you ditch your gym membership?'",
-   "cover": "SWIGGY'S 3 FOUNDERS JUST BACKED THEIR EX-EMPLOYEES' **$2.2 MN** GYM STARTUP",
-   "why": "Young people relate to gym memberships they don't use. The 'your old boss invests in you' angle is shareable, and Swiggy's founders are names everyone knows.",
-   "sources": [
-    {
-     "title": "Inc42 – Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
-     "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/"
-    },
-    {
-     "title": "Entrackr – FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
-     "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
-    }
-   ],
-   "check": "Inc42 says OTP and Centre Court co-led; Entrackr says they led. The 30–40% setup-cost estimate and the ~₹20.3 Cr conversion appear only in Inc42. Neither outlet gives a valuation.",
-   "photo": {
-    "src": "img/news-202612141932-freefly.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141932-social-worth-technologies-fibe-formerly-earlysalar",
-   "added": "2026-12-14T19:32",
-   "published": "2026-12-14",
-   "headline": "Fibe IPO turns around on the final day: from 38% to about 2.7X, but retail still doesn't fill its quota",
-   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
-   "founder": "Akshay Mehrotra",
-   "summary": "Fibe's ₹1,418 Cr IPO was only 38% subscribed after day 2. Big funds rushed in on the last day. Inc42 had it at 1.47X by 2:18 pm, with institutions at 4.11X and retail at 21%. Later broker data showed it closing at about 2.73X, with institutions around 7.3X and retail around 0.6X. Fibe made ₹257.5 Cr profit in FY26 and ₹224.6 Cr in H1 FY27, and is due to list on December 17.",
-   "post_idea": "A simple 'Day 1 → Day 2 → Day 3' chart reel showing the late surge. Explain why big funds and retail investors read the same IPO differently. Follow-up post: the listing-day result on Dec 17.",
-   "cover": "38% ON DAY 2. **2.7X** BY CLOSE. BUT RETAIL STILL SAID NO TO FIBE",
-   "why": "This is a follow-up to a story we already ran, with a twist ending. It also teaches young retail investors how IPO subscription works, which suits this year's IPO wave.",
-   "sources": [
-    {
-     "title": "Inc42 – Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far",
-     "url": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/"
-    },
-    {
-     "title": "Kotak Neo – Social Worth Technologies (Fibe) IPO Subscription Status Day 3: 2.73x on Final Day, QIB at 7.37x",
-     "url": "https://www.kotakneo.com/news/ipos/social-worth-technologies-fibe-ipo-subscription-status/"
-    },
-    {
-     "title": "Zee Business – Social Worth Technologies IPO Last Day: check subscription status",
-     "url": "https://www.zeebiz.com/markets/ipo/news-social-worth-technologies-ipo-last-day-should-you-apply-anil-singhvi-shares-his-view-check-subscription-status-406981"
-    }
-   ],
-   "check": "The final closing number is NOT confirmed by a top-tier outlet. Kotak Neo says 2.73X at 4:15 pm and HDFC Sky says 2.85X; I found both through search but didn't open them. Confirm the final figure on NSE/BSE before posting. The only article I actually opened is Inc42's intraday 1.47X piece. Fibe has already been covered at day 2, so frame this only as the final result.",
-   "photo": {
-    "src": "img/news-202612141932-social-worth-technologies-fibe-formerly-earlysalar.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141932-onecap-melento-formerly-signdesk",
-   "added": "2026-12-14T19:32",
-   "published": "2026-12-14",
-   "headline": "Founded in 2025, sold in 2026: Melento (formerly SignDesk) acquires Antler-backed AI startup OneCap",
-   "company": "OneCap / Melento (formerly SignDesk)",
-   "founder": "Sandeep Nambiar, Gururaj Laxmayya",
-   "summary": "Enterprise software firm Melento, formerly SignDesk, which says it has 3,000+ customers, has acquired OneCap. OneCap uses AI agents to automate financial reconciliation and was founded only in 2025. It raised a $250K pre-seed round from Antler and says it has processed more than 1.8 million transactions worth over ₹21,000 Cr. The deal value wasn't disclosed, and OneCap's founders join Melento's leadership.",
-   "post_idea": "Founder-lesson post, quote-card style, built around Nambiar's line 'GTM (go-to market) is the real moat in the current times.' Angle: why an AI startup sold within about a year instead of raising more money. Cover distribution vs product and acqui-hires as a valid exit.",
-   "cover": "BUILT IN 2025. SOLD IN 2026. **₹21,000 CR** OF TRANSACTIONS PROCESSED",
-   "why": "Fast exits in AI are a hot topic for young builders, and the 'distribution is the moat' lesson is easy to save and share.",
-   "sources": [
-    {
-     "title": "Inc42 – A Faster Route To Scale: Antler-Backed OneCap's Founder On Selling To Melento",
-     "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/"
-    },
-    {
-     "title": "Entrackr – Melento acquires enterprise AI startup OneCap",
-     "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729"
-    }
-   ],
-   "check": "Deal value undisclosed. The ₹21,000 Cr / 1.8 Mn transactions figure appears only in Entrackr (company claim), and the $250K Antler pre-seed only in Inc42. Don't call it a 'big exit'.",
-   "photo": {
-    "src": "img/news-202612141932-onecap-melento-formerly-signdesk.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141430-nabhdrishti-aerospace",
-   "added": "2026-12-14T14:30",
-   "published": "2026-12-14",
-   "headline": "Ex-GE and Rolls-Royce engineers raise ₹77 Cr to build Indian jet engines; Ronnie Screwvala puts in ₹20 Cr",
-   "company": "Nabhdrishti Aerospace",
-   "founder": "Rohit Chouhan (with Arjun Srivatsa and Antanu Sadhu)",
-   "summary": "Bengaluru jet-engine startup Nabhdrishti Aerospace raised ₹77 Cr (about $8.3 Mn), led by 35North Ventures. Ronnie Screwvala invested ₹20 Cr, alongside Navam Capital and existing investors Accel and IIMA Ventures. The 2023 startup says it has finished building its own 400N turbojet engine, and it aims to make about 100 engines a month by July 2027 and 1,000 a month by December 2027 at a new 85,000 sq ft factory near Bengaluru airport.",
-   "post_idea": "Carousel: 'India imports its small jet engines. These 3 engineers want to change that.' Slides: who the founders are (GE, Rolls-Royce and DRDO/GTRE backgrounds, IISc-incubated) → the 400N engine, with all its technology owned in-house → Indian Navy contract for the MiG-29K's engine-control system → ₹3 Cr → ₹25.6 Cr → ₹77 Cr funding path → the target of 1,000 engines a month. End with the CEO quote: 'Our ambition is to build an Indian propulsion company serving domestic and global markets.'",
-   "cover": "3 ENGINEERS WANT TO MAKE **1,000** JET ENGINES A MONTH IN INDIA. RONNIE SCREWVALA JUST BET **₹20 CR**",
-   "why": "Defence-tech and 'Made in India' stories do well with young Indian audiences, and a celebrity investor plus a big manufacturing target is easy to share. It is also a clear underdog story about deep engineering.",
-   "sources": [
-    {
-     "title": "Inc42: Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
-     "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing"
-    },
-    {
-     "title": "Entrackr: Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
-     "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998"
-    }
-   ],
-   "check": "Inc42 calls this a Pre-Series A round; Entrackr gives no round name. The ₹20 Cr from Screwvala comes from Entrackr only. No valuation was disclosed. The engine targets came from the CEO in an Economic Times interview that Inc42 cites; I could not open ET. Inc42 gives the March 2025 seed round as ₹25.6 Cr, while other reports say $3 Mn.",
-   "photo": {
-    "src": "img/news-202612141430-nabhdrishti-aerospace.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141430-skillmatics",
-   "added": "2026-12-14T14:30",
-   "published": "2026-12-14",
-   "headline": "Premji Invest leads ₹600 Cr round in Mumbai toy and board-game brand Skillmatics",
-   "company": "Skillmatics",
-   "founder": "Dhvanil Sheth (with Devanshi Kejriwal)",
-   "summary": "Skillmatics, a Mumbai-based toys and games brand, raised ₹600 Cr in a round led by Premji Invest, with existing investors Asiana Fund and Sofina. Part of the money buys shares from existing holders and part goes into the company. Skillmatics earned ₹659 Cr in operating revenue in FY26, up 34.5%, with a profit of ₹17.57 Cr. It says it has sold over 30 million products and that several of its games have been No. 1 in Toys & Games on Amazon US.",
-   "post_idea": "Reel or carousel: 'An Indian board-game brand is beating US brands on Amazon US.' Show how the 2016 startup grew from a Sequoia Surge cohort company into a ₹659 Cr, profitable global brand, with the ₹600 Cr round from Azim Premji's fund as the hook. Angle: Indian consumer brands can be built for the world from day one.",
-   "cover": "THIS INDIAN TOY BRAND MAKES **₹659 CR** A YEAR, MOSTLY ABROAD. PREMJI INVEST JUST PUT IN **₹600 CR**",
-   "why": "Most people know the product (kids' games), the brand is profitable, it wins in the US, and Azim Premji's name is attached. All of that makes it easy to relate to and share.",
-   "sources": [
-    {
-     "title": "Entrackr: Premji Invest leads Rs 600 Cr investment in Skillmatics",
-     "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
-    },
-    {
-     "title": "Entrackr: Skillmatics posts Rs 659 Cr revenue in FY26, profit rises marginally",
-     "url": "https://entrackr.com/fintrackr/skillmatics-posts-rs-659-cr-revenue-in-fy26-profit-rises-marginally-12558327"
-    },
-    {
-     "title": "Entrepreneur India (Sept 2026): Skillmatics in talks to raise USD 75 Mn",
-     "url": "https://www.entrepreneurindia.com/blog/en/news/skillmatics-in-talks-to-raise-usd-75-mn.61138"
-    }
-   ],
-   "check": "IMPORTANT: only Entrackr reports the closed ₹600 Cr deal; I could not find a second reputable outlet (ET and Moneycontrol could not be searched). Wait for a second report or a company statement before posting. Entrackr does not say how much of the ₹600 Cr goes to the company versus existing shareholders. The ~$420 Mn valuation is from September reports of talks and is not confirmed for this deal.",
-   "photo": {
-    "src": "img/news-202612141430-skillmatics.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141430-atomberg-technologies-prism-oyo",
-   "added": "2026-12-14T14:30",
-   "published": "2026-12-14",
-   "headline": "Day 2 of two IPOs: retail investors bid 18.65X for Atomberg, but only 1.03X for OYO parent PRISM",
-   "company": "Atomberg Technologies / PRISM (OYO)",
-   "founder": "Manoj Kumar Meena and Sibabrata Das (Atomberg); Ritesh Agarwal (PRISM)",
-   "summary": "By midday on day 2, Atomberg's ₹1,329 Cr IPO was subscribed 8.97X. Individual (non-institutional) investors bid 19.18X their quota and retail investors 18.65X, while big funds had filled only 68%. OYO parent PRISM's ₹3,350 Cr IPO was 61% subscribed overall. Its retail quota was just filled at 1.03X, while big funds were at 63%. Both IPOs close on December 15 and are expected to list on December 18.",
-   "post_idea": "Side-by-side comparison post: 'Same week, two founder IPOs, very different demand.' Left: the Atomberg fan makers (IIT Bombay grads, founded 2012, H1 revenue up 47.8%). Right: Ritesh Agarwal's third attempt to list OYO (FY26 profit ₹994 Cr, SoftBank and others not selling). Add his quote 'It is a very different business from 2021' and ask the audience: 'Which one would you bid for?'",
-   "cover": "RETAIL BID **18.65X** FOR ATOMBERG, BUT JUST **1.03X** FOR OYO",
-   "why": "Two well-known consumer brands listing in the same week creates a natural face-off. Young retail investors follow IPO subscription numbers closely, and the comparison drives comments.",
-   "sources": [
-    {
-     "title": "Inc42: Atomberg IPO: Issue Subscribed 9X On Day 2 So Far",
-     "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/"
-    },
-    {
-     "title": "Inc42: PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed",
-     "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/"
-    },
-    {
-     "title": "Business Standard: Stock Market LIVE, Dec 14 (OYO IPO 0.61X on day 2, retail 1.03X)",
-     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-    },
-    {
-     "title": "Inc42: PRISM's Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
-     "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/"
-    }
-   ],
-   "check": "These are midday snapshots (Atomberg at 12:42 IST, PRISM at 13:12 IST), so update them with the final day-2 numbers or the December 15 close before posting. Business Standard confirms PRISM's numbers, but Atomberg's 8.97X comes from Inc42 only. We have already covered Atomberg's day 1 and PRISM's anchor round and price band, so frame this as a day-2 comparison. Atomberg's H1 profit came mostly from one-time income.",
-   "photo": {
-    "src": "img/news-202612141430-atomberg-technologies-prism-oyo.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141430-eloelo-group-story-tv",
-   "added": "2026-12-14T14:30",
-   "published": "2026-12-14",
-   "headline": "Micro-drama app EloElo's valuation jumps about 4X to ~$490 Mn; founder Saurabh Pandey still owns 16%",
-   "company": "EloElo Group (Story TV)",
-   "founder": "Saurabh Pandey",
-   "summary": "Company filings reviewed by Entrackr show EloElo raised about ₹718 Cr in its $80 Mn Series C, at a valuation of about ₹4,516 Cr (~$490 Mn). That is up from a $121 Mn valuation in its April 2025 Series B. After the round, ex-Flipkart founder Saurabh Pandey still holds 16.07%, just behind Waterbridge Ventures at 16.24%. The app says it has 40 Mn+ monthly users and 5,000+ micro-dramas in six languages; FY25 revenue was ₹69.5 Cr.",
-   "post_idea": "Carousel: 'How much does a founder still own after a Series C?' Use EloElo's cap table (founder 16.07%, Waterbridge 16.24%, Lumikai 7.22%, Hornbill 5.26%, NBCUniversal 4.73%). Explain dilution simply, then tie it to the micro-drama trend: 1-minute vertical shows in Indian languages.",
-   "cover": "AN EX-FLIPKART EMPLOYEE'S APP IS NOW WORTH **$490 MN**, AND HE STILL OWNS **16%**",
-   "why": "Micro-dramas are a fast-growing Reels-era trend, and founder-stake/dilution breakdowns are useful, highly saveable content for aspiring founders.",
-   "sources": [
-    {
-     "title": "Entrackr: Decoding: EloElo founder retains 16.07% stake as valuation jumps 4.4X to $490 Mn in Series C",
-     "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081"
-    },
-    {
-     "title": "YourStory: EloElo Group raises $80M in Series C led by Hornbill Capital and NBCUniversal",
-     "url": "https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal"
-    }
-   ],
-   "check": "The $80 Mn round itself was announced November 4; the new information today is the filings-based shareholding (Entrackr only). Other outlets reported the valuation as ~$500 Mn, not $490 Mn. Entrackr's '4.4X' headline doesn't match its own numbers ($121 Mn to $490 Mn is about 4.05X), so say 'about 4X'. FY26 financials have not been filed yet.",
-   "photo": {
-    "src": "img/news-202612141430-eloelo-group-story-tv.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612141430-constl-space-world-group",
-   "added": "2026-12-14T14:30",
-   "published": "2026-12-14",
-   "headline": "Constl raises $60 Mn from 360 ONE to build India's AI-ready fibre network connecting data centres",
-   "company": "Constl (Space World Group)",
-   "founder": "Ankit Goel (with Radhey R. Sharma)",
-   "summary": "Constl, a Space World Group company, raised about $60 Mn in equity led by 360 ONE Asset. It builds high-capacity, very fast fibre links that carry data between data centres, cloud platforms, telecom operators and Big Tech cloud companies. The money will expand its India-wide 'AI-ready' network as demand for data centres and AI services grows.",
-   "post_idea": "Explainer carousel: 'Everyone talks about AI models. Nobody talks about the cables.' Explain simply how data moves between data centres, why AI needs very fast connections, and who is building that in India (Constl, plus Lightstorm and CloudExtel as context). Treat it as a 'picks and shovels of AI' story.",
-   "cover": "THE HIDDEN AI BUSINESS: AN INDIAN FIBRE STARTUP JUST RAISED **$60 MN**",
-   "why": "It's a fresh take on the AI boom about infrastructure young people rarely hear of, and it works as an educational post that gets saved.",
-   "sources": [
-    {
-     "title": "Entrackr: Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
-     "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281"
-    },
-    {
-     "title": "Business Standard: Constl raises $60 million in equity investment from 360 ONE Asset",
-     "url": "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html"
-    },
-    {
-     "title": "YourStory: Constl raises $60M in equity from 360 One Asset",
-     "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
-    }
-   ],
-   "check": "No valuation or revenue was disclosed. I read the Entrackr article in full; the Business Standard and YourStory links come from search results and I did not open them. Don't confuse Constl with Constelli, a different defence company that 360 ONE also backs. Constl's 2024 plan to invest $500 Mn across 13 cities is old background, not part of this round.",
-   "photo": {
-    "src": "img/news-202612141430-constl-space-world-group.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612140933-meesho",
-   "added": "2026-12-14T09:33",
-   "published": "2026-12-14",
-   "headline": "Meesho's AI year: AI-picked feeds drive over 75% of orders, and its quarterly loss falls 68%",
-   "company": "Meesho",
-   "founder": "Vidit Aatrey",
-   "summary": "Inc42 reviewed Meesho's 2026. Its in-house recommendation engine, also called PRISM, drives over 75% of orders and lifted conversion by about 15%. Its voice shopping agent Vaani got 1.5 Mn users in its first month. In Q2 FY27, revenue grew 34% to ₹4,131.6 Cr and net loss fell 68% to ₹132.4 Cr. Annual transacting users reached 284 Mn (28.4 Cr).",
-   "post_idea": "Carousel: 'How Vidit Aatrey's Meesho uses AI to sell to 28 crore Indians'. One slide each for the AI feed (75% of orders), the Vaani voice agent (1.5 Mn users in month 1), AI coding agents (+171% engineering productivity score) and the loss falling 68%. End with a lesson founders can use themselves.",
-   "cover": "AI NOW DRIVES **75%** OF MEESHO'S ORDERS",
-   "why": "Young Indians want stories about AI being used for real, and Meesho is a household name built for Bharat. The 28 crore users figure makes the scale easy to feel.",
-   "sources": [
-    {
-     "title": "Inc42: Meesho's Year Of New Tricks",
-     "url": "https://inc42.com/features/meeshos-year-of-new-tricks/"
-    },
-    {
-     "title": "Inc42 Daily Brief: How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
-     "url": "https://inc42.com/buzz/how-meesho-got-going-feuds-and-fallouts-of-2026-more/"
-    }
-   ],
-   "check": "Both sources are Inc42. The main feature is dated Dec 12, and the Dec 14 brief summarises it. Check the Q2 FY27 numbers against Meesho's exchange filing. The AI and productivity numbers seem to come from the company and aren't independently checked. There's no direct Aatrey quote, so don't add one.",
-   "photo": {
-    "src": "img/news-202612140933-meesho.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/features/meeshos-year-of-new-tricks/",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
