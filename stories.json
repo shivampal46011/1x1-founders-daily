@@ -1,6 +1,418 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "stories": [
+  {
+   "id": "2026-12-30-ruma-devi",
+   "date": "2026-12-30",
+   "founder": "Ruma Devi",
+   "company": "Ruma Devi / Gramin Vikas Evam Chetna Sansthan (GVCS)",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "**10 WOMEN** PUT IN **₹100 EACH** FOR ONE SECOND-HAND SEWING MACHINE -> TODAY **30,000+ ARTISANS** EARN FROM THEIR EMBROIDERY",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Barmer, Rajasthan. A little girl loses her mother.\n\nShe grows up watching her grandmother embroider. She learns the stitches too, never thinking they will matter..."
+    },
+    {
+     "visual": "Photo: Hands doing traditional Barmer embroidery on bright cloth",
+     "text": "Money is tight. She leaves school after **Class 8**.\n\nHer days go into housework and fetching water from far away.\n\nBy **17**, she is married. Then comes the worst day of her life."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Ruma Devi**.\n\nHer first child dies as a baby.\n\nShe is still a teenager, and she is grieving. She needs something to hold on to. She picks up **a needle and thread**."
+    },
+    {
+     "visual": "Photo: An old hand-operated sewing machine in a village home",
+     "text": "She wants to sell embroidered bags. But she needs a machine, and she can't afford one alone.\n\nSo she goes to the women around her.\n\n**10 women. ₹100 each. One second-hand sewing machine.**"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Families object. In a purdah culture, women stepping out to earn is not welcome.\n\nAnd the village can only buy so many bags.\n\nWho else will give them work?"
+    },
+    {
+     "visual": "Photo: Village women in Rajasthani dress stitching together",
+     "text": "She knocks on the door of a Barmer NGO called **GVCS**.\n\nThey give her group an order. The women finish it fast and come back for more.\n\nBy **2010**, Ruma is president of that same NGO."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Then she sees a fashion show, and wants her artisans on that ramp.\n\nShe is told that fashion shows are for designers. Her job is to stitch.\n\nShe doesn't accept that."
+    },
+    {
+     "visual": "Photo: Ruma Devi with artisans or models in handcrafted outfits",
+     "text": "**2016.** Her team's collection walks the ramp at **Rajasthan Heritage Week**.\n\nThen come Kaun Banega Crorepati, the Nari Shakti Puraskar, and an email from **Harvard** inviting her to speak."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Today her brand counts **30,000+ artisans** in its network.\n\nIt started with ₹100 each and one used machine.\n\nShe left school in Class 8. **Harvard still called her to speak.**"
+    }
+   ],
+   "caption": "10 women. ₹100 each. One second-hand sewing machine.\n\nRuma Devi lost her mother as a small child.\nShe left school after Class 8 and was married by 17.\nShe lost her first baby and turned to embroidery.\nShe convinced 10 women to buy one machine together.\nShe was told fashion shows were not for artisans.\nIn 2016, her team's work walked the ramp anyway.\n\nToday her brand counts 30,000+ artisans in its network.\n\nThe skill was always there. She made sure it got paid.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#RumaDevi #WomenFounders #Barmer #IndianHandicrafts #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "How One Barmer Woman Helped 22000 Women Across 75 Villages Earn Through Rajasthan Embroidery",
+     "url": "https://thebetterindia.com/changemakers/ruma-devi-rajasthan-embroidery-women-livelihoods-barmer-gvcs-artisans-11248531"
+    },
+    {
+     "title": "A school dropout who made it to Harvard: The story of artisan Ruma Devi",
+     "url": "https://www.khaleejtimes.com/lifestyle/fashion/meet-ruma-devi-a-barmer-based-artisan-whose-craftsmanship-is-now-globally-recognised"
+    },
+    {
+     "title": "Embroidering her way to glory: Ruma Devi is putting Rajasthan's handwoven designs on the global fashion map",
+     "url": "https://www.globalindian.com/story/fashion/embroidering-her-way-to-glory-ruma-devi-is-putting-rajasthans-handwoven-designs-on-the-global-fashion-map/"
+    },
+    {
+     "title": "About Us (Ruma Devi official website)",
+     "url": "https://www.rumadevi.com/pages/about-us"
+    },
+    {
+     "title": "Rajasthani women stitch their way to high fashion",
+     "url": "https://www.villagesquare.in/?p=11506"
+    },
+    {
+     "title": "Ruma Devi - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ruma_Devi"
+    }
+   ],
+   "checks": [
+    "Artisan count varies: 22,000 in 75 villages (The Better India), 30,000 (Khaleej Times 2021, Global Indian 2022), 30,000+ (her own website, undated), 50,000 (Wikipedia). We use her website's figure. It is self-reported and counts artisans trained or supported, not employees. The cover word 'earn' is a simplification.",
+    "Her age when her mother died differs: 2 on her own website, 4 in Global Indian and Village Square. The story gives no age.",
+    "Age at marriage: 17 on her website and Wikipedia, 16 in Global Indian. Khaleej Times says she was already married by 17.",
+    "Loss of her first child: Wikipedia says within 48 hours of birth; Global Indian quotes her saying it was an illness and she could not afford treatment. The story says only 'as a baby'.",
+    "The group's start year differs: 2006 (Wikipedia, Village Square) or 2008 (Global Indian). No year is given.",
+    "The Better India and Wikipedia say the ₹100 each went towards a second-hand machine. Khaleej Times says the money was for raw materials.",
+    "The Nari Shakti Puraskar is listed as the 2018 award by Wikipedia and as 2019 by Global Indian. No year is given.",
+    "The child's death is sensitive. Use a respectful image and avoid dramatic design on that slide."
+   ],
+   "photo": {
+    "src": "img/2026-12-30-ruma-devi.jpg",
+    "credit": "Ruma Devi, Barmer",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Ruma_Devi",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-30-ruma-devi/01.jpg",
+    "slides/2026-12-30-ruma-devi/02.jpg",
+    "slides/2026-12-30-ruma-devi/03.jpg",
+    "slides/2026-12-30-ruma-devi/04.jpg",
+    "slides/2026-12-30-ruma-devi/05.jpg",
+    "slides/2026-12-30-ruma-devi/06.jpg",
+    "slides/2026-12-30-ruma-devi/07.jpg",
+    "slides/2026-12-30-ruma-devi/08.jpg",
+    "slides/2026-12-30-ruma-devi/09.jpg",
+    "slides/2026-12-30-ruma-devi/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-30-pawan-kumar-chandana",
+   "date": "2026-12-30",
+   "founder": "Pawan Kumar Chandana",
+   "company": "Skyroot Aerospace",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "QUIT ISRO WITH **0 INVESTORS** AND NO CLEAR LAW TO LAUNCH -> **INDIA'S 1ST PRIVATE ROCKET IN ORBIT**, **₹10,000 CRORE+ COMPANY**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2012.** An IIT Kharagpur graduate can chase a big corporate salary.\n\nHe picks **ISRO** instead, for a fraction of the money.\n\nHis reason? He wants to work on the hardest machine he can think of..."
+    },
+    {
+     "visual": "Photo: A rocket on the launch pad at Sriharikota",
+     "text": "A rocket.\n\nHe spends about **six years** at ISRO working on launch vehicles.\n\nIt is a secure government job, and the work he dreamed of. Then, in **2018**, he walks away."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Pawan Kumar Chandana**.\n\nHe and fellow ISRO engineer **Naga Bharath Daka** start **Skyroot** in Hyderabad.\n\nThe plan is to build a private rocket.\n\nThere is one big problem."
+    },
+    {
+     "visual": "Photo: Pawan Kumar Chandana and Naga Bharath Daka together",
+     "text": "India has **no clear framework** for a private company to launch its own rocket.\n\nThey have no rocket to show and no revenue.\n\nThey don't even know what **equity** means. They look it up online."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Pawan opens a LinkedIn account and writes about the company, hoping investors will notice.\n\nAt first, **nobody puts in money**.\n\nThen Myntra co-founder **Mukesh Bansal** decides to back them."
+    },
+    {
+     "visual": "Photo: Engineers working on a rocket stage in a factory",
+     "text": "**2020.** India opens its space sector to private companies.\n\nThe door is finally open. But the rocket isn't ready.\n\nThey thought the first launch would take one year. It takes about **four**."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**18 November 2022.** Vikram-S lifts off from Sriharikota.\n\nIt is India's **first privately developed rocket** to launch.\n\nBut it goes up and comes back down. Reaching orbit is far harder. Can they do it?"
+    },
+    {
+     "visual": "Photo: Vikram-1 lifting off from Sriharikota, July 2026",
+     "text": "**18 July 2026, 12:05 pm.** Vikram-1 lifts off.\n\nAbout **15 minutes** later, it is in orbit, around **450 km** up.\n\nIt works on the **first attempt**."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "India is now the **third country**, after the US and China, where a private company has reached orbit.\n\nSkyroot is valued at **$1.1 billion, over ₹10,000 crore**.\n\nHe left ISRO. **Then he launched from its spaceport.**"
+    }
+   ],
+   "caption": "He quit ISRO to build a rocket India had no clear rules for.\n\nPawan Kumar Chandana chose ISRO over a big salary.\nIn 2018, he left with fellow engineer Naga Bharath Daka.\nThey had no rocket, no revenue and no investors.\nThey learned what equity meant from the internet.\nTheir one-year launch plan took about four years.\n\nIn July 2026, Skyroot's Vikram-1 reached orbit on its first attempt. The company is valued at $1.1 billion, over ₹10,000 crore.\n\nSometimes the rules catch up with the people who start early.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Skyroot #PawanKumarChandana #ISRO #SpaceTech #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "'We Didn't Know What Equity Was': Skyroot CEO Pawan Kumar Chandana on Early Struggle to Find Investors",
+     "url": "https://english.gujaratsamachar.com/news/ahmedabad/we-didnt-know-what-equity-was-skyroot-ceo-pawan-kumar-chandana-on-early-struggle-to-find-investors-95939506157"
+    },
+    {
+     "title": "Pawan Kumar Chandana On Skyroot Aerospace's Journey, Funding Challenges And Space Reforms",
+     "url": "https://www.outlookbusiness.com/magazine/pawan-kumar-chandana-on-skyroot-aerospaces-journey-funding-challenges-and-space-reforms"
+    },
+    {
+     "title": "Skyroot and the Reinvention of Rocket Economics: Behind India's First Space Unicorn",
+     "url": "https://www.outlookbusiness.com/magazine/skyroot-and-the-reinvention-of-rocket-economics-behind-indias-first-space-unicorn"
+    },
+    {
+     "title": "India's Space Industry Push Pays Off With Successful Launch",
+     "url": "https://spectrum.ieee.org/skyroot-aerospace-vikram-1-launch"
+    },
+    {
+     "title": "India's first space tech unicorn emerges as Skyroot gears up for orbital launch",
+     "url": "https://techcrunch.com/2026/05/07/indias-first-space-tech-unicorn-emerges-as-skyroot-gears-up-for-orbital-launch/"
+    },
+    {
+     "title": "From Scoring 51 In Maths To Pioneering India's Private Rocket Revolution: Pawan Kumar Chandana's Inspiring Journey",
+     "url": "https://thelogicalindian.com/from-scoring-51-in-maths-to-pioneering-indias-private-rocket-revolution-pawan-kumar-chandanas-inspiring-journey/"
+    }
+   ],
+   "checks": [
+    "The $1.1 billion valuation is from May 2026. 'Over ₹10,000 crore' is our own conversion at roughly ₹94 to the dollar, not a figure from a source. Confirm the rate before posting.",
+    "The equity, LinkedIn and Mukesh Bansal details come from one opened report of Chandana's own talk (Gujarat Samachar). Outlook Business confirms only that early fundraising was very hard.",
+    "ISRO dates: The Logical Indian says he joined in 2012 and stayed nearly six years, and Gujarat Samachar also says six years. A less reliable profile says 2011 to 2016. We use 2012 to 2018.",
+    "His degree is described as mechanical engineering in one source and aerospace in another, so the story names only IIT Kharagpur.",
+    "The viral '51 marks in maths' claim is left out because we did not find a strong source for it.",
+    "'0 investors' on the cover means none at the start. Several backers joined later.",
+    "Recent developments to check before posting: Outlook Business reported talks to raise up to $300 million, possibly at a $3 billion valuation. A second Vikram-1 launch was also reported as planned for December 2026 or early January 2027."
+   ],
+   "photo": {
+    "src": "img/2026-12-30-pawan-kumar-chandana.jpg",
+    "credit": "english.gujaratsamachar.com",
+    "license": "",
+    "from": "https://english.gujaratsamachar.com/news/ahmedabad/we-didnt-know-what-equity-was-skyroot-ceo-pawan-kumar-chandana-on-early-struggle-to-find-investors-95939506157",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-30-pawan-kumar-chandana/01.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/02.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/03.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/04.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/05.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/06.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/07.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/08.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/09.jpg",
+    "slides/2026-12-30-pawan-kumar-chandana/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-30-amit-jain",
+   "date": "2026-12-30",
+   "founder": "Amit Jain",
+   "company": "CarDekho (GirnarSoft)",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "LOST **₹1 CRORE IN 5 DAYS**, BARELY ENOUGH LEFT FOR SALARIES -> BUILT **JAIPUR'S FIRST UNICORN**, VALUED AT **₹9,000 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2006.** Two brothers from Jaipur have IIT Delhi degrees and good tech jobs.\n\nThen the family gets terrible news. Their father has **cancer**.\n\nThey leave their jobs and go home..."
+    },
+    {
+     "visual": "Photo: A quiet residential street in Jaipur",
+     "text": "Their father passes away.\n\nThe brothers decide to stay in **Jaipur** and start a software company.\n\nTheir first office is the **garage** of the family home."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They are **Amit Jain** and his younger brother **Anurag**. The company is **GirnarSoft**.\n\nIt makes a profit in its **first year**.\n\nSo they start trying ideas of their own. Most of them don't work."
+    },
+    {
+     "visual": "Photo: Amit Jain and Anurag Jain together",
+     "text": "An online jewellery store fails. An astrology site doesn't work out either.\n\nThen, in **2008**, they visit the **Auto Expo in Delhi**.\n\nThey notice that good car information is hard to find online."
+    },
+    {
+     "visual": "White text slide",
+     "text": "They collect brochures from the stalls and carry them back to Jaipur.\n\nAbout **two weeks** later, a new website is live.\n\nThey call it **CarDekho**. But a disaster is coming."
+    },
+    {
+     "visual": "Photo: Red falling stock market screen",
+     "text": "**2009.** The brothers have been trading in the stock market, and it crashes.\n\nIn four or five days, about **₹1 crore** is gone.\n\nThere is barely enough left to pay salaries. Is this the end?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They start again, with one new rule: **never gamble the company's money**.\n\nThey can't outspend anyone on ads. So they write useful car content and let Google bring the buyers.\n\nMarketing spend: **₹0**."
+    },
+    {
+     "visual": "Photo: CarDekho website on a phone, or the CarDekho office",
+     "text": "They run for about **seven years** without outside money.\n\nIn **2013**, Sequoia Capital invests.\n\nIn **2021**, CarDekho is valued at $1.2 billion, about **₹9,000 crore** at the time."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Amit goes on to become a judge on **Shark Tank India**.\n\nThe group's revenue reaches **₹2,795 crore** in FY25.\n\nHe once struggled to pay salaries. **Now founders pitch to him for money.**"
+    }
+   ],
+   "caption": "He lost about ₹1 crore in days and could barely pay salaries.\n\nAmit Jain came home to Jaipur when his father had cancer.\nHe and his brother Anurag started up in the family garage.\nTheir jewellery and astrology sites didn't work out.\nThey built CarDekho after a visit to the 2008 Auto Expo.\nThen the 2009 market crash wiped out their trading money.\nThey started again and spent nothing on marketing for years.\n\nIn 2021, CarDekho was valued at about ₹9,000 crore, Jaipur's first unicorn.\n\nOne bad week doesn't have to be the end of the story.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#AmitJain #CarDekho #SharkTankIndia #Jaipur #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "Amit Jain, 40, Anurag Jain, 38, Co-Founders, Cardekho",
+     "url": "https://openthemagazine.com/specials/wealth-issue-2017-comeback-kids/amit-jain-40-anurag-jain-38-co-founders-cardekho"
+    },
+    {
+     "title": "Who is Amit Jain? The 'Shark' Who Built A $1.2-billion Company From Jaipur",
+     "url": "https://www.businesstoday.in/visualstories/corporates/who-is-amit-jain-the-shark-who-built-cardekho-a-12-billion-company-from-jaipur-23164-20-02-2023"
+    },
+    {
+     "title": "CarDekho Founders Amit & Anurag Jain Write: How to Start-Up in a Tier-II City",
+     "url": "https://www.outlookbusiness.com/magazine/cardekho-founders-amit-anurag-jain-write-how-to-start-up-in-a-tier-ii-city"
+    },
+    {
+     "title": "The Ride So Far Of India's First Unicorn From Jaipur",
+     "url": "https://india.entrepreneur.com/news-and-trends/the-ride-so-far-of-indias-first-unicorn-from-jaipur/409991"
+    },
+    {
+     "title": "Amit Jain: The New Shark In The Tank",
+     "url": "https://india.entrepreneur.com/en-in/news-and-trends/amit-jain-the-new-shark-in-the-tank/442379"
+    },
+    {
+     "title": "Amit Jain-led CarDekho parent eyes up to Rs 15,000 crore valuation in proposed IPO",
+     "url": "https://indianstartupnews.com/news/amit-jain-led-cardekho-parent-eyes-up-to-rs-15000-crore-valuation-in-proposed-ipo-12151145"
+    }
+   ],
+   "checks": [
+    "Size of the 2009 loss differs: ₹1 crore in Open magazine (2017), around ₹1.5 crore in Business Today (2023). We use the lower figure.",
+    "'Four or five days' and the detail that it was futures and options trading come from Open magazine's interview with the brothers.",
+    "The company start date is given as 2006 or 2007 in different sources. The story does not state a year for it.",
+    "₹9,000 crore is the October 2021 valuation at that time's exchange rate, not a current value.",
+    "₹2,795 crore is FY25 consolidated revenue. The group also reported a ₹266 crore consolidated loss that year, so do not describe it as profitable.",
+    "The parent company was reported in 2026 to be preparing an IPO at a ₹13,000-15,000 crore valuation. Check the latest status before posting.",
+    "Sources agree on no marketing spend in the early years. Open says until 2013, and Jain says for the first seven years.",
+    "Wikipedia's 'Amit Jain' page is about this founder, but the name is common. Check that any photo shows the right person."
+   ],
+   "photo": {
+    "src": "img/2026-12-30-amit-jain.jpg",
+    "credit": "openthemagazine.com",
+    "license": "",
+    "from": "https://openthemagazine.com/specials/wealth-issue-2017-comeback-kids/amit-jain-40-anurag-jain-38-co-founders-cardekho",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-30-amit-jain/01.jpg",
+    "slides/2026-12-30-amit-jain/02.jpg",
+    "slides/2026-12-30-amit-jain/03.jpg",
+    "slides/2026-12-30-amit-jain/04.jpg",
+    "slides/2026-12-30-amit-jain/05.jpg",
+    "slides/2026-12-30-amit-jain/06.jpg",
+    "slides/2026-12-30-amit-jain/07.jpg",
+    "slides/2026-12-30-amit-jain/08.jpg",
+    "slides/2026-12-30-amit-jain/09.jpg",
+    "slides/2026-12-30-amit-jain/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-30-narayan-majumdar",
+   "date": "2026-12-30",
+   "founder": "Narayan Majumdar",
+   "company": "Red Cow Dairy",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "EARNED **₹3 A DAY** SELLING MILK AS A STUDENT -> COLLECTED MILK ON A **BICYCLE** -> BUILT A **₹842 CRORE** DAIRY",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**1975.** A farmer's son from Phulia, a village in West Bengal, gets a chance to study dairy technology.\n\nThe college is far away in **Karnal, Haryana**.\n\nHis family can't really afford it..."
+    },
+    {
+     "visual": "Photo: Small farm plot in rural Bengal",
+     "text": "His father has only a little farmland. He **sells some of it** to pay for his son's education.\n\nThe boy still needs money to live on. So he finds a job that starts before class."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Narayan Majumdar**.\n\nEvery morning from **5 am to 7 am**, he sells milk at a booth.\n\nHis pay is **₹3 a day**.\n\nIn 1979 he finishes the course and starts looking for a bigger life."
+    },
+    {
+     "visual": "Photo: Old Kolkata street or dairy plant from the 1980s",
+     "text": "His first job is at an ice cream company in Kolkata, for **₹612 a month**.\n\nHe moves from dairy to dairy, and even tries a job in the Gulf.\n\nHe soon comes back to be with his family."
+    },
+    {
+     "visual": "White text slide",
+     "text": "For nearly **18 years**, he works for other people's dairies.\n\nThen, in **1997**, he starts something of his own while still employed.\n\nHe will buy milk from farmers and supply it to the dairy he works for."
+    },
+    {
+     "visual": "Photo: Man on a bicycle carrying milk cans on a village road",
+     "text": "**19 June 1997.** He gets on a **bicycle** and goes to the farmers himself.\n\nThe village lanes are rough and narrow.\n\nOn day one, he collects about **320 litres**. Can that become a business?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He keeps adding farmers and villages.\n\nBy **1999**, he has a chilling plant at Arambagh.\n\nIn **2000**, his wife **Kakali** becomes his partner.\n\nIn **2003**, Red Cow Dairy becomes a private limited company."
+    },
+    {
+     "visual": "Photo: Narayan Majumdar with his son Nandan, or Red Cow milk packets",
+     "text": "Now he wants his own brand in people's homes.\n\nHe launches **Red Cow milk packets**. His son **Nandan** joins the business.\n\nCurd, paneer, ghee and rosogolla follow."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "By 2023, Red Cow reports **₹842 crore** in turnover and works with over **3 lakh farmers**.\n\nHis father sold land so he could study milk.\n\n**He turned that lesson into a dairy.**"
+    }
+   ],
+   "caption": "He sold milk for ₹3 a day to get through college.\n\nNarayan Majumdar grew up in a farming family in Nadia, West Bengal.\nHis father sold land to pay for his education.\nHe worked in other people's dairies for nearly 18 years.\nIn 1997, he began collecting milk from farmers on a bicycle.\nDay one brought in about 320 litres.\nHis wife and son later joined him in the business.\n\nBy 2023, Red Cow Dairy reported ₹842 crore in turnover.\n\nIt began with one man, one bicycle and a few farmers.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#NarayanMajumdar #RedCowDairy #WestBengal #RagsToRiches #IndianFounders #1x1Founders",
+   "sources": [
+    {
+     "title": "From Rs 3 per day to Rs 842 crore dairy business, how this Bengal man scripted a success story",
+     "url": "https://30stades.com/enterprise/how-narayan-majumdar-red-cow-dairy-built-rs842-crore-business-inspiring-success-story"
+    },
+    {
+     "title": "The Weekend Leader - Narayan Majumdar, Red Cow Dairy Private Limited, Founder, Success Story",
+     "url": "https://www.theweekendleader.com/Success/2669/power-with-milk.html"
+    },
+    {
+     "title": "Nadia's Narayan Majumdar who set up a Dairy Empire and cycled miles to collect milk - GetBengal story",
+     "url": "https://getbengal.com/nadias-narayan-majumdar-who-set-up-a-dairy-empire-and-cycled-miles-to-collect-milk-getbengal-story/"
+    },
+    {
+     "title": "From Village Milk Collector to Rs 500 Crore Company Owner: Narayan Majumdar's Journey",
+     "url": "https://dairynews7x7.com/news/from-village-milk-collector-to-rs-500-crore-company-owner-narayan-majumdars-journey"
+    },
+    {
+     "title": "Red Cow Dairy Financials | Company Details | Tofler",
+     "url": "https://www.tofler.in/red-cow-dairy-private-limited/company/U15209WB2003PTC096213"
+    }
+   ],
+   "checks": [
+    "₹842 crore and 3 lakh farmers come from 30 Stades (May 2023); Dairy News 7x7 repeats the same text, so it is not independent confirmation. Tofler shows only 'over ₹500 crore' for FY25. Ask the company for a current figure if possible.",
+    "Day-one milk: 319 litres in 30 Stades, 320 in The Weekend Leader and GetBengal. We say 'about 320'.",
+    "The Weekend Leader says he was 40 when he started, but his stated birth date (25 July 1958) makes him 38 in June 1997. No age is given.",
+    "Course fee differs: around ₹12,000 in The Weekend Leader and GetBengal, ₹250 tuition in 30 Stades. No fee is given. All three say family land was sold.",
+    "The Gulf job was in the UAE according to The Weekend Leader and GetBengal, and in Bahrain according to 30 Stades. We say 'the Gulf'.",
+    "The 1999 chilling plant was rented according to The Weekend Leader and GetBengal; 30 Stades says he built it. We say only that he 'has' one.",
+    "Nandan's joining date differs: 2007 in 30 Stades and Dairy News 7x7, December 2009 in The Weekend Leader. No year is given.",
+    "'Nearly 18 years' is our calculation from finishing his course in 1979 to starting in 1997. He kept his job for some years after that: until 2003 in 30 Stades, 2005 in The Weekend Leader.",
+    "'Largest private dairy in West Bengal' appears only in older articles, so it is left out."
+   ],
+   "photo": {
+    "src": "img/2026-12-30-narayan-majumdar.jpg",
+    "credit": "30stades.com",
+    "license": "",
+    "from": "https://30stades.com/enterprise/how-narayan-majumdar-red-cow-dairy-built-rs842-crore-business-inspiring-success-story",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-30-narayan-majumdar/01.jpg",
+    "slides/2026-12-30-narayan-majumdar/02.jpg",
+    "slides/2026-12-30-narayan-majumdar/03.jpg",
+    "slides/2026-12-30-narayan-majumdar/04.jpg",
+    "slides/2026-12-30-narayan-majumdar/05.jpg",
+    "slides/2026-12-30-narayan-majumdar/06.jpg",
+    "slides/2026-12-30-narayan-majumdar/07.jpg",
+    "slides/2026-12-30-narayan-majumdar/08.jpg",
+    "slides/2026-12-30-narayan-majumdar/09.jpg",
+    "slides/2026-12-30-narayan-majumdar/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-26-hanmantrao-gaikwad",
    "date": "2026-12-26",
@@ -6084,19 +6496,7 @@
     "license": "CC BY-SA 4.0",
     "from": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Ghosh",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-08-chandra-shekhar-ghosh/01.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/02.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/03.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/04.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/05.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/06.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/07.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/08.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/09.jpg",
-    "slides/2026-12-08-chandra-shekhar-ghosh/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-08-sachin-bansal",
@@ -6179,19 +6579,7 @@
     "license": "",
     "from": "https://www.businesstoday.in/amp/latest/economy-politics/story/flipkart-walmart-deal-how-two-iitians-created-usd-20-billion-company-distributing-bookmarks-outside-bookstores-107420-2018-05-09",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-08-sachin-bansal/01.jpg",
-    "slides/2026-12-08-sachin-bansal/02.jpg",
-    "slides/2026-12-08-sachin-bansal/03.jpg",
-    "slides/2026-12-08-sachin-bansal/04.jpg",
-    "slides/2026-12-08-sachin-bansal/05.jpg",
-    "slides/2026-12-08-sachin-bansal/06.jpg",
-    "slides/2026-12-08-sachin-bansal/07.jpg",
-    "slides/2026-12-08-sachin-bansal/08.jpg",
-    "slides/2026-12-08-sachin-bansal/09.jpg",
-    "slides/2026-12-08-sachin-bansal/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-08-ghazal-alagh",
@@ -6278,19 +6666,7 @@
     "license": "",
     "from": "https://www.businesstoday.in/specials/coolest-start-ups-2019/story/mother-knows-best-208923-2019-06-24",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-08-ghazal-alagh/01.jpg",
-    "slides/2026-12-08-ghazal-alagh/02.jpg",
-    "slides/2026-12-08-ghazal-alagh/03.jpg",
-    "slides/2026-12-08-ghazal-alagh/04.jpg",
-    "slides/2026-12-08-ghazal-alagh/05.jpg",
-    "slides/2026-12-08-ghazal-alagh/06.jpg",
-    "slides/2026-12-08-ghazal-alagh/07.jpg",
-    "slides/2026-12-08-ghazal-alagh/08.jpg",
-    "slides/2026-12-08-ghazal-alagh/09.jpg",
-    "slides/2026-12-08-ghazal-alagh/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-08-m-p-ramachandran",
@@ -6373,19 +6749,7 @@
     "license": "",
     "from": "https://news24online.com/business/who-is-mp-ramachandran-borrowed-rs-5000-from-brother-named-company-after-daughter-now-runs-rs-30000000000-empire-his-business-is/851203/",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-08-m-p-ramachandran/01.jpg",
-    "slides/2026-12-08-m-p-ramachandran/02.jpg",
-    "slides/2026-12-08-m-p-ramachandran/03.jpg",
-    "slides/2026-12-08-m-p-ramachandran/04.jpg",
-    "slides/2026-12-08-m-p-ramachandran/05.jpg",
-    "slides/2026-12-08-m-p-ramachandran/06.jpg",
-    "slides/2026-12-08-m-p-ramachandran/07.jpg",
-    "slides/2026-12-08-m-p-ramachandran/08.jpg",
-    "slides/2026-12-08-m-p-ramachandran/09.jpg",
-    "slides/2026-12-08-m-p-ramachandran/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-07-ramesh-babu",
@@ -6467,19 +6831,7 @@
     "license": "",
     "from": "https://thebetterindia.com/90491/ramesh-babu-billionaire-barber",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-07-ramesh-babu/01.jpg",
-    "slides/2026-12-07-ramesh-babu/02.jpg",
-    "slides/2026-12-07-ramesh-babu/03.jpg",
-    "slides/2026-12-07-ramesh-babu/04.jpg",
-    "slides/2026-12-07-ramesh-babu/05.jpg",
-    "slides/2026-12-07-ramesh-babu/06.jpg",
-    "slides/2026-12-07-ramesh-babu/07.jpg",
-    "slides/2026-12-07-ramesh-babu/08.jpg",
-    "slides/2026-12-07-ramesh-babu/09.jpg",
-    "slides/2026-12-07-ramesh-babu/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-07-richa-kar",
@@ -6569,19 +6921,7 @@
     "license": "",
     "from": "https://www.outlookbusiness.com/specials/outstanding-women/bold-and-beautiful-3133",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-07-richa-kar/01.jpg",
-    "slides/2026-12-07-richa-kar/02.jpg",
-    "slides/2026-12-07-richa-kar/03.jpg",
-    "slides/2026-12-07-richa-kar/04.jpg",
-    "slides/2026-12-07-richa-kar/05.jpg",
-    "slides/2026-12-07-richa-kar/06.jpg",
-    "slides/2026-12-07-richa-kar/07.jpg",
-    "slides/2026-12-07-richa-kar/08.jpg",
-    "slides/2026-12-07-richa-kar/09.jpg",
-    "slides/2026-12-07-richa-kar/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-07-girish-mathrubootham",
@@ -6673,19 +7013,7 @@
     "license": "",
     "from": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-07-girish-mathrubootham/01.jpg",
-    "slides/2026-12-07-girish-mathrubootham/02.jpg",
-    "slides/2026-12-07-girish-mathrubootham/03.jpg",
-    "slides/2026-12-07-girish-mathrubootham/04.jpg",
-    "slides/2026-12-07-girish-mathrubootham/05.jpg",
-    "slides/2026-12-07-girish-mathrubootham/06.jpg",
-    "slides/2026-12-07-girish-mathrubootham/07.jpg",
-    "slides/2026-12-07-girish-mathrubootham/08.jpg",
-    "slides/2026-12-07-girish-mathrubootham/09.jpg",
-    "slides/2026-12-07-girish-mathrubootham/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-07-ashish-hemrajani",
@@ -6774,19 +7102,7 @@
     "license": "",
     "from": "https://www.outlookbusiness.com/enterprise-3/big-idea-14/the-perfect-script-66",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-07-ashish-hemrajani/01.jpg",
-    "slides/2026-12-07-ashish-hemrajani/02.jpg",
-    "slides/2026-12-07-ashish-hemrajani/03.jpg",
-    "slides/2026-12-07-ashish-hemrajani/04.jpg",
-    "slides/2026-12-07-ashish-hemrajani/05.jpg",
-    "slides/2026-12-07-ashish-hemrajani/06.jpg",
-    "slides/2026-12-07-ashish-hemrajani/07.jpg",
-    "slides/2026-12-07-ashish-hemrajani/08.jpg",
-    "slides/2026-12-07-ashish-hemrajani/09.jpg",
-    "slides/2026-12-07-ashish-hemrajani/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-06-krishna-yadav",
@@ -6864,19 +7180,7 @@
     "license": "GODL-India",
     "from": "https://en.wikipedia.org/wiki/Krishna_Yadav",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-06-krishna-yadav/01.jpg",
-    "slides/2026-12-06-krishna-yadav/02.jpg",
-    "slides/2026-12-06-krishna-yadav/03.jpg",
-    "slides/2026-12-06-krishna-yadav/04.jpg",
-    "slides/2026-12-06-krishna-yadav/05.jpg",
-    "slides/2026-12-06-krishna-yadav/06.jpg",
-    "slides/2026-12-06-krishna-yadav/07.jpg",
-    "slides/2026-12-06-krishna-yadav/08.jpg",
-    "slides/2026-12-06-krishna-yadav/09.jpg",
-    "slides/2026-12-06-krishna-yadav/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-06-chandubhai-virani",
@@ -6964,19 +7268,7 @@
     "license": "",
     "from": "https://theprint.in/economy/more-chips-less-air-how-gujarats-balaji-wafers-which-turned-down-pepsi-offer-became-a-snack-giant/1877754",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-06-chandubhai-virani/01.jpg",
-    "slides/2026-12-06-chandubhai-virani/02.jpg",
-    "slides/2026-12-06-chandubhai-virani/03.jpg",
-    "slides/2026-12-06-chandubhai-virani/04.jpg",
-    "slides/2026-12-06-chandubhai-virani/05.jpg",
-    "slides/2026-12-06-chandubhai-virani/06.jpg",
-    "slides/2026-12-06-chandubhai-virani/07.jpg",
-    "slides/2026-12-06-chandubhai-virani/08.jpg",
-    "slides/2026-12-06-chandubhai-virani/09.jpg",
-    "slides/2026-12-06-chandubhai-virani/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-06-g-r-gopinath",
@@ -7060,19 +7352,7 @@
     "license": "CC BY-SA 2.0",
     "from": "https://en.wikipedia.org/wiki/G._R._Gopinath",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-06-g-r-gopinath/01.jpg",
-    "slides/2026-12-06-g-r-gopinath/02.jpg",
-    "slides/2026-12-06-g-r-gopinath/03.jpg",
-    "slides/2026-12-06-g-r-gopinath/04.jpg",
-    "slides/2026-12-06-g-r-gopinath/05.jpg",
-    "slides/2026-12-06-g-r-gopinath/06.jpg",
-    "slides/2026-12-06-g-r-gopinath/07.jpg",
-    "slides/2026-12-06-g-r-gopinath/08.jpg",
-    "slides/2026-12-06-g-r-gopinath/09.jpg",
-    "slides/2026-12-06-g-r-gopinath/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-06-anubhav-dubey",
@@ -7156,19 +7436,7 @@
     "license": "",
     "from": "https://scroll.in/article/1082343/startup-stories-how-two-young-men-tried-to-make-drinking-tea-cool-with-an-investment-of-rs-3-lakh",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-06-anubhav-dubey/01.jpg",
-    "slides/2026-12-06-anubhav-dubey/02.jpg",
-    "slides/2026-12-06-anubhav-dubey/03.jpg",
-    "slides/2026-12-06-anubhav-dubey/04.jpg",
-    "slides/2026-12-06-anubhav-dubey/05.jpg",
-    "slides/2026-12-06-anubhav-dubey/06.jpg",
-    "slides/2026-12-06-anubhav-dubey/07.jpg",
-    "slides/2026-12-06-anubhav-dubey/08.jpg",
-    "slides/2026-12-06-anubhav-dubey/09.jpg",
-    "slides/2026-12-06-anubhav-dubey/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-05-arokiaswamy-velumani",
@@ -7255,19 +7523,7 @@
     "license": "",
     "from": "https://www.theweekendleader.com/Success/2546/poverty-to-prosperity.html",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-05-arokiaswamy-velumani/01.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/02.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/03.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/04.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/05.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/06.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/07.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/08.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/09.jpg",
-    "slides/2026-12-05-arokiaswamy-velumani/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-05-jaswantiben-jamnadas-popat",
@@ -7356,19 +7612,7 @@
     "license": "",
     "from": "https://en.wikipedia.org/wiki/Shri_Mahila_Griha_Udyog_Lijjat_Papad",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/01.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/02.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/03.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/04.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/05.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/06.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/07.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/08.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/09.jpg",
-    "slides/2026-12-05-jaswantiben-jamnadas-popat/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-05-karsanbhai-patel",
@@ -7452,19 +7696,7 @@
     "license": "",
     "from": "https://en.wikipedia.org/wiki/Nirma",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-05-karsanbhai-patel/01.jpg",
-    "slides/2026-12-05-karsanbhai-patel/02.jpg",
-    "slides/2026-12-05-karsanbhai-patel/03.jpg",
-    "slides/2026-12-05-karsanbhai-patel/04.jpg",
-    "slides/2026-12-05-karsanbhai-patel/05.jpg",
-    "slides/2026-12-05-karsanbhai-patel/06.jpg",
-    "slides/2026-12-05-karsanbhai-patel/07.jpg",
-    "slides/2026-12-05-karsanbhai-patel/08.jpg",
-    "slides/2026-12-05-karsanbhai-patel/09.jpg",
-    "slides/2026-12-05-karsanbhai-patel/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-05-raghunandan-srinivas-kamath",
@@ -7544,19 +7776,7 @@
     "license": "",
     "from": "https://www.businesstoday.in/india/story/mango-vendors-son-who-made-a-rs-400-crore-company-remembering-naturals-founder-raghunandan-srinivas-kamath-430127-2024-05-19",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-05-raghunandan-srinivas-kamath/01.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/02.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/03.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/04.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/05.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/06.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/07.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/08.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/09.jpg",
-    "slides/2026-12-05-raghunandan-srinivas-kamath/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-03-dharampal-gulati",
