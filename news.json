@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-30T14:30",
+ "updated": "2026-12-30T19:30",
  "items": [
+  {
+   "id": "202612301930-unacademy",
+   "added": "2026-12-30T19:30",
+   "published": "2026-12-30",
+   "headline": "Unacademy's Gaurav Munjal: 'I had personally become so arrogant in life'",
+   "company": "Unacademy",
+   "founder": "Gaurav Munjal",
+   "summary": "On Nikhil Kamath's WTF podcast, Unacademy cofounder Gaurav Munjal said he became arrogant during the company's 2021 boom, when it was burning about ₹1,400 crore a year. He said he was in denial for the first 6 to 12 months of the downturn. He also spoke about two to three years of depression and panic attacks.",
+   "post_idea": "Quote carousel. Slide 1: the 'arrogant' quote over his portrait. Slide 2: the 2021 boom and the ₹1,400 Cr yearly burn. Slide 3: the months of denial. Slide 4: the personal cost, told respectfully. Last slide: 'What would you have done differently?'",
+   "cover": "\"I HAD BECOME SO ARROGANT\": UNACADEMY'S FOUNDER ON BURNING **₹1,400 CR** A YEAR",
+   "why": "Many young Indians studied on Unacademy, and a famous founder openly admitting his mistakes invites saves, shares and debate.",
+   "sources": [
+    {
+     "title": "Economic Times: 'I became arrogant': Gaurav Munjal on Unacademy's rise, fall and his mistakes as CEO",
+     "url": "https://economictimes.indiatimes.com/tech/technology/i-became-arrogant-gaurav-munjal-on-unacademys-rise-fall-and-his-mistakes-as-ceo/articleshow/137144768.cms"
+    },
+    {
+     "title": "Storyboard18: Unacademy burned Rs 1,400 crore annually during peak growth phase",
+     "url": "https://www.storyboard18.com/brand-marketing/unacademy-burned-1400-crore-annually-during-peak-growth-phase-ws-l-117783.htm"
+    }
+   ],
+   "check": "ET published on 29 Dec, Storyboard18 on 30 Dec. The ₹1,400 Cr burn is Munjal's own approximate figure, reported by Storyboard18. Only the opening and synopsis of the ET article were readable, and the depression detail comes from there. Match quotes to the podcast before designing. Munjal also appeared in your earlier Longshot Capital post, but this is a different story.",
+   "photo": {
+    "src": "img/news-202612301930-unacademy.jpg",
+    "credit": "storyboard18.com",
+    "license": "",
+    "from": "https://www.storyboard18.com/brand-marketing/unacademy-burned-1400-crore-annually-during-peak-growth-phase-ws-l-117783.htm",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301930-sagar-defence-engineering",
+   "added": "2026-12-30T19:30",
+   "published": "2026-12-30",
+   "headline": "Naval drone maker Sagar Defence lists at a 7% premium after a ₹3,409 Cr IPO, then slips below its issue price",
+   "company": "Sagar Defence Engineering",
+   "founder": "Nikunj Parashar",
+   "summary": "Sagar Defence Engineering, which makes unmanned systems for India's armed forces, listed on the NSE at ₹105 against an issue price of ₹98. By 10:14 am it was trading at ₹97.42, just below the issue price. Its revenue grew from ₹39.5 Cr in FY24 to ₹254.6 Cr in FY26, and it went from a ₹6.3 Cr loss to an ₹87.9 Cr profit.",
+   "post_idea": "Founder journey carousel: company started in Mumbai in 2015, what its unmanned systems do, the revenue jump, listing day. Add one honest slide on risk: the Government of India gave 96.8% of FY26 revenue.",
+   "cover": "HE STARTED IT IN 2015. TODAY HIS DRONE COMPANY LISTED AFTER A **₹3,409 CR** IPO",
+   "why": "It combines defence tech, a founder-led company and a same-day listing, and the early dip gives people something to discuss.",
+   "sources": [
+    {
+     "title": "Upstox: Sagar Defence shares debut at 7% premium on NSE",
+     "url": "https://upstox.com/news/market-news/ipo/sagar-defence-shares-debut-at-7-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205802/"
+    },
+    {
+     "title": "Free Press Journal: 7% listing premium gives way to selling pressure",
+     "url": "https://www.freepressjournal.in/business/sagar-defence-engineering-makes-positive-market-debut-7-listing-premium-gives-way-to-selling-pressure"
+    },
+    {
+     "title": "HDFC Sky: Sagar Defence Engineering shares rise 7.14% on NSE debut",
+     "url": "https://hdfcsky.com/news/sagar-defence-engineering-shares-rise-7-14percent-on-nse-debut"
+    },
+    {
+     "title": "InCred Money: Sagar Defence Engineering IPO, the unmanned systems maker (founder and financials)",
+     "url": "https://ipoanalysis.substack.com/p/sagar-defence-engineering-ipo-the"
+    }
+   ],
+   "check": "Add the closing price, which I could not confirm. Of the ₹3,409 Cr, ₹2,209.5 Cr was an offer for sale that goes to selling shareholders, and about ₹1,200 Cr goes to the company, so do not write that it 'raised ₹3,409 Cr'. Founder and financial details come from an InCred Money IPO note, so check them against the RHP. Business Standard also covered the listing, but its page blocked access.",
+   "photo": {
+    "src": "img/news-202612301930-sagar-defence-engineering.jpg",
+    "credit": "upstox.com",
+    "license": "",
+    "from": "https://upstox.com/news/market-news/ipo/sagar-defence-shares-debut-at-7-premium-on-nse-here-s-how-much-investors-made-per-lot/article-205802/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301930-cupid-ltd",
+   "added": "2026-12-30T19:30",
+   "published": "2026-12-30",
+   "headline": "Condom maker Cupid falls as much as 28% in a day, its steepest drop in 23 years",
+   "company": "Cupid Ltd",
+   "founder": "Aditya Kumar Halwasiya (chairman and MD, not the original founder)",
+   "summary": "Cupid fell as much as 28% to ₹273 on its first day in the NSE's futures and options segment, then closed at ₹292.05, down 23%. At the close it was worth about ₹11,700 crore less than a day earlier. The stock had risen about 126-fold since the end of 2021, and its July-September profit was up 133% to ₹56.22 crore.",
+   "post_idea": "Explainer carousel: 'Profit up 133%. Stock down 23%. How?' Cover the 126X rally, what F&O is in one simple slide, how it lets traders bet on a fall, and the valuation gap: over 347 times earnings against 11.4 for Durex maker Reckitt.",
+   "cover": "PROFIT UP **133%**. STOCK DOWN **23%** IN ONE DAY. WHAT HAPPENED TO CUPID?",
+   "why": "It was one of the day's big market stories, the contrast is surprising, and it teaches young investors about valuation and F&O.",
+   "sources": [
+    {
+     "title": "BusinessLine: Cupid sinks 28% on F&O debut, drags linked stocks",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-sinks-28-on-fo-debut-drags-linked-stocks/article71872362.ece"
+    },
+    {
+     "title": "Mint/Bloomberg: Indian condom maker erases $1.4 billion on derivatives debut",
+     "url": "https://www.livemint.com/market/indian-condom-maker-erases-1-4-billion-on-derivatives-debut-11798617170388.html"
+    },
+    {
+     "title": "NewsDrum: Why Cupid share price crashed up to 28% today",
+     "url": "https://www.newsdrum.in/business/cupid-share-price-crash-28-percent-fo-debut-aditya-halwasiya-12964500"
+    }
+   ],
+   "check": "Cupid is a listed company, not a startup. Halwasiya and a group company bought control from the founders in September 2023. Keep the figures separate: about ₹13,000 Cr was erased at the intraday low, about ₹11,700 Cr at the close. The closing figures come from NewsDrum. The F&O debut is analysts' explanation, not a proven sole cause. Avoid anything that reads as stock advice.",
+   "photo": {
+    "src": "img/news-202612301930-cupid-ltd.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-sinks-28-on-fo-debut-drags-linked-stocks/article71872362.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301930-bookmyshow-big-tree-entertainment",
+   "added": "2026-12-30T19:30",
+   "published": "2026-12-30",
+   "headline": "BookMyShow's revenue rises 12.5% to ₹2,061 Cr, but profit falls 54% to ₹89 Cr",
+   "company": "BookMyShow (Big Tree Entertainment)",
+   "founder": "Ashish Hemrajani",
+   "summary": "BookMyShow's operating revenue grew 12.5% to ₹2,061 crore in FY26, while profit fell from ₹192 crore to ₹89 crore. It paid ₹422 crore in artist fees and shared ₹387 crore with cinema owners. Live events brought in ₹772 crore, about 37% of operating revenue.",
+   "post_idea": "'Where does your ticket money go?' breakdown carousel: ₹422 Cr to artists, ₹387 Cr to cinemas, ₹317 Cr on production, ₹325 Cr on staff, ₹89 Cr profit left. End with the rivalry: Zomato parent Eternal's District grew 32% to ₹973 Cr.",
+   "cover": "BOOKMYSHOW MADE **₹2,061 CR**. ITS PROFIT STILL FELL **54%**",
+   "why": "Almost everyone in the audience has used the app, and concert costs and the District rivalry are easy to relate to.",
+   "sources": [
+    {
+     "title": "Entrackr: BookMyShow posts Rs 2,061 Cr revenue in FY26; profit tanks 54%",
+     "url": "https://entrackr.com/fintrackr/bookmyshow-posts-rs-2061-cr-revenue-in-fy26-profit-tanks-54-12963943"
+    },
+    {
+     "title": "BestMediaInfo: BookMyShow valuation, KKR round and FY25 financials (background)",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/bookmyshow-kkr-350-crore-valuation-32-times-profit-live-events-12929768"
+    }
+   ],
+   "check": "The FY26 numbers rest on one source I could open, Entrackr, citing RoC filings. BestMediaInfo (20 Dec) confirms only the FY25 base of ₹1,831 Cr revenue and ₹192 Cr profit. NewsBytes carried the same FY26 figures, but its page blocked access. Get a second FY26 source before posting. The cost items listed are not the full cost base of ₹1,979 Cr.",
+   "photo": {
+    "src": "img/news-202612301930-bookmyshow-big-tree-entertainment.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/bookmyshow-posts-rs-2061-cr-revenue-in-fy26-profit-tanks-54-12963943",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301930-dvar-ai-dvar-technologies",
+   "added": "2026-12-30T19:30",
+   "published": "2026-12-30",
+   "headline": "Bengaluru's Dvar AI is raising a reported $6 Mn first round co-led by General Catalyst and Picus Capital",
+   "company": "Dvar AI (Dvar Technologies)",
+   "founder": "Aditya Bansal and Jayesh Jawandhia",
+   "summary": "Dvar AI, which helps companies customise and run AI models, is raising its first institutional round. Its filings show ₹47.31 crore (about $5 Mn), and Entrackr's sources put the full round at $6 Mn. Those sources value the startup at $25 Mn after the investment.",
+   "post_idea": "Single-image funding post with both founders, plus a second slide explaining the product in one line: 'They help companies build AI on their own data.'",
+   "cover": "TWO FOUNDERS. FIRST BIG ROUND. **$6 MN** FOR THEIR AI STARTUP, SAY REPORTS",
+   "why": "AI funding is a strong topic for young builders, and a global VC backing a pre-seed Indian startup is aspirational. This is the weakest of the five, so use it as a filler post.",
+   "sources": [
+    {
+     "title": "Entrackr: Dvar AI set to raise maiden $6 Mn round co-led by General Catalyst and Picus Capital",
+     "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614"
+    },
+    {
+     "title": "Scoopearth: Dvar AI to raise ₹47.31 crore in pre-seed funding led by General Catalyst",
+     "url": "https://scoopearth.com/dvar-ai-pre-seed-funding/"
+    }
+   ],
+   "check": "The round is not confirmed as closed: filings show General Catalyst's money received and Picus Capital's still pending. The $6 Mn size and $25 Mn valuation are from unnamed sources; filing-based reports say about $5 Mn and $22.44 Mn. Scoopearth is a smaller outlet and appears to follow Entrackr's report, so this is not fully independent confirmation. Wait for a company statement if possible.",
+   "photo": {
+    "src": "img/news-202612301930-dvar-ai-dvar-technologies.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612301430-pocket-fm-pocket-entertainment",
    "added": "2026-12-30T14:30",
