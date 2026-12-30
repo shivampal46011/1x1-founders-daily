@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-30T10:12",
+ "updated": "2026-12-30T14:30",
  "items": [
+  {
+   "id": "202612301430-pocket-fm-pocket-entertainment",
+   "added": "2026-12-30T14:30",
+   "published": "2026-12-30",
+   "headline": "Pocket FM parent's revenue jumps 65% to ₹2,735 Cr as its loss shrinks from ₹300 Cr to ₹89 Cr",
+   "company": "Pocket FM (Pocket Entertainment)",
+   "founder": "Rohan Nayak",
+   "summary": "Pocket FM's parent, Pocket Entertainment, grew operating revenue 65% to ₹2,735 Cr in FY26, while its net loss fell 70% to ₹89 Cr. It also turned profitable at the adjusted EBITDA level, with ₹17 Cr against a ₹263 Cr loss a year earlier. The company expects more than ₹4,500 Cr in revenue in FY27, and the US is its largest market.",
+   "post_idea": "Carousel: 'India's audio story app that earns most in America'. Slide 1 revenue jump, slide 2 loss cut from ₹300 Cr to ₹89 Cr, slide 3 marketing spend down from 62% to 49% of revenue, slide 4 the three founders (Rohan Nayak, Nishanth KS, Prateek Dixit), slide 5 the ₹4,500 Cr target.",
+   "cover": "POCKET FM'S PARENT MADE **₹2,735 CR** IN A YEAR. ITS LOSS FELL **70%**",
+   "why": "Young Indians know the app from its ads, but few know how big it is or that the US is its largest market.",
+   "sources": [
+    {
+     "title": "Pocket FM parent's FY26 revenue jumps 65%, net loss narrows - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/startups/pocket-fm-parents-fy26-revenue-jumps-65-net-loss-narrows/articleshow/137159496.cms"
+    },
+    {
+     "title": "Pocket FM parent firm's revenue jumps 65% to Rs 2,735 crore in FY26; turns adjusted EBITDA profitable - Moneycontrol",
+     "url": "https://www.moneycontrol.com/news/business/startup/pocket-fm-parent-firm-s-revenue-jumps-65-to-rs-2-735-crore-in-fy26-turns-adjusted-ebitda-profitable-14113388.html"
+    }
+   ],
+   "check": "Figures come from the company. It is still loss-making at the net level, so do not write 'profitable' without 'adjusted EBITDA'. Moneycontrol earlier reported FY25 revenue as ₹1,768 Cr, while both current reports use ₹1,659 Cr.",
+   "photo": {
+    "src": "img/news-202612301430-pocket-fm-pocket-entertainment.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/pocket-fm-parents-fy26-revenue-jumps-65-net-loss-narrows/articleshow/137159496.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301430-honasa-consumer-fang-oral-couch-commerce",
+   "added": "2026-12-30T14:30",
+   "published": "2026-12-30",
+   "headline": "Mamaearth parent Honasa pays ₹85 Cr to take control of toothpaste brand Fang, a year after buying 25% for about ₹10 Cr",
+   "company": "Honasa Consumer / Fang Oral (Couch Commerce)",
+   "founder": "Varun Alagh",
+   "summary": "Honasa's board approved buying another 26% of Fang Oral's parent, Couch Commerce, for ₹85 Cr, taking its stake to 51%. It had bought about 25% for roughly ₹10 Cr in December 2025. Fang had ₹7.8 Cr revenue in FY26 and is now at an annual run rate of about ₹85 Cr, and its founders will keep running it.",
+   "post_idea": "Before/after carousel: December 2025 (about ₹10 Cr for 25%) vs December 2026 (₹85 Cr for 26%). Then show Fang's revenue path: ₹0.7 Cr, ₹3.1 Cr, ₹7.8 Cr, then an ₹85 Cr run rate. End with the founders: Ankit Agarwal, Ashutosh Jaiswal and Jitendra Arora.",
+   "cover": "25% COST **₹10 CR**. A YEAR LATER, THE NEXT 26% COST **₹85 CR**",
+   "why": "A well-known founder, an everyday product and a simple price jump that anyone can understand in one slide.",
+   "sources": [
+    {
+     "title": "Honasa Consumer to acquire majority stake in Fang Oral for Rs 85 crore - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/startups/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore/articleshow/137160965.cms"
+    },
+    {
+     "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control - Inc42",
+     "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/"
+    },
+    {
+     "title": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control - Entrackr",
+     "url": "https://entrackr.com/snippets/honasa-to-acquire-additional-26-stake-in-fang-oral-parent-take-majority-control-12962929"
+    }
+   ],
+   "check": "The deal is board-approved but not closed; it is expected to close within a week of signing. The ₹85 Cr run rate is based on September 2026 revenue and is not full-year revenue. The ₹85 Cr deal price and ₹85 Cr run rate are two separate numbers.",
+   "photo": {
+    "src": "img/news-202612301430-honasa-consumer-fang-oral-couch-commerce.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/honasa-consumer-to-acquire-majority-stake-in-fang-oral-for-rs-85-crore/articleshow/137160965.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301430-moveinsync",
+   "added": "2026-12-30T14:30",
+   "published": "2026-12-30",
+   "headline": "MoveInSync, which runs office cabs for companies like Microsoft and Infosys, files for an IPO after profit jumps from ₹95 lakh to ₹22.4 Cr",
+   "company": "MoveInSync",
+   "founder": "Deepesh Agarwal",
+   "summary": "Bengaluru-based MoveInSync has filed draft IPO papers for a fresh issue of up to ₹320 Cr, plus a sale of up to 2.86 Cr shares by existing holders. FY26 revenue rose 44% to about ₹779 Cr, and net profit rose to ₹22.4 Cr from ₹95 lakh. It was founded in 2009 and has 459 enterprise customers.",
+   "post_idea": "Story carousel: 'The company behind your office cab is going public'. Cover the 17-year journey, the two founders, the clients, the profit jump and where the IPO money goes (₹200.7 Cr to repay loans).",
+   "cover": "YOUR OFFICE CAB COMPANY WANTS AN IPO. PROFIT: **₹95 LAKH** TO **₹22.4 CR**",
+   "why": "Many young IT and corporate employees may have used its cabs without knowing the name, and a 17-year build is a good patience story.",
+   "sources": [
+    {
+     "title": "Nexus, Bessemer-backed MoveInSync files draft papers for IPO - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms"
+    },
+    {
+     "title": "MoveInSync files DRHP for Rs 320 Cr IPO - Entrackr",
+     "url": "https://entrackr.com/news/moveinsync-files-drhp-for-rs-320-cr-ipo-nexus-inventus-bvp-and-others-to-sell-shares-12963029"
+    },
+    {
+     "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue - Inc42",
+     "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/"
+    }
+   ],
+   "check": "FY26 profit includes an ₹11.3 Cr deferred tax credit; profit before tax was ₹13.4 Cr. This is only a draft filing, with no price or dates in the reports. The total issue size is not stated, so do not call it a '₹320 Cr IPO' without saying that is the fresh issue.",
+   "photo": {
+    "src": "img/news-202612301430-moveinsync.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301430-spinny-valuedrive-technologies",
+   "added": "2026-12-30T14:30",
+   "published": "2026-12-30",
+   "headline": "Spinny's revenue grows 25% to ₹5,820 Cr, but its loss also rises to ₹469 Cr ahead of a planned IPO",
+   "company": "Spinny (Valuedrive Technologies)",
+   "founder": "Niraj Singh",
+   "summary": "Used-car platform Spinny's parent reported FY26 revenue of ₹5,820 Cr, up 25% from ₹4,659 Cr. Net loss widened about 11% to ₹469 Cr, though it fell as a share of revenue from 9.1% to 8.1%. Spinny confidentially filed IPO papers in September.",
+   "post_idea": "Explainer carousel: 'How do you sell ₹5,820 Cr worth of cars and still lose money?' Show that buying the cars alone cost ₹5,306 Cr, then staff costs of ₹477 Cr, then the shrinking loss ratio over three years (15.8%, 9.1%, 8.1%).",
+   "cover": "SPINNY MADE **₹5,820 CR** IN A YEAR AND STILL LOST **₹469 CR**",
+   "why": "A familiar brand with a clear money puzzle, which should get saves and debate in the comments.",
+   "sources": [
+    {
+     "title": "Spinny parent Valuedrive's FY26 revenue grows 25% to Rs 5,820 crore; loss at Rs 469 crore - Moneycontrol",
+     "url": "https://www.moneycontrol.com/news/business/startup/spinny-parent-valuedrive-s-fy26-revenue-grows-25-to-rs-5-820-crore-loss-at-rs-469-crore-14113750.html"
+    },
+    {
+     "title": "Spinny posts 25% growth for second straight year, revenue nears Rs 6,000 Cr in FY26 - Entrackr",
+     "url": "https://entrackr.com/news/spinny-posts-25-growth-for-second-straight-year-revenue-nears-rs-6000-cr-in-fy26-12963312"
+    }
+   ],
+   "check": "The reported ₹2,500-3,000 Cr IPO size comes from unnamed sources, so leave it out or mark it as reported. Say the loss 'as a share of revenue' narrowed; the loss in rupees went up. The founder's name comes from a Moneycontrol headline, not these two articles; confirm it before posting.",
+   "photo": {
+    "src": "img/news-202612301430-spinny-valuedrive-technologies.jpg",
+    "credit": "moneycontrol.com",
+    "license": "",
+    "from": "https://www.moneycontrol.com/news/business/startup/spinny-parent-valuedrive-s-fy26-revenue-grows-25-to-rs-5-820-crore-loss-at-rs-469-crore-14113750.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612301430-alpino-health-foods",
+   "added": "2026-12-30T14:30",
+   "published": "2026-12-29",
+   "headline": "Six college friends said no to a Shark Tank India offer and survived a warehouse fire. Their brand Alpino now says it has crossed ₹100 Cr revenue",
+   "company": "Alpino Health Foods",
+   "founder": "Chetan Kanani",
+   "summary": "Moneycontrol profiled Alpino, started in 2016 by six engineering classmates from Gujarat with around ₹5 lakh and a first order worth ₹800. They turned down a Shark Tank India offer, then lost over ₹2 Cr of stock in a 2023 warehouse fire. The company says net revenue crossed ₹100 Cr in FY26, and Tracxn puts its valuation at about ₹379 Cr.",
+   "post_idea": "Comeback story carousel or Reel: first order of ₹800, the Shark Tank 'no', the fire that cut sales by nearly 90% according to the founders, the rebuild they called 'Alpino 2.0', then ₹100 Cr. Close on the fact that all six are still equal partners.",
+   "cover": "FIRST ORDER: **₹800**. SAID NO TO THE SHARKS. NOW **₹100 CR** REVENUE",
+   "why": "Friendship, rejection, a fire and a comeback, plus a Shark Tank link: the most shareable human story in this batch.",
+   "sources": [
+    {
+     "title": "Rejected Shark Tank deal, built Rs 400-crore business: How six college friends turned a peanut butter idea into Alpino - Moneycontrol",
+     "url": "https://www.moneycontrol.com/news/business/markets/rejected-shark-tank-deal-built-rs-400-crore-business-how-six-college-friends-turned-a-peanut-butter-idea-into-alpino-14113115.html"
+    },
+    {
+     "title": "10 Indian startups that built Rs 100 crore businesses without VC funding in 2026 - Indian Startup News",
+     "url": "https://indianstartupnews.com/isn-rewind/10-indian-startups-that-built-rs-100-crore-businesses-without-vc-funding-in-2026-12956912"
+    }
+   ],
+   "check": "This is a fresh profile, not a new event: the ₹100 Cr claim dates from April 2026 and comes from the company. The '₹400 Cr' in Moneycontrol's headline refers to valuation, not revenue. Sources conflict on FY25: Tracxn data shows a ₹4.95 Cr loss, while Indian Startup News says the company reported turning profitable. The second source is a smaller startup outlet.",
+   "photo": {
+    "src": "img/news-202612301430-alpino-health-foods.jpg",
+    "credit": "moneycontrol.com",
+    "license": "",
+    "from": "https://www.moneycontrol.com/news/business/markets/rejected-shark-tank-deal-built-rs-400-crore-business-how-six-college-friends-turned-a-peanut-butter-idea-into-alpino-14113115.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612301012-physicswallah",
    "added": "2026-12-30T10:12",
