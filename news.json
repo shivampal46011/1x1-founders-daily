@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-31T09:30",
+ "updated": "2026-12-31T14:30",
  "items": [
+  {
+   "id": "202612311430-the-souled-store",
+   "added": "2026-12-31T14:30",
+   "published": "2026-12-31",
+   "headline": "The Souled Store crosses ₹700 Cr revenue in FY26 as profit jumps 2.6X",
+   "company": "The Souled Store",
+   "founder": "Vedang Patel",
+   "summary": "Fandom fashion brand The Souled Store grew operating revenue 42.5% to ₹701 Cr in FY26, up from ₹492 Cr. Net profit rose from ₹11 Cr to ₹29.3 Cr, and EBITDA more than doubled to ₹102 Cr.",
+   "post_idea": "Carousel: 1) cover, 2) four founders and a bet on licensed fandom merch, 3) revenue ₹492 Cr to ₹701 Cr, 4) profit ₹11 Cr to ₹29.3 Cr, 5) where the money goes: ₹346 Cr on procurement, ₹80 Cr on staff, ₹74 Cr on ads, 6) lesson: it spent ₹0.95 to earn every ₹1. Angle: fan T-shirts became a profitable ₹700 Cr business.",
+   "cover": "THEY SOLD FAN T-SHIRTS. NOW IT'S A **₹701 CR** BRAND WITH **2.6X** PROFIT",
+   "why": "Many young Indians know or wear the brand, and a D2C company growing fast while making a profit is a positive, shareable story.",
+   "sources": [
+    {
+     "title": "Entrackr: The Souled Store crosses Rs 700 Cr revenue in FY26; profit jumps 2.6X",
+     "url": "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049"
+    },
+    {
+     "title": "Lapaas Voice: The Souled Store Crosses ₹700 Crore Revenue Milestone in FY26",
+     "url": "https://lapaasvoice.com/the-souled-store-crosses-%E2%82%B9700-crore-revenue-milestone-in-fy26"
+    },
+    {
+     "title": "Inc42 BrandLabs: The Souled Store: The Making Of A ₹700 Cr D2C Lifestyle Brand (April 2026, background)",
+     "url": "https://inc42.com/startups/the-souled-store-the-making-of-a-%E2%82%B9700-cr-d2c-lifestyle-brand-on-fandom-fashion/"
+    }
+   ],
+   "check": "The FY26 figures come from Entrackr's reading of RoC filings. Lapaas Voice is a smaller outlet with the same numbers, so it may not be independent confirmation. The Inc42 piece is partner content from April 2026: use it only for background and founder names (Vedang Patel, Rohin Samtaney, Aditya Sharma, Harsh Lal). Founding year conflicts: Inc42 says 2013, the other two say 2014.",
+   "photo": {
+    "src": "img/news-202612311430-the-souled-store.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311430-indian-startup-ecosystem-2026-year-end-data",
+   "added": "2026-12-31T14:30",
+   "published": "2026-12-30",
+   "headline": "India added 13 new unicorns in 2026, up from eight in 2025, says Inc42",
+   "company": "Indian startup ecosystem (2026 year-end data)",
+   "founder": "",
+   "summary": "Inc42 counts 13 new Indian unicorns in 2026, up from eight in 2025, taking its total to 144. It puts startup funding at a four-year high of $11.1 Bn, up 8%. Entrackr counts $12.9 Bn, roughly flat against $13 Bn in 2025.",
+   "post_idea": "Year-end carousel for New Year's Eve: 1) 13 new unicorns, 2) 144 in total, 3) five names from the class of 2026: Sarvam AI, Skyroot Aerospace, Emergent, Neysa, Raphe mPhibr, 4) funding by the numbers, with each figure credited to its tracker, 5) the other side: Entrackr counted 26 shutdowns and about 3,285 layoffs, 6) question: who becomes a unicorn in 2027?",
+   "cover": "INDIA GOT **13 NEW UNICORNS** IN 2026. THE TOTAL IS NOW **144**",
+   "why": "It is timely for 31 December, easy to save and share, and the 2027 prediction question should bring comments.",
+   "sources": [
+    {
+     "title": "Inc42: Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+     "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/"
+    },
+    {
+     "title": "Entrackr: Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
+     "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+    },
+    {
+     "title": "Corpwhizz: Startups In 2026: How Funding, AI & Deeptech Reshaped Ecosystem",
+     "url": "https://corpwhizz.com/2026/12/27/india-startup-ecosystem-2026-funding-ai-unicorns-and-ipo-trends/"
+    }
+   ],
+   "check": "Credit the 13 and 144 to Inc42, because unicorn counts vary by tracker. I did not find a full list of the 13; the five names come from Corpwhizz (27 Dec), so do not present them as complete. Inc42's deal data runs to 20 December. Inc42 and Entrackr also disagree on IPOs (22 vs 21) and the top-funded sector. This overlaps slightly with your earlier posts on weekly funding and 2026 IPOs.",
+   "photo": {
+    "src": "img/news-202612311430-indian-startup-ecosystem-2026-year-end-data.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311430-zoho",
+   "added": "2026-12-31T14:30",
+   "published": "2026-12-31",
+   "headline": "Zoho says customer records were copied after two employees fell for a social engineering attack",
+   "company": "Zoho",
+   "founder": "Sridhar Vembu",
+   "summary": "Zoho has disclosed that two employee work accounts were compromised and one was used to copy customer records, including contact, subscription and invoice details. It says passwords, card and bank account numbers, and business data inside its apps were not affected. Zoho has not said how many customers were hit or when it happened.",
+   "post_idea": "Explainer carousel: 1) cover, 2) how it happened: people were tricked, 3) what may have been copied, 4) what Zoho says is safe, 5) the scam to watch for: a fake email or call that mentions your real invoice and asks for payment, 6) founder lesson: train your team, not just your servers. Keep the tone factual and useful.",
+   "cover": "**2 EMPLOYEES** GOT TRICKED. ZOHO'S CUSTOMER RECORDS GOT COPIED",
+   "why": "Zoho is one of India's best-known homegrown tech companies, and the post gives small business owners a practical warning they can forward.",
+   "sources": [
+    {
+     "title": "Inc42: Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+     "url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/"
+    },
+    {
+     "title": "ETV Bharat: Zoho Confirms Customer Information Exposed After Hackers Gained Access To Employee Accounts",
+     "url": "https://www.etvbharat.com/en/technology/zoho-confirms-customer-information-exposed-after-hackers-gained-access-to-employee-accounts-enn26123101460"
+    },
+    {
+     "title": "National Herald (with PTI inputs): Zoho discloses customer data breach after two employee accounts compromised",
+     "url": "https://www.nationalheraldindia.com/business/zoho-discloses-customer-data-breach-after-two-employee-accounts-compromised"
+    }
+   ],
+   "check": "Check Zoho's own notice for updates before posting. Do not state a number of affected customers. I found no statement from Sridhar Vembu, so do not attribute a quote to them. Say 'Zoho says' for what was not affected.",
+   "photo": {
+    "src": "img/news-202612311430-zoho.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311430-rapido-ola-zepto-physicswallah-pharmeasy-firstcry-",
+   "added": "2026-12-31T14:30",
+   "published": "2026-12-30",
+   "headline": "Rapido, Ola, Zepto, PhysicsWallah and others fined ₹41 lakh in total over 'dark patterns'",
+   "company": "Rapido, Ola, Zepto, PhysicsWallah, PharmEasy, FirstCry and others",
+   "founder": "",
+   "summary": "India's consumer protection authority CCPA has imposed ₹41 lakh in penalties across nine cases of misleading app design, according to a Rajya Sabha reply. Rapido and Ola were fined ₹10 lakh each, Zepto ₹7 lakh and PhysicsWallah ₹5 lakh. The Ola and Zepto orders are currently stayed.",
+   "post_idea": "Swipe carousel, 'Spot the trick': one slide per app with the fine and the design it was penalised for. Rapido: prompts to pay above the quoted fare. Zepto: a pre-selected ₹1 Zepto Pass and a handling charge at checkout. PhysicsWallah: a pre-ticked ₹10 donation. PharmEasy: a ₹99 membership added automatically. End with the founder lesson: small tricks cost trust. CTA: which app has done this to you?",
+   "cover": "THAT PRE-TICKED **₹1** WASN'T AN ACCIDENT. APPS FINED **₹41 LAKH**",
+   "why": "Most of the audience uses these apps and will recognise the tricks, which should drive comments, tags and shares.",
+   "sources": [
+    {
+     "title": "IndianStartupNews: CCPA slapped Rs 41 lakh in fines on Rapido, Ola, PW, Zepto, others for using dark patterns",
+     "url": "https://indianstartupnews.com/news/ccpa-slapped-rs-41-lakh-in-fines-on-rapido-ola-pw-zepto-others-for-using-dark-patterns-12961108"
+    },
+    {
+     "title": "Trak.in: CCPA Fines Zepto, Rapido, Ola and Others Rs 41 Lakh Over Dark Patterns",
+     "url": "https://trak.in/stories/ccpa-fines-zepto-rapido-ola-others-rs-41-lakh-dark-patterns/"
+    }
+   ],
+   "check": "₹41 lakh is a running total across separate cases, not one new order; the Zepto order dates from December 2025. The total was disclosed in Parliament on Tuesday 29 December and both articles are dated 30 December, so it is at the edge of the 36-hour window. The post must say the Ola and Zepto orders are stayed at the NCDRC; that detail comes only from IndianStartupNews, so confirm it. The suggested cover implies intent, so consider a softer line such as 'APPS FINED ₹41 LAKH OVER DARK PATTERNS'.",
+   "photo": {
+    "src": "img/news-202612311430-rapido-ola-zepto-physicswallah-pharmeasy-firstcry.jpg",
+    "credit": "indianstartupnews.com",
+    "license": "",
+    "from": "https://indianstartupnews.com/news/ccpa-slapped-rs-41-lakh-in-fines-on-rapido-ola-pw-zepto-others-for-using-dark-patterns-12961108",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612310930-lat-aerospace",
    "added": "2026-12-31T09:30",
