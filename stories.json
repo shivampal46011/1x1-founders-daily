@@ -1,6 +1,414 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "stories": [
+  {
+   "id": "2026-12-31-rakesh-chopdar",
+   "date": "2026-12-31",
+   "founder": "Rakesh Chopdar",
+   "company": "Azad Engineering",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "HE DROPPED OUT AND JOINED A WORKSHOP AT **16** -> NOW HIS **₹603 CRORE** COMPANY MAKES PARTS FOR **ROLLS-ROYCE AND BOEING**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Age **16**. Hyderabad.\n\nA teenager is out of school. No degree. No engineering college ahead of him.\n\nSo where does a school dropout go next?"
+    },
+    {
+     "visual": "Photo: a small Indian workshop floor with lathes, metal shavings, nuts and bolts",
+     "text": "He goes to his father's workshop.\n\nIt is a small family business that makes fasteners. Nuts and bolts.\n\nThere is no classroom here. Only machines, and years of learning by hand..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Rakesh Chopdar**.\n\nHe learns how metal behaves by working with it on the shop floor.\n\nBut he doesn't want to stop at nuts and bolts."
+    },
+    {
+     "visual": "Photo: a single used CNC machine inside a small industrial shed",
+     "text": "**2008**. He builds Azad Engineering from scratch.\n\nHe has **one machine**, a second-hand CNC. The operator is Rakesh himself.\n\nWhat can one man and one used machine make?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "He goes after one of the hard ones.\n\n**Airfoils**. The precisely shaped blades that work inside power turbines.\n\nThese are critical rotating parts. There is very little room for error..."
+    },
+    {
+     "visual": "Photo: close-up of precision-machined turbine blades",
+     "text": "An order for thermal power turbine airfoils becomes **the turning point**.\n\nThe school dropout is now making parts for the global energy industry.\n\nBut the biggest names still have to trust him."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Trust comes slowly. Rakesh says building this expertise took **15 years**.\n\nThe customer list grows to include GE, Mitsubishi, Siemens, Honeywell, Boeing and Rolls-Royce.\n\nThen he takes the company to the public..."
+    },
+    {
+     "visual": "Photo: Indian stock exchange building or a listing-day trading screen",
+     "text": "**December 2023**. Azad Engineering launches a **₹740 crore** IPO.\n\nOn 28 December, it lists on the NSE and BSE.\n\nThe one-machine company is now on the stock market. How big has it become?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In FY26, Azad reports **₹603 crore** in revenue and about **₹134 crore** in profit.\n\nIt started with 1 machine. It now runs **more than 350**.\n\nHe left school early. He never stopped learning."
+    }
+   ],
+   "caption": "He left school early. Today his company makes parts for Rolls-Royce and Boeing.\n\nAt 16, Rakesh Chopdar joined his father's workshop in Hyderabad.\nHe learned manufacturing on the shop floor.\nIn 2008, he started Azad Engineering with one second-hand CNC machine.\nTurbine airfoils became his turning point.\nIn December 2023, the company went public with a ₹740 crore IPO.\n\nFY26 revenue: ₹603 crore.\n\nA marksheet is one page. It is not the whole book.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #RakeshChopdar #AzadEngineering #MakeInIndia #IndianFounders #ComebackStory",
+   "sources": [
+    {
+     "title": "Founder Message – Azad Engineering",
+     "url": "https://azad.in/founder-message/"
+    },
+    {
+     "title": "Rakesh Chopdar Chairman and CEO, Azad Engineering Limited",
+     "url": "https://www.indiainfoline.com/news/leaders-speak/rakesh-chopdar-chairman-and-ceo-azad-engineering-limited-2"
+    },
+    {
+     "title": "Class 10 Dropout To Aerospace Giant",
+     "url": "https://en.channeliam.com/2026/07/26/rakesh-chopdar-azad-engineering-success-story/"
+    },
+    {
+     "title": "From failure to billion dollar success: Rakesh Chopdar's remarkable journey",
+     "url": "https://www.mynation.com/india-untold/from-failure-to-billion-dollar-success-rakesh-chopdar-s-remarkable-journey-iwh-sorvvs"
+    },
+    {
+     "title": "Azad Engineering IPO Date, Price, Review, Details",
+     "url": "https://www.chittorgarh.com/ipo/azad-engineering-ipo/1597/"
+    },
+    {
+     "title": "Azad Engineering's FY26: Record margins, bigger capacity, and the working capital bill",
+     "url": "https://www.multibagg.ai/market-pulse/articles/azad-fy26-94086"
+    }
+   ],
+   "checks": [
+    "Founding date: IPO pages say the legal entity was incorporated in 1983. Chopdar and the company website say he established Azad in 2008. The story follows the founder's account.",
+    "Sources disagree on sequence: Channeliam says the airfoil order came before the 2008 launch, MyNation says after. The slides call it the turning point without dating it.",
+    "The second-hand machine detail comes from media profiles (Channeliam, MyNation). Chopdar's own interview confirms only 'just one machine'.",
+    "Many headlines say he failed Class 10. The company says he dropped out of high school, so the story uses 'dropped out'.",
+    "₹603 crore revenue and about ₹134 crore profit are consolidated FY26 figures. Standalone figures are ₹590 crore and ₹132 crore.",
+    "The 350+ machine count is from the undated company founder page. The '15 years' comment is from an interview given around the December 2023 IPO.",
+    "The ₹740 crore IPO included ₹500 crore of shares sold by existing holders. Only ₹240 crore was fresh money for the company.",
+    "YourStory, DNA and Zee News profiles blocked access, so they are not used as sources."
+   ],
+   "photo": {
+    "src": "img/2026-12-31-rakesh-chopdar.jpg",
+    "credit": "indiainfoline.com",
+    "license": "",
+    "from": "https://www.indiainfoline.com/news/leaders-speak/rakesh-chopdar-chairman-and-ceo-azad-engineering-limited-2",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-31-rakesh-chopdar/01.jpg",
+    "slides/2026-12-31-rakesh-chopdar/02.jpg",
+    "slides/2026-12-31-rakesh-chopdar/03.jpg",
+    "slides/2026-12-31-rakesh-chopdar/04.jpg",
+    "slides/2026-12-31-rakesh-chopdar/05.jpg",
+    "slides/2026-12-31-rakesh-chopdar/06.jpg",
+    "slides/2026-12-31-rakesh-chopdar/07.jpg",
+    "slides/2026-12-31-rakesh-chopdar/08.jpg",
+    "slides/2026-12-31-rakesh-chopdar/09.jpg",
+    "slides/2026-12-31-rakesh-chopdar/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-31-p-n-c-menon",
+   "date": "2026-12-31",
+   "founder": "P. N. C. Menon",
+   "company": "Sobha",
+   "angle": "Rags to riches",
+   "status": "verified",
+   "cover": "HE LANDED IN OMAN WITH ABOUT **₹50** IN HIS POCKET -> THE COMPANY HE BUILT NOW WORKS ACROSS **27 INDIAN CITIES**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Kerala, late **1950s**.\n\nA boy is **10 years old** when his father dies.\n\nThere are five children at home, and their mother is unwell. Who will hold this family together?"
+    },
+    {
+     "visual": "Photo: an old Kerala town street or a modest traditional Kerala house",
+     "text": "Money is short. He drops out of college.\n\nWith no professional degree, he starts doing interior decoration work.\n\nThen a chance meeting with a stranger changes the map of his life..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **PNC Menon**.\n\nThe stranger is Suleiman Al Adawi, an Omani army officer visiting India.\n\nHe becomes Menon's future business partner. But first, Menon has to leave home."
+    },
+    {
+     "visual": "Photo: Muscat harbour, archival 1970s feel",
+     "text": "**1976**. Menon reaches Oman with **$7**, reported in India as about **₹50**.\n\nHe borrows money and starts a small interiors and furniture business in Muscat.\n\nWill anyone trust a newcomer?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They do. His work gets noticed for its quality.\n\nThe firm goes on to work on **palaces and royal projects** across the Gulf.\n\nBut success does not protect him from what comes next."
+    },
+    {
+     "visual": "Photo: an empty interiors workshop with unfinished wooden furniture",
+     "text": "Around the mid-1980s, his business suffers **a huge setback**.\n\nMenon later recalls that he was struggling to set things right.\n\nHis Omani partner stands by him, and he recovers. Then he looks towards home..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Mid-**1990s**, **Bengaluru**. Menon starts a real estate company and names it after his wife, **Sobha**.\n\nHe wants to do most of the work in-house, from design to interiors to glazing.\n\nWill that model work at scale?"
+    },
+    {
+     "visual": "Photo: Sobha residential towers in Bengaluru",
+     "text": "It does. Sobha builds homes, and offices for Infosys.\n\nYears later, Harvard Business School writes a **case study** on its in-house model.\n\nAnd what does he plan to do with the fortune?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "He has pledged **half his wealth** to charity.\n\nHis son Ravi became group chairman in **2024**. Sobha now works across **27 Indian cities**.\n\nHe arrived with almost nothing. He chose to give half of it back."
+    }
+   ],
+   "caption": "He reached Oman with about ₹50. Then he built palaces.\n\nPNC Menon lost his father at 10.\nHe dropped out of college and took up interior work.\nIn 1976, he moved to Oman and started with borrowed money.\nHis business nearly broke, and he rebuilt it.\nIn the 1990s, he started Sobha in Bengaluru, named after his wife.\n\nToday, Sobha works across 27 Indian cities, and he has pledged half his wealth to charity.\n\nWhere you start is only the first line of the story.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #PNCMenon #Sobha #RagsToRiches #KeralaEntrepreneur #IndianFounders",
+   "sources": [
+    {
+     "title": "From $7 to a billionaire: How PNC Menon built Sobha's global real estate empire",
+     "url": "https://gulfnews.com/uae-success-stories/from-750-to-a-billionaire-how-pnc-menon-built-sobhas-global-real-estate-empire-1.500366956"
+    },
+    {
+     "title": "PNC Menon: A Perfectionist at Home",
+     "url": "https://openthemagazine.com/features/business/pnc-menon-a-perfectionist-at-home"
+    },
+    {
+     "title": "How Omani business partner's tips helped Sobha Realty owner tide over his misfortunes",
+     "url": "https://khaleejtimes.com/property/how-omani-business-partners-tips-helped-sobha-realty-owner-tide-over-his-misfortunes?amp=1"
+    },
+    {
+     "title": "Mr PNC Menon: A Visionary from Kerala Who Redefined International Quality",
+     "url": "https://www.sobha.com/blog/mr-pnc-menon-a-visionary-from-kerala-who-redefined-international-quality/"
+    },
+    {
+     "title": "P.N.C. Menon - Richest Residents in the UAE 2026",
+     "url": "https://www.forbesmiddleeast.com/lists/richest-residents-in-the-uae-2026/p-n-c-menon/"
+    },
+    {
+     "title": "Indian Visionaries 2025: PNC Menon, Founder, Sobha Group",
+     "url": "https://www.entrepreneur.com/en-ae/leadership/indian-visionaries-2025-pnc-menon-founder-sobha-group/488082"
+    }
+   ],
+   "checks": [
+    "Pocket money: Menon himself says $7 (Gulf News, Khaleej Times). The ₹50 figure appears in Indian press headlines seen in search results, but those articles were not opened. If you want only the founder's own figure, use $7 on the cover.",
+    "Education: Open Magazine and Khaleej Times say he dropped out of college. Sobha's blog says he left formal education after primary school. The story uses 'college'.",
+    "The mid-1980s setback comes from one source, a Khaleej Times interview with Menon given when he was 72, in which he places it about 35 years earlier. In it, he credits a Quran verse his partner gave him. The slide leaves this out, so decide if you want to add it.",
+    "'His Omani partner stands by him' summarises that same interview. It does not describe financial help.",
+    "Sobha's India founding year is given as 1994 (Entrepreneur) or 1995 (Forbes, company blog), so the slide says mid-1990s.",
+    "The late 1950s date is worked out from his birth date of 17 November 1948 and his age of 10.",
+    "The 27 cities figure is for India and appears in both Gulf News and the Sobha blog. Menon is now an Omani citizen of Indian origin.",
+    "The pledge is described as 50% of his wealth (Entrepreneur, Open) and 50% of his income (Gulf News)."
+   ],
+   "photo": {
+    "src": "img/2026-12-31-p-n-c-menon.jpg",
+    "credit": "Girish.unnithan",
+    "license": "CC BY-SA 3.0",
+    "from": "https://en.wikipedia.org/wiki/P._N._C._Menon",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-31-p-n-c-menon/01.jpg",
+    "slides/2026-12-31-p-n-c-menon/02.jpg",
+    "slides/2026-12-31-p-n-c-menon/03.jpg",
+    "slides/2026-12-31-p-n-c-menon/04.jpg",
+    "slides/2026-12-31-p-n-c-menon/05.jpg",
+    "slides/2026-12-31-p-n-c-menon/06.jpg",
+    "slides/2026-12-31-p-n-c-menon/07.jpg",
+    "slides/2026-12-31-p-n-c-menon/08.jpg",
+    "slides/2026-12-31-p-n-c-menon/09.jpg",
+    "slides/2026-12-31-p-n-c-menon/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-31-shashank-nd",
+   "date": "2026-12-31",
+   "founder": "Shashank ND",
+   "company": "Practo",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "TWO STUDENTS GAVE UP CAMPUS PLACEMENTS AND STARTED WITH ABOUT **₹10 LAKH** -> THEIR HEALTH PLATFORM NOW HAS **5 LAKH DOCTORS**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2008**. NIT Karnataka, Surathkal.\n\nA final-year student's father needs knee surgery. The son wants a second opinion from a specialist in the US.\n\nIt should be simple. It isn't."
+    },
+    {
+     "visual": "Photo: a pile of paper medical files, prescriptions and X-ray films",
+     "text": "The doctor asks to see all the medical records.\n\nBut there is no easy, secure and quick way to send them.\n\nWhy can he find a 10-year-old email, but not last year's prescription?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "His name is **Shashank ND**.\n\nHe takes the problem to his classmate **Abhinav Lal**, and they decide to solve it themselves.\n\nThe price? They give up **campus placements**, in the middle of a recession."
+    },
+    {
+     "visual": "Photo: young coders with laptops and mattresses in an old Bengaluru house",
+     "text": "They use prize money from business plan contests, and about **₹10 lakh** from family and friends.\n\nThey work from his grandparents' unused house in **JP Nagar**.\n\nHis pitch to coders: if you can code and have a mattress, join us."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**May 2009**. They launch Practo Ray, software that helps doctors run their clinics.\n\nThey expect doctors to sign up on their own, with a phone call or two.\n\nThe doctors aren't convinced..."
+    },
+    {
+     "visual": "Photo: a young person with a laptop bag outside a small Indian clinic",
+     "text": "So they go **clinic to clinic**, selling in person.\n\nIt is slow and hard. But doctors who try it start telling their friends.\n\nThen a big investor notices the two young founders."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Sequoia Capital** backs them.\n\nThe team saves screenshots as the bank balance jumps from **four digits to eight**.\n\nNext, they want to help patients find doctors. But where is the list?"
+    },
+    {
+     "visual": "Photo: a Bengaluru neighbourhood street lined with clinic signboards",
+     "text": "There isn't a reliable one. So they start with **one street** in JP Nagar. It takes a whole day.\n\nPracto grows across India. So do the losses, reaching **₹162 crore** in FY22.\n\nCan it ever make money?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "In **FY25**, Practo reports its first full year of operating profit, **₹15 crore**, on **₹234 crore** revenue.\n\nIt claims 5 lakh doctors across 640+ cities.\n\nIt all began with a son trying to send his father's medical reports."
+    }
+   ],
+   "caption": "His father needed surgery. His frustration became Practo.\n\nIn 2008, Shashank ND couldn't easily send his father's records to a specialist.\nHe and classmate Abhinav Lal gave up campus placements to fix it.\nThey started with about ₹10 lakh from family and friends.\nDoctors didn't sign up online, so they sold clinic to clinic.\nThey listed doctors one street at a time.\n\nIn FY25, Practo reported its first full-year operating profit: ₹15 crore on ₹234 crore revenue.\n\nThe problem that annoys you most may be the one you should solve.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #Practo #ShashankND #YoungFounder #StartupIndia #BengaluruStartups",
+   "sources": [
+    {
+     "title": "Shashank ND, Founder & CEO, Practo",
+     "url": "https://openthemagazine.com/special/shashank-nd-founder-ceo-practo/"
+    },
+    {
+     "title": "With nothing to lose, two Indian college kids solve a medical problem, get Sequoia backing, wow Singapore",
+     "url": "https://my.news.yahoo.com/nothing-lose-two-indian-college-034057969.html"
+    },
+    {
+     "title": "Exclusive: Practo eyes global markets after 6 profitable quarters; pilots underway in US",
+     "url": "https://entrackr.com/exclusive/exclusive-practo-eyes-global-markets-after-6-profitable-quarters-pilots-underway-in-us-9624045"
+    },
+    {
+     "title": "One of India's Top Healthcare Entrepreneur Talks About His First Failure And Eventual Success",
+     "url": "https://india.entrepreneur.com/lifestyle/one-of-indias-top-healthcare-entrepreneur-talks-about-his/292691"
+    }
+   ],
+   "checks": [
+    "Timing of the surgery: Yahoo News says his father needed surgery and he wanted a second opinion. Open Magazine says the father had just had surgery. The slides follow Yahoo News.",
+    "Founding year is given as 2008 or 2009. The idea dates to 2008 and the first product launched in May 2009. The startup was then called Turbodoc.",
+    "Seed money: Yahoo News says about ₹10 lakh from friends and family. Open Magazine says a few lakh rupees borrowed from parents.",
+    "Sequoia's first cheque is reported as under $500,000 (Open) or a $4 million Series A in July 2012 (Yahoo News). The amount is left out.",
+    "Several scene details come from a single founder interview each. The mattress line and bank screenshots are from Open Magazine. The one-street detail and clinic-to-clinic selling are from Yahoo News.",
+    "The ₹15 crore is operating EBITDA, not net profit. The FY22 loss of ₹162 crore is from the same annual letter reported by Entrackr.",
+    "FY25 revenue of ₹234 crore was slightly below the ₹242 crore reported for FY24, according to a Financial Express search excerpt. No FY26 figures were found.",
+    "5 lakh doctors and 640+ cities are Practo's own claims from its FY25 letter. Confirm Shashank ND's current title before posting."
+   ],
+   "photo": {
+    "src": "img/2026-12-31-shashank-nd.jpg",
+    "credit": "openthemagazine.com",
+    "license": "",
+    "from": "https://openthemagazine.com/special/shashank-nd-founder-ceo-practo/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2026-12-31-shashank-nd/01.jpg",
+    "slides/2026-12-31-shashank-nd/02.jpg",
+    "slides/2026-12-31-shashank-nd/03.jpg",
+    "slides/2026-12-31-shashank-nd/04.jpg",
+    "slides/2026-12-31-shashank-nd/05.jpg",
+    "slides/2026-12-31-shashank-nd/06.jpg",
+    "slides/2026-12-31-shashank-nd/07.jpg",
+    "slides/2026-12-31-shashank-nd/08.jpg",
+    "slides/2026-12-31-shashank-nd/09.jpg",
+    "slides/2026-12-31-shashank-nd/10.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-31-rajkumari-devi-kisan-chachi",
+   "date": "2026-12-31",
+   "founder": "Rajkumari Devi (Kisan Chachi)",
+   "company": "Kisan Chachi",
+   "angle": "Woman founder",
+   "status": "verified",
+   "cover": "SHE BEGAN WITH **ONE ACRE** OF DRY LAND AND LATER SOLD PICKLES BY BICYCLE -> SHE BUILT **36 WOMEN'S GROUPS** AND WON A **PADMA SHRI**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Early **1980s**. Anandpur village, **Muzaffarpur**, Bihar.\n\nA shy housewife has a husband without a job and about **one acre** of dry family land.\n\nHow do you feed a family on that?"
+    },
+    {
+     "visual": "Photo: a woman's hands holding a sickle in a small Bihar field",
+     "text": "She picks up a shovel and a sickle.\n\nThe family grows tobacco, like most farmers around them.\n\nWhen her husband travels to sell the leaves, she works the land alone. And she starts noticing something..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Her name is **Rajkumari Devi**.\n\nShe learns what her soil can really grow. So she divides the land into plots and plants **vegetables and fruit** instead of tobacco.\n\nThe village is not ready for this."
+    },
+    {
+     "visual": "Photo: flooded farmland in north Bihar",
+     "text": "People struggle to accept a woman trying to grow food crops.\n\nThen the **annual floods** come and wash away what she has built.\n\nDoes she go back to tobacco?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "No. She puts paddy and wheat on the low land, and banana, mango and papaya on the rest.\n\nIn the early **1990s**, she trains in modern farming at the agricultural university.\n\nBut growing food is only half the job..."
+    },
+    {
+     "visual": "Photo: a bicycle loaded with pickle jars on a village road",
+     "text": "She turns her harvest into **pickles** and flour.\n\nThen she gets on a **bicycle** and rides to nearby markets and fairs to sell them.\n\nPeople start calling her Cycle Chachi. Who will ride with her?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Other women want to learn. In **2002**, she forms her first self-help group.\n\nThen she forms **35 more**. Around **360 women** get trained.\n\nSoon the whole state knows her by a new name..."
+    },
+    {
+     "visual": "Photo: Rajkumari Devi receiving the Padma Shri at Rashtrapati Bhavan, 2019",
+     "text": "**Kisan Chachi**. Farmer Aunty.\n\nBihar gives her the Kisan Shri award. In **2019**, she receives the **Padma Shri** from the President of India.\n\nMost people would rest now. Does she?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "At **73**, she was still cycling to meet village women. Her brand sells **23 varieties** of pickles and jams.\n\nIn **November 2026**, she was named Woman Farmer of the Year.\n\nShe didn't wait for a road. She took a bicycle."
+    }
+   ],
+   "caption": "One acre of dry land. One bicycle. One Padma Shri.\n\nRajkumari Devi started farming in the 1980s to support her family.\nShe replaced tobacco with vegetables and fruit.\nFloods hit her fields, and she kept planting.\nShe made pickles and cycled to markets to sell them.\nThen she helped other village women start earning too.\n\nShe has built 36 self-help groups, and around 360 women have been trained.\n\nIndia knows her as Kisan Chachi.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#1x1founders #KisanChachi #RajkumariDevi #PadmaShri #WomenEntrepreneurs #BiharPride",
+   "sources": [
+    {
+     "title": "With Pickles And Perseverance, Padma Shri 'Kisan Chachi' Continues To Transform Lives",
+     "url": "https://www.etvbharat.com/en/offbeat/pickles-and-perseverance-bihar-padma-shri-kisan-chachi-continues-to-transform-lives-enn25101500668"
+    },
+    {
+     "title": "Rajkumari Devi is 'Kisaan Chachi', Watch Out For Her Tips On Successful Farming",
+     "url": "https://thebetterindia.com/3818/rajkumari-devi-kisaan-chachi-farming"
+    },
+    {
+     "title": "10 Amazing Farmers Who Won the Padma Shri This Year!",
+     "url": "https://thebetterindia.com/170970/organic-farmer-farming-padma-shri"
+    },
+    {
+     "title": "Rajkumari Devi: Breaking Cycles and Commoning Livelihoods",
+     "url": "https://nativepicture.com/post/the-knowledge-sharingpickle-pioneer"
+    },
+    {
+     "title": "Seven farmers honoured for agricultural innovation at Kisan of India Samman 2026",
+     "url": "https://www.deccanherald.com/india/seven-farmers-honoured-for-agricultural-innovation-at-kisan-of-india-samman-2026-4236345"
+    },
+    {
+     "title": "Kisan of India Samman 2026 honours agricultural innovators",
+     "url": "https://dailypioneer.com/india/kisan-of-india-samman-2026-honours-agricultural-innovators"
+    }
+   ],
+   "checks": [
+    "Land size varies: The Better India says one acre, Native Picture says half an acre, and Tractor News says 2.5 acres. The story uses one acre.",
+    "When pickle making began is unclear. ETV Bharat mentions pickles after her early 1990s training, but also says she ventured into pickles at the turn of the century. The slides give no year.",
+    "The 36 groups and around 360 women come from her own quote in ETV Bharat/PTI (October 2025). Older reports say about 35 groups and more than 300 women.",
+    "The Kisan Shri award is dated 2007 by ETV Bharat, while some search results say 2006. The year is left out.",
+    "Age 73 and the cycling detail are from October 2025. Her age is inconsistent across older reports.",
+    "Some search results say she learned to cycle at 40. This was not confirmed in an opened article, so it is left out.",
+    "No reliable turnover figure was found, so the story does not mention revenue.",
+    "'Cycle Chachi' is explained differently by source: selling pickles by bicycle, or cycling between villages to share farming knowledge."
+   ],
+   "photo": {
+    "src": "img/2026-12-31-rajkumari-devi-kisan-chachi.jpg",
+    "credit": "Shaunitnishant",
+    "license": "CC BY-SA 4.0",
+    "from": "https://en.wikipedia.org/wiki/Kisan_Chachi",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/01.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/02.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/03.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/04.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/05.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/06.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/07.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/08.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/09.jpg",
+    "slides/2026-12-31-rajkumari-devi-kisan-chachi/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-30-ruma-devi",
    "date": "2026-12-30",
@@ -6094,19 +6502,7 @@
     "license": "",
     "from": "https://en.channeliam.com/2026/09/14/ashok-khade-das-offshore-entrepreneurial-journey/",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-09-ashok-khade/01.jpg",
-    "slides/2026-12-09-ashok-khade/02.jpg",
-    "slides/2026-12-09-ashok-khade/03.jpg",
-    "slides/2026-12-09-ashok-khade/04.jpg",
-    "slides/2026-12-09-ashok-khade/05.jpg",
-    "slides/2026-12-09-ashok-khade/06.jpg",
-    "slides/2026-12-09-ashok-khade/07.jpg",
-    "slides/2026-12-09-ashok-khade/08.jpg",
-    "slides/2026-12-09-ashok-khade/09.jpg",
-    "slides/2026-12-09-ashok-khade/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-09-kanika-tekriwal",
@@ -6196,19 +6592,7 @@
     "license": "GODL-India",
     "from": "https://en.wikipedia.org/wiki/Kanika_Tekriwal",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-09-kanika-tekriwal/01.jpg",
-    "slides/2026-12-09-kanika-tekriwal/02.jpg",
-    "slides/2026-12-09-kanika-tekriwal/03.jpg",
-    "slides/2026-12-09-kanika-tekriwal/04.jpg",
-    "slides/2026-12-09-kanika-tekriwal/05.jpg",
-    "slides/2026-12-09-kanika-tekriwal/06.jpg",
-    "slides/2026-12-09-kanika-tekriwal/07.jpg",
-    "slides/2026-12-09-kanika-tekriwal/08.jpg",
-    "slides/2026-12-09-kanika-tekriwal/09.jpg",
-    "slides/2026-12-09-kanika-tekriwal/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-09-suhas-gopinath",
@@ -6292,19 +6676,7 @@
     "license": "CC BY 2.0",
     "from": "https://en.wikipedia.org/wiki/Suhas_Gopinath",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-09-suhas-gopinath/01.jpg",
-    "slides/2026-12-09-suhas-gopinath/02.jpg",
-    "slides/2026-12-09-suhas-gopinath/03.jpg",
-    "slides/2026-12-09-suhas-gopinath/04.jpg",
-    "slides/2026-12-09-suhas-gopinath/05.jpg",
-    "slides/2026-12-09-suhas-gopinath/06.jpg",
-    "slides/2026-12-09-suhas-gopinath/07.jpg",
-    "slides/2026-12-09-suhas-gopinath/08.jpg",
-    "slides/2026-12-09-suhas-gopinath/09.jpg",
-    "slides/2026-12-09-suhas-gopinath/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-09-ravi-modi",
@@ -6393,19 +6765,7 @@
     "license": "",
     "from": "https://forbes.es/forbes-ricos/188600/el-hombre-que-hizo-fortuna-vendiendo-ropa-barata-para-bodas-indias/",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-09-ravi-modi/01.jpg",
-    "slides/2026-12-09-ravi-modi/02.jpg",
-    "slides/2026-12-09-ravi-modi/03.jpg",
-    "slides/2026-12-09-ravi-modi/04.jpg",
-    "slides/2026-12-09-ravi-modi/05.jpg",
-    "slides/2026-12-09-ravi-modi/06.jpg",
-    "slides/2026-12-09-ravi-modi/07.jpg",
-    "slides/2026-12-09-ravi-modi/08.jpg",
-    "slides/2026-12-09-ravi-modi/09.jpg",
-    "slides/2026-12-09-ravi-modi/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-08-chandra-shekhar-ghosh",
