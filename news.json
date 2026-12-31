@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-31T14:30",
+ "updated": "2026-12-31T19:31",
  "items": [
+  {
+   "id": "202612311931-oyo-prism-oravel-stays",
+   "added": "2026-12-31T19:31",
+   "published": "2026-12-31",
+   "headline": "Fitch upgrades OYO's parent to 'B+' about two weeks after its ₹3,350 Cr IPO, as it moves to repay a big part of its debt",
+   "company": "OYO (PRISM / Oravel Stays)",
+   "founder": "Ritesh Agarwal",
+   "summary": "Fitch raised the rating of OYO's parent from 'B' to 'B+' with a positive outlook. The company listed on December 18 and set aside ₹2,512.5 Cr of its ₹3,350 Cr IPO for debt repayment. Inc42 reports it has issued notice to prepay ₹2,500-3,350 Cr of its loan, which could save around ₹70 Cr in interest every quarter.",
+   "post_idea": "Carousel, 'What OYO did with its IPO money': slide 1 Ritesh Agarwal with the cover line, slide 2 the IPO and listing date, slide 3 how much goes to debt, slide 4 the ₹70 Cr quarterly interest saving, slide 5 what a credit rating means in simple words, slide 6 the risk that remains (the rest of the loan is due in December 2029).",
+   "cover": "OYO RAISED **₹3,350 CR** IN ITS IPO. MOST OF IT IS GOING TO **REPAY DEBT**",
+   "why": "Ritesh Agarwal is one of India's best-known young founders. The post also explains IPO money, debt and credit ratings through a brand everyone knows.",
+   "sources": [
+    {
+     "title": "Inc42: Fitch Upgrades OYO Parent PRISM's Rating On Debt Repayment Plan",
+     "url": "https://inc42.com/buzz/fitch-upgrades-oyo-parent-prisms-rating-on-debt-repayment-plan/"
+    },
+    {
+     "title": "Newsy Today: Fitch Upgrades Oravel Stays to B+ with Positive Outlook",
+     "url": "https://www.newsy-today.com/fitch-upgrades-oravel-stays-positive-outlook/"
+    }
+   ],
+   "check": "The second source is a small outlet. It confirms the upgrade but not the prepayment range or the ₹70 Cr saving, which come only from Inc42. Check Fitch's own December 31 release, which I could not open. The prepayment still needs regulatory approvals, and lenders can decline their share. 'B+' is still below investment grade, so do not call OYO debt-free or safe.",
+   "photo": {
+    "src": "img/news-202612311931-oyo-prism-oravel-stays.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/fitch-upgrades-oyo-parent-prisms-rating-on-debt-repayment-plan/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311931-unacademy",
+   "added": "2026-12-31T19:31",
+   "published": "2026-12-31",
+   "headline": "Unacademy's revenue falls 23% to ₹538 Cr, its third yearly drop in a row, with a ₹420 Cr loss",
+   "company": "Unacademy",
+   "founder": "Gaurav Munjal",
+   "summary": "Unacademy's operating revenue fell from ₹701.8 Cr to ₹537.6 Cr in FY26. Its net loss narrowed only slightly, from ₹435.4 Cr to ₹419.6 Cr, even though employee costs fell 46%. upGrad bought the company in September 2026 for just over $200 Mn in stock, against a peak valuation of about $3.4 Bn in 2021.",
+   "post_idea": "Carousel, 'From $3.4 Bn to about $200 Mn': a valuation timeline, then revenue, loss and cost cuts in one number per slide. End on the lesson that cutting costs does not fix falling revenue, and ask followers whether they ever used Unacademy.",
+   "cover": "FROM **$3.4 BN** TO ABOUT **$200 MN**: UNACADEMY'S REVENUE FALLS AGAIN",
+   "why": "Many young Indians studied on Unacademy or know its teachers. A fall this large, with clear numbers and a lesson, gets saves and comments.",
+   "sources": [
+    {
+     "title": "Entrackr: Unacademy's revenue drops 23% in FY26, losses stands at Rs 420 Cr",
+     "url": "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996"
+    },
+    {
+     "title": "Lapaas Voice: Unacademy Revenue Falls 23% to ₹538 Crore in FY26",
+     "url": "https://lapaasvoice.com/unacademy-revenue-falls-23-to-%E2%82%B9538-crore-in-fy26-loss-reaches-%E2%82%B9420-crore"
+    }
+   ],
+   "check": "You already covered Munjal's 'arrogant' quote; this is a separate story about the FY26 results. The figures are for the year to March 2026, before the upGrad deal. The loss narrowed, so do not write that it rose. Munjal is now Executive Chairman, and Akhilendra Kumar is CEO. Lapaas Voice is a smaller outlet and may be repeating Entrackr's numbers.",
+   "photo": {
+    "src": "img/news-202612311931-unacademy.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311931-drivers4me",
+   "added": "2026-12-31T19:31",
+   "published": "2026-12-31",
+   "headline": "Kolkata's Drivers4Me, which sends a driver for your own car, raises $2 Mn and tests 10-15 minute bookings",
+   "company": "Drivers4Me",
+   "founder": "Rajarshi Nag",
+   "summary": "Drivers4Me raised about $2 Mn (around ₹18 Cr) in a pre-Series A round co-led by IPV, Firstport Capital, 888VC Fund and VC Grid. It is testing instant bookings that aim to get a driver to you in 10-15 minutes in parts of Kolkata, Hyderabad and Mangaluru. The startup says it has served over 8 lakh customers and has 56,000+ drivers.",
+   "post_idea": "Single image or short Reel with a New Year's Eve hook: 'You have a car. You don't want to drive. This Kolkata startup sends a driver.' Follow with the raise, the 10-15 minute pilot and how it earns (trip commissions and driver subscriptions).",
+   "cover": "A DRIVER FOR YOUR OWN CAR IN **10-15 MINUTES**? THIS KOLKATA STARTUP JUST RAISED **$2 MN**",
+   "why": "The idea is clear in one line and fits New Year's Eve. A Kolkata startup is also a change from the usual Bengaluru stories.",
+   "sources": [
+    {
+     "title": "Inc42: Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+     "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+    },
+    {
+     "title": "Newzchain: Kolkata-based driver booking startup Drivers4Me raises $2 Mn pre-Series A round",
+     "url": "https://newzchain.com/kolkata-based-driver-booking-startup-drivers4me-raises-2-mn-pre-series-a-round/"
+    }
+   ],
+   "check": "Customer and driver counts are the startup's own claims. The 10-15 minute service is a pilot in select areas, so do not present it as available everywhere. Newzchain is a small outlet and may be repeating Inc42's report. The co-founder is Paramartha Saha.",
+   "photo": {
+    "src": "img/news-202612311931-drivers4me.jpg",
+    "credit": "newzchain.com",
+    "license": "",
+    "from": "https://newzchain.com/kolkata-based-driver-booking-startup-drivers4me-raises-2-mn-pre-series-a-round/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311931-flipkart",
+   "added": "2026-12-31T19:31",
+   "published": "2026-12-31",
+   "headline": "Flipkart reverses its CFO's exit: Sriram Venkataraman will stay, nine months after it said he was leaving",
+   "company": "Flipkart",
+   "founder": "",
+   "summary": "Flipkart said on March 20 that Group CFO Sriram Venkataraman would step down. An internal memo from interim CEO Balaji Thiagarajan now says he will stay in the role, without giving a reason. It comes weeks after Group CEO Kalyan Krishnamurthy left on December 4, with new CEO Rohit Bhagat due in late February 2027.",
+   "post_idea": "Timeline carousel, 'Flipkart's leadership in 2026': March (CFO exit announced), December 4 (CEO leaves), December 31 (CFO stays), February 2027 (new CEO). Last slide: why a steady CFO matters to a company preparing for an IPO.",
+   "cover": "FLIPKART SAID ITS CFO WAS LEAVING. **9 MONTHS** LATER, HE'S **STAYING**",
+   "why": "Everyone knows Flipkart, and a public U-turn at the top is easy to follow. It also sets up its much-watched IPO.",
+   "sources": [
+    {
+     "title": "Outlook Business (PTI): Flipkart Group CFO Sriram Venkataraman To Stay On, Months After Exit Announcement",
+     "url": "https://www.outlookbusiness.com/corporate/flipkart-group-cfo-sriram-venkataraman-to-stay-on-months-after-exit-announcement"
+    },
+    {
+     "title": "IndianStartupNews: Flipkart U-turn: Sriram Venkataraman stays on as Group CFO",
+     "url": "https://indianstartupnews.com/news/flipkart-u-turn-sriram-venkataraman-stays-on-as-group-cfo-nine-months-after-his-exit-was-announced-12969271"
+    }
+   ],
+   "check": "This is based on an internal memo seen by PTI and Moneycontrol. No reason was given, so do not guess one. The IPO timeline is not confirmed. He is an executive, not a founder.",
+   "photo": {
+    "src": "img/news-202612311931-flipkart.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/corporate/flipkart-group-cfo-sriram-venkataraman-to-stay-on-months-after-exit-announcement",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612311931-procmart",
+   "added": "2026-12-31T19:31",
+   "published": "2026-12-31",
+   "headline": "B2B procurement startup ProcMart raises ₹50 Cr as revenue grows 57% to ₹772 Cr",
+   "company": "ProcMart",
+   "founder": "Anish Popli",
+   "summary": "ProcMart raised ₹50 Cr from existing investors: ₹35 Cr in equity from Fundamentum and ₹15 Cr in debt from Alteria Capital. Entrackr estimates its valuation at about ₹1,235 Cr, up from ₹910 Cr. FY26 revenue rose from ₹491 Cr to ₹772 Cr, but the loss also grew from ₹26 Cr to ₹41 Cr.",
+   "post_idea": "'Boring business, big numbers' carousel: what a procurement company does (helps other companies buy supplies), its revenue jump, the new valuation, founder Anish Popli's 27.78% stake, and the growing loss as the honest last slide.",
+   "cover": "YOU'VE PROBABLY NEVER HEARD OF THIS STARTUP. IT MADE **₹772 CR** IN REVENUE LAST YEAR",
+   "why": "The 'company you've never heard of' hook works well, and it shows young founders that unglamorous B2B businesses can get big.",
+   "sources": [
+    {
+     "title": "Entrackr: Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+     "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+    },
+    {
+     "title": "Startup77: ProcMart Raises ₹50 Crore From Fundamentum And Alteria Capital",
+     "url": "https://startup77.com/news/funding-updates/procmart-raises-50cr-fundamentum-alteria"
+    }
+   ],
+   "check": "Startup77 credits Entrackr, so this is really one original report, based on regulatory filings. I found no company announcement. The ₹1,235 Cr valuation is Entrackr's estimate, so say 'estimated'. ₹15 Cr of the ₹50 Cr is debt.",
+   "photo": {
+    "src": "img/news-202612311931-procmart.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612311430-the-souled-store",
    "added": "2026-12-31T14:30",
