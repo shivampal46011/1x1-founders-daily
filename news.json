@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-30T19:30",
+ "updated": "2026-12-31T09:30",
  "items": [
+  {
+   "id": "202612310930-lat-aerospace",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-30",
+   "headline": "Deepinder Goyal's LAT Aerospace flies a test aircraft that takes off in under 10 metres",
+   "company": "LAT Aerospace",
+   "founder": "Deepinder Goyal and Surobhi Das",
+   "summary": "LAT Aerospace, co-founded by Eternal founder Deepinder Goyal and former Zomato COO Surobhi Das, says its new small-scale test aircraft took off in under 10 metres. It uses 18 electric fans to push air over its wings. The long-term plan is an eight-seat hybrid-electric plane that can serve small towns without airports.",
+   "post_idea": "Reel or 5-slide carousel: open on the test flight clip (get permission or credit the founders), then explain the problem (small towns have no airports), how the 18 fans help, what comes next, and how far this is from a passenger plane. Angle: from delivering food to building aircraft.",
+   "cover": "ZOMATO'S FOUNDER IS BUILDING A PLANE. ITS TEST MODEL TOOK OFF IN UNDER **10 METRES**",
+   "why": "Goyal is one of India's best-known founders, the visual is strong, and flights from small towns are an idea many young Indians can relate to.",
+   "sources": [
+    {
+     "title": "Startup Pedia: Deepinder Goyal-backed LAT Aerospace tests 18-fan uSTOL demonstrator to connect towns without airports",
+     "url": "https://startuppedia.in/trending/deepinder-goyal-backed-lat-aerospace-tests-18-fan-ustol-demonstrator-to-connect-towns-without-airports-12965138"
+    },
+    {
+     "title": "Digit: After Temple and AI, Deepinder Goyal now working on hybrid aircraft: What it can do",
+     "url": "https://www.digit.in/news/general/after-temple-and-ai-deepinder-goyal-now-working-on-hybrid-aircraft-what-it-can-do.html"
+    }
+   ],
+   "check": "Neither source is on your preferred outlet list, and both rely on the founders' own posts, so write 'the company says'. No independent verification found. Make clear this is a sub-scale test aircraft, not the eight-seat plane. The tests took place the week before the 30 December announcement.",
+   "photo": {
+    "src": "img/news-202612310930-lat-aerospace.jpg",
+    "credit": "startuppedia.in",
+    "license": "",
+    "from": "https://startuppedia.in/trending/deepinder-goyal-backed-lat-aerospace-tests-18-fan-ustol-demonstrator-to-connect-towns-without-airports-12965138",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612310930-physicswallah",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-29",
+   "headline": "PhysicsWallah gets 19 acres in Noida and a ₹329.89 Cr upfront subsidy to build a tech and learning campus",
+   "company": "PhysicsWallah",
+   "founder": "Alakh Pandey",
+   "summary": "The Uttar Pradesh government has selected PhysicsWallah to build a campus of about 8.5 lakh sq ft in Noida. The company gets about 19 acres on a 90-year lease and has received an upfront subsidy of ₹329.89 Cr. The campus will bring its studios, AI research teams and warehousing under one roof.",
+   "post_idea": "Numbers carousel: 19 acres, 90 years, 8.5 lakh sq ft, ₹329.89 Cr subsidy, then what will be built there. Angle: the teacher who started on YouTube is now building a giant campus. End with: should states subsidise edtech companies?",
+   "cover": "PHYSICSWALLAH GETS **19 ACRES** IN NOIDA AND A **₹330 CR** SUBSIDY",
+   "why": "Many followers are PW students or know Alakh Pandey, and the subsidy question should bring comments.",
+   "sources": [
+    {
+     "title": "Mint: What is PhysicsWallah building in Noida on a 19 acre plot? Inside its ₹330 crore UP government-backed expansion",
+     "url": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html"
+    },
+    {
+     "title": "CNBC-TV18: PhysicsWallah secures 19 acres in Noida on 90-year lease, gets ₹330 crore UP govt subsidy",
+     "url": "https://www.cnbctv18.com/market/stocks/physicswallah-share-price-secures-19-acres-in-noida-on-90-year-lease-gets-rs-330-crore-up-govt-subsidy-20062349.htm"
+    }
+   ],
+   "check": "Announced on the evening of 29 December, so it sits at the edge of the 36-hour window; Mint's explainer is from 30 December. This is separate from the SmartSchool deal you already covered. The land is not free: PW pays ₹113.66 Cr for it plus a one-time lease rent of ₹158.89 Cr. The YouTube origin line is background knowledge, not from these two articles.",
+   "photo": {
+    "src": "img/news-202612310930-physicswallah.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612310930-indian-startup-ecosystem-longhouse-data",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-30",
+   "headline": "23 startup CEOs and business heads left their roles in 2026, and 13 of them were founders",
+   "company": "Indian startup ecosystem (Longhouse data)",
+   "founder": "",
+   "summary": "Data from executive search firm Longhouse shows 23 CEOs and business heads left their roles at Indian startups in 2026, including 13 founders and co-founders. Names include Eternal's Deepinder Goyal, CRED's Kunal Shah and BigBasket's Hari Menon. Of nine founder exits where a successor was identified, seven companies promoted someone from inside.",
+   "post_idea": "Year-end carousel, 'Founders who gave up the CEO chair in 2026': one founder per slide with who replaced them and what they did next. Close with the lesson that building a company and running it at scale need different skills.",
+   "cover": "**23 CEOs** LEFT INDIAN STARTUPS IN 2026. **13** WERE FOUNDERS",
+   "why": "It is timely on 31 December, full of familiar faces, and easy to save and share.",
+   "sources": [
+    {
+     "title": "Moneycontrol: The great Indian startup reshuffle: As many as 23 CEOs step down in 2026",
+     "url": "https://www.moneycontrol.com/news/business/startup/the-great-indian-startup-reshuffle-as-many-as-23-ceos-step-down-in-2026-14113561.html"
+    },
+    {
+     "title": "Hindusthan Samachar: Indian Startup Ecosystem Sees Major Leadership Shake-Up in 2026",
+     "url": "https://english.hindusthansamachar.in/Encyc/2026/12/30/Startup-Leadership-Reshuffle.php"
+    }
+   ],
+   "check": "Both reports use the same Longhouse data, so credit Longhouse. The exits happened across the year; only the data is new. Do not say all of them quit or were fired: several founders moved to chairman or vice-chairman roles. Your earlier Longhouse post was about job cuts, not CEO exits.",
+   "photo": {
+    "src": "img/news-202612310930-indian-startup-ecosystem-longhouse-data.jpg",
+    "credit": "moneycontrol.com",
+    "license": "",
+    "from": "https://www.moneycontrol.com/news/business/startup/the-great-indian-startup-reshuffle-as-many-as-23-ceos-step-down-in-2026-14113561.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612310930-ojanvu-quantum-labs",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-30",
+   "headline": "Hyderabad startup Ojanvu launches a quantum computer that runs at room temperature, and now wants to raise $2 Mn",
+   "company": "Ojanvu Quantum Labs",
+   "founder": "Siddhu Chelluru",
+   "summary": "Ojanvu Quantum Labs has launched Planck 2, a light-based quantum computer that it says works at normal room temperature and can be used through the cloud. The company says more than 70 users have run over 5,800 live circuits on it. Funded so far by its own money, friends and family, it is now looking to raise $2 Mn (about ₹18.7 Cr).",
+   "post_idea": "Explainer carousel: why most well-known quantum computers need extreme cooling, how Ojanvu uses light instead, who is using it, and the $2 Mn it wants to raise. Angle: a deeptech bet built without VC money.",
+   "cover": "NO FREEZING LAB. THIS HYDERABAD STARTUP BUILT A **336-QUBIT** QUANTUM COMPUTER",
+   "why": "A 'built in India' deeptech story with a bootstrapped founder is fresh, and engineering students will share it.",
+   "sources": [
+    {
+     "title": "India Today: Hyderabad startup builds room-temperature cloud quantum computer, now raising Rs 18 crore",
+     "url": "https://www.indiatoday.in/technology/news/story/hyderabad-startup-builds-room-temperature-cloud-quantum-computer-now-raising-rs-18-crore-3071409-2026-12-30"
+    },
+    {
+     "title": "The Hans India: Hyderabad Startup Unveils Room-Temperature Quantum Computer, Seeks Rs 18.7 Crore Funding",
+     "url": "https://www.thehansindia.com/tech/hyderabad-startup-unveils-room-temperature-quantum-computer-seeks-rs-187-crore-funding-1157575"
+    }
+   ],
+   "check": "Neither source is on your preferred outlet list, and both draw on an earlier report in The Hindu that I did not open. The performance and user numbers are company claims. The $2 Mn has not been raised yet. Avoid 'first' or 'most powerful', and do not compare its qubit count directly with other types of quantum computers.",
+   "photo": {
+    "src": "img/news-202612310930-ojanvu-quantum-labs.jpg",
+    "credit": "indiatoday.in",
+    "license": "",
+    "from": "https://www.indiatoday.in/technology/news/story/hyderabad-startup-builds-room-temperature-cloud-quantum-computer-now-raising-rs-18-crore-3071409-2026-12-30",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612310930-hugging-face",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-30",
+   "headline": "Hugging Face's co-founder was once an Infosys intern in Bengaluru. Nvidia is now buying his company for $12.93 Bn",
+   "company": "Hugging Face",
+   "founder": "Julien Chaumond",
+   "summary": "French entrepreneur Julien Chaumond did a five-month internship at Infosys in Bengaluru in 2006. He later co-founded AI platform Hugging Face, which Nvidia agreed to buy in September 2026 for about $12.93 Bn (around ₹1.21 lakh Cr). After the link resurfaced online, he thanked Infosys for 'taking a chance on me in 2006'.",
+   "post_idea": "Then-and-now carousel: 2006 Infosys intern, 2016 Hugging Face founded, 2023 valuation of $4.5 Bn, 2026 Nvidia deal. Bonus slide: CEO Clément Delangue was an exchange student at IIM Bangalore. Angle: your internship is only the first chapter.",
+   "cover": "INFOSYS INTERN IN **2006**. CO-FOUNDER OF A **$12.9 BN** AI COMPANY IN 2026",
+   "why": "Many followers are interns or freshers, and the Infosys and Bengaluru link makes a global AI story feel local.",
+   "sources": [
+    {
+     "title": "Mint: From Infosys intern in Bengaluru to Hugging Face co-founder",
+     "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
+    },
+    {
+     "title": "The Economic Times: From Infosys intern to Rs 1.2 lakh crore AI startup co-founder",
+     "url": "https://economictimes.indiatimes.com/news/new-updates/from-infosys-intern-to-rs-1-2-lakh-crore-ai-startup-co-founder-he-started-his-career-as-indian-it-intern-in-2006-now-is-a-cto-of-13-billion-hugging-face/articleshow/137161946.cms"
+    }
+   ],
+   "check": "He is a French founder, not Indian, so this is an India-connection story. The Nvidia deal is from September 2026; only the internship story is new this week. A search summary said the deal is expected to close in the first half of 2027, so check its status and do not say it is complete. The $12.93 Bn is the company's deal value, not his personal wealth.",
+   "photo": {
+    "src": "img/news-202612310930-hugging-face.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202612310930-ather-energy",
+   "added": "2026-12-31T09:30",
+   "published": "2026-12-30",
+   "headline": "Ather starts trial production at its new Maharashtra factory, 15 months after construction began",
+   "company": "Ather Energy",
+   "founder": "Tarun Mehta and Swapnil Jain",
+   "summary": "Ather Energy has started trial production at its third factory, in Chhatrapati Sambhajinagar, Maharashtra. The first scooter off the line was the Konarc, and the plant's planned starting capacity is 5 lakh scooters a year. Ather expects its total capacity to reach about 11.4 lakh a year by July-September 2027.",
+   "post_idea": "Milestone carousel: construction starts in September 2025, first Konarc rolls out in December 2026, then the capacity target. Use co-founder Swapnil Jain's quote: 'The first Konarc is off the line, and we are very excited to now start scaling the factory up.'",
+   "cover": "ATHER'S NEW FACTORY JUST ROLLED OUT ITS FIRST SCOOTER. NEXT TARGET: **11.4 LAKH** A YEAR",
+   "why": "Ather is a well-known founder-led brand, and a real factory milestone is a positive story to end the year.",
+   "sources": [
+    {
+     "title": "The Economic Times: Ather Energy begins trial production at new Maharashtra factory",
+     "url": "https://economictimes.indiatimes.com/tech/startups/ather-energy-begins-trial-production-at-new-maharashtra-factory/articleshow/137173178.cms"
+    },
+    {
+     "title": "Moneycontrol: Ather Energy starts trial production at Maharashtra plant, targets 11.4 lakh units annual capacity by Q2 FY28",
+     "url": "https://www.moneycontrol.com/news/india/ather-energy-starts-trial-production-at-maharashtra-plant-targets-11-4-lakh-units-annual-capacity-by-q2-fy28-14114104.html"
+    },
+    {
+     "title": "Financial Express: Ather Energy begins trial production at Maharashtra factory, rolls out Konarc scooter",
+     "url": "https://www.financialexpress.com/business/news/ather-energy-begins-trial-production-at-maharashtra-factory-rolls-out-konarc-scooter/4422546/"
+    }
+   ],
+   "check": "This is trial production; commercial production has not started. 11.4 lakh is planned capacity across all plants, not sales. Tarun Mehta's name is background knowledge, not from these articles. You recently covered 2026 EV registrations that included Ather, so keep this post on the factory.",
+   "photo": {
+    "src": "img/news-202612310930-ather-energy.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/ather-energy-begins-trial-production-at-new-maharashtra-factory/articleshow/137173178.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612301930-unacademy",
    "added": "2026-12-30T19:30",
@@ -4532,476 +4716,6 @@
     "credit": "entrackr.com",
     "license": "",
     "from": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161930-coindcx",
-   "added": "2026-12-16T19:30",
-   "published": "2026-12-16",
-   "headline": "CoinDCX co-founder Sumit Gupta hands over the CEO job to COO Mridul Gupta",
-   "company": "CoinDCX",
-   "founder": "Sumit Gupta",
-   "summary": "Crypto exchange CoinDCX has made COO Mridul Gupta its new CEO. He joined in 2021 and became a Founding Partner in July 2024. Co-founders Sumit Gupta and Neeraj Khandelwal step back from daily operations but stay on the board and remain shareholders, focusing on group strategy, long-term investments, governance and security. The company says the handover was planned over about six months and that customer funds and support are not affected.",
-   "post_idea": "Carousel titled 'When founders hand over the keys'. Slide 1 shows the news. Slide 2 traces Mridul's path from COO (2021) to Founding Partner (2024) to CEO. Slide 3 explains why founders move from running the company to setting its strategy. Slide 4 lists other Indian founders who brought in professional CEOs. End by asking: 'Would you ever hand over your startup to someone else?'",
-   "cover": "FROM COO IN **2021** TO CEO IN **2026**: COINDCX FOUNDER STEPS ASIDE",
-   "why": "Founder-to-professional-CEO handovers make people talk. Young readers like the 'outsider rises to the top' career story, and crypto still pulls a lot of interest from Gen Z.",
-   "sources": [
-    {
-     "title": "Inc42: CoinDCX Elevates COO Mridul Gupta As CEO, Cofounder Sumit Gupta Steps Down",
-     "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/"
-    },
-    {
-     "title": "Entrackr: CoinDCX appoints Mridul Gupta as CEO, co-founder Sumit Gupta moves away from daily operations",
-     "url": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856"
-    },
-    {
-     "title": "YourStory: CoinDCX elevates Mridul Gupta as CEO, co-founder Sumit Gupta steps aside",
-     "url": "https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside"
-    }
-   ],
-   "check": "One secondary report mentions that the co-founders were arrested by Maharashtra Police earlier this year after a cheating complaint. Do not link that to the CEO change; the company calls the handover planned. Avoid the 'steps down' framing because Sumit stays on the board. Headlines and summaries were confirmed through search results; I did not open the full article bodies.",
-   "photo": {
-    "src": "img/news-202612161930-coindcx.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161930-vyomic",
-   "added": "2026-12-16T19:30",
-   "published": "2026-12-16",
-   "headline": "Zerodha's Rainmatter leads $11.5 Mn round in VyomIC, which is building an Indian alternative to GPS",
-   "company": "VyomIC",
-   "founder": "",
-   "summary": "Bengaluru spacetech startup VyomIC raised $11.5 Mn (about ₹106 Cr) in a round led by Rainmatter, Zerodha's investment arm, with Speciale Invest, BYT Capital, DeVC and GVFL also investing. It is building a low-earth-orbit satellite navigation network that is designed to resist GPS jamming and spoofing. Its first satellite is targeted for 2027, and it plans 250 satellites by 2033.",
-   "post_idea": "Reel or carousel asking: 'What if India didn't need GPS?' Explain GPS jamming in one simple slide, then VyomIC's plan from its first satellite in 2027 to 250 satellites by 2033, then why Nithin Kamath's Rainmatter is backing deeptech. Close with the national-tech angle.",
-   "cover": "ZERODHA BACKS A **$11.5 MN** BET TO BUILD INDIA'S OWN GPS WITH **250** SATELLITES",
-   "why": "It combines defence and space interest, national pride, and the Zerodha name. It also follows on from the defence-tech stories the page has already covered (Raphe mPhibr, Unmannd, ASTRM).",
-   "sources": [
-    {
-     "title": "Business Standard: VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
-     "url": "https://www.business-standard.com/amp/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html"
-    },
-    {
-     "title": "Inc42: VyomIC Bags $11.5 Mn To Manufacture Satellites",
-     "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
-    },
-    {
-     "title": "Deccan Herald: Bengaluru-based VyomIC raises $11.5 million in Rainmatter-led round",
-     "url": "https://www.deccanherald.com/business/companies/bengaluru-based-vyomic-raises-115-million-in-rainmatter-led-round-4256704"
-    }
-   ],
-   "check": "The founders' names were not in the coverage I saw, so confirm them before posting. The ₹ figure and total funding of about $14.5 Mn come from secondary reports. Inc42's headline says 'manufacture satellites', while other outlets say R&D and navigation tech.",
-   "photo": {
-    "src": "img/news-202612161930-vyomic.jpg",
-    "credit": "business-standard.com",
-    "license": "",
-    "from": "https://www.business-standard.com/amp/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161930-svatantra-microfin",
-   "added": "2026-12-16T19:30",
-   "published": "2026-12-16",
-   "headline": "Ananya Birla's Svatantra Microfin opens its ₹2,115 Cr IPO, and day 1 starts slow",
-   "company": "Svatantra Microfin",
-   "founder": "Ananya Birla",
-   "summary": "Svatantra Microfin's ₹2,115 Cr IPO (price band ₹104–110) opened for bidding on December 16 and closes on December 18. Reports show the issue at about 0.39X subscribed by 5 PM on day 1, with big institutions (QIBs) at about 1.13X and retail investors at about 0.12X. Listing is expected on December 23.",
-   "post_idea": "Carousel titled 'Ananya Birla, the founder most people don't know about'. She started Svatantra at 17 to lend to rural women, and it is now going public with a ₹2,115 Cr IPO. Add a day-1 subscription tracker slide, then follow up with the final-day number on December 18.",
-   "cover": "SHE STARTED IT AT **17**. NOW ANANYA BIRLA'S SVATANTRA IS RAISING **₹2,115 CR** IN AN IPO",
-   "why": "A young woman founder from a well-known business family, a social-impact business, and a live IPO the audience can track over three days.",
-   "sources": [
-    {
-     "title": "Upstox: Svatantra Microfin IPO subscribed 4% so far on Day 1",
-     "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-subscribed-4-so-far-on-day-1-check-key-dates/article-205132/"
-    },
-    {
-     "title": "Kotak Neo: Svatantra Microfin IPO Subscription Status Day 1",
-     "url": "https://www.kotakneo.com/news/ipos/svatantra-microfin-ipo-subscription-status/"
-    }
-   ],
-   "check": "Neither source is on the preferred outlet list, so get Moneycontrol, ET or BSE/NSE data before posting. Day-1 numbers conflict depending on the time they were taken (0.03X to 0.39X), so use the exchange's end-of-day figure. The 'started at 17' line is from my memory and was not checked in this search. The ₹631 Cr anchor figure is unverified.",
-   "photo": {
-    "src": "img/news-202612161930-svatantra-microfin.jpg",
-    "credit": "upstox.com",
-    "license": "",
-    "from": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-subscribed-4-so-far-on-day-1-check-key-dates/article-205132/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161930-phonepe",
-   "added": "2026-12-16T19:30",
-   "published": "2026-12-16",
-   "headline": "How PhonePe went from a ₹1,250 Cr loss to its first ₹201 Cr profit ahead of its IPO",
-   "company": "PhonePe",
-   "founder": "Sameer Nigam",
-   "summary": "PhonePe posted a consolidated net profit of ₹201 Cr in H1 FY27, against a ₹1,249.7 Cr loss a year earlier, while revenue grew 25% to ₹4,889 Cr. A new analysis published on December 16 credits AI automation and in-house servers: operating costs fell to 78% of revenue from 121% a year earlier.",
-   "post_idea": "Explainer carousel titled 'How PhonePe finally made money'. Show the swing from a ₹1,250 Cr loss to a ₹201 Cr profit, then costs falling from 121% to 78% of revenue, then the two drivers (AI and owning its servers), and finish with what it means for the IPO.",
-   "cover": "FROM **₹1,250 CR** LOSS TO **₹201 CR** PROFIT: HOW PHONEPE TURNED IT AROUND",
-   "why": "Almost every young Indian uses PhonePe. A loss-to-profit turnaround with a simple 'how' is easy to understand and very shareable.",
-   "sources": [
-    {
-     "title": "Indian Startup News: How AI automation and in-house servers are driving PhonePe's profitability ahead of IPO",
-     "url": "https://indianstartupnews.com/news/how-ai-automation-and-in-house-servers-are-driving-phonepes-profitability-ahead-of-ipo-12915282"
-    },
-    {
-     "title": "Entrackr: PhonePe posts Rs 201 Cr net profit in H1 FY27; revenue grows 25%",
-     "url": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
-    },
-    {
-     "title": "Inc42: PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
-     "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%E2%82%B9201-cr-in-h1-fy27/"
-    }
-   ],
-   "check": "Freshness: the profit itself was first reported around December 9, which is outside the 36-hour window. Only the cost and AI analysis piece is from December 16, so use this as a lower-priority or backup post. Avoid saying 'first-ever profit': PhonePe reported an adjusted profit of ₹197 Cr in FY24, so call this its first unadjusted consolidated profit. The 78% and 121% cost figures come from the Indian Startup News piece alone.",
-   "photo": {
-    "src": "img/news-202612161930-phonepe.jpg",
-    "credit": "indianstartupnews.com",
-    "license": "",
-    "from": "https://indianstartupnews.com/news/how-ai-automation-and-in-house-servers-are-driving-phonepes-profitability-ahead-of-ipo-12915282",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161430-incred-holdings",
-   "added": "2026-12-16T14:30",
-   "published": "2026-12-16",
-   "headline": "InCred lists flat: shares open about 0.77% below the ₹130 IPO price despite 4.41X subscription",
-   "company": "InCred Holdings",
-   "founder": "Bhupinder Singh",
-   "summary": "InCred Holdings listed on 16 December at ₹129 on BSE (0.77% below its ₹130 issue price) and ₹129.80 on NSE. That happened even though its ₹1,494 Cr IPO was subscribed 4.41X, with QIBs at 13.05X and retail at only 0.88X. Founder Bhupinder Singh keeps 20.87% and sold nothing, and H1 FY27 profit rose about 65% to roughly ₹320 Cr.",
-   "post_idea": "Single-image explainer or 3-slide carousel titled 'Oversubscribed ≠ listing pop'. Slide 1: 4.41X demand, flat listing. Slide 2: big funds bid 13X but retail didn't fill its quota. Slide 3: the founder who didn't sell a single share, plus profit up 65%. Frame it as a lesson in reading an IPO.",
-   "cover": "**4.41X** SUBSCRIBED. LISTED AT **₹129**. HERE'S WHY.",
-   "why": "Young retail investors chase listing gains. A big oversubscribed IPO that opens flat goes against that instinct, which makes the post very shareable and saveable. It also follows naturally from the InCred subscription post you already ran.",
-   "sources": [
-    {
-     "title": "Entrackr: InCred shares debut at near-issue price after 4.41X IPO subscription",
-     "url": "https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435"
-    },
-    {
-     "title": "Inc42: InCred Holdings Shares List At 0.77% Discount On BSE",
-     "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/"
-    }
-   ],
-   "check": "These are opening prices only. Check the closing price on 16 Dec before posting. H1 profit is ₹320.4 Cr in Entrackr and ₹320.50 Cr in Inc42, so say 'about ₹320 Cr'. Entrackr also says KKR's real return is about 3X; leave that out unless confirmed elsewhere.",
-   "photo": {
-    "src": "img/news-202612161430-incred-holdings.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161430-kara",
-   "added": "2026-12-16T14:30",
-   "published": "2026-12-15",
-   "headline": "Fifth-generation diamond family heir's startup Kara raises $8.2 Mn to cool AI chips with lab-grown diamonds",
-   "company": "Kara",
-   "founder": "Aarin Jhaveri",
-   "summary": "Kara is a Y Combinator Summer 2026 startup co-founded by Aarin Jhaveri and Anuveer Chadha. It raised an $8.2 Mn seed round led by Initialized Capital, with angels including Paul Graham. It grows thin lab-grown diamonds that replace copper to pull heat off AI chips, and says it has pilot agreements and purchase orders.",
-   "post_idea": "Founder-story carousel: 'His family sold diamonds for 5 generations, because they look good. He's selling them because they cool AI chips.' Slide 1: the hook. Slide 2: the founders meeting at a Berkeley birthday party. Slide 3: the AI heat problem. Slide 4: the $8.2 Mn round and Paul Graham's backing. Close with Jhaveri's quote that future generations will use diamonds for what they can do.",
-   "cover": "5 GENERATIONS OF DIAMOND SELLERS. NOW HE'S USING THEM TO COOL AI CHIPS. **$8.2 MN** RAISED",
-   "why": "It has a strong family-legacy twist plus AI and deeptech, and diamonds are an instantly visual subject. It works well as a reel or carousel and is very shareable.",
-   "sources": [
-    {
-     "title": "TechCrunch: Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-    },
-    {
-     "title": "Entrackr: Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital",
-     "url": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554"
-    },
-    {
-     "title": "Indian Startup News: YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond",
-     "url": "https://indianstartupnews.com/funding/yc-backed-kara-raises-82-million-to-cool-ai-chips-with-lab-grown-diamond-12914082"
-    }
-   ],
-   "check": "Kara is based in San Francisco, and none of the sources confirms the founders are Indian or where Jhaveri's family business is. Verify (e.g. the founders' LinkedIn) before calling them Indian founders. TechCrunch first published on 14 Dec PST, and Indian outlets ran it on 15 Dec. It has no published performance data, and '15X silicon' is the company's own claim.",
-   "photo": {
-    "src": "img/news-202612161430-kara.jpg",
-    "credit": "techcrunch.com",
-    "license": "",
-    "from": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161430-dynolt-technologies",
-   "added": "2026-12-16T14:30",
-   "published": "2026-12-16",
-   "headline": "Bengaluru's Dynolt raises $5 Mn after deploying 1 lakh+ EV chargers in 18 months",
-   "company": "Dynolt Technologies",
-   "founder": "Rajesh Sura",
-   "summary": "Bengaluru power-electronics startup Dynolt raised a $5 Mn (about ₹46 Cr) pre-Series A round of equity and debt, led by its existing investor Transition VC. It says it has deployed over 1 lakh EV chargers within 18 months of starting commercial sales, for clients including Yulu, Bounce and River, and it employs about 300 people, including 100+ R&D engineers. This follows a $1.7 Mn seed round in February 2025.",
-   "post_idea": "'Made in India' growth carousel: $1.7 Mn seed, then 1 lakh chargers in 18 months, then a $5 Mn round, then a new Bengaluru plant planned for 1 Mn+ units a year. Angle: the hidden hardware behind India's EV boom, plus the brands you've seen on the road that use its chargers.",
-   "cover": "**1 LAKH+** EV CHARGERS IN 18 MONTHS. NOW RAISES **$5 MN**",
-   "why": "EVs, manufacturing in India and fast traction are themes young audiences care about. Brands they recognise like Yulu and River make the story relatable.",
-   "sources": [
-    {
-     "title": "Entrackr: Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
-     "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
-    },
-    {
-     "title": "Inc42: Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-     "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
-    }
-   ],
-   "check": "The 1 lakh chargers figure is the company's claim. Factory capacity differs: Entrackr says the current factory makes 4 lakh+ units a year, while Inc42 says the planned plant will make 1 Mn+. Inc42 gives 2022 as the founding year, and Entrackr gives no year. The equity/debt split is not disclosed.",
-   "photo": {
-    "src": "img/news-202612161430-dynolt-technologies.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161430-aktoria-robotics",
-   "added": "2026-12-16T14:30",
-   "published": "2026-12-16",
-   "headline": "Accel leads $6 Mn seed round in Aktoria Robotics, which trains robots from a facility in Noida",
-   "company": "Aktoria Robotics",
-   "founder": "Shreenabh Agrawal, Jaskaran Singh Walia",
-   "summary": "Aktoria Robotics was founded this year by Shreenabh Agrawal (a Carnegie Mellon alumnus) and Jaskaran Singh Walia. It raised a $6 Mn (about ₹55 Cr) seed round led by Accel, with Y Combinator, Pioneer Fund and Duke Capital Partners. It provides teleoperation and real-world training data for companies building robot AI models, from a robot facility in Noida. It plans to grow from about 50 people to about 300 within a year.",
-   "post_idea": "Explainer reel: 'Robots need teachers. This startup has humans in Noida teaching them.' Show how teleoperation data trains robot brains, then the round: founded this year, $6 Mn from Accel and YC. Angle: AI jobs being created in India.",
-   "cover": "FOUNDED THIS YEAR. **$6 MN** FROM ACCEL TO TEACH ROBOTS FROM NOIDA",
-   "why": "Robotics and AI are trending, and a 'humans train robots' idea is easy to grasp. Going from about 50 to about 300 jobs in India gives it a hopeful careers angle.",
-   "sources": [
-    {
-     "title": "Entrackr: Aktoria Robotics raises $6 Mn seed round led by Accel",
-     "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
-    },
-    {
-     "title": "Inc42: Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
-     "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
-    }
-   ],
-   "check": "Inc42 calls it San Francisco-based with operations in Noida, so don't call it a Noida startup. Valuation is not disclosed, and the headcount plan is from Inc42 only.",
-   "photo": {
-    "src": "img/news-202612161430-aktoria-robotics.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612161430-kello",
-   "added": "2026-12-16T14:30",
-   "published": "2026-12-16",
-   "headline": "AmbitionBox and Upraised co-founders' AI recruiter Kello comes out of stealth with $3.7 Mn from Peak XV and Kunal Shah",
-   "company": "Kello",
-   "founder": "Mona Gandhi",
-   "summary": "Bengaluru-based Kello was founded in 2025 by Mona Gandhi (co-founder of Upraised) and Subramanya Jingade (co-founder of AmbitionBox). It raised a $3.7 Mn (about ₹33 Cr) seed round led by Peak XV, with CRED founder Kunal Shah and Day Zero Ventures. Its AI people-search engine covers 850 Mn+ professionals, and it says it has filled 4,700+ roles in 30+ countries for clients like Sarvam AI.",
-   "post_idea": "Carousel: 'Your resume may soon be irrelevant.' Slide 1: the founders' past startups (AmbitionBox, Upraised). Slide 2: what Kello does. Slide 3: 4,700+ roles filled. Slide 4: Peak XV and Kunal Shah backing it. Use Gandhi's line about understanding people 'more deeply than a resume or job title ever could'. End with a CTA asking followers if they'd trust an AI recruiter.",
-   "cover": "AI THAT HIRES BEYOND YOUR RESUME: **4,700+** ROLES FILLED, **$3.7 MN** FROM PEAK XV",
-   "why": "Jobs and hiring are a top worry for young Indians. Repeat founders and the Kunal Shah name add credibility, and the question at the end should drive comments.",
-   "sources": [
-    {
-     "title": "Entrackr: Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
-     "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
-    },
-    {
-     "title": "Inc42: Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
-     "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/"
-    }
-   ],
-   "check": "The 4,700+ roles and 850 Mn+ profiles are company claims. Inc42 describes Kunal Shah as 'WhatsApp global CEO'; that looks unusual, so check it before using it, or just say 'CRED founder'. Valuation is not disclosed.",
-   "photo": {
-    "src": "img/news-202612161430-kello.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-82-e-dpka-universal-consumer-ventures-nykaa-fsn-e-",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-16",
-   "headline": "Nykaa buys 55% of Deepika Padukone's skincare brand 82°E for up to ₹40.4 Cr",
-   "company": "82°E (DPKA Universal Consumer Ventures) / Nykaa (FSN E-Commerce Ventures)",
-   "founder": "Deepika Padukone",
-   "summary": "Nykaa's board approved buying a 55% stake in 82°E on 15 December. It will pay up to ₹40.4 Cr in cash, the deal should close by 31 January 2027, and the brand will be renamed '82 East'. The deal comes after 82°E's revenue fell from ₹23.66 Cr in FY24 to ₹15.16 Cr in FY25 and then to ₹5.67 Cr in FY26.",
-   "post_idea": "A 5-slide carousel titled 'When star power isn't enough'. Slides: launch in 2021 with celebrity hype → revenue chart ₹23.66 Cr → ₹15.16 Cr → ₹5.67 Cr → Nykaa steps in for 55% → the lesson that a famous face can launch a brand but can't keep customers coming back. End with a question: 'Will 82 East work under Nykaa?'",
-   "cover": "DEEPIKA'S BRAND SOLD **55%** TO NYKAA FOR JUST **₹40 CR**",
-   "why": "Deepika Padukone and Nykaa are both huge names with young Indians. A celebrity brand whose revenue fell by three-quarters, followed by a rescue deal, is a strong debate post and gets shared.",
-   "sources": [
-    {
-     "title": "Entrackr: Nykaa acquires 55% stake in Deepika Padukone's 82°E for Rs 40.4 Cr",
-     "url": "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280"
-    },
-    {
-     "title": "Storyboard18: Nykaa adds Deepika Padukone's 82 East to its beauty portfolio in ₹40.4-crore deal",
-     "url": "https://www.storyboard18.com/brand-marketing/nykaa-acquires-majority-stake-in-deepika-padukone-skincare-brand-82-e-ws-l-116854.htm"
-    }
-   ],
-   "check": "Neither source states a valuation. 55% for up to ₹40.4 Cr implies about ₹73 Cr for the whole company, but that is our own maths, so say 'implied' if you use it. ₹40.4 Cr is a maximum, so don't call it the final price. The deal is approved but not completed, so 'buys' or 'to acquire' is accurate and 'acquired' is not. Storyboard18 is a Network18 outlet but not on our preferred list. Ideally confirm against Nykaa's BSE/NSE filing.",
-   "photo": {
-    "src": "img/news-202612160930-82-e-dpka-universal-consumer-ventures-nykaa-fsn-e.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-atomberg-technologies",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-15",
-   "headline": "Atomberg IPO closes 132.55X subscribed; retail investors bid 82X their quota",
-   "company": "Atomberg Technologies",
-   "founder": "Manoj Kumar Meena, Sibabrata Das",
-   "summary": "Atomberg's ₹1,329.57 Cr IPO (price band ₹120–127) closed 132.55X subscribed. Wealthy investors bid 146X, big funds 144X and retail 82X. Early backer A91 Partners is set to make about 14X its money, and the two co-founders are not selling any shares in the IPO.",
-   "post_idea": "A single-image or 3-slide post: 'From an IIT Bombay fan startup to a 132X IPO.' Compare it with OYO parent PRISM's 1.74X close the same day: 'same week, very different demand.' Final slide: the founders sold nothing, and FY26 revenue was ₹1,293.8 Cr with a ₹148.9 Cr loss.",
-   "cover": "ATOMBERG IPO: **132X** OVERSUBSCRIBED. FOUNDERS SOLD **ZERO** SHARES",
-   "why": "Atomberg's fans are a household name, and the gap between 132X demand and OYO's weak 1.74X tells a clear story. The founders keeping all their shares also sends a strong message.",
-   "sources": [
-    {
-     "title": "Inc42: [Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
-     "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/"
-    },
-    {
-     "title": "Entrackr: Atomberg IPO subscribed over 132 times on final day",
-     "url": "https://entrackr.com/news/atomberg-ipo-subscribed-over-132-times-on-final-day-12911983"
-    }
-   ],
-   "check": "We have already posted Atomberg's day 1 and day 2 numbers, so frame this as the final result. The listing date is not confirmed. The H1 FY27 profit of ₹15.9 Cr depended on ₹93 Cr of one-time income, so don't call Atomberg profitable. The PRISM 1.74X final figure comes from an Inc42 headline we did not open.",
-   "photo": {
-    "src": "img/news-202612160930-atomberg-technologies.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-mettle-capital",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-16",
-   "headline": "Ex-Peak XV partners launch Mettle Capital with a $335 Mn debut fund",
-   "company": "Mettle Capital",
-   "founder": "Ashish Agrawal, Ishaan Mittal, Tejeshwi Sharma",
-   "summary": "Three former Peak XV (formerly Sequoia India) managing directors have launched Mettle Capital with a $335 Mn first fund. Their past investments include Groww, Razorpay and Moglix. It will invest in early-stage startups across consumer, fintech, enterprise tech, semiconductors, robotics, defence, space and AI.",
-   "post_idea": "A carousel titled 'They left Sequoia India to start their own fund.' Slides: who the three are → the startups they backed before (Groww, Razorpay) → $335 Mn and what it will fund → what this means for a founder raising a Series A in 2027.",
-   "cover": "3 EX-SEQUOIA PARTNERS QUIT AND RAISED **$335 MN** TO BACK INDIAN STARTUPS",
-   "why": "Young founders want to know who is writing cheques. The 'quit a top VC to start your own' story and the well-known portfolio names make it easy to relate to.",
-   "sources": [
-    {
-     "title": "Entrackr: Former Peak XV partners launch Mettle Capital with $335 Mn fund",
-     "url": "https://entrackr.com/news/former-peak-xv-partners-launch-mettle-capital-with-335-mn-fund-12913257"
-    },
-    {
-     "title": "TICE: Startup News Today: Mettle Capital's $335M Fund, FreeFly Raises $2.2M",
-     "url": "https://www.tice.news/tice-dispatch/startup-news-december-16-2026-12913075"
-    },
-    {
-     "title": "Inc42 (background, May 2026): Ex-Peak XV MDs Launch Mettle Capital, Target $350-400 Mn Fund",
-     "url": "https://inc42.com/buzz/ex-peak-xv-mds-launch-mettle-capital-target-350-400-mn-fund/"
-    }
-   ],
-   "check": "Only Entrackr, among our preferred outlets, reports the $335 Mn figure. TICE is not on the reputable list, and Inc42's May article only gave the earlier $350–400 Mn target. Newcomer reported $350 Mn in October, and a US SEC filing (Form D) showed $329.1 Mn. Entrackr says 'launch', not 'final close', so don't call it a close. TICE's '~20 startups at $5–30 Mn each' doesn't match Inc42's '5–6 deals a year', so leave both out. Hold this until an ET, Mint or Moneycontrol confirmation appears.",
-   "photo": {
-    "src": "img/news-202612160930-mettle-capital.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/former-peak-xv-partners-launch-mettle-capital-with-335-mn-fund-12913257",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-unmannd",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-15",
-   "headline": "Defence drone startup Unmannd's valuation jumps 6X to ₹306 Cr in a ₹47.65 Cr seed round led by Accel",
-   "company": "Unmannd",
-   "founder": "Yeshwanth Reddy, Hemaditya Prasad",
-   "summary": "Unmannd, founded in February 2025, raised ₹47.65 Cr from Accel (₹28.65 Cr) and Speciale Invest (₹19 Cr), according to company filings. Its valuation is estimated at ₹306 Cr, up from about ₹50 Cr at its $2 Mn pre-seed round. The two co-founders still own about 24.65% and 22.19%.",
-   "post_idea": "A reel or carousel titled '10 months, 6X valuation.' Show Titan, its heavy-lift drone that carries supplies → the jump from ₹50 Cr to ₹306 Cr → a cap table graphic of who owns what → tie it to India's defence-tech wave (Raphe mPhibr's unicorn round last week).",
-   "cover": "FOUNDED IN 2025. VALUATION UP **6X** TO **₹306 CR**",
-   "why": "Defence tech is the hottest category among young Indian builders right now. A very fast valuation jump and a clear founder ownership split make it easy to share.",
-   "sources": [
-    {
-     "title": "Entrackr: Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
-     "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
-    },
-    {
-     "title": "Ascendants: Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X",
-     "url": "https://ascendants.in/funding-feed/unmannd-raises-47-65-crore-seed-funding-accel-speciale-invest-valuation/"
-    }
-   ],
-   "check": "There is really only one independent source. Ascendants (and Dealroom) are re-reporting Entrackr's filing story, and Ascendants is not on the reputable list. The ₹306 Cr valuation is Entrackr's estimate, so write 'estimated'. Entrackr's text is unclear on whether Accel led the round or simply took part. The company has made no official announcement. Wait for a second outlet before posting.",
-   "photo": {
-    "src": "img/news-202612160930-unmannd.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-humanizetech-ai",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-15",
-   "headline": "Ex-Tech Mahindra leaders' enterprise AI startup humanizetech.ai raises ₹25 Cr",
-   "company": "humanizetech.ai",
-   "founder": "Jagdish Mitra, Raja Roy",
-   "summary": "humanizetech.ai, founded in August 2024 by former Tech Mahindra strategy head Jagdish Mitra and former digital transformation head Raja Roy, raised ₹25 Cr in its first institutional round from IAN Group's Alpha and Angel funds. Its AI agents work on top of SAP, ServiceNow and Salesforce, and the company claims they cut execution time by up to 4x and costs by 50% in some use cases.",
-   "post_idea": "A carousel titled 'Corporate veterans who quit to start up after 50.' Slides: their senior roles at Tech Mahindra → the problem they're solving (busywork inside big enterprise software) → ₹25 Cr and global expansion plans → takeaway: experience is an unfair advantage in B2B AI.",
-   "cover": "THEY LEFT TOP JOBS AT TECH MAHINDRA. NOW THEIR AI STARTUP RAISED **₹25 CR**",
-   "why": "Leaving a corporate career to start up resonates with young professionals, and AI agents are a big trend.",
-   "sources": [
-    {
-     "title": "Entrackr: IAN Alpha Fund invests Rs 25 Cr in enterprise AI startup humanizetech.ai",
-     "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822"
-    },
-    {
-     "title": "Inc42: Ex-Tech Mahindra Execs' AI Venture humanizetech.ai Bags ₹25 Cr",
-     "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-₹25-cr/"
-    }
-   ],
-   "check": "Neither source gives the founders' ages, so don't use the 'after 50' angle unless you can confirm them. The 4x and 50% savings figures and the Fortune 500 customers are company claims with no customers named. The two sources describe IAN's role slightly differently: Entrackr says IAN Alpha led, Inc42 says Alpha and Angel funds co-led.",
-   "photo": {
-    "src": "img/news-202612160930-humanizetech-ai.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612160930-shopsy-flipkart",
-   "added": "2026-12-16T09:30",
-   "published": "2026-12-15",
-   "headline": "Flipkart considers shutting down or merging Shopsy as daily orders fall from 3–4 lakh to about 50,000",
-   "company": "Shopsy (Flipkart)",
-   "founder": "",
-   "summary": "According to an Economic Times report relayed by Inc42, Flipkart is considering shutting its budget shopping app Shopsy or merging it into the main Flipkart app as it pushes for profit ahead of a possible IPO. Shopsy's daily orders have reportedly dropped to about 50,000 from 3–4 lakh a few months ago. Flipkart is also reviewing Cleartrip and Eat-in by Minutes, and no final decision has been made.",
-   "post_idea": "A 'Shutdown lesson' carousel. Shopsy launched in 2021 to take on Meesho → orders fell from 3–4 lakh a day to about 50k → no fresh investment for a year → the lesson that copying a rival's model rarely beats the original (Meesho had 819 Mn orders last quarter).",
-   "cover": "FLIPKART'S SHOPSY: FROM **4 LAKH** TO **50K** ORDERS A DAY",
-   "why": "It's a familiar app and a David vs Goliath twist, with Meesho beating Flipkart's copy, which is the kind of lesson this audience shares.",
-   "sources": [
-    {
-     "title": "Inc42: Flipkart Weighs Shopsy Shutdown Amid Profitability Push (citing Economic Times)",
-     "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/"
-    },
-    {
-     "title": "TICE: Startup News Today (Dec 16) – Shopsy item",
-     "url": "https://www.tice.news/tice-dispatch/startup-news-december-16-2026-12913075"
-    }
-   ],
-   "check": "This is a report, not a confirmed decision. Flipkart hasn't commented, so frame it as 'Flipkart considering'. We couldn't open the original ET article because the site was blocked, and TICE isn't a reputable source. Find and link the ET original before posting. Order numbers come from ET's sources, not Flipkart.",
-   "photo": {
-    "src": "img/news-202612160930-shopsy-flipkart.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
