@@ -1,6 +1,198 @@
 {
- "updated": "2027-01-01T09:39",
+ "updated": "2027-01-01T14:35",
  "items": [
+  {
+   "id": "202701011435-zepto",
+   "added": "2027-01-01T14:35",
+   "published": "2027-01-01",
+   "headline": "Zepto raises ₹444 Cr from existing investors at a share price about 19% below its last round",
+   "company": "Zepto",
+   "founder": "Aadit Palicha",
+   "summary": "Zepto raised ₹444.36 Cr on 31 December in the first tranche of its pre-IPO placement, with Glade Brook putting in ₹238.9 Cr. Shares were priced at ₹30.63 each, against ₹37.74 in October 2025, when Zepto was valued at $7 Bn. The company paused its IPO in July 2026, and the amount raised will be cut from the planned ₹8,010 Cr fresh issue.",
+   "post_idea": "Carousel on what a down round means. Slide 1: the price drop. Slide 2: who invested. Slide 3: why the IPO was paused. Slide 4: loss per order fell from ₹136.1 in FY25 to ₹78.8 in FY26 and ₹59.4 in the March 2026 quarter. End with: 'Would you buy Zepto shares at this price?'",
+   "cover": "ZEPTO RAISES **₹444 CR**, BUT AT A **19% LOWER** SHARE PRICE",
+   "why": "Most of the audience uses quick commerce apps, and a young founder facing a lower price after a $7 Bn valuation should spark debate.",
+   "sources": [
+    {
+     "title": "Entrackr: Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+     "url": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298"
+    },
+    {
+     "title": "Economic Times: Zepto raises Rs 444 crore from existing backers; valuation down 19% from last round",
+     "url": "https://economictimes.indiatimes.com/tech/startups/zepto-raises-rs-444-crore-from-existing-backers-valuation-down-19-from-last-round/articleshow/137215921.cms"
+    },
+    {
+     "title": "Mint: Zepto raises ₹444 crore from existing backers in pre-IPO round, listing remains elusive",
+     "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html"
+    }
+   ],
+   "check": "The 19% figure compares share prices. None of the three articles gives a new total valuation, so do not state one. IPO timing is unclear: ET earlier reported a refiling after two to three quarters, while Mint's unnamed source says there is no timeline. Zepto declined to comment to Mint.",
+   "photo": {
+    "src": "img/news-202701011435-zepto.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011435-meesho",
+   "added": "2027-01-01T14:35",
+   "published": "2027-01-01",
+   "headline": "Meesho shares hit a record ₹296.50 on the first trading day of 2027",
+   "company": "Meesho",
+   "founder": "Vidit Aatrey",
+   "summary": "Meesho shares touched an all-time high of ₹296.50 on the NSE on 1 January. At ₹291.20 around 12:31 pm, the stock was about 162% above its ₹111 IPO price, with a market value of about ₹1.35 lakh Cr. Its September-quarter loss narrowed to about ₹132 Cr from ₹411 Cr a year earlier, while revenue grew 34% to ₹4,132 Cr.",
+   "post_idea": "Single image or 4-slide carousel: '₹111 to ₹296.50 in about 13 months'. Show the December 2025 IPO price, the new high and the shrinking loss, then a clear slide saying Meesho is still loss-making. Add a 'not investment advice' line.",
+   "cover": "MEESHO SHARES HIT A RECORD **₹296.50**. THE IPO PRICE WAS **₹111**",
+   "why": "Meesho is a household name in small-town India, and the before-and-after number is easy to grasp and share.",
+   "sources": [
+    {
+     "title": "The Hindu BusinessLine: Meesho shares hit record high on earnings hopes",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece"
+    },
+    {
+     "title": "EquityPandit: Meesho Shares Hit Record High of Rs 296.50 on Heavy Volume",
+     "url": "https://www.equitypandit.com/meesho-shares-hit-record-high-of-rs-296-50-on-heavy-volume/"
+    }
+   ],
+   "check": "Prices are from midday, so update the closing price, day's high and market value before posting. EquityPandit is a smaller outlet. Business Standard also ran the story, but its page blocked access. The founder name is not in the two articles cited.",
+   "photo": {
+    "src": "img/news-202701011435-meesho.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011435-upi-npci",
+   "added": "2027-01-01T14:35",
+   "published": "2027-01-01",
+   "headline": "UPI ends 2026 with its biggest month ever: 2,585 Cr payments worth ₹32.37 lakh Cr",
+   "company": "UPI (NPCI)",
+   "founder": "",
+   "summary": "UPI processed a record 25.85 Bn (2,585 Cr) transactions worth ₹32.37 lakh Cr in December 2026, according to NPCI data. That is 20% more transactions than a year earlier and an average of 83.4 Cr payments a day. It beat the previous high of 25.47 Bn set in October.",
+   "post_idea": "Big-number post with one stat per slide: payments per day, value for the month, and November app shares (PhonePe 44.93%, Google Pay 31.41%, Paytm 7.85%). Close with: 'When did you last pay in cash?'",
+   "cover": "INDIA MADE **2,585 CR** UPI PAYMENTS IN ONE MONTH",
+   "why": "Everyone in the audience uses UPI, so it is relatable, a point of pride and easy to comment on.",
+   "sources": [
+    {
+     "title": "Entrackr: UPI hits record 25.85 Bn transactions in December, monthly volume rises 4.5%",
+     "url": "https://entrackr.com/news/upi-hits-record-2585-bn-transactions-in-december-monthly-volume-rises-45-12974698"
+    },
+    {
+     "title": "YourStory: UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
+     "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026"
+    }
+   ],
+   "check": "This is an ecosystem story, not a founder story. App shares are for November because December shares are not out yet. The YourStory text was read through its RSS feed because the page blocked access, and NPCI's own page could not be opened.",
+   "photo": {
+    "src": "img/news-202701011435-upi-npci.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/news/upi-hits-record-2585-bn-transactions-in-december-monthly-volume-rises-45-12974698",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011435-yesmadam",
+   "added": "2027-01-01T14:35",
+   "published": "2026-12-31",
+   "headline": "YesMadam CEO at a ₹400 Cr run rate: 'If every decision still waits for me, I'm the delay'",
+   "company": "YesMadam",
+   "founder": "Aditya Arya",
+   "summary": "YesMadam co-founder and CEO Aditya Arya listed five work habits he is dropping in 2027, including joining every decision and mistaking a full calendar for progress. He says the at-home beauty company grew from a ₹45 Cr to a ₹400 Cr revenue run rate. It reported ₹79.4 Cr revenue in Q2 FY27, up 69% from a year earlier.",
+   "post_idea": "Quote-led carousel: the quote on the cover, then one habit per slide in simple words. Last slide: 'Which habit are you dropping in 2027?' It suits New Year's week, so post it soon.",
+   "cover": "AT A **₹400 CR** RUN RATE, THIS FOUNDER IS DROPPING **5 HABITS** IN 2027",
+   "why": "It pairs New Year timing with practical founder advice, which makes it easy to save and share.",
+   "sources": [
+    {
+     "title": "Mint: At ₹400 crore, YesMadam CEO lists 5 habits he's dropping in 2027",
+     "url": "https://www.livemint.com/companies/people/if-every-decision-waits-for-me-i-m-the-delay-at-400-crore-yesmadam-ceo-lists-5-habits-he-s-dropping-in-2027-11798726525427.html"
+    },
+    {
+     "title": "ETRetail: Yes Madam revenue rises 69 per cent to Rs 79.4 crore in Q2 FY27",
+     "url": "https://retail.economictimes.indiatimes.com/news/health-and-beauty/salon-and-spa/yes-madam-revenue-rises-69-per-cent-to-rs-79-4-crore-in-q2-fy27/135038111"
+    },
+    {
+     "title": "BW Businessworld: Yes Madam Revenue Jumps 69% To Rs 79.4 Crore In Q2 FY27",
+     "url": "https://www.businessworld.in/article/yes-madam-revenue-jumps-69-to-rs-79-4-crore-in-q2-fy27-629386"
+    }
+   ],
+   "check": "Say 'run rate', not annual revenue. The October reports gave a ₹402 Cr annualised run rate, although ₹79.4 Cr x 4 is only about ₹318 Cr, so the basis is unclear. The habits and quotes come from Arya's LinkedIn post as reported by Mint only; the other two sources support the business numbers. Profitability was not disclosed.",
+   "photo": {
+    "src": "img/news-202701011435-yesmadam.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/people/if-every-decision-waits-for-me-i-m-the-delay-at-400-crore-yesmadam-ceo-lists-5-habits-he-s-dropping-in-2027-11798726525427.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011435-forest-essentials",
+   "added": "2027-01-01T14:35",
+   "published": "2026-12-31",
+   "headline": "She started Forest Essentials at 45 with ₹2 lakh. Estée Lauder now owns all of it",
+   "company": "Forest Essentials",
+   "founder": "Mira Kulkarni",
+   "summary": "Mint has profiled Mira Kulkarni, who started Forest Essentials from home at 45 with ₹2 lakh and two employees. Estée Lauder completed its purchase of the remaining 51% on 5 October 2026 in a $160 Mn deal. The brand made ₹584.51 Cr revenue and ₹123.51 Cr profit in FY25, according to Tracxn data cited by Mint.",
+   "post_idea": "Founder-story carousel or Reel: raising two children alone at 28, a power cut in 1999 that led to candle-making, the first big order from Hyatt Regency Delhi, then the Estée Lauder deal. Angle: it is not too late to start.",
+   "cover": "SHE STARTED AT **45** WITH **₹2 LAKH**. ESTÉE LAUDER BOUGHT HER BRAND",
+   "why": "A late start, a small amount of money and a global buyer make a strong emotional story that people will share with family.",
+   "sources": [
+    {
+     "title": "Mint: Meet Mira Kulkarni, who started Forest Essentials with ₹2 lakh at 45",
+     "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html"
+    },
+    {
+     "title": "Yahoo Finance: Estée Lauder Raises FY 2027 Outlook (confirms the 5 October completion)",
+     "url": "https://sg.finance.yahoo.com/news/est-e-lauder-raises-fy-111714651.html"
+    },
+    {
+     "title": "WWD: The Estée Lauder Cos. to Acquire Remaining Shares in Forest Essentials",
+     "url": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-fully-acquire-forest-essentials-1238647007/"
+    }
+   ],
+   "check": "The profile is new, but the deal closed in October 2026, so present this as a founder story and not breaking news. The $160 Mn was for the last 51%, not the whole company. The ₹2 lakh and age 45 details come from Mint.",
+   "photo": {
+    "src": "img/news-202701011435-forest-essentials.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011435-ai-living-labs-andhra-pradesh-government",
+   "added": "2027-01-01T14:35",
+   "published": "2026-12-31",
+   "headline": "Andhra Pradesh offers Nvidia H100 GPUs at ₹100 an hour to startups, students and researchers",
+   "company": "AI Living Labs (Andhra Pradesh government)",
+   "founder": "",
+   "summary": "Andhra Pradesh's new AI Living Labs platform lists reserved Nvidia H100 GPUs at ₹100 an hour for startups, students and researchers in the state. Business Today, citing Together AI, says one H100 can cost $25,000 to $40,000 to buy. CPU, memory and some other services are charged separately.",
+   "post_idea": "Useful explainer carousel: what an H100 is, what it costs to buy, the ₹100 price, the extra charges and where to register. Keep it about the opportunity for builders and leave politicians off the cover.",
+   "cover": "RENT AN NVIDIA H100 FOR **₹100 AN HOUR** IN ANDHRA PRADESH",
+   "why": "It is directly useful to students and early AI founders, so it should get saves and tags.",
+   "sources": [
+    {
+     "title": "Indian Startup News: Rs 100 an hour for H100, Andhra Pradesh opens state-run AI compute to students and startups",
+     "url": "https://indianstartupnews.com/news/rs-100-an-hour-for-h100-andhra-pradesh-opens-state-run-ai-compute-to-students-and-startups-12968518"
+    },
+    {
+     "title": "Business Today: Andhra Pradesh offers Nvidia H100 GPU at just Rs 100 an hour",
+     "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30"
+    }
+   ],
+   "check": "The platform launched on 28 December and the price was shared on 30 December, so the original news is slightly older than 36 hours. Check student eligibility at ailivinglabs.ap.gov.in: one search result said student accounts may not include H100 access. The ₹100 rate is for reserved H100s; a full on-demand H100 is listed at ₹250 an hour. This is a government scheme, not a founder story.",
+   "photo": {
+    "src": "img/news-202701011435-ai-living-labs-andhra-pradesh-government.jpg",
+    "credit": "indianstartupnews.com",
+    "license": "",
+    "from": "https://indianstartupnews.com/news/rs-100-an-hour-for-h100-andhra-pradesh-opens-state-run-ai-compute-to-students-and-startups-12968518",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202701010939-blinkit-swiggy-instamart-zepto-and-others-industry",
    "added": "2027-01-01T09:39",
