@@ -1,6 +1,142 @@
 {
- "updated": "2027-01-01T14:35",
+ "updated": "2027-01-01T19:30",
  "items": [
+  {
+   "id": "202701011930-chartered-speed",
+   "added": "2027-01-01T19:30",
+   "published": "2027-01-01",
+   "headline": "Ahmedabad bus operator Chartered Speed files for a ₹600 Cr IPO, its third attempt to go public",
+   "company": "Chartered Speed",
+   "founder": "",
+   "summary": "Chartered Speed has filed draft papers with SEBI for an IPO of up to ₹600 Cr: ₹450 Cr of new shares and ₹150 Cr sold by promoters Pankaj and Alka Pankaj Gandhi. It runs over 2,175 buses and made ₹89.5 Cr profit on ₹755 Cr revenue in FY26. It first approached SEBI in 2018 but did not launch, then filed for ₹855 Cr in 2025 and later cut that to ₹433 Cr.",
+   "post_idea": "Carousel, 'third time lucky?' angle: slide 1 the hook, slide 2 the 2018 attempt, slide 3 the 2025 filing and cut, slide 4 today's numbers, slide 5 where the money goes (₹350 Cr to repay debt). End by asking if followers would invest in a bus company.",
+   "cover": "2 FAILED IPO ATTEMPTS. NOW THIS BUS COMPANY IS BACK FOR **₹600 CR**",
+   "why": "It is a profitable, everyday business most followers have not heard of, with a simple comeback story.",
+   "sources": [
+    {
+     "title": "Free Press Journal (PTI): Chartered Speed files draft papers with SEBI for ₹600 crore IPO, makes third attempt",
+     "url": "https://www.freepressjournal.in/business/chartered-speed-files-draft-papers-with-sebi-for-600-crore-ipo-makes-third-attempt-to-enter-capital-markets"
+    },
+    {
+     "title": "Upstox: Chartered Speed files draft papers with SEBI for ₹600 crore IPO",
+     "url": "https://upstox.com/news/market-news/ipo/chartered-speed-files-draft-papers-with-sebi-for-600-crore-ipo/article-205925/"
+    },
+    {
+     "title": "Hindusthan Samachar: Chartered Speed files DRHP with SEBI",
+     "url": "https://english.hindusthansamachar.in/Encyc/2027/1/1/Chartered-Speed-Limited-Files.php"
+    }
+   ],
+   "check": "The sources call the Gandhis promoters, not founders, so the founder field is empty. Upstox also prints ₹666.77 Cr revenue and ₹70.09 Cr profit as FY26, probably FY25 figures mislabelled; confirm in the draft papers. 'Failed' on the cover is our wording: the 2018 IPO was not launched and the 2025 filing was replaced.",
+   "photo": {
+    "src": "img/news-202701011930-chartered-speed.jpg",
+    "credit": "freepressjournal.in",
+    "license": "",
+    "from": "https://www.freepressjournal.in/business/chartered-speed-files-draft-papers-with-sebi-for-600-crore-ipo-makes-third-attempt-to-enter-capital-markets",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011930-sarkar-namo-narayan-octopus-nari-and-others",
+   "added": "2027-01-01T19:30",
+   "published": "2027-01-01",
+   "headline": "Bhuvan Bam, Elvish Yadav, Harsh Beniwal: the Indian creators who launched their own brands in 2026",
+   "company": "Sarkar, Namo Narayan, Octopus, Nari and others",
+   "founder": "Bhuvan Bam",
+   "summary": "A Storyboard18 year-end roundup lists Indian creators who started their own brands in 2026 instead of only doing brand deals. Bhuvan Bam co-founded the perfume brand Sarkar, with four scents priced at ₹1,000 to ₹2,000 after nearly three years of development. Elvish Yadav launched a ghee brand, Harsh Beniwal a fragrance brand, and Rida Tharana co-founded a saree label.",
+   "post_idea": "Carousel with one creator per slide: face, brand, product, launch month. Close with 'Whose brand would you actually buy?' to drive comments.",
+   "cover": "THEY STOPPED ONLY PROMOTING BRANDS. IN **2026**, THEY BUILT THEIR OWN",
+   "why": "The faces are instantly recognisable to a young audience, and the format invites tags, shares and debate.",
+   "sources": [
+    {
+     "title": "Storyboard18: Beyond brand deals: Indian influencers who turned founders in 2026",
+     "url": "https://www.storyboard18.com/influencer-marketing/indian-creators-shift-from-brand-deals-to-launching-own-businesses-ws-l-117850.htm"
+    },
+    {
+     "title": "afaqs!: Bhuvan Bam launches fragrance brand Sarkar",
+     "url": "https://www.afaqs.com/news/mktg/bhuvan-bam-launches-fragrance-brand-sarkar-12223883"
+    },
+    {
+     "title": "Entrepreneur India: Bhuvan Bam launches premium fragrance brand",
+     "url": "https://india.entrepreneur.com/business-news/bhuvan-bam-launches-premium-fragrance-brand"
+    },
+    {
+     "title": "Local Samosa: Content creators who started their own brands in 2026",
+     "url": "https://www.localsamosa.com/guides/content-creators-who-started-their-own-brands-in-2026-12939118"
+    }
+   ],
+   "check": "The roundup is new, but the launches are not: they ran from June to October 2026. None of these articles gives revenue for any brand, so do not imply commercial success.",
+   "photo": {
+    "src": "img/news-202701011930-sarkar-namo-narayan-octopus-nari-and-others.jpg",
+    "credit": "storyboard18.com",
+    "license": "",
+    "from": "https://www.storyboard18.com/influencer-marketing/indian-creators-shift-from-brand-deals-to-launching-own-businesses-ws-l-117850.htm",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011930-applied-compute",
+   "added": "2027-01-01T19:30",
+   "published": "2027-01-01",
+   "headline": "Yash Patil, 23, heads the list of Indian American founders behind 2026's big deals with a $4.5 Bn sale agreement",
+   "company": "Applied Compute",
+   "founder": "Yash Patil",
+   "summary": "A new American Bazaar roundup of Indian American founders' big 2026 deals features Yash Patil, the 23-year-old co-founder and CEO of AI startup Applied Compute. Palo Alto Networks agreed in November to buy the company in an all-stock deal worth $4.5 Bn. The list also includes Mercor, which raised $750 Mn at a $20 Bn valuation.",
+   "post_idea": "Single-image post or short reel on Patil: son of Indian immigrants, Stanford, OpenAI, then his own startup with co-founders Rhythm Garg and Linden Li. Add a slide on Mercor's Adarsh Hiremath and Surya Midha.",
+   "cover": "HE IS **23**. HIS AI STARTUP IS BEING BOUGHT FOR **$4.5 BN**",
+   "why": "A very young Indian-origin founder and a huge number make a strong scroll-stopper for students and first-time founders.",
+   "sources": [
+    {
+     "title": "The American Bazaar: Indian American entrepreneurs who made big deals in 2026",
+     "url": "https://americanbazaaronline.com/2027/01/01/indian-american-entrepreneurs-who-made-big-deals-in-2026-495817/"
+    },
+    {
+     "title": "Investing.com: Palo Alto Networks to buy Applied Compute for $4.5 billion in AI push",
+     "url": "https://www.investing.com/news/earnings/palo-alto-networks-to-buy-applied-compute-for-45-billion-in-ai-push-5037031"
+    },
+    {
+     "title": "The American Bazaar: profile of Yash Patil",
+     "url": "https://americanbazaaronline.com/2026/11/20/23-year-old-indian-american-yash-patil-builds-4-5b-ai-empire-492785/"
+    }
+   ],
+   "check": "Only the roundup is new; the deal was announced on 18 November 2026. Say 'agreed to be bought', as no source we opened reports it closing. His age, background and the Mercor figures come from The American Bazaar only. This is a US company, not an Indian startup, and 'heads the list' is our framing, not a ranking.",
+   "photo": {
+    "src": "img/news-202701011930-applied-compute.jpg",
+    "credit": "americanbazaaronline.com",
+    "license": "",
+    "from": "https://americanbazaaronline.com/2027/01/01/indian-american-entrepreneurs-who-made-big-deals-in-2026-495817/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701011930-tradomate",
+   "added": "2027-01-01T19:30",
+   "published": "2026-12-31",
+   "headline": "Tradomate raises $2.5 Mn to go from stock analysis tool to full stockbroker",
+   "company": "Tradomate",
+   "founder": "Ritvik Dashora",
+   "summary": "Bengaluru's Tradomate has raised $2.5 Mn (about ₹23.4 Cr) led by Roots Ventures, with Antler also investing. Its broking arm got its SEBI stockbroker registration effective 30 November 2026, and an AI trading terminal called Lojic is planned for Q2 2027. The company says it has over 80,000 registered users.",
+   "post_idea": "Carousel on one product insight: users did their analysis on Tradomate, then left for another app to trade, so the founders decided to become the broker. Close with the lesson: watch where your users go next.",
+   "cover": "USERS KEPT LEAVING TO TRADE ELSEWHERE. SO THEY RAISED **$2.5 MN** TO BECOME THE BROKER",
+   "why": "Many young followers use trading apps, and the post teaches a clear startup lesson rather than just reporting a round.",
+   "sources": [
+    {
+     "title": "Inc42: Tradomate raises $2.5 Mn to build broking business",
+     "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
+    },
+    {
+     "title": "BW Disrupt: Tradomate raises $2.5 Mn led by Roots Ventures to expand stockbroking business",
+     "url": "https://www.bwdisrupt.com/article/tradomate-raises-2-5-mn-led-by-roots-ventures-to-expand-stockbroking-business-640885"
+    }
+   ],
+   "check": "Inc42 and BW Disrupt ran this on 31 December and 1 January, but the round was first reported around 26 December, so it is the least fresh funding item here. User numbers are the company's own claim. Avoid anything that reads as trading advice.",
+   "photo": {
+    "src": "img/news-202701011930-tradomate.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202701011435-zepto",
    "added": "2027-01-01T14:35",
