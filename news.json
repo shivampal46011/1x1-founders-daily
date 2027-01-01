@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-31T19:31",
+ "updated": "2027-01-01T09:39",
  "items": [
+  {
+   "id": "202701010939-blinkit-swiggy-instamart-zepto-and-others-industry",
+   "added": "2027-01-01T09:39",
+   "published": "2027-01-01",
+   "headline": "Quick commerce apps were on track for 1.5-1.7 crore orders on New Year's Eve, with 70-75% done by 9 pm",
+   "company": "Blinkit, Swiggy Instamart, Zepto and others (industry estimate)",
+   "founder": "",
+   "summary": "Quick commerce companies had delivered around 70-75% of an estimated 15-17 million (1.5-1.7 crore) New Year's Eve orders by 9 pm, The Economic Times reports. Food delivery platforms and cloud kitchens had served over 80% of a projected 80-85 lakh orders by then. Business Standard had earlier projected 15-16 million quick commerce orders, up nearly 60% from an estimated 9.5-10 million last year.",
+   "post_idea": "Single-image news post or 4-slide carousel: 1) the big number, 2) last year vs this year's estimate, 3) food delivery peaked around 8-8:30 pm, 4) 'What did you order last night?' to drive comments. Post this morning.",
+   "cover": "INDIA WAS SET TO ORDER **1.5 CRORE+** TIMES ON QUICK COMMERCE LAST NIGHT",
+   "why": "It happened last night, almost everyone in the audience took part, and the comment prompt is easy.",
+   "sources": [
+    {
+     "title": "Quick commerce, food delivery platforms see order surge on New Year's Eve - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/startups/quick-commerce-food-delivery-platforms-see-order-surge-on-new-years-eve/articleshow/137209260.cms"
+    },
+    {
+     "title": "Qcom platforms gear up for record 15-16 million orders on New Year's Eve - Business Standard",
+     "url": "https://www.business-standard.com/industry/news/qcom-platforms-gear-up-for-record-15-16-million-orders-on-new-year-s-eve-126123001023_1.html"
+    }
+   ],
+   "check": "These are industry estimates, not final counts, so do not write 'delivered 1.5 crore orders' or 'record'. I could read only the opening part of the ET story. The Business Standard page blocked direct access, so its figures come from a search summary. Look for official numbers from Blinkit, Zepto or Swiggy before posting.",
+   "photo": {
+    "src": "img/news-202701010939-blinkit-swiggy-instamart-zepto-and-others-industry.jpg",
+    "credit": "economictimes.indiatimes.com",
+    "license": "",
+    "from": "https://economictimes.indiatimes.com/tech/startups/quick-commerce-food-delivery-platforms-see-order-surge-on-new-years-eve/articleshow/137209260.cms",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701010939-zerodha",
+   "added": "2027-01-01T09:39",
+   "published": "2027-01-01",
+   "headline": "Goa government sources say Nikhil Kamath never approached them about his 2,000-acre startup city",
+   "company": "Zerodha",
+   "founder": "Nikhil Kamath",
+   "summary": "Nikhil Kamath said he spent a year and a half trying to buy 1,000-2,000 acres near the Goa-Maharashtra border for a startup city, then gave up. Goa government sources told Mint he never approached them, and said even acquiring 20 acres in Goa is 'a huge proposition'. Business Today reports that his remarks drew offers from Karnataka, Andhra Pradesh, Bihar and Tamil Nadu.",
+   "post_idea": "Two-sided carousel: 'What Kamath said' vs 'What Goa sources said', then the four states that made offers. Last slide is a poll: which state should get India's startup city? Keep it about the idea, not party politics.",
+   "cover": "NIKHIL KAMATH WANTED **2,000 ACRES** FOR A STARTUP CITY. GOA SOURCES SAY HE NEVER ASKED",
+   "why": "A very well-known founder, a big dream and a clear disagreement. People will argue for their own state in the comments.",
+   "sources": [
+    {
+     "title": "Exclusive: Nikhil Kamath never approached Goa govt for startup city land - Mint",
+     "url": "https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html"
+    },
+    {
+     "title": "'Is it within Goa or outside?': Pramod Sawant led govt dismisses Nikhil Kamath's startup city claims - Business Today",
+     "url": "https://www.businesstoday.in/india/story/is-it-within-goa-or-outside-pramod-sawant-led-govt-dismisses-nikhil-kamaths-startup-city-claims-576712-2027-01-01"
+    },
+    {
+     "title": "'I spent a year and a half and gave up': Nikhil Kamath on his failed startup city attempt near Goa - Business Today",
+     "url": "https://www.businesstoday.in/india/story/i-spent-a-year-and-a-half-and-gave-up-nikhil-kamath-on-his-failed-startup-city-attempt-near-goa-571534-2026-12-07"
+    }
+   ],
+   "check": "Goa's response comes from unnamed sources and the 1 January Business Today story repeats Mint's reporting, so write 'sources say'. Kamath's original comments were reported on 7 December; only the Goa response is new. He said 'between Goa and Maharashtra border', not that he had asked the Goa government. Check if he has replied.",
+   "photo": {
+    "src": "img/news-202701010939-zerodha.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701010939-blinkit-eternal",
+   "added": "2027-01-01T09:39",
+   "published": "2026-12-31",
+   "headline": "Blinkit's 2026 wrap: one Hyderabad customer tipped ₹1.54 lakh, and one Noida user placed 2,922 orders",
+   "company": "Blinkit (Eternal)",
+   "founder": "Albinder Dhindsa",
+   "summary": "Blinkit's year-end data shows a Hyderabad customer tipped delivery partners ₹1,54,460 in 2026. A Noida customer placed 2,922 orders, about eight a day, and the biggest single order was ₹3,86,853 from Gurugram. The smallest was ₹11 from Agra, and customers ordered about 17.8 crore printouts in the year.",
+   "post_idea": "Swipe carousel with one wild number per slide: the tip, eight orders a day, the ₹3.86 lakh order, the ₹11 order and the printouts. Close with 'Tag the friend who is the Noida user'.",
+   "cover": "SOMEONE IN HYDERABAD TIPPED BLINKIT RIDERS **₹1.54 LAKH** IN 2026",
+   "why": "Funny, city-based numbers get shared and tagged easily, and the tip gives the post a feel-good hook.",
+   "sources": [
+    {
+     "title": "Rs 3.86 Lakh On Groceries, Rs 1.54 Lakh In Tips: India's Blinkit, Zepto Shopping Craze In 2026 - Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/india/rs-3-86-lakh-on-groceries-rs-1-54-lakh-in-tips-india-blinkit-zepto-shopping-craze-in-2026-articleshow-wlvdlp2"
+    },
+    {
+     "title": "Blinkit 2026 Report: Rs 1.54 Lakh Tips in Hyderabad - News Karnataka",
+     "url": "https://newskarnataka.com/technology/blinkit-2026-report-rs-1-54-lakh-tips-in-hyderabad/01012027/"
+    },
+    {
+     "title": "Blinkit 2026 Wrap: Noida user places 2,922 orders, biggest bill ₹3.86 lakh - Business Standard",
+     "url": "https://www.business-standard.com/companies/news/blinkit-2026-wrap-noida-user-places-2-922-orders-biggest-bill-3-86-lakh-126123001307_1.html"
+    }
+   ],
+   "check": "All numbers are Blinkit's own data. The ₹1.54 lakh is the total for the year, not one tip. The Business Standard page blocked direct access; I saw it only through a search summary, and its link suggests it ran on 30 December. Confirm Dhindsa's current title before naming him.",
+   "photo": {
+    "src": "img/news-202701010939-blinkit-eternal.jpg",
+    "credit": "newsable.asianetnews.com",
+    "license": "",
+    "from": "https://newsable.asianetnews.com/india/rs-3-86-lakh-on-groceries-rs-1-54-lakh-in-tips-india-blinkit-zepto-shopping-craze-in-2026-articleshow-wlvdlp2",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701010939-sahi",
+   "added": "2027-01-01T09:39",
+   "published": "2026-12-31",
+   "headline": "Ex-Swiggy CTO's trading app Sahi made ₹60 Cr in its first full year, and spent ₹61 Cr on ads",
+   "company": "Sahi",
+   "founder": "Dale Vaz",
+   "summary": "Sahi's operating revenue rose from ₹5 lakh in FY25 to ₹60 Cr in FY26, its first full year of operations. It spent ₹61 Cr on advertising and lost ₹47 Cr. It had 3.53 lakh active NSE clients in November, which ranks it 15th among stockbrokers.",
+   "post_idea": "Breakdown carousel: 1) ₹60 Cr earned vs ₹61 Cr on ads, 2) where the ₹111 Cr of expenses went, 3) 15th among brokers, 4) Groww's ₹4,645 Cr revenue for scale, 5) question: smart growth or too expensive?",
+   "cover": "HE EARNED **₹60 CR** AND SPENT **₹61 CR** ON ADS",
+   "why": "The numbers are simple and surprising, and growth vs burn is a debate young founders enjoy.",
+   "sources": [
+    {
+     "title": "Sahi reports Rs 60 Cr revenue in FY26, spends Rs 61 Cr on advertising - Entrackr",
+     "url": "https://entrackr.com/fintrackr/sahi-reports-rs-60-cr-revenue-in-fy26-spends-rs-61-cr-on-advertising-12970136"
+    },
+    {
+     "title": "Sahi FY26: Rs 60 Cr Revenue, Rs 47 Cr Loss - Bharat Fast",
+     "url": "https://bharatfast.com/english/business/sahi-fy26-revenue-ad-spend-loss/39643/"
+    },
+    {
+     "title": "Stock trading app Sahi founders dilute over 60% stake after Series B round - Entrackr",
+     "url": "https://entrackr.com/decoding/stock-trading-app-sahi-founders-dilute-over-60-stake-after-series-b-round-11821871"
+    }
+   ],
+   "check": "The FY26 numbers rest mainly on Entrackr. Bharat Fast is a smaller outlet and appears to follow the same figures, so a second major source is still needed. The Swiggy CTO detail comes from Bharat Fast. The company earned the money, not Vaz personally, so 'HIS STARTUP EARNED' is a safer cover. Sahi is an F&O trading app: avoid anything that sounds like trading advice.",
+   "photo": {
+    "src": "img/news-202701010939-sahi.jpg",
+    "credit": "entrackr.com",
+    "license": "",
+    "from": "https://entrackr.com/fintrackr/sahi-reports-rs-60-cr-revenue-in-fy26-spends-rs-61-cr-on-advertising-12970136",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701010939-zoff-foods",
+   "added": "2027-01-01T09:39",
+   "published": "2026-12-31",
+   "headline": "Two Raipur brothers left the family steel business for spices. Their brand Zoff made ₹152 Cr in FY26",
+   "company": "Zoff Foods",
+   "founder": "Akash Agrawalla",
+   "summary": "Mint profiled Akash Agrawalla and Ashish Agrawal, who left their family's steel business and launched Zoff in Raipur in 2018. Aman Gupta invested ₹1 Cr for 1.25% on Shark Tank India Season 2. Entrackr reported in November that FY26 revenue rose 48% to ₹152.4 Cr, while the loss widened to ₹20.9 Cr.",
+   "post_idea": "Founder-story carousel: steel family, ₹1 Cr lost in his first business, a ₹30 Cr hit during COVID, Shark Tank, ₹152 Cr revenue. Add an honest slide on the ₹20.9 Cr loss.",
+   "cover": "THEY LEFT STEEL TO SELL MASALA. NOW IT MAKES **₹152 CR** A YEAR",
+   "why": "A small-city comeback story with a Shark Tank link and a product every Indian home uses.",
+   "sources": [
+    {
+     "title": "Meet Chhattisgarh brothers behind a ₹150-crore spice brand who secured ₹1 crore from Shark Tank's Aman Gupta - Mint",
+     "url": "https://www.livemint.com/companies/meet-chhattisgarh-brothers-who-built-rs-150-crore-spice-brand-got-rs-1-crore-investment-from-shark-tank-s-aman-gupta-11798692752580.html"
+    },
+    {
+     "title": "Spice brand Zoff crosses Rs 150 Cr revenue in FY26; losses widen to Rs 21 Cr - Entrackr",
+     "url": "https://entrackr.com/fintrackr/spice-brand-zoff-crosses-rs-150-cr-revenue-in-fy26-losses-widen-to-rs-21-cr-12813527"
+    }
+   ],
+   "check": "This is a fresh profile, not breaking news: the FY26 results came out on 16 November 2026. Mint says the company is 'worth' ₹150+ Cr, but Entrackr's figure is revenue, so do not call it a valuation. The ₹1 Cr and ₹30 Cr setbacks are Akash's own claims on LinkedIn. His surname is spelled Agarwalla, Agrawalla and Agrawal in different reports.",
+   "photo": {
+    "src": "img/news-202701010939-zoff-foods.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/meet-chhattisgarh-brothers-who-built-rs-150-crore-spice-brand-got-rs-1-crore-investment-from-shark-tank-s-aman-gupta-11798692752580.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202612311931-oyo-prism-oravel-stays",
    "added": "2026-12-31T19:31",
@@ -4716,288 +4878,6 @@
     "credit": "inc42.com",
     "license": "",
     "from": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171930-social-worth-technologies-fibe-formerly-earlysalar",
-   "added": "2026-12-17T19:30",
-   "published": "2026-12-17",
-   "headline": "Fibe lists 2% below its IPO price, then closes about 8% higher on day one",
-   "company": "Social Worth Technologies (Fibe, formerly EarlySalary)",
-   "founder": "Akshay Mehrotra",
-   "summary": "Fibe's shares opened at ₹175.10 on BSE, 2.18% below the ₹179 IPO price, and at ₹177.95 on NSE. They recovered during the day and closed at ₹193.24 on NSE, about 8% above the issue price, giving a market cap of about ₹7,333 Cr. Fibe made a ₹257 Cr profit in FY26 on about ₹1,585 Cr revenue, and co-founders Akshay Mehrotra and Ashish Goyal sold no shares in the IPO.",
-   "post_idea": "Carousel: 'From red to green in one day.' Slide 1: listed 2% down. Slide 2: closed 8% up. Slide 3: how a salary-advance app started in 2015 reached ₹257 Cr profit. Slide 4: early backer Chiratae made about 9.8X, and the founders didn't sell a single share. End with: 'Would you have held or sold at open?'",
-   "cover": "LISTED IN THE RED. CLOSED **8%** UP. FIBE IS NOW A **₹7,300 CR** COMPANY",
-   "why": "Young Indians use apps like Fibe for salary advances. The 'weak start, strong finish' story is easy to follow, and 'the founders didn't sell' is a confidence angle the audience shares.",
-   "sources": [
-    {
-     "title": "Entrackr: Fibe shares list at discount to IPO price on NSE and BSE",
-     "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299"
-    },
-    {
-     "title": "Inc42: [Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
-     "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/"
-    },
-    {
-     "title": "Business Standard: FIBE shares make weak market debut, list at 2% discount to IPO price",
-     "url": "https://www.business-standard.com/markets/news/fibe-shares-make-weak-market-debut-list-at-2-discount-to-ipo-price-126121700207_1.html"
-    }
-   ],
-   "check": "The closing price and market cap (₹193.24 NSE close, ₹7,332.7 Cr) come from Inc42's 17:35 IST update; check them against the final NSE/BSE close. Inc42 says the stock closed 7.96% above the issue price; 'about 8%' is rounded. Chiratae's ~9.84X return comes from Entrackr only. We already covered Fibe's IPO subscription; this post is only about the listing.",
-   "photo": {
-    "src": "img/news-202612171930-social-worth-technologies-fibe-formerly-earlysalar.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171930-genworks-health",
-   "added": "2026-12-17T19:30",
-   "published": "2026-12-16",
-   "headline": "GenWorks Health raises ₹65 Cr to take medical imaging to small-town India",
-   "company": "GenWorks Health",
-   "founder": "Ganeshprasad S",
-   "summary": "Bengaluru's GenWorks Health raised ₹65 Cr in a round led by its existing investors, Somerset Indus Capital Partners and Evolvence Equity Partners, with Wipro GE Healthcare also investing. Listed pharma distributor Entero Healthcare joined as a strategic minority investor. GenWorks sells medical equipment such as ultrasound machines in 700+ districts, and will use the money for working capital and product availability.",
-   "post_idea": "Single image or 3-slide carousel: 'The startup taking hospital-grade scanners to Tier-2 and Tier-3 India.' Angle: healthcare access beyond the metros. A Wipro GE-backed company reaching 700+ districts.",
-   "cover": "**₹65 CR** TO PUT ULTRASOUND MACHINES IN **700+** DISTRICTS",
-   "why": "A Bharat-focused, mission-driven story. It is also a reminder that boring B2B distribution businesses raise serious money, which suits aspiring founders.",
-   "sources": [
-    {
-     "title": "Entrackr: GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
-     "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
-    },
-    {
-     "title": "Inc42: GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
-     "url": "https://inc42.com/buzz/genworks-health-nets-%E2%82%B965-cr-to-scale-healthcare-solutions-platform/"
-    }
-   ],
-   "check": "No valuation has been disclosed. The FY26 figures (revenue ₹37.5 Cr, up 89%; loss ₹43.8 Cr) and Entero's ₹20 Cr share of the round come from other outlets (Indian Startup News, Entrepreneur India). Confirm them in a filing before using them. I did not open the Inc42 article myself.",
-   "photo": {
-    "src": "img/news-202612171930-genworks-health.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171930-spacerelays",
-   "added": "2026-12-17T19:30",
-   "published": "2026-12-16",
-   "headline": "Skyroot's co-founders back SpaceRelays, a startup building tiny laser links for satellites",
-   "company": "SpaceRelays",
-   "founder": "Manasvi Bhatt, Soumya Pratap Tripathy",
-   "summary": "SpaceRelays, founded in January 2025, raised ₹8.58 Cr (about $1 Mn) in a pre-seed round led by Campus Fund. Dhruva Space and the co-founders of Skyroot Aerospace also invested. The startup is building chip-scale laser communication terminals for low-earth-orbit satellites, which it says could be up to 90% smaller and lighter than current ones.",
-   "post_idea": "Reel or carousel: 'Satellites talking to each other with lasers, built by a startup that's under 2 years old.' Hook: India's space founders (Skyroot) are now investing in the next generation. Explain the tech simply: radio is slow and bulky, a laser on a chip is small and fast.",
-   "cover": "SKYROOT'S FOUNDERS JUST BACKED A **1-YEAR-OLD** SPACE STARTUP: **₹8.58 CR** FOR LASER-LINKED SATELLITES",
-   "why": "Spacetech and deeptech excite students and engineers. 'Founders backing founders' (Skyroot to SpaceRelays) is a strong ecosystem story for young builders.",
-   "sources": [
-    {
-     "title": "Entrackr: SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
-     "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
-    },
-    {
-     "title": "Dealroom news: SpaceRelays raises $1M in pre-seed round led by Campus Fund for satellite laser links",
-     "url": "https://app.dealroom.co/news/feed/spacerelays-raises-1m-in-pre-seed-round-led-by-campus-fund-for-satellite-laser-links"
-    }
-   ],
-   "check": "Entrackr is the only source here from the approved list; the second is an aggregator. Find a YourStory, Inc42 or company press release before publishing. The '90% smaller' figure is the company's own claim and hasn't been tested in hardware yet. No valuation has been disclosed.",
-   "photo": {
-    "src": "img/news-202612171930-spacerelays.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171930-peercheque",
-   "added": "2026-12-17T19:30",
-   "published": "2026-12-17",
-   "headline": "Aakrit Vaish and Miten Sampat's Peercheque pauses new investments after 34 startup bets",
-   "company": "Peercheque",
-   "founder": "Aakrit Vaish, Miten Sampat",
-   "summary": "Peercheque is the early-stage investment syndicate run by Haptik co-founder Aakrit Vaish and Miten Sampat. It has paused new investments after putting ₹41.5 Cr into 34 startups since 2022. Inc42 reports that it told investors it 'cannot give new investments the time they deserve'. The portfolio's reported gross IRR is 45.53%, MOIC is 2.23X and DPI is 0.24X.",
-   "post_idea": "Lesson carousel: 'Why a top angel syndicate just hit pause.' Slides: what Peercheque is → ₹41.5 Cr across 34 startups → the honest reason (no time) → a simple explainer of IRR vs DPI (paper gains vs cash returned, 0.24X) → the lesson: focus beats spreading yourself thin.",
-   "cover": "**34** STARTUP BETS. **₹41.5 CR** DEPLOYED. THEN THEY HIT PAUSE.",
-   "why": "An unusually honest 'we don't have time' admission from well-known operators. It also teaches the audience VC basics (IRR vs DPI) without being a shutdown story.",
-   "sources": [
-    {
-     "title": "Inc42: Aakrit Vaish, Miten Sampat's Peercheque Hits Pause On New Investments After 34 Startup Bets",
-     "url": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/"
-    },
-    {
-     "title": "Chip Dispatch: Peercheque Pauses Investments After 34 Startup Bets",
-     "url": "https://chipdispatch.com/articles/peercheque-pauses-new-investments-after-34-startup-bets"
-    }
-   ],
-   "check": "This is an Inc42 exclusive based on an email to investors. Chip Dispatch is not on the approved outlet list, and there is no official Peercheque statement yet. Wait for a second reputable outlet or a statement from the founders. The reasons reported elsewhere (Vaish's Activate AI fund, Sampat's bigger role at CRED) are not confirmed by Peercheque itself.",
-   "photo": {
-    "src": "img/news-202612171930-peercheque.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171430-incore-semiconductors",
-   "added": "2026-12-17T14:30",
-   "published": "2026-12-17",
-   "headline": "IIT Madras chip startup InCore raises Series A from ENRISSION and Peak XV to build Indian RISC-V and AI chip designs",
-   "company": "InCore Semiconductors",
-   "founder": "G.S. Madhusudan",
-   "summary": "Chennai-based InCore Semiconductors has raised a Series A round. ENRISSION INDIA CAPITAL came in as a new investor, and existing backer Peak XV Partners also invested. The company started in 2018 as a spin-out of IIT Madras's SHAKTI processor project and raised about $3 Mn in seed funding in 2023. It says its SoC Generator can cut chip design time to as little as 4 weeks, compared with 6–8 months the usual way. The size of the round was not disclosed.",
-   "post_idea": "A 5-slide carousel called 'India's chip dream, from an IIT lab'. Slide 1: IIT Madras project → startup. Slide 2: what RISC-V is, explained in one line. Slide 3: '4 weeks vs 6–8 months' design-time comparison. Slide 4: who invested (Peak XV again, plus a new Japan-linked investor). Slide 5: why India needs home-grown chip designers. Close with a question to the audience: 'Would you work at a chip startup or Big Tech?'",
-   "cover": "IIT MADRAS LAB → CHIP STARTUP THAT DESIGNS CHIPS IN **4 WEEKS**, NOT **8 MONTHS**",
-   "why": "Semiconductors and 'Made in India' tech are aspirational topics for young engineers. The IIT origin story and the big speed claim make it easy to share, and Peak XV backing it a second time adds credibility.",
-   "sources": [
-    {
-     "title": "Entrackr: InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
-     "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
-    },
-    {
-     "title": "ENRISSION INDIA CAPITAL press release (Japanese, PR Times): investment in InCore",
-     "url": "https://prtimes.jp/main/html/rd/p/000000019.000160421.html"
-    }
-   ],
-   "check": "The round size and valuation were not disclosed, so don't put a number on the cover. The '4 weeks' figure is the company's own claim. Entrackr says it compares with 6–8 months, while the ENRISSION release reportedly says 1–1.5 years; pick one and attribute it to the company. I opened the Entrackr page in full but only saw the PR Times release in search results, so open it before publishing. Only one reputable Indian outlet (Entrackr) was confirmed; add a second, such as Inc42 or ET, if one appears.",
-   "photo": {
-    "src": "img/news-202612171430-incore-semiconductors.jpg",
-    "credit": "prtimes.jp",
-    "license": "",
-    "from": "https://prtimes.jp/main/html/rd/p/000000019.000160421.html",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171430-hylan-power-one",
-   "added": "2026-12-17T14:30",
-   "published": "2026-12-17",
-   "headline": "Bengaluru deeptech startup Hylan Power One raises ₹10 Cr to make clean power and green hydrogen with CSIR-licensed tech",
-   "company": "Hylan Power One",
-   "founder": "Bharath Srivathsa",
-   "summary": "Hylan Power One, founded in 2023, has raised ₹10 Cr in a round led by YourNest Venture Capital, with Theia Ventures also investing. The startup builds reversible solid oxide cells, using technology licensed from the government lab CSIR-NAL, to generate electricity, syngas and green hydrogen. The money will go towards finishing and testing a 5 kW prototype, hiring engineers and upgrading its factory. It is the second investment from YourNest's new ₹1,500 Cr Fund IV.",
-   "post_idea": "A single-image post plus caption: 'A government lab invention → a 2-year-old startup → ₹10 Cr'. Explain in simple terms what a reversible fuel cell does: one device that can both make power and make hydrogen. End with the founders' names, framed as 'Four founders taking lab tech to market'.",
-   "cover": "4 FOUNDERS TURN GOVT LAB TECH INTO A GREEN HYDROGEN STARTUP: **₹10 CR** RAISED IN YEAR **2**",
-   "why": "Climate tech and green hydrogen are big national themes. The 'lab-to-market' angle shows young people a different route into startups beyond D2C and SaaS.",
-   "sources": [
-    {
-     "title": "Entrackr: YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
-     "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053"
-    },
-    {
-     "title": "YourStory: Startup news and updates, daily roundup (December 17, 2026)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026"
-    }
-   ],
-   "check": "I opened the Entrackr page in full. The YourStory page blocked automated access (403), so I confirmed it only through search snippets; open it manually. The four co-founders, per Entrackr, are Bharath Srivathsa, Jayanth Srivatsa, Achintya Venkat and Sharath Bindiganavile Jayakumar; confirm who is CEO before tagging one 'main founder'. No valuation was disclosed. This is a smaller story, so use it as a filler or Story post rather than a main feed post.",
-   "photo": {
-    "src": "img/news-202612171430-hylan-power-one.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612171430-jewelbox",
-   "added": "2026-12-17T14:30",
-   "published": "2026-12-17",
-   "headline": "Sibling-founded lab-grown diamond brand Jewelbox raises a Physis Capital-led Series A",
-   "company": "Jewelbox",
-   "founder": "Vidita Kochar Jain",
-   "summary": "Kolkata-based Jewelbox, a lab-grown diamond jewellery brand, has raised its Series A led by Physis Capital, according to YourStory's 17 December roundup, which reports the amount as $3.9 Mn. Siblings Vidita Kochar Jain and Nipun Kochar started the brand in 2022. It had earlier raised $3.2 Mn from V3 Ventures in April 2025. Inc42 had earlier reported the company was in talks to raise ₹50 Cr at around a ₹300 Cr valuation.",
-   "post_idea": "A carousel called 'Brother-sister duo vs the mined-diamond industry'. Cover the founding in 2022 → $3.2 Mn pre-Series A → Series A now. Add one slide explaining why lab-grown diamonds cost far less, and end with 'Would you buy a lab-grown diamond?' to drive comments.",
-   "cover": "BROTHER-SISTER DUO'S LAB-GROWN DIAMOND BRAND RAISES **$3.9 MN** SERIES A",
-   "why": "Lab-grown diamonds are a hot consumer trend with Gen Z, sibling-founder stories do well, and the 'cheaper diamonds' angle naturally gets debate in the comments.",
-   "sources": [
-    {
-     "title": "YourStory: Startup news and updates, daily roundup (December 17, 2026)",
-     "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-17-2026"
-    },
-    {
-     "title": "Inc42: Exclusive: Lab-Grown Diamond Brand Jewelbox In Talks To Raise ₹50 Cr",
-     "url": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr"
-    }
-   ],
-   "check": "The $3.9 Mn amount is UNCONFIRMED. It comes only from a YourStory roundup snippet I saw in search; YourStory returned 403, so I could not open the page. Inc42's earlier report said the company was in talks for ₹50 Cr (about $5.2 Mn), which doesn't match. I didn't open the Inc42 article; it came up only in search results. Hold this one until a second outlet or the company confirms the final amount. Also confirm who leads the company and which sibling to name as main founder.",
-   "photo": {
-    "src": "img/news-202612171430-jewelbox.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612170932-go-zero-skky-desserts-kwality-wall-s-india-ltd",
-   "added": "2026-12-17T09:32",
-   "published": "2026-12-17",
-   "headline": "Kwality Wall's signs deal to buy 63.7% of sugar-free ice cream brand Go Zero at a ₹600 Cr valuation",
-   "company": "Go Zero (SKKY Desserts) / Kwality Wall's (India) Ltd",
-   "founder": "Kiran Shah",
-   "summary": "Kwality Wall's (India), the Indian arm of The Magnum Ice Cream Company, has signed a deal to buy 63.7% of SKKY Desserts, which owns Go Zero. The price values Go Zero at ₹600 Cr before the new money comes in, and the deal should close by March 2027. Founder and CEO Kiran Shah started the zero-sugar ice cream brand in 2022 and will keep running it. Go Zero raised only about $6 Mn from investors and expects ₹200–220 Cr in turnover in FY27.",
-   "post_idea": "Carousel called 'From Shark Tank to a ₹600 Cr exit'. Slide 1: Kiran Shah's photo and the deal. Slide 2: the 2022 idea, sugar-free ice cream. Slide 3: growth through Blinkit, Zepto and Instamart. Slide 4: only about $6 Mn raised. Slide 5: why Kwality Wall's wants it (freezers and distribution). End with the lesson: a small funding round, quick-commerce growth and a big buyer.",
-   "cover": "SUGAR-FREE ICE CREAM STARTUP SOLD AT **₹600 CR** VALUATION, AFTER RAISING JUST **$6 MN**",
-   "why": "Indian youth love Shark Tank brands, and the 'big MNC buys a homegrown D2C brand' story always works. Healthy food on quick commerce is a trend young people see on their own phones, and a founder who stays on as CEO makes it feel aspirational.",
-   "sources": [
-    {
-     "title": "Inc42 – Kwality Wall's To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
-     "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/"
-    },
-    {
-     "title": "Business Standard – Kwality Wall's India to buy 63.7% stake in Go Zero at ₹600 crore valuation",
-     "url": "https://www.business-standard.com/companies/news/kwality-wall-s-india-to-buy-63-7-stake-in-go-zero-at-600-crore-valuation-126121700039_1.html"
-    },
-    {
-     "title": "Upstox News – Kwality Wall's to acquire 63.7% stake in Go Zero for ₹600 crore valuation",
-     "url": "https://upstox.com/news/market-news/stocks/kwality-wall-s-to-acquire-63-7-stake-in-go-zero-at-600-crore-valuation-key-details-to-know/article-205181/"
-    }
-   ],
-   "check": "OVERLAP: 'Kwality Wall's in talks to buy a majority stake in Go Zero' was already covered. This is the signed deal with numbers, so post it as 'It's official'. ₹600 Cr is the value before new money (pre-money), not the price paid. The ~₹429.75 Cr cost of the stake and the plan to buy the rest by FY31 come from a trade site only, so don't use them. FY26 turnover of ₹103.3 Cr (vs ₹42.1 Cr in FY25) was in search snippets but not checked on the article page. The Business Standard and Upstox links came from search results and were not opened in full. Inc42 was opened.",
-   "photo": {
-    "src": "img/news-202612170932-go-zero-skky-desserts-kwality-wall-s-india-ltd.jpg",
-    "credit": "inc42.com",
-    "license": "",
-    "from": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
-    "rights": "News photo: copyrighted, use for reference or get permission"
-   }
-  },
-  {
-   "id": "202612170932-green-aero",
-   "added": "2026-12-17T09:32",
-   "published": "2026-12-16",
-   "headline": "Jet-engine startup Green Aero's valuation jumps nearly 6X to ₹575 Cr, and the founder's stake drops below 50%",
-   "company": "Green Aero",
-   "founder": "Prithwish Kundu",
-   "summary": "Company filings show Green Aero raised ₹135.69 Cr in its Series A. Crane Ventures led with ₹66 Cr, joined by 3one4 Capital, pi Ventures and Antler. Entrackr estimates the valuation at about ₹575 Cr, nearly 6X the ₹100 Cr seed valuation, and founder Prithwish Kundu now owns 45.32%. The IIT Delhi spinout builds Indian jet engines and combat drones, and earned ₹1.32 Cr in revenue in FY26 (₹33 lakh in FY25).",
-   "post_idea": "Reel or carousel: 'He left a US national lab to build India's own jet engines.' Show Kundu's path (Argonne National Laboratory, then an IIT Delhi spinout in 2023), the ₹100 Cr to ₹575 Cr valuation jump, and then a lesson on dilution: why owning 45% of a much bigger company can still be a good deal.",
-   "cover": "IIT DELHI SPINOUT BUILDING JET ENGINES: VALUATION UP **6X** TO **₹575 CR**",
-   "why": "Defence and 'Made in India' deeptech is very popular with young Indian audiences. It also explains founder dilution, a concept young founders want to understand, and there is a clear 'returned to build for India' angle.",
-   "sources": [
-    {
-     "title": "Entrackr – Decoding: Green Aero's valuation surges nearly 6X to Rs 575 Cr in Series A; founder stake falls below 50%",
-     "url": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245"
-    },
-    {
-     "title": "Entrepreneur India – Green Aero Raises USD 14 Mn Series A Led by Crane Ventures",
-     "url": "https://india.entrepreneur.com/business-news/green-aero-raises-usd-14-mn-series-a-led-by-crane-ventures"
-    },
-    {
-     "title": "BW Disrupt – Green Aero Raises $14 Mn From Crane Ventures, 3one4 Capital & Others",
-     "url": "https://www.bwdisrupt.com/article/green-aero-raises-14-mn-from-crane-ventures-3one4-capital-others-635282"
-    }
-   ],
-   "check": "The $14 Mn round itself was announced on 26 Nov 2026. What's new on 16 Dec is the filing data: valuation, founder stake and revenue. The ₹575 Cr valuation is Entrackr's estimate, and only Entrackr reports the stake and revenue figures. Don't call this 'just raised'; frame it as 'filings reveal'. Entrackr was opened (by a web-reading sub-agent). The Entrepreneur and BW Disrupt links came from search results.",
-   "photo": {
-    "src": "img/news-202612170932-green-aero.jpg",
-    "credit": "entrackr.com",
-    "license": "",
-    "from": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
     "rights": "News photo: copyrighted, use for reference or get permission"
    }
   }
