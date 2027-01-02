@@ -1,6 +1,134 @@
 {
- "updated": "2027-01-02T09:30",
+ "updated": "2027-01-02T14:30",
  "items": [
+  {
+   "id": "202701021430-adani-group",
+   "added": "2027-01-02T14:30",
+   "published": "2027-01-01",
+   "headline": "Gautam Adani commits ₹2.5 lakh Cr to nuclear power and $100 Bn to AI data centres in his New Year message",
+   "company": "Adani Group",
+   "founder": "Gautam Adani",
+   "summary": "In his New Year message to employees, Gautam Adani named five 'generational bets': nuclear power, AI infrastructure, renewable energy, aluminium and aircraft manufacturing. The group plans over ₹2.5 lakh Cr for 10 GW of nuclear power. It has also committed $100 Bn for 5 GW of green-powered AI data centres by 2035, with 3 GW targeted by 2030.",
+   "post_idea": "Carousel: 'Adani's 5 bets for the next decade', one slide per bet with its number. Close on his quote: 'India must be a sovereign creator of intelligence and not a tenant on someone else's algorithms.'",
+   "cover": "ADANI IS BETTING **₹2.5 LAKH CR** ON NUCLEAR AND **$100 BN** ON AI",
+   "why": "Very large numbers, a name everyone knows and a quotable line on AI. The five-bet list is easy to save and share.",
+   "sources": [
+    {
+     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push (BusinessLine)",
+     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
+    },
+    {
+     "title": "Adani bets ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion (Mint)",
+     "url": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html"
+    }
+   ],
+   "check": "These are long-term plans, not money already spent. This is a big business group, not a startup, so confirm it fits the page. Both reports appear to draw on the same PTI copy. Keep the post neutral and off politics.",
+   "photo": {
+    "src": "img/news-202701021430-adani-group.jpg",
+    "credit": "thehindubusinessline.com",
+    "license": "",
+    "from": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701021430-indian-edtech-sector-inc42-data",
+   "added": "2027-01-02T14:30",
+   "published": "2027-01-02",
+   "headline": "Edtech funding in India falls 39% to $91 Mn in 2026, with just 16 deals",
+   "company": "Indian edtech sector (Inc42 data)",
+   "founder": "",
+   "summary": "Indian edtech startups raised $91.1 Mn in 2026, down 39% from $149.5 Mn in 2025, according to Inc42. Deals fell from 20 to 16. Edtech got about 0.8% of all startup funding, compared with 8.8% in 2022.",
+   "post_idea": "Data carousel: 'What happened to Indian edtech?' Show the share of funding falling from 8.8% to 0.8%, then the different paths: BYJU'S in insolvency, Unacademy bought by upGrad, PhysicsWallah listed. End with a question: would you start an edtech company today?",
+   "cover": "INDIAN EDTECH RAISED JUST **$91 MN** IN 2026, DOWN **39%**",
+   "why": "Most of the young audience has used these apps. The fall is easy to see in one chart and invites comments.",
+   "sources": [
+    {
+     "title": "Edtech's Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn (Inc42)",
+     "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/"
+    },
+    {
+     "title": "India's EdTech Sector Moves from Funding-Led Growth to Model-Led Consolidation: Tracxn (Entrepreneur India, Sept 2026)",
+     "url": "https://india.entrepreneur.com/business-news/indias-edtech-sector-moves-from-funding-led-growth-to-model-led-consolidation-tracxn"
+    }
+   ],
+   "check": "The $91.1 Mn, 39% and 16-deal figures come from Inc42 only. Tracxn supports the downward trend but counts differently: $214 Mn across 36 rounds in just the first eight months of 2026. Write 'according to Inc42' on the post and do not mix the two sets. The BYJU'S insolvency status is from the September report, so recheck it.",
+   "photo": {
+    "src": "img/news-202701021430-indian-edtech-sector-inc42-data.jpg",
+    "credit": "inc42.com",
+    "license": "",
+    "from": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701021430-zscaler",
+   "added": "2027-01-02T14:30",
+   "published": "2027-01-01",
+   "headline": "From a Himachal village without electricity to a $43.9 Bn deal: the Jay Chaudhry story",
+   "company": "Zscaler",
+   "founder": "Jay Chaudhry",
+   "summary": "Mint has profiled Jay Chaudhry, who grew up in a farming family in Panoh village, Himachal Pradesh, and studied at IIT (BHU) Varanasi. CrowdStrike has agreed to buy Zscaler, the cybersecurity company he founded, in an all-stock deal valued at about $43.9 Bn. He will keep leading the Zscaler business and join CrowdStrike's board after the deal closes.",
+   "post_idea": "Founder-journey carousel: kerosene lamps and a nearly 4 km walk to school, IIT, the US in 1980, leaving his corporate career in 1996, putting about $500,000 of family savings into SecureIT, then Zscaler and the $43.9 Bn deal.",
+   "cover": "HE STUDIED UNDER A KEROSENE LAMP. HIS COMPANY IS BEING BOUGHT FOR **$43.9 BN**",
+   "why": "A clear small-village-to-global-founder story with an Indian college link and one huge number. This format usually gets saves and shares.",
+   "sources": [
+    {
+     "title": "Who is Jay Chaudhry? The IIT graduate who built Zscaler (Mint)",
+     "url": "https://www.livemint.com/companies/people/who-is-jay-chaudhry-iit-graduate-who-built-zscaler-43-9-billion-cybersecurity-empire-11798805360901.html"
+    },
+    {
+     "title": "CrowdStrike to Acquire Zscaler (company press release)",
+     "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
+    },
+    {
+     "title": "CrowdStrike to buy Zscaler in $44 billion deal (CNBC)",
+     "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"
+    }
+   ],
+   "check": "The profile is fresh, but the deal was announced on 23 Nov 2026. Mint says Zscaler 'was acquired', but the deal has not closed and still needs approvals, so write 'is being bought' or 'agreed to'. The childhood and savings details come from Mint only.",
+   "photo": {
+    "src": "img/news-202701021430-zscaler.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/people/who-is-jay-chaudhry-iit-graduate-who-built-zscaler-43-9-billion-cybersecurity-empire-11798805360901.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
+  {
+   "id": "202701021430-shoffr",
+   "added": "2027-01-02T14:30",
+   "published": "2027-01-01",
+   "headline": "Electric cab startup Shoffr's shutdown: 250+ cars, 3 lakh+ rides, then the cash ran out",
+   "company": "Shoffr",
+   "founder": "Vikas Bardia",
+   "summary": "Mint has looked at what went wrong at premium electric cab startup Shoffr, which stopped services in Delhi on 1 December and Bengaluru on 6 December. Co-founder Vikas Bardia blamed a working capital shortage and failed fundraising. A March 2026 deal to lease 70 more cars also went wrong after Karnataka changed its EV road tax and demand in Hyderabad stayed weak.",
+   "post_idea": "Lesson carousel: 'How one 70-car deal hurt a startup'. Timeline: 2 cars in 2022, about $1.1 Mn from 115 customers in 2024, 250+ cars, the 70-car lease, the tax change, Hyderabad, shutdown. Last slide: three lessons on cash, expansion and shareholder disputes.",
+   "cover": "FROM **2 CARS** TO **250+**. THEN SHOFFR RAN OUT OF CASH",
+   "why": "Honest failure stories with a clear chain of events teach something, and many Bengaluru and Delhi followers may know the service.",
+   "sources": [
+    {
+     "title": "After Shoffr, can debt-backed mobility fleets make the math work? (Mint)",
+     "url": "https://www.livemint.com/companies/after-shoffr-can-debt-backed-mobility-fleets-make-the-math-work-11798617556996.html"
+    },
+    {
+     "title": "Shoffr shuts down: How a failed expansion, funding crunch and founder dispute brought EV cab startup to a halt (WION Drive)",
+     "url": "https://www.wiondrive.com/news/shoffr-shutdown-funding-crisis-nclt-dispute-37573/"
+    },
+    {
+     "title": "Who is Vikas Bardia? Shoffr founder's background and startup lessons (News24)",
+     "url": "https://news24online.com/business/who-is-vikas-bardia-shoffr-founders-journey-from-global-finance-to-ev-startup-and-lessons-from-its-shutdown/965879"
+    }
+   ],
+   "check": "The shutdown was announced on 24 Dec 2026; only the Mint analysis is from the last 36 hours, and just its free opening part was read. The reasons are mainly the founder's own account. Fleet and ride numbers are company claims. There is a shareholder dispute before the NCLT, so do not blame any person. The founders say they hope to revive the company.",
+   "photo": {
+    "src": "img/news-202701021430-shoffr.jpg",
+    "credit": "livemint.com",
+    "license": "",
+    "from": "https://www.livemint.com/companies/after-shoffr-can-debt-backed-mobility-fleets-make-the-math-work-11798617556996.html",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   }
+  },
   {
    "id": "202701020930-dunkin-india-jubilant-foodworks",
    "added": "2027-01-02T09:30",
