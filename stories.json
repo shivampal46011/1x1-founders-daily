@@ -1,6 +1,416 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "stories": [
+  {
+   "id": "2027-01-02-nidhi-singh",
+   "date": "2027-01-02",
+   "founder": "Nidhi Singh",
+   "company": "Samosa Singh",
+   "angle": "Bet everything",
+   "status": "verified",
+   "cover": "SHE GAVE UP A **₹30 LAKH SALARY**. THE COUPLE **SOLD THEIR ₹80 LAKH HOME** TO SELL SAMOSAS → A BRAND VALUED AT ABOUT **₹200 CRORE**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "October **2015**, Bengaluru. A principal scientist at Biocon resigns from his job. He is not joining another lab. He wants to sell samosas..."
+    },
+    {
+     "visual": "Photo: a plate of hot samosas on a steel counter at an Indian snack shop",
+     "text": "His wife works in business development at a US pharma company. Her pay will reach about **₹30 lakh** a year. So why would a couple like this bet on a street snack?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "She is **Nidhi Singh**. He is Shikhar Veer Singh. They met studying biotechnology at Kurukshetra University and married in **2010**. Burgers and pizzas have big chains. Why doesn't the samosa?"
+    },
+    {
+     "visual": "Photo: a small commercial kitchen with a cook folding samosas by hand",
+     "text": "February **2016**. Their first Samosa Singh outlet opens in Bengaluru, paid for with their own savings. The kitchen is just **300 sq ft**. Then a very big order arrives..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "It is a bulk corporate order, and the tiny kitchen cannot handle it. They need a bigger one, and that needs money. They own one thing worth selling."
+    },
+    {
+     "visual": "Photo: an empty new apartment living room with keys on the floor",
+     "text": "Their own home. It is a customised four-bedroom flat in Yelahanka. They list it online and sell it for about **₹80 lakh**. There is no easy way back now."
+    },
+    {
+     "visual": "White text slide",
+     "text": "The money goes into a bigger kitchen in **Electronic City**. They rework the dough so the samosa stays crisp. Nidhi leaves her job too and joins full-time. Then Covid hits."
+    },
+    {
+     "visual": "Photo: a delivery rider collecting a food parcel from a cloud kitchen",
+     "text": "**2020**. Nidhi later says revenue fell to almost zero overnight. They turn to online delivery and cloud kitchens to reach people at home. Can a samosa brand survive this?"
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "It does. Samosa Singh reports about **₹18 crore** revenue in FY25. It is still loss-making, but valued at about **₹200 crore**. They sold their home and built a home for the samosa."
+    }
+   ],
+   "caption": "They sold their home to sell samosas.\n\nHe quit his job as a principal scientist in 2015.\nThe first outlet opened in Bengaluru in 2016.\nA bulk order was too big for their tiny kitchen.\nSo they sold their flat for about ₹80 lakh.\nShe left a job paying about ₹30 lakh a year.\nCovid took revenue to almost zero, and they rebuilt online.\n\nToday Samosa Singh is valued at about ₹200 crore.\nSometimes the big idea is already on your plate.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#SamosaSingh #NidhiSingh #IndianFounders #WomenFounders #StartupIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "The ₹80 lakh gamble: How a Bengaluru couple turned samosas into a ₹200 crore business",
+     "url": "https://www.businesstoday.in/india/story/the-rs80-lakh-gamble-how-a-bengaluru-couple-turned-samosas-into-a-rs200-crore-business-566366-2026-11-08"
+    },
+    {
+     "title": "They chucked their corporate jobs to sell samosas and built a Rs 45 crore turnover brand",
+     "url": "https://www.theweekendleader.com/Video/3155/samosa-dreams.html"
+    },
+    {
+     "title": "How Two Bengaluru Scientists Built a Rs 45-Crore Samosa Empire From a 300 Sq-Ft Kitchen",
+     "url": "https://www.thebetterindia.com/313009/bengaluru-couple-nidhi-shikhar-start-samosa-singh-brand-of-crispy-chaat-snacks/"
+    },
+    {
+     "title": "Samosa Singh Co-Founder Nidhi Singh Reveals The Story Behind Turning A Popular Street Food Into A Brand",
+     "url": "https://www.freepressjournal.in/weekend/samosa-singh-co-founder-nidhi-singh-reveals-the-story-behind-turning-a-popular-street-food-into-a-brand"
+    }
+   ],
+   "checks": [
+    "₹200 crore is a VALUATION (after a January 2025 funding extension), not revenue. The only full article opened that states it is Business Today, which relies largely on Moneycontrol and Tracxn. The Moneycontrol page could not be opened.",
+    "FY25 revenue of ₹18 crore and the estimated ₹5.7 crore loss come from Business Today only.",
+    "The widely shared ₹45 crore figure was a January 2023 projection in The Weekend Leader. Later reported revenue is far lower, so it is left out.",
+    "Nidhi's exit year differs: about 2016 (The Better India) or 2017 (The Weekend Leader). No year is given on the slide, and its order against the flat sale is not confirmed.",
+    "The year of the flat sale was not found.",
+    "The 300 sq ft kitchen is from The Better India only. The Covid revenue fall is from Nidhi's Free Press Journal interview only, and the 2020 date on that slide is inferred from Covid.",
+    "The Weekend Leader says they lived in the flat for only one day. Left out because no second source opened confirms it.",
+    "Samosa sales numbers conflict widely (30,000 a month against 50,000 a day), so none are used."
+   ],
+   "photo": {
+    "src": "img/2027-01-02-nidhi-singh.jpg",
+    "credit": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "from": "https://en.wikipedia.org/wiki/Nidhi_Singh",
+    "rights": "Free licence: credit the author when posting"
+   },
+   "slide_imgs": [
+    "slides/2027-01-02-nidhi-singh/01.jpg",
+    "slides/2027-01-02-nidhi-singh/02.jpg",
+    "slides/2027-01-02-nidhi-singh/03.jpg",
+    "slides/2027-01-02-nidhi-singh/04.jpg",
+    "slides/2027-01-02-nidhi-singh/05.jpg",
+    "slides/2027-01-02-nidhi-singh/06.jpg",
+    "slides/2027-01-02-nidhi-singh/07.jpg",
+    "slides/2027-01-02-nidhi-singh/08.jpg",
+    "slides/2027-01-02-nidhi-singh/09.jpg",
+    "slides/2027-01-02-nidhi-singh/10.jpg"
+   ]
+  },
+  {
+   "id": "2027-01-02-t-sathish-kumar",
+   "date": "2027-01-02",
+   "founder": "T. Sathish Kumar",
+   "company": "Milky Mist",
+   "angle": "Young founder",
+   "status": "verified",
+   "cover": "HE LEFT SCHOOL AT **16** AND CARRIED **10 KG OF PANEER** TO BENGALURU IN A BAG → A DAIRY COMPANY WITH A **₹1,553 CRORE IPO**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Erode, Tamil Nadu, the **1980s**. Two brothers run a small powerloom unit. It shuts down. So they try something new: buying milk, chilling it and sending it to Bengaluru..."
+    },
+    {
+     "visual": "Photo: old aluminium milk cans being loaded on a truck in rural Tamil Nadu",
+     "text": "They send nearly **3,000 litres** of milk. But margins are thin. By **1992**, the milk business has closed too. Who in the family will try again?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "The son. **T. Sathish Kumar** is only **16** when he leaves school to step into the struggling family business. Then he notices something odd about one customer."
+    },
+    {
+     "visual": "Photo: fresh white paneer blocks on a steel tray",
+     "text": "A buyer in Bengaluru is not selling their milk as milk. He turns it into paneer and sells it to hotels. Why not make the paneer themselves?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "There is one problem. Nobody in the family knows how to make paneer commercially. He boils milk, adds vinegar and tests. Many attempts fail, and milk is wasted. He keeps going."
+    },
+    {
+     "visual": "Photo: a young man holding a cloth bag at an Indian bus stand, seen from behind",
+     "text": "**1993**. The first batch is ready: just **10 kg**. He carries it to Bengaluru in a bag, and it finds its way to hotels. Will they want more?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "They do. Orders grow to **50-100 kg** a day. In **1995** he makes the big call: stop selling liquid milk completely and bet on paneer. But hotels are only the start..."
+    },
+    {
+     "visual": "Photo: packed paneer and curd in a supermarket chiller in India",
+     "text": "In **1997** he goes after retail shops. In **2010** comes the first TV ad. Curd, ghee, butter and ice cream join the paneer, and a **55-acre** plant comes up in Perundurai."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "August **2026**. Milky Mist lists on the stock exchange after a **₹1,553 crore** IPO. The ₹140 share opens at **₹165**. It all began with 10 kg of paneer in a bag."
+    }
+   ],
+   "caption": "He carried his first 10 kg of paneer to Bengaluru in a bag.\n\nThe family's powerloom unit shut down.\nThen their milk business closed too.\nAt 16, he left school to step in.\nHe taught himself to make paneer, one failed batch at a time.\nIn 1995 he stopped selling liquid milk and bet on paneer.\n\nIn August 2026, Milky Mist listed after a ₹1,553 crore IPO.\nStart with the 10 kg you can carry.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#MilkyMist #SathishKumar #IndianFounders #Erode #StartupIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Milky Mist IPO: Sathish Kumar Sold 10 Kg Paneer, Here's How Did A School Dropout Build A ₹10,778-Crore Company?",
+     "url": "https://www.freepressjournal.in/business/milky-mist-ipo-sathish-kumar-sold-10-kg-paneer-heres-how-did-a-school-dropout-build-a-10778-crore-company"
+    },
+    {
+     "title": "Milky Mist's Rise from Small Beginnings to IPO Plans as Turnover Crosses Rs 2300 Crore",
+     "url": "https://www.theweekendleader.com/Video/3346/milky-mist-growth-story.html"
+    },
+    {
+     "title": "He quit school at 16. Now his paneer empire is going public with a ₹2,035 crore IPO",
+     "url": "https://www.businesstoday.in/markets/ipo-corner/story/he-quit-school-at-16-now-his-paneer-empire-is-going-public-with-a-rs2035-crore-ipo-486443-2025-07-26"
+    },
+    {
+     "title": "Milky Mist Dairy Food shares make a decent market debut; stock lists at 18% premium of NSE, BSE",
+     "url": "https://www.businesstoday.in/markets/stocks/story/milk-mist-dairy-food-shares-make-a-decent-market-debut-stock-lists-at-18-premium-of-nse-bse-549702-2026-08-18"
+    },
+    {
+     "title": "Milky Mist IPO Listing: Shares Jump 30% From Issue Price, Hit Upper Circuit",
+     "url": "https://www.outlookbusiness.com/markets/milky-mist-ipo-listing-shares-jump-30-from-issue-price-hit-upper-circuit"
+    }
+   ],
+   "checks": [
+    "The year he left school differs: 1994 (Business Today) or around 1992 (The Weekend Leader). Only his age is used.",
+    "First paneer is 1993 in two articles, but Wikipedia says 1994.",
+    "1997 is the brand launch in Free Press Journal and the retail entry in The Weekend Leader, which dates the Milky Mist brand to 2010. The slide mentions retail only.",
+    "The many failed batches are from Free Press Journal only. The Weekend Leader says he refined the taste and texture.",
+    "The Weekend Leader says 3,000 litres a day. Free Press Journal gives no time period, so none is stated.",
+    "₹1,553 crore is the IPO size, including a ₹125 crore offer for sale. It is not revenue or the company's value. The ₹2,035 crore in the 2025 headline was the earlier plan.",
+    "Free Press Journal gives 2026 revenue of ₹3,145.01 crore and a valuation of ₹10,778 crore. Both are left off the slides as only one opened source gives them.",
+    "₹165 was the opening price on 18 August 2026. Check the current price before adding any share price claim."
+   ],
+   "photo": {
+    "src": "img/2027-01-02-t-sathish-kumar.jpg",
+    "credit": "freepressjournal.in",
+    "license": "",
+    "from": "https://www.freepressjournal.in/business/milky-mist-ipo-sathish-kumar-sold-10-kg-paneer-heres-how-did-a-school-dropout-build-a-10778-crore-company",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2027-01-02-t-sathish-kumar/01.jpg",
+    "slides/2027-01-02-t-sathish-kumar/02.jpg",
+    "slides/2027-01-02-t-sathish-kumar/03.jpg",
+    "slides/2027-01-02-t-sathish-kumar/04.jpg",
+    "slides/2027-01-02-t-sathish-kumar/05.jpg",
+    "slides/2027-01-02-t-sathish-kumar/06.jpg",
+    "slides/2027-01-02-t-sathish-kumar/07.jpg",
+    "slides/2027-01-02-t-sathish-kumar/08.jpg",
+    "slides/2027-01-02-t-sathish-kumar/09.jpg",
+    "slides/2027-01-02-t-sathish-kumar/10.jpg"
+   ]
+  },
+  {
+   "id": "2027-01-02-aravind-sanka",
+   "date": "2027-01-02",
+   "founder": "Aravind Sanka",
+   "company": "Rapido",
+   "angle": "Comeback",
+   "status": "verified",
+   "cover": "ONE **FAILED TRUCK STARTUP**. **75 INVESTOR REJECTIONS** → **43 LAKH RIDES A DAY**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "**2014**, Bengaluru. An IIT graduate working at Flipkart and his school friend at Samsung want to build something of their own. Their first idea is not bikes. It is trucks..."
+    },
+    {
+     "visual": "Photo: mini goods trucks stuck in heavy Bengaluru traffic",
+     "text": "Their startup, theKarrier, helps people book mini trucks inside the city. Customers come. But scaling is hard, and credit is a constant problem. Within about a year, they have to choose."
+    },
+    {
+     "visual": "White text slide",
+     "text": "**Aravind Sanka** and his co-founders, Pavan Guntupalli and Rishikesh S.R., let the truck idea go. But sitting in Bengaluru's traffic, they have noticed something."
+    },
+    {
+     "visual": "Photo: a motorbike slipping between cars in a Bengaluru traffic jam",
+     "text": "Trucks, cars and autos are stuck. Two-wheelers slip through. What if anyone could book a seat on a bike? In **2015**, they start Rapido. Now they need money."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Investors say no. Then no again. Uber and Ola are rich and already everywhere, so who needs a third player? The founders are turned down as many as **75 times**."
+    },
+    {
+     "visual": "Photo: an empty meeting room with a laptop and chairs",
+     "text": "**2016**. The door finally opens. Hero MotoCorp chairman Pawan Munjal is among the early backers. Rapido starts to grow. Then the law catches up with it..."
+    },
+    {
+     "visual": "White text slide",
+     "text": "Bikes are seized in several cities. In July **2019**, the Madras High Court bans Rapido across **Tamil Nadu**. The ban is lifted in August. Months later, an even bigger stop arrives."
+    },
+    {
+     "visual": "Photo: an empty Indian city road during the 2020 lockdown",
+     "text": "**2020**. Lockdown. Rapido shifts to delivering essentials, then launches autos. Later it makes a bold change: many drivers pay a small daily fee instead of a cut from every ride."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "By July **2025**, Rapido reports **43 lakh rides** a day. In May **2026**, it is valued at $3 billion, roughly **₹28,000 crore**. 75 people said no. Lakhs now say yes every day."
+    }
+   ],
+   "caption": "75 rejections. One failed startup. Then Rapido.\n\nThey left good jobs to build a truck booking startup.\nIt did not work out.\nStuck in traffic, they noticed that bikes kept moving.\nInvestors turned them down as many as 75 times.\nThen came bike seizures, a state ban and a lockdown.\n\nBy July 2025, Rapido reported 43 lakh rides a day.\nA no is only the end if you stop asking.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Rapido #AravindSanka #IndianFounders #StartupIndia #NeverGiveUp #1x1Founders",
+   "sources": [
+    {
+     "title": "Rapido Flips the Formula of India's Consumer Tech Unicorns to Disrupt the Uber-Ola Duopoly",
+     "url": "https://www.outlookbusiness.com/magazine/rapido-flips-the-formula-of-indias-consumer-tech-unicorns-to-disrupt-the-uber-ola-duopoly"
+    },
+    {
+     "title": "How Rapido has disrupted the ride-hailing business with its unique business model and offerings",
+     "url": "https://businesstoday.in/magazine/deep-dive/story/how-rapido-has-disrupted-the-ride-hailing-business-with-its-unique-business-model-and-offerings-412236-2024-01-08"
+    },
+    {
+     "title": "Rapido At 10: The Ride To The INR 1,000 Cr Club",
+     "url": "https://inc42.com/startups/rapido-10-years-decade-1000-cr-revenue-club/"
+    },
+    {
+     "title": "Can 6,000 Cr Rapido Win India's 2L Cr Shared Mobility Rollercoaster?",
+     "url": "https://ajuniorvc.com/rapido-case-study-startup-story-ola-uber-competition-economics"
+    },
+    {
+     "title": "Aravind Sanka: How Rapido's Co-founder is Reshaping Urban Mobility in India",
+     "url": "https://startuptalky.com/aravind-sanka-success-story/"
+    },
+    {
+     "title": "Rapido (company)",
+     "url": "https://en.wikipedia.org/wiki/Rapido_(company)"
+    }
+   ],
+   "checks": [
+    "₹28,000 crore is our own rough conversion of $3 billion at about ₹94 per dollar. Check the rate before posting, or show only $3 billion.",
+    "The May 2026 valuation was read in full on StartupTalky. MediaNama and YourStory search results report the same, but those pages were blocked.",
+    "43 lakh rides a day is a company figure for July 2025, found in Outlook Business only.",
+    "Rejections are reported as 'as many as 75', '75' and 'over 75'.",
+    "Why theKarrier ended differs. Business Today calls it failed and, like A Junior VC, cites scaling and credit problems. StartupTalky says it was growing and close to a Series A, but the founders lacked a sense of purpose.",
+    "theKarrier's start is 2014 in most sources, but StartupTalky's profile says November 2015.",
+    "The 2014 opening compresses events. The exact dates they left Flipkart and Samsung were not found.",
+    "Some articles call Munjal the first investor. Others list several early backers, so the slide says 'among the early backers'.",
+    "The month the Tamil Nadu ban was lifted is from Wikipedia only.",
+    "Rapido was still loss-making in FY25: ₹258 crore net loss on ₹934 crore operating revenue (StartupTalky).",
+    "A December 2022 Pune police case over bike taxis named Sanka as co-accused (StartupTalky). Left off the slides; its current status was not checked.",
+    "These source links didn't open when checked: Can 6,000 Cr Rapido Win India's 2L Cr Shared Mobility Rollercoaster?. Confirm the facts elsewhere."
+   ],
+   "photo": {
+    "src": "img/2027-01-02-aravind-sanka.jpg",
+    "credit": "outlookbusiness.com",
+    "license": "",
+    "from": "https://www.outlookbusiness.com/magazine/rapido-flips-the-formula-of-indias-consumer-tech-unicorns-to-disrupt-the-uber-ola-duopoly",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2027-01-02-aravind-sanka/01.jpg",
+    "slides/2027-01-02-aravind-sanka/02.jpg",
+    "slides/2027-01-02-aravind-sanka/03.jpg",
+    "slides/2027-01-02-aravind-sanka/04.jpg",
+    "slides/2027-01-02-aravind-sanka/05.jpg",
+    "slides/2027-01-02-aravind-sanka/06.jpg",
+    "slides/2027-01-02-aravind-sanka/07.jpg",
+    "slides/2027-01-02-aravind-sanka/08.jpg",
+    "slides/2027-01-02-aravind-sanka/09.jpg",
+    "slides/2027-01-02-aravind-sanka/10.jpg"
+   ]
+  },
+  {
+   "id": "2027-01-02-balvant-parekh",
+   "date": "2027-01-02",
+   "founder": "Balvant Parekh",
+   "company": "Pidilite Industries (Fevicol)",
+   "angle": "Small trader start",
+   "status": "verified",
+   "cover": "**1954**: TWO BROTHERS START A SMALL TRADING BUSINESS IN MUMBAI → **₹14,553 CRORE** A YEAR AND THE GLUE ALL INDIA KNOWS, **FEVICOL**",
+   "slides": [
+    {
+     "visual": "White text slide",
+     "text": "Mahuva, a small town in **Gujarat**, the 1920s. A boy is born who will be sent to Mumbai to study law. He will never practise it..."
+    },
+    {
+     "visual": "Photo: a busy Bombay street in the 1940s, black and white",
+     "text": "He is drawn to business instead. He works at a dyeing and printing press. Later he gets his break with a firm that represents Hoechst, a German chemical company. What will he do with it?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "In **1954**, **Balvant Parekh** and his brother Sushil start their own business at Jacob Circle, **Mumbai**. They begin as small traders, then make pigment emulsions for textile printing. But another trade has a bigger problem."
+    },
+    {
+     "visual": "Photo: an Indian carpenter working with wood and a pot of hot glue",
+     "text": "Carpenters are using animal glue. It comes as hard cakes that must be melted over a fire. It is messy, and it smells. Could there be a better way to join wood?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "**1959**. The brothers make a white synthetic glue that is ready to use straight from the container. They call it **Fevicol**. Now comes the harder part: who will change an old habit?"
+    },
+    {
+     "visual": "Photo: a carpenter applying white glue to a wooden joint",
+     "text": "Most companies would push it through retail shops. They go straight to the **carpenters** instead, and show them how to use it. Glue has no famous brands. Can this one become a name?"
+    },
+    {
+     "visual": "White text slide",
+     "text": "Demand grows. In **1963** they open a plant at Kondivita, Mumbai. Around **1970** comes a small 30-gram tube. Now Fevicol is not only for carpenters..."
+    },
+    {
+     "visual": "Photo: schoolchildren doing paper craft with white glue",
+     "text": "It reaches schools in the early **1970s**, and homes too. Then come the two elephants on the logo and the funny ads. A plain white glue becomes a word every Indian knows."
+    },
+    {
+     "visual": "White text slide, orange end dot",
+     "text": "Balvant Parekh died in **2013**. His company, Pidilite, made **₹14,553 crore** in revenue in FY26. He made glue for carpenters, and it stuck to the whole country."
+    }
+   ],
+   "caption": "Before Fevicol, carpenters had to melt their glue over a fire.\n\nHe studied law but chose business.\nIn 1954, he and his brother began as small traders in Mumbai.\nIn 1959, they made a ready-to-use white glue.\nThey took it straight to carpenters, not shops.\nThen it reached schools and homes across India.\n\nPidilite's revenue in FY26: ₹14,553 crore.\nSolve one small problem so well that nobody forgets your name.\n\nFollow @1x1founders for one Indian founder story every day.",
+   "hashtags": "#Fevicol #BalvantParekh #Pidilite #IndianFounders #MadeInIndia #1x1Founders",
+   "sources": [
+    {
+     "title": "Fevicol through the Ages (About – Fevicol)",
+     "url": "https://fevicol.in/about/"
+    },
+    {
+     "title": "Balvant Parekh: Fevicol Founder's Life Story",
+     "url": "https://www.capitalvia.com/stories/balvant-parekh-biography-life-story/"
+    },
+    {
+     "title": "Bonding with a brand",
+     "url": "https://international.wisc.edu/bonding-with-a-brand/"
+    },
+    {
+     "title": "Balvant Parekh",
+     "url": "https://en.wikipedia.org/wiki/Balvant_Parekh"
+    },
+    {
+     "title": "Pidilite FY26 report honours Piyush Pandey’s creative legacy",
+     "url": "https://thefoundermedia.com/pidilite-fy26-report-honours-piyush-pandeys-creative-legacy/"
+    },
+    {
+     "title": "Pidilite Industries Q4 FY26: Robust Growth Momentum Continues Despite Premium Valuation",
+     "url": "https://www.marketsmojo.com/news/result-analysis/pidilite-industries-q4-fy26-robust-growth-momentum-continues-despite-premium-valuation-3981689"
+    }
+   ],
+   "checks": [
+    "The popular 'peon who slept in a warehouse' story is LEFT OUT on purpose. CapitalVia traces it to one unsourced obituary and says nobody has shown he was ever literally a peon.",
+    "Also left out as thinly sourced: leaving college for the Quit India Movement, and refusing law because it needed lies.",
+    "Birth year differs: 1924 (Pidilite's founder page, as cited by CapitalVia) or 1925 (Wikipedia). The slide says 'the 1920s'.",
+    "Sources differ on whether he completed a law degree. The slide only says he was sent to study law and never practised.",
+    "Revenue of ₹14,553 crore is FY26 consolidated revenue from operations. MarketsMojo shows ₹14,600.83 crore for the same year.",
+    "The Pidilite name dates from 1990 according to company certificates cited by CapitalVia. Wikipedia says 1959, so no naming date is used.",
+    "The detail about melting animal glue over a fire is from CapitalVia only. Fevicol's own page confirms only that it replaced animal glue.",
+    "The printing press job traces back to a single obituary, repeated by other sites.",
+    "The early 1970s entry into schools is from the University of Wisconsin interview with Apurva Parekh only.",
+    "YourStory's article and Economic Times pages could not be opened. The Forbes India detail was seen only as quoted by CapitalVia."
+   ],
+   "photo": {
+    "src": "img/2027-01-02-balvant-parekh.jpg",
+    "credit": "capitalvia.com",
+    "license": "",
+    "from": "https://www.capitalvia.com/stories/balvant-parekh-biography-life-story/",
+    "rights": "News photo: copyrighted, use for reference or get permission"
+   },
+   "slide_imgs": [
+    "slides/2027-01-02-balvant-parekh/01.jpg",
+    "slides/2027-01-02-balvant-parekh/02.jpg",
+    "slides/2027-01-02-balvant-parekh/03.jpg",
+    "slides/2027-01-02-balvant-parekh/04.jpg",
+    "slides/2027-01-02-balvant-parekh/05.jpg",
+    "slides/2027-01-02-balvant-parekh/06.jpg",
+    "slides/2027-01-02-balvant-parekh/07.jpg",
+    "slides/2027-01-02-balvant-parekh/08.jpg",
+    "slides/2027-01-02-balvant-parekh/09.jpg",
+    "slides/2027-01-02-balvant-parekh/10.jpg"
+   ]
+  },
   {
    "id": "2026-12-31-rakesh-chopdar",
    "date": "2026-12-31",
@@ -5727,19 +6137,7 @@
     "license": "GODL-India",
     "from": "https://en.wikipedia.org/wiki/Sunil_Mittal",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-11-sunil-bharti-mittal/01.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/02.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/03.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/04.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/05.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/06.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/07.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/08.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/09.jpg",
-    "slides/2026-12-11-sunil-bharti-mittal/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-11-peyush-bansal",
@@ -5829,19 +6227,7 @@
     "license": "CC BY-SA 4.0",
     "from": "https://en.wikipedia.org/wiki/Peyush_Bansal",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-11-peyush-bansal/01.jpg",
-    "slides/2026-12-11-peyush-bansal/02.jpg",
-    "slides/2026-12-11-peyush-bansal/03.jpg",
-    "slides/2026-12-11-peyush-bansal/04.jpg",
-    "slides/2026-12-11-peyush-bansal/05.jpg",
-    "slides/2026-12-11-peyush-bansal/06.jpg",
-    "slides/2026-12-11-peyush-bansal/07.jpg",
-    "slides/2026-12-11-peyush-bansal/08.jpg",
-    "slides/2026-12-11-peyush-bansal/09.jpg",
-    "slides/2026-12-11-peyush-bansal/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-11-upasana-taku",
@@ -5926,19 +6312,7 @@
     "license": "",
     "from": "https://www.businesstoday.in/specials/most-powerful-women-in-business/story/upasana-taku-tenacious-leader-315159-2021-12-10",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-11-upasana-taku/01.jpg",
-    "slides/2026-12-11-upasana-taku/02.jpg",
-    "slides/2026-12-11-upasana-taku/03.jpg",
-    "slides/2026-12-11-upasana-taku/04.jpg",
-    "slides/2026-12-11-upasana-taku/05.jpg",
-    "slides/2026-12-11-upasana-taku/06.jpg",
-    "slides/2026-12-11-upasana-taku/07.jpg",
-    "slides/2026-12-11-upasana-taku/08.jpg",
-    "slides/2026-12-11-upasana-taku/09.jpg",
-    "slides/2026-12-11-upasana-taku/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-11-dadasaheb-bhagat",
@@ -6019,19 +6393,7 @@
     "license": "",
     "from": "https://thebetterindia.com/238638/pune-startup-lockdown-success-inspiring-indian-version-replacement-canva-dadasaheb-bhagat-him16",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-11-dadasaheb-bhagat/01.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/02.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/03.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/04.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/05.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/06.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/07.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/08.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/09.jpg",
-    "slides/2026-12-11-dadasaheb-bhagat/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-10-n-r-narayana-murthy",
@@ -6114,19 +6476,7 @@
     "license": "CC BY-SA 4.0",
     "from": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy",
     "rights": "Free licence: credit the author when posting"
-   },
-   "slide_imgs": [
-    "slides/2026-12-10-n-r-narayana-murthy/01.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/02.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/03.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/04.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/05.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/06.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/07.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/08.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/09.jpg",
-    "slides/2026-12-10-n-r-narayana-murthy/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-10-harsh-jain",
@@ -6210,19 +6560,7 @@
     "license": "",
     "from": "https://yourstory.com/2023/03/founders-rejection-harsh-jain-dream11-fantasy-gaming",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-10-harsh-jain/01.jpg",
-    "slides/2026-12-10-harsh-jain/02.jpg",
-    "slides/2026-12-10-harsh-jain/03.jpg",
-    "slides/2026-12-10-harsh-jain/04.jpg",
-    "slides/2026-12-10-harsh-jain/05.jpg",
-    "slides/2026-12-10-harsh-jain/06.jpg",
-    "slides/2026-12-10-harsh-jain/07.jpg",
-    "slides/2026-12-10-harsh-jain/08.jpg",
-    "slides/2026-12-10-harsh-jain/09.jpg",
-    "slides/2026-12-10-harsh-jain/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-10-phanindra-sama",
@@ -6314,19 +6652,7 @@
     "license": "",
     "from": "https://www.businesstoday.in/magazine/new-business/story/virtual-ride-real-success-127259-2008-07-24",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-10-phanindra-sama/01.jpg",
-    "slides/2026-12-10-phanindra-sama/02.jpg",
-    "slides/2026-12-10-phanindra-sama/03.jpg",
-    "slides/2026-12-10-phanindra-sama/04.jpg",
-    "slides/2026-12-10-phanindra-sama/05.jpg",
-    "slides/2026-12-10-phanindra-sama/06.jpg",
-    "slides/2026-12-10-phanindra-sama/07.jpg",
-    "slides/2026-12-10-phanindra-sama/08.jpg",
-    "slides/2026-12-10-phanindra-sama/09.jpg",
-    "slides/2026-12-10-phanindra-sama/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-10-shradha-sharma",
@@ -6412,19 +6738,7 @@
     "license": "",
     "from": "https://yourstory.com/2015/08/shradha-sharma-yourstory-story",
     "rights": "News photo: copyrighted, use for reference or get permission"
-   },
-   "slide_imgs": [
-    "slides/2026-12-10-shradha-sharma/01.jpg",
-    "slides/2026-12-10-shradha-sharma/02.jpg",
-    "slides/2026-12-10-shradha-sharma/03.jpg",
-    "slides/2026-12-10-shradha-sharma/04.jpg",
-    "slides/2026-12-10-shradha-sharma/05.jpg",
-    "slides/2026-12-10-shradha-sharma/06.jpg",
-    "slides/2026-12-10-shradha-sharma/07.jpg",
-    "slides/2026-12-10-shradha-sharma/08.jpg",
-    "slides/2026-12-10-shradha-sharma/09.jpg",
-    "slides/2026-12-10-shradha-sharma/10.jpg"
-   ]
+   }
   },
   {
    "id": "2026-12-09-ashok-khade",
